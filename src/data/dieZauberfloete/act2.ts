@@ -47,7 +47,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eingeweihten",
                   "lemma": "eingeweiht",
                   "pos": "adjective",
-                  "meaning": "initiated / consecrated"
+                  "meaning": "initiated"
                 },
                 {
                   "word": "Diener",
@@ -59,7 +59,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Göttin",
                   "lemma": "Göttin",
                   "pos": "noun",
-                  "meaning": "goddess / deity"
+                  "meaning": "deities (lit. goddess)"
                 },
                 {
                   "word": "Osiris und Isis",
@@ -91,7 +91,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Versammlung",
                   "lemma": "Versammlung",
                   "pos": "noun",
-                  "meaning": "assembly / lodge gathering"
+                  "meaning": "gathering"
                 },
                 {
                   "word": "wichtigsten",
@@ -117,7 +117,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Königssohn",
                   "lemma": "Königssohn",
                   "pos": "noun",
-                  "meaning": "king's son / prince"
+                  "meaning": "king's son"
                 },
                 {
                   "word": "seines Alters",
@@ -129,7 +129,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wandelt",
                   "lemma": "wandeln",
                   "pos": "verb",
-                  "meaning": "wanders / walks solemnly"
+                  "meaning": "is walking"
                 },
                 {
                   "word": "nördlichen Pforte",
@@ -149,7 +149,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "seufzt",
                   "lemma": "seufzen",
                   "pos": "verb",
-                  "meaning": "sighs / yearns"
+                  "meaning": "longs"
                 },
                 {
                   "word": "tugendvollem",
@@ -161,19 +161,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gegenstande",
                   "lemma": "Gegenstand",
                   "pos": "noun",
-                  "meaning": "Items"
+                  "meaning": "prize (object)"
                 },
                 {
                   "word": "Fleiß",
                   "lemma": "Fleiß",
                   "pos": "noun",
-                  "meaning": "industry / diligence"
+                  "meaning": "diligence"
                 },
                 {
                   "word": "erringen müssen",
                   "lemma": "erringen",
                   "pos": "verb",
-                  "meaning": "must win / attain (modal verb bracket)"
+                  "meaning": "must earn"
                 }
               ],
               "grammarNote": "Relative clause 'den wir alle... erringen müssen' refers to the Masonic ideal of moral and spiritual perfection."
@@ -193,19 +193,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Kurz",
                   "lemma": "kurz",
                   "pos": "adverb",
-                  "meaning": "in short / briefly"
+                  "meaning": "in short"
                 },
                 {
                   "word": "Jüngling",
                   "lemma": "Jüngling",
                   "pos": "noun",
-                  "meaning": "youth / young man [Tamino]"
+                  "meaning": "young man"
                 },
                 {
                   "word": "nächtlichen Schleyer",
                   "lemma": "Schleier",
                   "pos": "noun",
-                  "meaning": "nightly schleyer"
+                  "meaning": "veil of darkness"
                 },
                 {
                   "word": "von sich reißen",
@@ -217,7 +217,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Heiligthum",
                   "lemma": "Heiligtum",
                   "pos": "noun",
-                  "meaning": "sanctuary / holy shrine"
+                  "meaning": "sanctuary"
                 },
                 {
                   "word": "größten Lichtes",
@@ -243,7 +243,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bewachen",
                   "lemma": "bewachen",
                   "pos": "verb",
-                  "meaning": "to guard / watch over"
+                  "meaning": "to watch over"
                 },
                 {
                   "word": "ihm",
@@ -255,7 +255,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "freundschaftlich",
                   "lemma": "freundschaftlich",
                   "pos": "adverb",
-                  "meaning": "in a friendly / fraternal manner"
+                  "meaning": "friendly"
                 },
                 {
                   "word": "die Hand zu bieten",
@@ -289,7 +289,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Er besitzt",
                   "lemma": "besitzen",
                   "pos": "verb",
-                  "meaning": "does he possess / he possesses"
+                  "meaning": "does he possess"
                 },
                 {
                   "word": "Tugend",
@@ -334,13 +334,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "as well"
                 },
                 {
                   "word": "Verschwiegenheit",
                   "lemma": "Verschwiegenheit",
                   "pos": "noun",
-                  "meaning": "discretion / secrecy / silence"
+                  "meaning": "discretion"
                 }
               ],
               "grammarNote": "Second cardinal virtue in Masonic trials: the solemn duty of silence (Schweigegebot)."
@@ -360,7 +360,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verschwiegenheit",
                   "lemma": "Verschwiegenheit",
                   "pos": "noun",
-                  "meaning": "discretion / secrecy"
+                  "meaning": "discretion"
                 }
               ]
             }
@@ -385,7 +385,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohlthätig",
                   "lemma": "wohltätig",
                   "pos": "adjective",
-                  "meaning": "charitable / benevolent"
+                  "meaning": "charitable"
                 }
               ],
               "grammarNote": "Third cardinal qualification: benevolence/charity (Wohltätigkeit)."
@@ -405,13 +405,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wohlthätig",
                   "lemma": "wohltätig",
                   "pos": "adjective",
-                  "meaning": "charitable / benevolent"
+                  "meaning": "charitable"
                 },
                 {
                   "word": "haltet",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "deem / consider"
+                  "meaning": "consider"
                 },
                 {
                   "word": "ihn für würdig",
@@ -423,7 +423,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "folgt",
                   "lemma": "folgen",
                   "pos": "verb",
-                  "meaning": "follows"
+                  "meaning": "follow"
                 },
                 {
                   "word": "meinem Beyspiele",
@@ -456,14 +456,14 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gerührt",
                   "lemma": "rühren",
                   "pos": "verb",
-                  "meaning": "moved / touched",
+                  "meaning": "moved",
                   "notes": "Past participle describing the completed action."
                 },
                 {
                   "word": "Einigkeit",
                   "lemma": "Einigkeit",
                   "pos": "noun",
-                  "meaning": "unity / concord"
+                  "meaning": "harmony"
                 },
                 {
                   "word": "eurer Herzen",
@@ -507,13 +507,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Tadel",
                   "lemma": "Tadel",
                   "pos": "noun",
-                  "meaning": "censure / blame"
+                  "meaning": "blame"
                 },
                 {
                   "word": "auslassen",
                   "lemma": "auslassen",
                   "pos": "verb",
-                  "meaning": "to vent / pour out"
+                  "meaning": "to vent"
                 },
                 {
                   "word": "Weisheit und Vernunft",
@@ -525,25 +525,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zerstückt",
                   "lemma": "zerstücken",
                   "pos": "verb",
-                  "meaning": "shatters / tears to shreds"
+                  "meaning": "shreds"
                 },
                 {
                   "word": "Spinnengewebe",
                   "lemma": "Spinnengewebe",
                   "pos": "noun",
-                  "meaning": "spider's web / cobweb"
+                  "meaning": "spiderweb"
                 },
                 {
                   "word": "Säulen",
                   "lemma": "Säule",
                   "pos": "noun",
-                  "meaning": "pillars / columns (Masonic architectural symbol)"
+                  "meaning": "pillars"
                 },
                 {
                   "word": "erschüttern",
                   "lemma": "erschüttern",
                   "pos": "verb",
-                  "meaning": "to shake / undermine"
+                  "meaning": "to shake"
                 }
               ],
               "grammarNote": "Enlightenment polemic against superstition and prejudice. 'Unsere Säulen' alludes to the twin pillars of Solomon's Temple in Masonic iconography."
@@ -563,13 +563,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Jedoch",
                   "lemma": "jedoch",
                   "pos": "adverb",
-                  "meaning": "however / nevertheless"
+                  "meaning": "however"
                 },
                 {
                   "word": "schwinden",
                   "lemma": "schwinden",
                   "pos": "verb",
-                  "meaning": "to vanish / fade"
+                  "meaning": "to vanish"
                 },
                 {
                   "word": "so bald",
@@ -581,7 +581,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Größe",
                   "lemma": "Größe",
                   "pos": "noun",
-                  "meaning": "greatness / majesty"
+                  "meaning": "greatness"
                 },
                 {
                   "word": "schweren Kunst",
@@ -601,7 +601,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sanfte",
                   "lemma": "sanft",
                   "pos": "adjective",
-                  "meaning": "gentle / soft"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "tugendhafte",
@@ -613,13 +613,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bestimmt",
                   "lemma": "bestimmen",
                   "pos": "verb",
-                  "meaning": "ordained / destined"
+                  "meaning": "destined"
                 },
                 {
                   "word": "Grundstein",
                   "lemma": "Grundstein",
                   "pos": "noun",
-                  "meaning": "foundation stone / cornerstone"
+                  "meaning": "cornerstone"
                 },
                 {
                   "word": "stolzen Mutter",
@@ -631,7 +631,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "entriß",
                   "lemma": "entreißen",
                   "pos": "verb",
-                  "meaning": "tore away / snatched"
+                  "meaning": "took away"
                 }
               ],
               "grammarNote": "Sarastro explains the providential reason for Pamina's abduction from the realm of the Queen of the Night."
@@ -657,13 +657,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dünkt sich",
                   "lemma": "dünken",
                   "pos": "verb",
-                  "meaning": "imagines / fancies herself"
+                  "meaning": "thinks herself"
                 },
                 {
                   "word": "Blendwerk",
                   "lemma": "Blendwerk",
                   "pos": "noun",
-                  "meaning": "delusion / illusory magic"
+                  "meaning": "illusion"
                 },
                 {
                   "word": "Aberglauben",
@@ -675,13 +675,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "berücken",
                   "lemma": "berücken",
                   "pos": "verb",
-                  "meaning": "to bewitch / ensnare"
+                  "meaning": "to deceive"
                 },
                 {
                   "word": "Tempelbau",
                   "lemma": "Tempelbau",
                   "pos": "noun",
-                  "meaning": "temple construction / edifice"
+                  "meaning": "temple"
                 }
               ],
               "grammarNote": "'Blendwerk und Aberglauben' represents the Enlightenment critique of religious dogmatism and obscurantism."
@@ -701,7 +701,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Allein",
                   "lemma": "allein",
                   "pos": "conjunction",
-                  "meaning": "however / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "das soll sie nicht",
@@ -713,7 +713,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "befestigen",
                   "lemma": "befestigen",
                   "pos": "verb",
-                  "meaning": "to fortify / strengthen"
+                  "meaning": "to strengthen"
                 },
                 {
                   "word": "Eingeweihter",
@@ -778,7 +778,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Reden",
                   "lemma": "Rede",
                   "pos": "noun",
-                  "meaning": "discourses / speeches"
+                  "meaning": "words"
                 },
                 {
                   "word": "harten Prüfungen",
@@ -790,13 +790,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so seiner warten",
                   "lemma": "warten",
                   "pos": "verb",
-                  "meaning": "so its waiting"
+                  "meaning": "that await him"
                 },
                 {
                   "word": "bekämpfen",
                   "lemma": "bekämpfen",
                   "pos": "verb",
-                  "meaning": "overcome / triumph over"
+                  "meaning": "overcome"
                 }
               ],
               "grammarNote": "Archaic syntax: relative 'so' (= die) and genitive object with warten ('seiner warten')."
@@ -816,13 +816,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verzeih",
                   "lemma": "verzeihen",
                   "pos": "verb",
-                  "meaning": "Sorry"
+                  "meaning": "forgive me"
                 },
                 {
                   "word": "frey",
                   "lemma": "frei",
                   "pos": "adjective",
-                  "meaning": "free / bold"
+                  "meaning": "bold"
                 },
                 {
                   "word": "Zweifel zu eröfnen",
@@ -848,19 +848,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dahin gesunken",
                   "lemma": "dahinsinken",
                   "pos": "verb",
-                  "meaning": "collapsed / sinking down"
+                  "meaning": "sinking down"
                 },
                 {
                   "word": "verließe",
                   "lemma": "verlassen",
                   "pos": "verb",
-                  "meaning": "should leave (hypothetical / would)"
+                  "meaning": "abandons (subjunctive)"
                 },
                 {
                   "word": "unterläge",
                   "lemma": "unterliegen",
                   "pos": "verb",
-                  "meaning": "documents"
+                  "meaning": "breaks (succumbs)"
                 },
                 {
                   "word": "Er ist Prinz",
@@ -886,7 +886,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Noch mehr",
                   "lemma": "noch mehr",
                   "pos": "adverb",
-                  "meaning": "still more / even more"
+                  "meaning": "more than that"
                 },
                 {
                   "word": "Er ist Mensch",
@@ -924,7 +924,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erblaßte",
                   "lemma": "erblassen",
                   "pos": "verb",
-                  "meaning": "grew pale / died (hypothetical / would)"
+                  "meaning": "grew pale (died)"
                 }
               ],
               "grammarNote": "'erblassen' is used poetically as a euphemism for death during initiation."
@@ -991,13 +991,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Freund",
                   "lemma": "Freund",
                   "pos": "noun",
-                  "meaning": "friend / Masonic brother"
+                  "meaning": "friend"
                 },
                 {
                   "word": "Vertheidiger",
                   "lemma": "Verteidiger",
                   "pos": "noun",
-                  "meaning": "defender / champion"
+                  "meaning": "defender"
                 },
                 {
                   "word": "Wahrheit",
@@ -1009,7 +1009,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bestimmten",
                   "lemma": "bestimmen",
                   "pos": "verb",
-                  "meaning": "appointed / ordained"
+                  "meaning": "appointed"
                 }
               ]
             },
@@ -1086,7 +1086,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schenket",
                   "lemma": "schenken",
                   "pos": "verb",
-                  "meaning": "gives"
+                  "meaning": "grant (imperative pl.)"
                 }
               ],
               "grammarNote": "Archaic imperative ending in '-et' used in elevated prayer address."
@@ -1126,7 +1126,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die ihr",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "The her"
+                  "meaning": "you who"
                 },
                 {
                   "word": "Schritte",
@@ -1144,7 +1144,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lenket",
                   "lemma": "lenken",
                   "pos": "verb",
-                  "meaning": "directs"
+                  "meaning": "guide"
                 }
               ],
               "grammarNote": "Classical relative clause with double pronoun 'Die ihr' (You who...)."
@@ -1158,7 +1158,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "stärkt",
                   "lemma": "stärken",
                   "pos": "verb",
-                  "meaning": "strengthens"
+                  "meaning": "strengthen"
                 },
                 {
                   "word": "mit Geduld",
@@ -1190,7 +1190,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Stärkt",
                   "lemma": "stärken",
                   "pos": "verb",
-                  "meaning": "strengthens"
+                  "meaning": "strengthen"
                 },
                 {
                   "word": "mit",
@@ -1208,13 +1208,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "them [Tamino & Pamina]"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "Gefahr",
@@ -1259,7 +1259,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu Grabe gehen",
                   "lemma": "Grab",
                   "pos": "idiom",
-                  "meaning": "go to the grave / perish"
+                  "meaning": "go to their graves"
                 },
                 {
                   "word": "doch",
@@ -1279,7 +1279,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lohnt",
                   "lemma": "lohnen",
                   "pos": "verb",
-                  "meaning": "worth it"
+                  "meaning": "reward"
                 },
                 {
                   "word": "der Tugend kühnen Lauf",
@@ -1298,7 +1298,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nehmt",
                   "lemma": "aufnehmen",
                   "pos": "verb",
-                  "meaning": "welcome / receive (with auf)"
+                  "meaning": "welcome (with 'auf')"
                 },
                 {
                   "word": "Wohnsitz",
@@ -1324,19 +1324,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nehmt",
                   "lemma": "aufnehmen",
                   "pos": "verb",
-                  "meaning": "welcome / receive (with auf)"
+                  "meaning": "welcome (with 'auf')"
                 },
                 {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "them [Tamino & Pamina]"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "euren",
@@ -1353,8 +1353,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "auf",
                   "lemma": "auf",
-                  "pos": "interjection",
-                  "meaning": "up! / arise!"
+                  "pos": "particle",
+                  "meaning": "in (sep. prefix of 'aufnehmen')"
                 }
               ]
             }
@@ -1396,7 +1396,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schreckliche",
                   "lemma": "schrecklich",
                   "pos": "adjective",
-                  "meaning": "dreadful / terrible"
+                  "meaning": "terrible"
                 },
                 {
                   "word": "Nacht",
@@ -1439,7 +1439,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "freylich",
                   "lemma": "freilich",
                   "pos": "adverb",
-                  "meaning": "certainly / of course"
+                  "meaning": "of course"
                 }
               ],
               "grammarNote": "'J' represents the Viennese spoken interjection 'I' / 'Ja' ('Aye, sure!')."
@@ -1465,13 +1465,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denkst du",
                   "lemma": "denken",
                   "pos": "verb",
-                  "meaning": "think you / do you think"
+                  "meaning": "do you think"
                 },
                 {
                   "word": "befinden",
                   "lemma": "sich befinden",
                   "pos": "verb",
-                  "meaning": "we are / find ourselves (with uns)"
+                  "meaning": "we are (with 'uns')"
                 }
               ],
               "grammarNote": "Subordinate clause with reflexive verb 'sich befinden' in clause-final position."
@@ -1493,19 +1493,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "finster",
                   "lemma": "finster",
                   "pos": "adjective",
-                  "meaning": "dark / pitch-black"
+                  "meaning": "dark"
                 },
                 {
                   "word": "wäre",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "were"
                 },
                 {
                   "word": "wollt' ich",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "would I / I would"
+                  "meaning": "I would"
                 },
                 {
                   "word": "dirs",
@@ -1517,13 +1517,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ja",
                   "lemma": "ja",
                   "pos": "interjection",
-                  "meaning": "well / yes"
+                  "meaning": "well"
                 },
                 {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "particle",
-                  "meaning": "gladly / surely (reassuring modal)"
+                  "meaning": "surely (modal)"
                 }
               ],
               "grammarNote": "Subjunctive II hypothetical condition: 'wenns nicht finster wäre, wollt' ich dirs schon sagen'."
@@ -1537,7 +1537,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "O weh",
                   "lemma": "o weh",
                   "pos": "interjection",
-                  "meaning": "o woe / alas"
+                  "meaning": "oh no!"
                 }
               ]
             }
@@ -1587,19 +1587,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wird nicht wohl",
                   "lemma": "wohl werden",
                   "pos": "idiom",
-                  "meaning": "not feeling well / growing uneasy"
+                  "meaning": "getting a bad feeling"
                 },
                 {
                   "word": "bey der Sache",
                   "lemma": "Sache",
                   "pos": "noun",
-                  "meaning": "about this business / affair"
+                  "meaning": "about this"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adjective",
-                  "meaning": "well / comfortable"
+                  "meaning": "well"
                 }
               ],
               "grammarNote": "'Mir wird nicht wohl bei der Sache' is an idiom meaning 'I don't feel good about this' or 'I have an uneasy feeling about this' (literally: 'To me it becomes not well at the matter')."
@@ -1664,19 +1664,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Rücken",
                   "lemma": "Rücken",
                   "pos": "noun",
-                  "meaning": "back / spine"
+                  "meaning": "back"
                 },
                 {
                   "word": "eben",
                   "lemma": "eben",
                   "pos": "adverb",
-                  "meaning": "exactly / precisely"
+                  "meaning": "exactly"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "just"
                 }
               ],
               "grammarNote": "'Eiskalt über den Rücken laufen' is the German equivalent of 'shivers running down one's spine' (literally: 'ice-cold it runs over my back')."
@@ -1709,7 +1709,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Was solls",
                   "lemma": "sollen",
                   "pos": "idiom",
-                  "meaning": "what is the matter / what gives (contraction: soll + es)"
+                  "meaning": "what's the matter"
                 }
               ]
             }
@@ -1734,7 +1734,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bekomme",
                   "lemma": "bekommen",
                   "pos": "verb",
-                  "meaning": "am catching / getting"
+                  "meaning": "am getting"
                 },
                 {
                   "word": "kleines Fieber",
@@ -1759,7 +1759,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Pfui",
                   "lemma": "pfui",
                   "pos": "interjection",
-                  "meaning": "fie / shame"
+                  "meaning": "shame on you!"
                 },
                 {
                   "word": "Sey",
@@ -1799,13 +1799,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wär",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "were"
                 },
                 {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "girl / maiden"
+                  "meaning": "girl"
                 }
               ],
               "grammarNote": "Papageno's humorous retort to 'Sey ein Mann!': expressing cowardly longing to avoid heroic masculine duties."
@@ -1825,7 +1825,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "letzter Augenblick",
                   "lemma": "Augenblick",
                   "pos": "noun",
-                  "meaning": "last moment / final hour"
+                  "meaning": "final moment"
                 }
               ]
             }
@@ -1863,7 +1863,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "treibt euch an",
                   "lemma": "antreiben",
                   "pos": "verb",
-                  "meaning": "drives / impels you (separable verb)"
+                  "meaning": "drives you"
                 },
                 {
                   "word": "in unsre Mauern zu dringen",
@@ -1889,13 +1889,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Freundschaft",
                   "lemma": "Freundschaft",
                   "pos": "noun",
-                  "meaning": "friendship (fraternal love / philia)"
+                  "meaning": "friendship"
                 },
                 {
                   "word": "Liebe",
                   "lemma": "Liebe",
                   "pos": "noun",
-                  "meaning": "love (eros / agape)"
+                  "meaning": "love"
                 }
               ],
               "grammarNote": "Tamino defines his dual quest: fraternal initiation (Freundschaft) and sacred union with Pamina (Liebe)."
@@ -1927,7 +1927,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erkämpfen",
                   "lemma": "erkämpfen",
                   "pos": "verb",
-                  "meaning": "to fight for / win through struggle"
+                  "meaning": "to fight for"
                 }
               ]
             }
@@ -1977,13 +1977,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Loos",
                   "lemma": "Los",
                   "pos": "noun",
-                  "meaning": "lot / fate / destiny"
+                  "meaning": "fate"
                 },
                 {
                   "word": "wäre",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "were"
                 }
               ]
             }
@@ -2027,7 +2027,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weichen",
                   "lemma": "weichen",
                   "pos": "verb",
-                  "meaning": "to retreat / yield"
+                  "meaning": "to turn back"
                 },
                 {
                   "word": "Schritt weiter",
@@ -2059,7 +2059,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Weisheitslehre",
                   "lemma": "Weisheitslehre",
                   "pos": "noun",
-                  "meaning": "doctrine of wisdom / philosophy"
+                  "meaning": "wisdom's teaching"
                 },
                 {
                   "word": "sey",
@@ -2096,13 +2096,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "unterziehst",
                   "lemma": "sich unterziehen",
                   "pos": "verb",
-                  "meaning": "you submit to / undergo (with dich)"
+                  "meaning": "submit to (with 'dich')"
                 },
                 {
                   "word": "jeder Prüfung",
                   "lemma": "Prüfung",
                   "pos": "noun",
-                  "meaning": "every exam"
+                  "meaning": "every trial"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich unterziehen' governs the dative object 'jeder Prüfung'."
@@ -2143,7 +2143,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Reiche",
                   "lemma": "reichen",
                   "pos": "verb",
-                  "meaning": "Rich"
+                  "meaning": "give"
                 },
                 {
                   "word": "Hand",
@@ -2155,7 +2155,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "So",
                   "lemma": "so",
                   "pos": "interjection",
-                  "meaning": "so / thus"
+                  "meaning": "there!"
                 }
               ],
               "grammarNote": "Masonic grip / fraternal handshake sealing the covenant between the Speaker and Tamino."
@@ -2181,7 +2181,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erlaube mir",
                   "lemma": "erlauben",
                   "pos": "verb",
-                  "meaning": "permit me / allow me"
+                  "meaning": "allow me"
                 },
                 {
                   "word": "ein Paar Worte",
@@ -2230,13 +2230,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meine Sache nicht",
                   "lemma": "Sache",
                   "pos": "idiom",
-                  "meaning": "not my business / not for me"
+                  "meaning": "not my thing"
                 },
                 {
                   "word": "im Grunde",
                   "lemma": "Grund",
                   "pos": "idiom",
-                  "meaning": "fundamentally / basically"
+                  "meaning": "honestly (at bottom)"
                 },
                 {
                   "word": "gar keine Weisheit",
@@ -2256,7 +2256,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Natursmensch",
                   "lemma": "Naturmensch",
                   "pos": "noun",
-                  "meaning": "child of nature / natural man (Rousseauian concept)"
+                  "meaning": "creature of nature"
                 },
                 {
                   "word": "Schlaf, Speise und Trank",
@@ -2280,7 +2280,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "really / indeed (conditional)"
+                  "meaning": "somehow (conditional modal)"
                 }
               ],
               "grammarNote": "'Natursmensch' echoes the Enlightenment debate surrounding Jean-Jacques Rousseau's natural man."
@@ -2300,13 +2300,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "her (dem. pron.)"
                 },
                 {
                   "word": "nie erhalten",
                   "lemma": "erhalten",
                   "pos": "verb",
-                  "meaning": "never obtain / receive"
+                  "meaning": "never get"
                 },
                 {
                   "word": "unterziehst",
@@ -2331,7 +2331,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Worinn",
                   "lemma": "worin",
                   "pos": "adverb",
-                  "meaning": "wherein / in what (interrogative adverb)"
+                  "meaning": "in what"
                 },
                 {
                   "word": "besteht",
@@ -2343,7 +2343,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Prüfung",
                   "lemma": "Prüfung",
                   "pos": "noun",
-                  "meaning": "trial / test"
+                  "meaning": "trial"
                 }
               ]
             }
@@ -2362,7 +2362,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "unterwerfen",
                   "lemma": "unterwerfen",
                   "pos": "verb",
-                  "meaning": "subdue"
+                  "meaning": "to submit"
                 },
                 {
                   "word": "allen unsern Gesetzen",
@@ -2380,7 +2380,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "den Tod nicht scheuen",
                   "lemma": "scheuen",
                   "pos": "verb",
-                  "meaning": "not dread / fear death"
+                  "meaning": "not fearing death"
                 }
               ]
             }
@@ -2405,7 +2405,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ledig",
                   "lemma": "ledig",
                   "pos": "adjective",
-                  "meaning": "unmarried / single"
+                  "meaning": "single"
                 }
               ]
             }
@@ -2436,7 +2436,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erwerben könntest",
                   "lemma": "erwerben",
                   "pos": "verb",
-                  "meaning": "could acquire / win (hypothetical / would)"
+                  "meaning": "could win"
                 }
               ]
             }
@@ -2461,7 +2461,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ledig",
                   "lemma": "ledig",
                   "pos": "adjective",
-                  "meaning": "single / unmarried"
+                  "meaning": "single"
                 }
               ]
             }
@@ -2486,7 +2486,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Farbe und Kleidung",
                   "lemma": "Farbe",
                   "pos": "noun",
-                  "meaning": "color and plumage/dress"
+                  "meaning": "color and dress"
                 },
                 {
                   "word": "ganz gleich wäre",
@@ -2594,7 +2594,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "Pa",
@@ -2644,7 +2644,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "möcht' ich",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "would like I / I would like"
+                  "meaning": "I would like"
                 },
                 {
                   "word": "bloßer Neugierde",
@@ -2707,7 +2707,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "hernach",
                   "lemma": "hernach",
                   "pos": "adverb",
-                  "meaning": "afterwards / thereupon"
+                  "meaning": "afterwards"
                 },
                 {
                   "word": "sterben",
@@ -2751,7 +2751,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ledig",
                   "lemma": "ledig",
                   "pos": "adjective",
-                  "meaning": "single / unwed"
+                  "meaning": "single"
                 }
               ]
             }
@@ -2770,7 +2770,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verlaufenen Zeit",
                   "lemma": "Zeit",
                   "pos": "noun",
-                  "meaning": "allotted time / until time has elapsed"
+                  "meaning": "set time has passed"
                 },
                 {
                   "word": "kein Wort",
@@ -2782,13 +2782,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Standhaftigkeit",
                   "lemma": "Standhaftigkeit",
                   "pos": "noun",
-                  "meaning": "steadfastness / fortitude"
+                  "meaning": "self-control"
                 },
                 {
                   "word": "Zunge in Schranken zu halten",
                   "lemma": "Schranke",
                   "pos": "idiom",
-                  "meaning": "to hold one's tongue in check / bridle one's tongue"
+                  "meaning": "to keep your tongue in check"
                 }
               ],
               "grammarNote": "'die Zunge in Schranken halten' is an idiom meaning 'to hold one's tongue' or 'keep one's speech in check' (literally: 'to keep the tongue within barriers')."
@@ -2876,7 +2876,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verlohren",
                   "lemma": "verlieren",
                   "pos": "verb",
-                  "meaning": "lost / doomed",
+                  "meaning": "lost",
                   "notes": "Past participle describing the completed action."
                 }
               ],
@@ -2909,7 +2909,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Prüfungszeit",
                   "lemma": "Prüfungszeit",
                   "pos": "noun",
-                  "meaning": "probationary time / period of trials"
+                  "meaning": "time of testing"
                 }
               ],
               "grammarNote": "The core trial of silence: Tamino may behold Pamina but is strictly forbidden to speak to her."
@@ -2949,7 +2949,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "des Bundes",
                   "lemma": "Bund",
                   "pos": "noun",
-                  "meaning": "of the federal government"
+                  "meaning": "of the brotherhood"
                 },
                 {
                   "word": "erste Pflicht",
@@ -2974,7 +2974,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "berücken",
                   "lemma": "berücken",
                   "pos": "verb",
-                  "meaning": "to enchant / beguile / ensnare"
+                  "meaning": "to fool"
                 }
               ],
               "grammarNote": "Causative 'sich berücken lassen' = to allow oneself to be beguiled."
@@ -2988,13 +2988,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fehlte",
                   "lemma": "fehlen",
                   "pos": "verb",
-                  "meaning": "erred / went astray"
+                  "meaning": "slipped up"
                 },
                 {
                   "word": "versah sich's",
                   "lemma": "sich versehen",
                   "pos": "idiom",
-                  "meaning": "expected it / saw it coming"
+                  "meaning": "saw it coming"
                 }
               ],
               "grammarNote": "Idiom: 'sich's nicht versehen' = not to expect it / be taken unawares."
@@ -3008,7 +3008,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verlassen",
                   "lemma": "verlassen",
                   "pos": "verb",
-                  "meaning": "Leave",
+                  "meaning": "abandoned",
                   "notes": "Past participle describing the completed action."
                 }
               ],
@@ -3029,13 +3029,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Treu'",
                   "lemma": "Treue",
                   "pos": "noun",
-                  "meaning": "faithfulness / fidelity"
+                  "meaning": "loyalty"
                 },
                 {
                   "word": "Hohn",
                   "lemma": "Hohn",
                   "pos": "noun",
-                  "meaning": "scorn / mockery"
+                  "meaning": "mockery"
                 }
               ]
             },
@@ -3048,13 +3048,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Vergebens",
                   "lemma": "vergebens",
                   "pos": "adverb",
-                  "meaning": "in vain / fruitlessly"
+                  "meaning": "in vain"
                 },
                 {
                   "word": "rang",
                   "lemma": "ringen",
                   "pos": "verb",
-                  "meaning": "rank"
+                  "meaning": "wrung"
                 }
               ]
             },
@@ -3073,7 +3073,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Lohn",
                   "lemma": "Lohn",
                   "pos": "noun",
-                  "meaning": "reward / wages"
+                  "meaning": "reward"
                 }
               ]
             }
@@ -3116,7 +3116,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "He",
                   "lemma": "he",
                   "pos": "interjection",
-                  "meaning": "hey / ho"
+                  "meaning": "hey!"
                 },
                 {
                   "word": "Lichter her",
@@ -3135,7 +3135,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wunderlich",
                   "lemma": "wunderlich",
                   "pos": "adjective",
-                  "meaning": "strange / odd"
+                  "meaning": "weird"
                 },
                 {
                   "word": "so oft",
@@ -3171,7 +3171,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "though / after all (modal)"
+                  "meaning": "really (modal)"
                 }
               ],
               "grammarNote": "Papageno comically complains about the pitch-black darkness left behind when the priests take their torches away."
@@ -3191,7 +3191,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ertrag",
                   "lemma": "ertragen",
                   "pos": "verb",
-                  "meaning": "yield"
+                  "meaning": "bear (endure)"
                 },
                 {
                   "word": "mit Geduld",
@@ -3230,7 +3230,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schreckensort",
                   "lemma": "Schreckensort",
                   "pos": "noun",
-                  "meaning": "place of dread / horror (Schrecken + Ort)"
+                  "meaning": "dreadful place"
                 }
               ]
             },
@@ -3243,13 +3243,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kommt",
                   "lemma": "fortkommen",
                   "pos": "verb",
-                  "meaning": "you will get away / escape (with fort)"
+                  "meaning": "get away (with 'fort')"
                 },
                 {
                   "word": "glücklich",
                   "lemma": "glücklich",
                   "pos": "adverb",
-                  "meaning": "safely / successfully"
+                  "meaning": "safely"
                 }
               ]
             },
@@ -3282,7 +3282,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verloren",
                   "lemma": "verlieren",
                   "pos": "verb",
-                  "meaning": "lost / doomed",
+                  "meaning": "doomed",
                   "notes": "Past participle describing the completed action."
                 }
               ]
@@ -3303,7 +3303,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wär'",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "would be (hypothetical / would)"
+                  "meaning": "would be"
                 },
                 {
                   "word": "zuviel",
@@ -3387,13 +3387,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "hörst",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "hearest"
+                  "meaning": "hear"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "only / indeed (modal wish particle)"
+                  "meaning": "indeed (modal)"
                 }
               ]
             },
@@ -3406,7 +3406,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "hin",
                   "lemma": "hin",
                   "pos": "adverb",
-                  "meaning": "ruined / done for / dead (colloquial predicate)"
+                  "meaning": "done for"
                 }
               ],
               "grammarNote": "Idiom: 'hin sein' = to be finished / doomed."
@@ -3427,7 +3427,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Stille",
                   "lemma": "still",
                   "pos": "adverb",
-                  "meaning": "quietly / hush"
+                  "meaning": "quiet!"
                 },
                 {
                   "word": "sag",
@@ -3445,13 +3445,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schweige",
                   "lemma": "schweigen",
                   "pos": "verb",
-                  "meaning": "be silent! / I stay silent"
+                  "meaning": "be silent!"
                 },
                 {
                   "word": "still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet"
                 }
               ]
             }
@@ -3477,7 +3477,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "und",
@@ -3503,7 +3503,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "completely / entirely"
+                  "meaning": "very"
                 },
                 {
                   "word": "nah",
@@ -3527,7 +3527,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Königin",
@@ -3546,19 +3546,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "she [the Queen]"
                 },
                 {
                   "word": "drang",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "penetrated / pressed (past)"
+                  "meaning": "slipped (with 'ein')"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "Tempel",
@@ -3576,7 +3576,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "in (sep. prefix of 'eindringen')"
                 }
               ]
             }
@@ -3617,7 +3617,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Stille",
                   "lemma": "still",
                   "pos": "adverb",
-                  "meaning": "quietly / hush"
+                  "meaning": "quiet!"
                 },
                 {
                   "word": "sag",
@@ -3635,13 +3635,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schweige",
                   "lemma": "schweigen",
                   "pos": "verb",
-                  "meaning": "be silent! / I stay silent"
+                  "meaning": "be silent!"
                 },
                 {
                   "word": "still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet"
                 }
               ]
             },
@@ -3654,7 +3654,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vermessen",
                   "lemma": "vermessen",
                   "pos": "adjective",
-                  "meaning": "presumptuous / reckless / audacious"
+                  "meaning": "reckless"
                 }
               ]
             },
@@ -3737,7 +3737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zischelt",
                   "lemma": "zischeln",
                   "pos": "verb",
-                  "meaning": "whispers / hisses"
+                  "meaning": "whispers"
                 }
               ]
             },
@@ -3750,13 +3750,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dieser Priester",
                   "lemma": "Priester",
                   "pos": "noun",
-                  "meaning": "this priest"
+                  "meaning": "of these priests (gen. pl.)"
                 },
                 {
                   "word": "falschem Sinn",
                   "lemma": "Sinn",
                   "pos": "noun",
-                  "meaning": "wrong sense"
+                  "meaning": "deceitful ways"
                 }
               ]
             }
@@ -3778,7 +3778,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "prüft",
                   "lemma": "prüfen",
                   "pos": "verb",
-                  "meaning": "examines / tests"
+                  "meaning": "tests"
                 },
                 {
                   "word": "achtet nicht",
@@ -3817,7 +3817,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zischelt",
                   "lemma": "zischeln",
                   "pos": "verb",
-                  "meaning": "whispers / hisses"
+                  "meaning": "whispers"
                 }
               ]
             },
@@ -3830,13 +3830,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dieser Priester",
                   "lemma": "Priester",
                   "pos": "noun",
-                  "meaning": "this priest"
+                  "meaning": "of these priests (gen. pl.)"
                 },
                 {
                   "word": "falschem Sinn",
                   "lemma": "Sinn",
                   "pos": "noun",
-                  "meaning": "wrong sense"
+                  "meaning": "deceitful ways"
                 }
               ]
             },
@@ -3849,7 +3849,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / someone (indefinite pronoun)"
+                  "meaning": "they (one)"
                 },
                 {
                   "word": "sagt",
@@ -3867,19 +3867,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihrem",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her / their (dat.)"
+                  "meaning": "their (dat.)"
                 },
                 {
                   "word": "Bunde",
                   "lemma": "Bund",
                   "pos": "noun",
-                  "meaning": "bond / covenant (dat.)"
+                  "meaning": "order (dat.)"
                 },
                 {
                   "word": "schwört",
                   "lemma": "schwören",
                   "pos": "verb",
-                  "meaning": "swears / swear!"
+                  "meaning": "swears"
                 }
               ]
             },
@@ -3898,7 +3898,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fährt",
                   "lemma": "fahren",
                   "pos": "verb",
-                  "meaning": "drives / rides / goes"
+                  "meaning": "goes"
                 },
                 {
                   "word": "zur",
@@ -3955,7 +3955,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Unerhört",
                   "lemma": "unerhört",
                   "pos": "adjective",
-                  "meaning": "scandalous / unheard of"
+                  "meaning": "unheard of"
                 }
               ]
             },
@@ -3974,7 +3974,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
-                  "meaning": "at / on"
+                  "meaning": "on (with 'sag')"
                 },
                 {
                   "word": "Tamino",
@@ -3992,7 +3992,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "das",
                   "lemma": "das",
                   "pos": "pronoun",
-                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                  "meaning": "that"
                 },
                 {
                   "word": "wahr",
@@ -4031,7 +4031,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "von",
                   "lemma": "von",
                   "pos": "preposition",
-                  "meaning": "from / of"
+                  "meaning": "by"
                 },
                 {
                   "word": "Heuchlern",
@@ -4049,7 +4049,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ausgedacht",
                   "lemma": "ausdenken",
                   "pos": "verb",
-                  "meaning": "thought up / devised"
+                  "meaning": "invented"
                 }
               ]
             }
@@ -4069,7 +4069,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "only / indeed (modal wish particle)"
+                  "meaning": "yet"
                 },
                 {
                   "word": "sagt",
@@ -4081,19 +4081,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "too"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Königin",
@@ -4175,7 +4175,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "klug",
                   "lemma": "klug",
                   "pos": "adjective",
-                  "meaning": "wise / clever"
+                  "meaning": "wisely"
                 }
               ]
             }
@@ -4197,7 +4197,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "spröde",
                   "lemma": "spröde",
                   "pos": "adjective",
-                  "meaning": "aloof / cold / unyielding"
+                  "meaning": "cold (aloof)"
                 }
               ]
             },
@@ -4210,7 +4210,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "too"
                 },
                 {
                   "word": "Papageno",
@@ -4222,13 +4222,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schweigt",
                   "lemma": "schweigen",
                   "pos": "verb",
-                  "meaning": "be silent! / is silent"
+                  "meaning": "is staying quiet"
                 },
                 {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "rede",
@@ -4260,7 +4260,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "möchte",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "would like (hypothetical / would)"
+                  "meaning": "would like"
                 },
                 {
                   "word": "gerne",
@@ -4272,7 +4272,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "perhaps / indeed (modal particle)"
+                  "meaning": "well (modal)"
                 }
               ]
             }
@@ -4292,7 +4292,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet!"
                 }
               ]
             }
@@ -4312,7 +4312,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "seht",
@@ -4336,13 +4336,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / am to"
+                  "meaning": "am supposed to"
                 }
               ]
             }
@@ -4362,7 +4362,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet!"
                 }
               ]
             }
@@ -4394,7 +4394,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "kann",
@@ -4406,7 +4406,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "das",
                   "lemma": "das",
                   "pos": "pronoun",
-                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Plaudern",
@@ -4418,7 +4418,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lassen",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "to cease / refrain from"
+                  "meaning": "to stop"
                 }
               ]
             },
@@ -4437,25 +4437,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wahrlich",
                   "lemma": "wahrlich",
                   "pos": "adverb",
-                  "meaning": "truly / in truth"
+                  "meaning": "honestly"
                 },
                 {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a (fem.)"
                 },
                 {
                   "word": "Schand",
                   "lemma": "Schande",
                   "pos": "noun",
-                  "meaning": "shame / disgrace"
+                  "meaning": "disgrace"
                 },
                 {
                   "word": "für",
                   "lemma": "fürlegen",
-                  "pos": "verb",
-                  "meaning": "separable prefix equivalent to 'vor' (archaic/regional)"
+                  "pos": "preposition",
+                  "meaning": "for"
                 },
                 {
                   "word": "mich",
@@ -4487,7 +4487,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lassen",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "to cease / refrain from"
+                  "meaning": "to stop"
                 }
               ]
             },
@@ -4533,7 +4533,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "keiner",
                   "lemma": "kein",
                   "pos": "pronoun",
-                  "meaning": "none / not one"
+                  "meaning": "neither (none)"
                 }
               ]
             }
@@ -4553,19 +4553,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "they [the Three Ladies]"
                 },
                 {
                   "word": "müssen",
                   "lemma": "müssen",
                   "pos": "verb",
-                  "meaning": "must / to have to"
+                  "meaning": "have to"
                 },
                 {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "us"
                 },
                 {
                   "word": "mit",
@@ -4596,25 +4596,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it (dummy subject)"
                 },
                 {
                   "word": "plaudert",
                   "lemma": "plaudern",
                   "pos": "verb",
-                  "meaning": "chatters / talks"
+                  "meaning": "talks"
                 },
                 {
                   "word": "keiner",
                   "lemma": "kein",
                   "pos": "pronoun",
-                  "meaning": "none / not one"
+                  "meaning": "neither (none)"
                 },
                 {
                   "word": "sicherlich",
                   "lemma": "sicherlich",
                   "pos": "adverb",
-                  "meaning": "surely / certainly"
+                  "meaning": "surely"
                 }
               ]
             }
@@ -4647,7 +4647,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denket",
                   "lemma": "denken",
                   "pos": "verb",
-                  "meaning": "thinks / deliberates (archaic -et)"
+                  "meaning": "thinks"
                 }
               ]
             }
@@ -4689,7 +4689,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Hinab",
                   "lemma": "hinab",
                   "pos": "adverb",
-                  "meaning": "down / downward"
+                  "meaning": "down"
                 }
               ]
             }
@@ -4717,7 +4717,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe! / alas!"
+                  "meaning": "woe!"
                 }
               ]
             }
@@ -4737,7 +4737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe! / alas!"
+                  "meaning": "woe!"
                 }
               ]
             }
@@ -4775,13 +4775,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "standhaft",
                   "lemma": "standhaft",
                   "pos": "adjective",
-                  "meaning": "steadfast / resolute"
+                  "meaning": "steady"
                 },
                 {
                   "word": "männliches Betragen",
                   "lemma": "Betragen",
                   "pos": "noun",
-                  "meaning": "manly conduct / demeanor"
+                  "meaning": "manly conduct"
                 },
                 {
                   "word": "gesiegt",
@@ -4801,7 +4801,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Zwar",
                   "lemma": "zwar",
                   "pos": "adverb",
-                  "meaning": "indeed / to be sure"
+                  "meaning": "indeed"
                 },
                 {
                   "word": "manch rauhen",
@@ -4813,13 +4813,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gefährlichen Weg",
                   "lemma": "Weg",
                   "pos": "noun",
-                  "meaning": "dangerous path / perilous way"
+                  "meaning": "dangerous path"
                 },
                 {
                   "word": "zu wandern",
                   "lemma": "wandern",
                   "pos": "verb",
-                  "meaning": "to wander / travel"
+                  "meaning": "to walk"
                 },
                 {
                   "word": "Hülfe der Götter",
@@ -4831,7 +4831,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "glücklich endigen",
                   "lemma": "endigen",
                   "pos": "verb",
-                  "meaning": "happily conclude / bring to successful close"
+                  "meaning": "finish safely"
                 }
               ],
               "grammarNote": "Starting with 'Zwar' (Indeed) puts the verb before the subject: 'Indeed you have passed the first trial'."
@@ -4851,7 +4851,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wanderschaft",
                   "lemma": "Wanderschaft",
                   "pos": "noun",
-                  "meaning": "journey / peregrination (Masonic path)"
+                  "meaning": "journey"
                 },
                 {
                   "word": "fortsetzen",
@@ -4878,7 +4878,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "So",
                   "lemma": "so",
                   "pos": "interjection",
-                  "meaning": "so / there"
+                  "meaning": "there!"
                 },
                 {
                   "word": "nun",
@@ -4921,7 +4921,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "siehe auf",
                   "lemma": "aufsehen",
                   "pos": "verb",
-                  "meaning": "see on"
+                  "meaning": "look up!"
                 },
                 {
                   "word": "wie ist dir",
@@ -4952,7 +4952,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ohnmacht",
                   "lemma": "Ohnmacht",
                   "pos": "noun",
-                  "meaning": "faint / swoon"
+                  "meaning": "faint"
                 }
               ],
               "grammarNote": "Papageno's comic paradox: one cannot consciously announce that one is currently lying in a faint."
@@ -4972,13 +4972,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Auf",
                   "lemma": "auf",
                   "pos": "interjection",
-                  "meaning": "up! / arise!"
+                  "meaning": "up!"
                 },
                 {
                   "word": "Sammle dich",
                   "lemma": "sich sammeln",
                   "pos": "verb",
-                  "meaning": "pull yourself together / gather your wits"
+                  "meaning": "pull yourself together"
                 },
                 {
                   "word": "sey ein Mann",
@@ -5005,7 +5005,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sagt mir",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "tells me"
+                  "meaning": "tell me"
                 },
                 {
                   "word": "meine lieben Herren",
@@ -5023,19 +5023,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "empfinden",
                   "lemma": "empfinden",
                   "pos": "verb",
-                  "meaning": "experience / suffer"
+                  "meaning": "suffer"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "just"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / really (in questions)"
+                  "meaning": "then (in questions)"
                 }
               ]
             },
@@ -5060,7 +5060,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bestimmten",
                   "lemma": "bestimmen",
                   "pos": "verb",
-                  "meaning": "destined / ordained"
+                  "meaning": "destined"
                 },
                 {
                   "word": "vielen Gefahren",
@@ -5078,13 +5078,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "indeed / really (conditional)"
+                  "meaning": "really (conditional modal)"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / really (in questions)"
+                  "meaning": "then (in questions)"
                 }
               ],
               "grammarNote": "Papageno questions the necessity of esoteric initiation trials for simple domestic happiness."
@@ -5106,13 +5106,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "neugierige Frage",
                   "lemma": "Frage",
                   "pos": "noun",
-                  "meaning": "curious / inquisitive question"
+                  "meaning": "nosy question"
                 },
                 {
                   "word": "Vernunft",
                   "lemma": "Vernunft",
                   "pos": "noun",
-                  "meaning": "reason / intellect"
+                  "meaning": "reason"
                 },
                 {
                   "word": "beantworten",
@@ -5124,7 +5124,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Pflicht heischt",
                   "lemma": "heischen",
                   "pos": "verb",
-                  "meaning": "duty demands / requires (archaic elevated verb)"
+                  "meaning": "duty requires"
                 },
                 {
                   "word": "weiter zu führen",
@@ -5152,7 +5152,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ewigen Wanderschaft",
                   "lemma": "Wanderschaft",
                   "pos": "noun",
-                  "meaning": "endless journey / perpetual pilgrimage"
+                  "meaning": "endless trek"
                 },
                 {
                   "word": "möcht einem",
@@ -5176,13 +5176,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vergehen",
                   "lemma": "vergehen",
                   "pos": "verb",
-                  "meaning": "pass away / disappear"
+                  "meaning": "lose (pass away)"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "indeed / perhaps (modal)"
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "'Einem vergeht die Lust / Liebe' is an idiom meaning 'one loses all taste / desire for something' (literally: 'love passes away to one')."
@@ -5218,19 +5218,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "spröde Schöne",
                   "lemma": "spröde",
                   "pos": "noun",
-                  "meaning": "coy / aloof beauty [Pamina]"
+                  "meaning": "shy beauty"
                 },
                 {
                   "word": "geringen Pflanze",
                   "lemma": "Pflanze",
                   "pos": "noun",
-                  "meaning": "trifling / insignificant plant [Pamina metaphor]"
+                  "meaning": "delicate little flower"
                 },
                 {
                   "word": "wegen",
                   "lemma": "um ... wegen",
                   "pos": "preposition",
-                  "meaning": "because of / for the sake of (with um)"
+                  "meaning": "for (with 'um')"
                 },
                 {
                   "word": "Fußsohlen",
@@ -5248,7 +5248,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "after all / as you know (modal)"
+                  "meaning": "after all (modal)"
                 }
               ],
               "grammarNote": "Historical context: Sarastro sentenced Monostatos to seventy-seven strokes of the bastinado (beating on the soles of the feet) in Act 1."
@@ -5262,7 +5262,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bloß",
                   "lemma": "bloß",
                   "pos": "adverb",
-                  "meaning": "solely / merely"
+                  "meaning": "purely"
                 },
                 {
                   "word": "heutigen Tage",
@@ -5274,13 +5274,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu verdanken",
                   "lemma": "verdanken",
                   "pos": "verb",
-                  "meaning": "to have to thank / owe to"
+                  "meaning": "to owe to"
                 },
                 {
                   "word": "mit heiler Haut",
                   "lemma": "Haut",
                   "pos": "idiom",
-                  "meaning": "with a whole skin / unscathed (mit heiler Haut davonkommen)"
+                  "meaning": "unscathed (lit. whole skin)"
                 },
                 {
                   "word": "Erde trete",
@@ -5306,13 +5306,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verbrechen",
                   "lemma": "Verbrechen",
                   "pos": "noun",
-                  "meaning": "crime / transgression"
+                  "meaning": "crime"
                 },
                 {
                   "word": "vergaste",
                   "lemma": "sich vergaffen",
                   "pos": "verb",
-                  "meaning": "fell hard for / became infatuated with (with mich)"
+                  "meaning": "fell hard for (archaic Viennese)"
                 },
                 {
                   "word": "Blume",
@@ -5324,7 +5324,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fremden Boden",
                   "lemma": "Boden",
                   "pos": "noun",
-                  "meaning": "foreign / strange soil"
+                  "meaning": "foreign soil"
                 },
                 {
                   "word": "versetzt war",
@@ -5336,7 +5336,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / really (in questions)"
+                  "meaning": "really (in questions)"
                 }
               ],
               "grammarNote": "Historical dialect note: 'sich in etwas vergasen' is archaic 18th-century Viennese German meaning 'to delight in / find amusement in something' (cognate with modern dialect 'Vergnügen / Gspusi'), with no modern chemical connotations."
@@ -5356,25 +5356,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gelinderm Himmelstrich",
                   "lemma": "Himmelstrich",
                   "pos": "noun",
-                  "meaning": "milder climate / zone"
+                  "meaning": "milder climate"
                 },
                 {
                   "word": "wanderte",
                   "lemma": "wandern",
                   "pos": "verb",
-                  "meaning": "wandered (hypothetical / would)"
+                  "meaning": "came (wandered)"
                 },
                 {
                   "word": "Anblick",
                   "lemma": "Anblick",
                   "pos": "noun",
-                  "meaning": "sight / spectacle"
+                  "meaning": "sight"
                 },
                 {
                   "word": "unempfindlich",
                   "lemma": "unempfindlich",
                   "pos": "adjective",
-                  "meaning": "insensible / unfeeling"
+                  "meaning": "unfeeling"
                 }
               ],
               "grammarNote": "Conditional hypothetical sentence with 'würde... bleiben'. Monostatos argues that desire is natural and universal."
@@ -5400,7 +5400,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "girl / maiden [Pamina]"
+                  "meaning": "girl"
                 },
                 {
                   "word": "um meinen Verstand",
@@ -5420,19 +5420,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Feuer",
                   "lemma": "Feuer",
                   "pos": "noun",
-                  "meaning": "fire / passion"
+                  "meaning": "fire"
                 },
                 {
                   "word": "glimmt",
                   "lemma": "glimmen",
                   "pos": "verb",
-                  "meaning": "smolders / glows"
+                  "meaning": "is burning (smolders)"
                 },
                 {
                   "word": "verzehren",
                   "lemma": "verzehren",
                   "pos": "verb",
-                  "meaning": "to consume / devour"
+                  "meaning": "to consume"
                 }
               ]
             }
@@ -5453,7 +5453,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wüßte",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knew (hypothetical / would)"
+                  "meaning": "knew"
                 },
                 {
                   "word": "ganz allein",
@@ -5465,13 +5465,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "unbelauscht",
                   "lemma": "unbelauscht",
                   "pos": "adjective",
-                  "meaning": "unobserved / not spied upon"
+                  "meaning": "unobserved"
                 },
                 {
                   "word": "wagte es",
                   "lemma": "wagen",
                   "pos": "verb",
-                  "meaning": "would venture / dare it (hypothetical / would)"
+                  "meaning": "would try it"
                 },
                 {
                   "word": "noch einmal",
@@ -5499,7 +5499,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verdammte",
                   "lemma": "verdammt",
                   "pos": "adjective",
-                  "meaning": "damned / cursed"
+                  "meaning": "damned"
                 },
                 {
                   "word": "närrische Sache",
@@ -5523,7 +5523,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dächte ich",
                   "lemma": "denken",
                   "pos": "verb",
-                  "meaning": "I would think (hypothetical / would)"
+                  "meaning": "I'd think"
                 },
                 {
                   "word": "ließe sich entschuldigen",
@@ -5535,7 +5535,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "surely / indeed (modal)"
+                  "meaning": "really (modal)"
                 }
               ],
               "grammarNote": "Monostatos rationalizes stealing a kiss from the sleeping Pamina right before his aria 'Alles fühlt der Liebe Freuden'."
@@ -5581,19 +5581,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "tändelt",
                   "lemma": "tändeln",
                   "pos": "verb",
-                  "meaning": "dally / trifle playfully"
+                  "meaning": "flirting"
                 },
                 {
                   "word": "herzet",
                   "lemma": "herzen",
                   "pos": "verb",
-                  "meaning": "embrace / caress!"
+                  "meaning": "cuddling"
                 },
                 {
                   "word": "küßt",
                   "lemma": "küssen",
                   "pos": "verb",
-                  "meaning": "kisses / kiss!"
+                  "meaning": "kissing"
                 }
               ]
             },
@@ -5618,13 +5618,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / am to"
+                  "meaning": "am supposed to"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Liebe",
@@ -5636,7 +5636,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meiden",
                   "lemma": "meiden",
                   "pos": "verb",
-                  "meaning": "to avoid / shun"
+                  "meaning": "to shun"
                 }
               ]
             },
@@ -5681,13 +5681,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "conjunction",
-                  "meaning": "for / because (coordinating conjunction, no inversion)"
+                  "meaning": "then (in questions)"
                 },
                 {
                   "word": "kein",
                   "lemma": "kein",
                   "pos": "verb",
-                  "meaning": "no / none"
+                  "meaning": "no"
                 },
                 {
                   "word": "Herz",
@@ -5724,13 +5724,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "von",
                   "lemma": "von",
                   "pos": "preposition",
-                  "meaning": "from / of"
+                  "meaning": "of"
                 },
                 {
                   "word": "Fleisch",
@@ -5778,8 +5778,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "leben",
                   "lemma": "Leben",
-                  "pos": "noun",
-                  "meaning": "life"
+                  "pos": "verb",
+                  "meaning": "living"
                 }
               ]
             },
@@ -5792,19 +5792,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wäre",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "would be (hypothetical / would)"
+                  "meaning": "would be"
                 },
                 {
                   "word": "wahrlich",
                   "lemma": "wahrlich",
                   "pos": "adverb",
-                  "meaning": "truly / in truth"
+                  "meaning": "truly"
                 },
                 {
                   "word": "Höllenglut",
                   "lemma": "Höllenglut",
                   "pos": "noun",
-                  "meaning": "hellfire / blaze of hell"
+                  "meaning": "fires of hell"
                 }
               ]
             },
@@ -5823,7 +5823,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weil ich lebe",
                   "lemma": "leben",
                   "pos": "verb",
-                  "meaning": "because I live / as long as I live"
+                  "meaning": "while I'm alive"
                 }
               ]
             },
@@ -5848,13 +5848,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zärtlich",
                   "lemma": "zärtlich",
                   "pos": "adverb",
-                  "meaning": "tenderly / affectionately"
+                  "meaning": "affectionate"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             },
@@ -5866,7 +5866,7 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "Lieber",
                   "lemma": "gern",
-                  "pos": "adverb",
+                  "pos": "adjective",
                   "meaning": "dear"
                 },
                 {
@@ -5885,7 +5885,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vergebe",
                   "lemma": "vergeben",
                   "pos": "verb",
-                  "meaning": "I forgive"
+                  "meaning": "forgive (imperative)"
                 }
               ]
             },
@@ -5898,7 +5898,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a (fem.)"
                 },
                 {
                   "word": "Weiße",
@@ -5922,7 +5922,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "in (sep. prefix of 'einnehmen')"
                 }
               ]
             },
@@ -5934,8 +5934,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "Weiß",
                   "lemma": "wissen",
-                  "pos": "verb",
-                  "meaning": "know"
+                  "pos": "adjective",
+                  "meaning": "white"
                 },
                 {
                   "word": "ist",
@@ -5947,7 +5947,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schön",
                   "lemma": "schön",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "ich",
@@ -5965,7 +5965,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "her [Pamina]"
                 },
                 {
                   "word": "küssen",
@@ -5990,7 +5990,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verstecke",
                   "lemma": "verstecken",
                   "pos": "verb",
-                  "meaning": "hide! / I hide"
+                  "meaning": "hide!"
                 },
                 {
                   "word": "dich",
@@ -6002,7 +6002,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dazu",
                   "lemma": "dazu",
                   "pos": "adverb",
-                  "meaning": "for that / in addition"
+                  "meaning": "while I do it"
                 }
               ]
             },
@@ -6064,7 +6064,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Zurücke",
                   "lemma": "zurück",
                   "pos": "interjection",
-                  "meaning": "back! / stand back!"
+                  "meaning": "stand back!"
                 }
               ],
               "grammarNote": "Imperative adverbial interjection commanding Monostatos away from Pamina."
@@ -6107,13 +6107,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "O weh",
                   "lemma": "o weh",
                   "pos": "interjection",
-                  "meaning": "o woe / alas"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "wo ich nicht irre",
                   "lemma": "irren",
                   "pos": "idiom",
-                  "meaning": "unless I am mistaken / if I err not"
+                  "meaning": "unless I'm mistaken"
                 },
                 {
                   "word": "Göttin der Nacht",
@@ -6179,13 +6179,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "von weitem",
                   "lemma": "weit",
                   "pos": "adverb",
-                  "meaning": "from afar / from a distance"
+                  "meaning": "from a distance"
                 },
                 {
                   "word": "belauschen",
                   "lemma": "belauschen",
                   "pos": "verb",
-                  "meaning": "to spy on / eavesdrop upon"
+                  "meaning": "to eavesdrop on"
                 }
               ]
             }
@@ -6216,7 +6216,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "entriß",
                   "lemma": "entreißen",
                   "pos": "verb",
-                  "meaning": "snatched away / tore away"
+                  "meaning": "tore away"
                 },
                 {
                   "word": "mich nenne",
@@ -6298,13 +6298,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Den Eingeweihten",
                   "lemma": "Eingeweihte",
                   "pos": "noun",
-                  "meaning": "The initiate"
+                  "meaning": "the initiates"
                 },
                 {
                   "word": "Unglückliche Tochter",
                   "lemma": "Tochter",
                   "pos": "noun",
-                  "meaning": "unhappy / wretched daughter"
+                  "meaning": "unfortunate daughter"
                 },
                 {
                   "word": "auf ewig",
@@ -6347,7 +6347,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trotz ich",
                   "lemma": "trotzen",
                   "pos": "verb",
-                  "meaning": "despite me"
+                  "meaning": "I defy"
                 },
                 {
                   "word": "jeder Gefahr",
@@ -6396,7 +6396,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu Grabe",
                   "lemma": "Grab",
                   "pos": "idiom",
-                  "meaning": "to the grave / perished"
+                  "meaning": "to the grave"
                 }
               ],
               "grammarNote": "The Queen reveals the pivotal backstory: her royal power died with her husband, the former ruler/priest."
@@ -6435,7 +6435,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Übergab",
                   "lemma": "übergeben",
                   "pos": "verb",
-                  "meaning": "handed over / surrendered (subject 'er' elided)"
+                  "meaning": "handed over"
                 },
                 {
                   "word": "freywillig",
@@ -6447,7 +6447,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "siebenfachen Sonnenkreis",
                   "lemma": "Sonnenkreis",
                   "pos": "noun",
-                  "meaning": "sevenfold sun-circle (supreme talisman of solar wisdom/power)"
+                  "meaning": "sevenfold circle of the sun"
                 },
                 {
                   "word": "Eingeweihten",
@@ -6459,7 +6459,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trägt Sarastro",
                   "lemma": "tragen",
                   "pos": "verb",
-                  "meaning": "wears Sarastro / Sarastro wears"
+                  "meaning": "Sarastro wears"
                 },
                 {
                   "word": "auf seiner Brust",
@@ -6485,7 +6485,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beredete",
                   "lemma": "bereden",
                   "pos": "verb",
-                  "meaning": "remonstrated with / urged"
+                  "meaning": "confronted"
                 },
                 {
                   "word": "gefalteter Stirne",
@@ -6497,13 +6497,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "woman / wife (biblical/patriarchal address)"
+                  "meaning": "woman"
                 },
                 {
                   "word": "letzte Stunde",
                   "lemma": "Stunde",
                   "pos": "noun",
-                  "meaning": "final hour / dying moment"
+                  "meaning": "final hour"
                 },
                 {
                   "word": "Schätze",
@@ -6552,13 +6552,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "den Geweihten",
                   "lemma": "Geweihte",
                   "pos": "noun",
-                  "meaning": "the consecrated one"
+                  "meaning": "the initiates (dat. pl.)"
                 },
                 {
                   "word": "männlich verwalten",
                   "lemma": "verwalten",
                   "pos": "verb",
-                  "meaning": "administer manfully / wisely govern"
+                  "meaning": "wield manfully"
                 }
               ],
               "grammarNote": "'Jemandem in die Rede fallen' is an idiom meaning 'to interrupt someone / cut someone off' (literally: 'to fall into someone's speech')."
@@ -6614,7 +6614,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "überlassen",
                   "lemma": "überlassen",
                   "pos": "verb",
-                  "meaning": "to entrust / surrender"
+                  "meaning": "to submit (entrust)"
                 }
               ],
               "grammarNote": "The Queen quotes her late husband's patriarchal admonition, which fuel her bitter hatred and desire for revenge against Sarastro's male brotherhood."
@@ -6634,13 +6634,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nach allem dem zu schließen",
                   "lemma": "schließen",
                   "pos": "idiom",
-                  "meaning": "judging from all that / to conclude from all this"
+                  "meaning": "judging by all this"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "probably / likely"
+                  "meaning": "probably"
                 },
                 {
                   "word": "Jüngling",
@@ -6710,7 +6710,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erste Schimmer",
                   "lemma": "Schimmer",
                   "pos": "noun",
-                  "meaning": "first glimmer / first light"
+                  "meaning": "first glimmer"
                 },
                 {
                   "word": "entscheidet",
@@ -6728,7 +6728,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ganz Dir",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "wholly to you (capitalized reverential/direct address)"
+                  "meaning": "wholly to you"
                 },
                 {
                   "word": "gegeben sey",
@@ -6753,7 +6753,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dürft ich",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "might I / could I be permitted (hypothetical / would)"
+                  "meaning": "couldn't I"
                 },
                 {
                   "word": "als Eingeweihten",
@@ -6771,7 +6771,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / really (in questions)"
+                  "meaning": "then (modal)"
                 },
                 {
                   "word": "eben",
@@ -6790,31 +6790,31 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verbunden",
                   "lemma": "verbinden",
                   "pos": "verb",
-                  "meaning": "allied / connected with (lodge fellowship)"
+                  "meaning": "allied"
                 },
                 {
                   "word": "mit Entzücken",
                   "lemma": "Entzücken",
                   "pos": "noun",
-                  "meaning": "with delight / rapturous praise"
+                  "meaning": "with delight"
                 },
                 {
                   "word": "preißte",
                   "lemma": "preisen",
                   "pos": "verb",
-                  "meaning": "prized"
+                  "meaning": "praised"
                 },
                 {
                   "word": "Güte",
                   "lemma": "Güte",
                   "pos": "noun",
-                  "meaning": "goodness / benevolence"
+                  "meaning": "goodness"
                 },
                 {
                   "word": "Verstand",
                   "lemma": "Verstand",
                   "pos": "noun",
-                  "meaning": "intellect / reason"
+                  "meaning": "wisdom"
                 },
                 {
                   "word": "Tugend",
@@ -6832,7 +6832,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "after all / as you know (modal)"
+                  "meaning": "after all (modal)"
                 }
               ],
               "grammarNote": "Pamina courageously defends Sarastro and the brotherhood, appealing to her father's own esteemed Masonic membership."
@@ -6864,7 +6864,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schändlichen Gründe",
                   "lemma": "Grund",
                   "pos": "noun",
-                  "meaning": "shameful principles / arguments"
+                  "meaning": "shameful motives"
                 },
                 {
                   "word": "dieser Barbaren",
@@ -6889,13 +6889,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Todfeinde",
                   "lemma": "Todfeind",
                   "pos": "noun",
-                  "meaning": "Mortal enemies"
+                  "meaning": "mortal enemy (dat. sg.)"
                 },
                 {
                   "word": "Sturz bereiten",
                   "lemma": "Sturz",
                   "pos": "noun",
-                  "meaning": "prepare downfall / cause overthrow"
+                  "meaning": "plot downfall"
                 },
                 {
                   "word": "bereiten würde",
@@ -6952,7 +6952,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "überliefern",
                   "lemma": "überliefern",
                   "pos": "verb",
-                  "meaning": "surrender / deliver into the hands of"
+                  "meaning": "deliver"
                 }
               ],
               "grammarNote": "Future indicative 'wirst todten' used with imperative force (commanding assassination)."
@@ -6997,7 +6997,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Kein Wort",
                   "lemma": "Wort",
                   "pos": "idiom",
-                  "meaning": "not a word / silence!"
+                  "meaning": "not another word!"
                 }
               ],
               "grammarNote": "The Queen cuts Pamina off immediately before launching into her fiery vengeance aria 'Der Hölle Rache kocht in meinem Herzen'."
@@ -7024,7 +7024,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kocht",
                   "lemma": "kochen",
                   "pos": "verb",
-                  "meaning": "boils / seethes"
+                  "meaning": "boils"
                 },
                 {
                   "word": "in meinem Herzen",
@@ -7044,7 +7044,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "flammet",
                   "lemma": "flammen",
                   "pos": "verb",
-                  "meaning": "blazes / burns"
+                  "meaning": "blazes"
                 },
                 {
                   "word": "um mich her",
@@ -7083,7 +7083,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "bist",
@@ -7113,7 +7113,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nimmermehr",
                   "lemma": "nimmermehr",
                   "pos": "adverb",
-                  "meaning": "nevermore / never again"
+                  "meaning": "no more"
                 }
               ]
             },
@@ -7126,7 +7126,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verstoßen sei",
                   "lemma": "verstoßen",
                   "pos": "verb",
-                  "meaning": "was violated"
+                  "meaning": "be cast out"
                 },
                 {
                   "word": "verlassen sei",
@@ -7152,7 +7152,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "alle Bande",
                   "lemma": "Band",
                   "pos": "noun",
-                  "meaning": "all gang"
+                  "meaning": "all bonds"
                 },
                 {
                   "word": "der Natur",
@@ -7177,13 +7177,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "dich",
@@ -7220,7 +7220,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Hört",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "hears"
+                  "meaning": "hear (imperative pl.)"
                 },
                 {
                   "word": "Rachegötter",
@@ -7251,7 +7251,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schwur",
                   "lemma": "Schwur",
                   "pos": "noun",
-                  "meaning": "oath / vow"
+                  "meaning": "oath"
                 }
               ]
             }
@@ -7288,7 +7288,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Morden soll ich",
                   "lemma": "morden",
                   "pos": "verb",
-                  "meaning": "murder shall I / am I to murder"
+                  "meaning": "I'm supposed to murder"
                 },
                 {
                   "word": "Götter",
@@ -7335,13 +7335,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wirkung",
                   "lemma": "Wirkung",
                   "pos": "noun",
-                  "meaning": "effect / power"
+                  "meaning": "effect"
                 },
                 {
                   "word": "zu erhalten",
                   "lemma": "erhalten",
                   "pos": "verb",
-                  "meaning": "to obtain / receive"
+                  "meaning": "to get"
                 },
                 {
                   "word": "schöne Mädchen",
@@ -7398,7 +7398,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verstossen",
                   "lemma": "verstoßen",
                   "pos": "verb",
-                  "meaning": "to cast off / disown / repudiate"
+                  "meaning": "to disown"
                 },
                 {
                   "word": "Dolch",
@@ -7484,13 +7484,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schwarzen Farbe",
                   "lemma": "Farbe",
                   "pos": "noun",
-                  "meaning": "black color / dark complexion"
+                  "meaning": "dark skin"
                 },
                 {
                   "word": "ausgedachten Mord",
                   "lemma": "Mord",
                   "pos": "noun",
-                  "meaning": "premeditated / plotted murder"
+                  "meaning": "murder plot"
                 }
               ],
               "grammarNote": "Historical context: Monostatos's lines reflect 18th-century theatrical tropes of the Moorish villain; Schikaneder plays upon the symbolic dichotomy of exterior color versus interior darkness."
@@ -7549,13 +7549,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "in meiner Hand steht",
                   "lemma": "Hand",
                   "pos": "idiom",
-                  "meaning": "is in my power / at my mercy"
+                  "meaning": "is in my hands"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only"
                 }
               ]
             },
@@ -7586,7 +7586,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "reinigen soll",
                   "lemma": "reinigen",
                   "pos": "verb",
-                  "meaning": "is said to cleanse / purify"
+                  "meaning": "is supposed to purify"
                 },
                 {
                   "word": "ersäufft",
@@ -7598,7 +7598,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eben",
                   "lemma": "eben",
                   "pos": "adverb",
-                  "meaning": "the very / precisely"
+                  "meaning": "the very"
                 }
               ],
               "grammarNote": "Monostatos blackmails Pamina with the lethal secret of the subterranean trials."
@@ -7612,7 +7612,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mit heiler Haut",
                   "lemma": "Haut",
                   "pos": "idiom",
-                  "meaning": "with a whole skin / alive"
+                  "meaning": "in one piece"
                 },
                 {
                   "word": "wenn ich es will",
@@ -7624,7 +7624,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "einen Weg",
                   "lemma": "Weg",
                   "pos": "noun",
-                  "meaning": "one way / single recourse"
+                  "meaning": "one way"
                 },
                 {
                   "word": "zu retten",
@@ -7636,7 +7636,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only"
                 }
               ]
             }
@@ -7716,13 +7716,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Bäumchen",
                   "lemma": "Baum",
                   "pos": "noun",
-                  "meaning": "little tree / sapling (metaphor for Pamina)"
+                  "meaning": "young sapling"
                 },
                 {
                   "word": "jagt der Sturm",
                   "lemma": "jagen",
                   "pos": "verb",
-                  "meaning": "drives the storm / the gale chases"
+                  "meaning": "the storm drives"
                 },
                 {
                   "word": "auf meine Seite",
@@ -7789,7 +7789,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trage",
                   "lemma": "tragen",
                   "pos": "verb",
-                  "meaning": "wear / bear"
+                  "meaning": "wear"
                 },
                 {
                   "word": "Nicht",
@@ -7833,7 +7833,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schone meiner",
                   "lemma": "schonen",
                   "pos": "verb",
-                  "meaning": "spare mine"
+                  "meaning": "spare me (archaic gen.)"
                 }
               ],
               "grammarNote": "Archaic genitive object governed by 'schonen': 'schone meiner' (modern: schone mich)."
@@ -7865,7 +7865,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "steht auf der Spitze",
                   "lemma": "Spitze",
                   "pos": "idiom",
-                  "meaning": "hangs by a thread / stands on a knife-edge"
+                  "meaning": "hangs by a thread"
                 }
               ],
               "grammarNote": "'Auf der Spitze stehen' is an idiom meaning 'to hang in the balance / hang by a thread' (literally: 'to stand on the tip/point')."
@@ -7897,7 +7897,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geopfert",
                   "lemma": "opfern",
                   "pos": "verb",
-                  "meaning": "sacrificed / surrendered"
+                  "meaning": "given (sacrificed)"
                 }
               ]
             }
@@ -7916,7 +7916,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Was kümmert mich",
                   "lemma": "kümmern",
                   "pos": "verb",
-                  "meaning": "what do I care about / what is that to me"
+                  "meaning": "what do I care about"
                 },
                 {
                   "word": "dein Opfer",
@@ -7971,7 +7971,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fahr",
                   "lemma": "hinfahren",
                   "pos": "verb",
-                  "meaning": "perish / die / depart (with hin)"
+                  "meaning": "die (with 'hin')"
                 },
                 {
                   "word": "denn",
@@ -7996,13 +7996,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Unternehmen",
                   "lemma": "Unternehmen",
                   "pos": "noun",
-                  "meaning": "undertaking / action"
+                  "meaning": "action"
                 },
                 {
                   "word": "nicht strafbar",
                   "lemma": "strafbar",
                   "pos": "adjective",
-                  "meaning": "not punishable / blameless"
+                  "meaning": "not a crime"
                 },
                 {
                   "word": "deinen Tod geschworen",
@@ -8052,7 +8052,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schwarz",
                   "lemma": "schwarz",
                   "pos": "adjective",
-                  "meaning": "black / corrupt"
+                  "meaning": "black"
                 },
                 {
                   "word": "Gesicht",
@@ -8064,7 +8064,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only"
                 },
                 {
                   "word": "eben",
@@ -8134,13 +8134,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verdank es",
                   "lemma": "verdanken",
                   "pos": "verb",
-                  "meaning": "owe it to / thank"
+                  "meaning": "thank"
                 },
                 {
                   "word": "bösen Handlung",
                   "lemma": "Handlung",
                   "pos": "noun",
-                  "meaning": "evil action / deed"
+                  "meaning": "wicked deed"
                 },
                 {
                   "word": "ungestraft",
@@ -8152,7 +8152,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "davon ziehst",
                   "lemma": "davonziehen",
                   "pos": "verb",
-                  "meaning": "get away / depart"
+                  "meaning": "get off"
                 },
                 {
                   "word": "Geh",
@@ -8179,7 +8179,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "such'",
                   "lemma": "aufsuchen",
                   "pos": "verb",
-                  "meaning": "I seek out / go find (with auf)"
+                  "meaning": "go find (with 'auf')"
                 },
                 {
                   "word": "die Mutter",
@@ -8197,7 +8197,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht beschieden ist",
                   "lemma": "bescheiden",
                   "pos": "verb",
-                  "meaning": "is not decided"
+                  "meaning": "isn't meant for"
                 }
               ],
               "grammarNote": "Monostatos resolves to switch allegiance entirely to the Queen of the Night, setting up the Act 2 finale conspiracy."
@@ -8242,7 +8242,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schmerz",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "Abwesenheit",
@@ -8280,13 +8280,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "herumirrt",
                   "lemma": "herumirren",
                   "pos": "verb",
-                  "meaning": "wanders aimlessly / roams"
+                  "meaning": "wanders around"
                 },
                 {
                   "word": "kocht",
                   "lemma": "kochen",
                   "pos": "verb",
-                  "meaning": "seethes / brews (with Rache: vengeance)"
+                  "meaning": "boils"
                 }
               ]
             }
@@ -8305,7 +8305,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Allein",
                   "lemma": "allein",
                   "pos": "conjunction",
-                  "meaning": "however / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "du sollst sehen",
@@ -8349,7 +8349,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "frommen Vorsatz",
                   "lemma": "Vorsatz",
                   "pos": "noun",
-                  "meaning": "pious / virtuous resolve"
+                  "meaning": "worthy purpose"
                 },
                 {
                   "word": "denn",
@@ -8361,14 +8361,14 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beschämt",
                   "lemma": "beschämen",
                   "pos": "verb",
-                  "meaning": "ashamed / confounded",
+                  "meaning": "in shame",
                   "notes": "Past participle describing the completed action."
                 },
                 {
                   "word": "Burg",
                   "lemma": "Burg",
                   "pos": "noun",
-                  "meaning": "castle / fortress (realm of Night)"
+                  "meaning": "fortress"
                 },
                 {
                   "word": "zurücke kehren",
@@ -8380,7 +8380,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Subjunctive I 'schenke' expressing a pious wish. 'denn' is used in 18th-century German where modern standard has 'dann' ('then you are happy with him')."
@@ -8428,7 +8428,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gefallen",
                   "lemma": "fallen",
                   "pos": "verb",
-                  "meaning": "liked"
+                  "meaning": "fallen"
                 }
               ],
               "grammarNote": "Conditional clause without 'wenn': 'ist ein Mensch gefallen' = if someone has fallen."
@@ -8461,7 +8461,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wandelt",
                   "lemma": "wandeln",
                   "pos": "verb",
-                  "meaning": "walks / wanders (elevated/poetic)"
+                  "meaning": "walks"
                 },
                 {
                   "word": "an Freundes Hand",
@@ -8480,7 +8480,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vergnügt",
                   "lemma": "vergnügt",
                   "pos": "adjective",
-                  "meaning": "pleased / cheerful"
+                  "meaning": "content"
                 },
                 {
                   "word": "und",
@@ -8492,7 +8492,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adjective",
-                  "meaning": "glad / joyful"
+                  "meaning": "glad"
                 },
                 {
                   "word": "ins",
@@ -8510,7 +8510,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Land",
                   "lemma": "Land",
                   "pos": "noun",
-                  "meaning": "land / country"
+                  "meaning": "land"
                 }
               ]
             },
@@ -8542,19 +8542,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mensch",
                   "lemma": "Mensch",
                   "pos": "noun",
-                  "meaning": "human being / person"
+                  "meaning": "human"
                 },
                 {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "him / that one (accusative)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Menschen",
                   "lemma": "Mensch",
                   "pos": "noun",
-                  "meaning": "people / subjects"
+                  "meaning": "human"
                 },
                 {
                   "word": "liebt",
@@ -8573,13 +8573,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Verräter",
                   "lemma": "Verräter",
                   "pos": "noun",
-                  "meaning": "traitor / betrayer"
+                  "meaning": "traitor"
                 },
                 {
                   "word": "lauern",
                   "lemma": "lauern",
                   "pos": "verb",
-                  "meaning": "to lurk / lie in wait"
+                  "meaning": "to lurk"
                 }
               ]
             },
@@ -8624,19 +8624,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Lehren",
                   "lemma": "Lehre",
                   "pos": "noun",
-                  "meaning": "teachings / doctrines"
+                  "meaning": "teachings"
                 },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "erfreu'n",
                   "lemma": "erfreuen",
                   "pos": "verb",
-                  "meaning": "to delight / gladden"
+                  "meaning": "gladden"
                 }
               ]
             },
@@ -8699,19 +8699,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "euch",
                   "lemma": "euch",
                   "pos": "pronoun",
-                  "meaning": "to yourselves / each other"
+                  "meaning": "to yourselves"
                 },
                 {
                   "word": "beyde",
                   "lemma": "beide",
                   "pos": "pronoun",
-                  "meaning": "both / the two of you",
+                  "meaning": "two",
                   "notes": "Archaic spelling of 'beide'."
                 },
                 {
@@ -8724,7 +8724,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "überlassen",
                   "lemma": "überlassen",
                   "pos": "verb",
-                  "meaning": "abandoned / left"
+                  "meaning": "left"
                 }
               ],
               "grammarNote": "Reflexive dative construction: 'sich überlassen sein' (to be left to oneself). Archaic spelling 'seyd' and 'beyde'."
@@ -8750,7 +8750,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "röchelnde",
                   "lemma": "röchelnd",
                   "pos": "adjective",
-                  "meaning": "rattling / deep-resounding"
+                  "meaning": "hollow"
                 },
                 {
                   "word": "Posaune",
@@ -8762,7 +8762,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "tönt",
                   "lemma": "tönen",
                   "pos": "verb",
-                  "meaning": "sounds / rings out"
+                  "meaning": "sounds"
                 },
                 {
                   "word": "dann",
@@ -8792,13 +8792,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Weg",
                   "lemma": "Weg",
                   "pos": "noun",
-                  "meaning": "way / path"
+                  "meaning": "path"
                 },
                 {
                   "word": "dahin",
                   "lemma": "dahin",
                   "pos": "adverb",
-                  "meaning": "thither / in that direction"
+                  "meaning": "over there"
                 }
               ],
               "grammarNote": "Subordinate temporal clause introduced by 'sobald', with verb-final 'tönt', followed by main clause with correlative 'dann'."
@@ -8826,7 +8826,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lebt wohl",
                   "lemma": "leben wohl",
                   "pos": "idiom",
-                  "meaning": "farewell / live well"
+                  "meaning": "goodbye"
                 },
                 {
                   "word": "Wir",
@@ -8844,26 +8844,26 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "each other"
                 },
                 {
                   "word": "eh'",
                   "lemma": "ehe",
                   "pos": "conjunction",
-                  "meaning": "before / ere",
+                  "meaning": "before",
                   "notes": "Shortened form of 'ehe'."
                 },
                 {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "completely / entirely"
+                  "meaning": "very"
                 },
                 {
                   "word": "am Ziele",
@@ -8896,7 +8896,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Noch einmal",
                   "lemma": "noch einmal",
                   "pos": "idiom",
-                  "meaning": "once more / again"
+                  "meaning": "once more"
                 },
                 {
                   "word": "vergeßt",
@@ -8920,7 +8920,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schweigen",
                   "lemma": "Schweigen",
                   "pos": "noun",
-                  "meaning": "silence / keeping silent"
+                  "meaning": "silence"
                 }
               ]
             }
@@ -8947,7 +8947,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wer",
                   "lemma": "wer",
                   "pos": "pronoun",
-                  "meaning": "whoever / he who"
+                  "meaning": "anyone who"
                 },
                 {
                   "word": "an diesem Ort",
@@ -8965,7 +8965,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Stillschweigen",
                   "lemma": "Stillschweigen",
                   "pos": "noun",
-                  "meaning": "taciturnity / silence"
+                  "meaning": "silence"
                 },
                 {
                   "word": "bricht",
@@ -8977,7 +8977,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "the"
+                  "meaning": "him (dem. pron.)"
                 },
                 {
                   "word": "strafen",
@@ -8995,7 +8995,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "with"
                 },
                 {
                   "word": "Donner und Blitz",
@@ -9063,7 +9063,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "St",
                   "lemma": "st",
                   "pos": "interjection",
-                  "meaning": "hush / shh"
+                  "meaning": "shh!"
                 }
               ]
             }
@@ -9100,7 +9100,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lustiges",
                   "lemma": "lustig",
                   "pos": "adjective",
-                  "meaning": "merry / jolly (ironic)"
+                  "meaning": "lively (ironic)"
                 },
                 {
                   "word": "Leben",
@@ -9133,7 +9133,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lieber",
                   "lemma": "gern",
                   "pos": "adverb",
-                  "meaning": "rather / preferably"
+                  "meaning": "rather"
                 },
                 {
                   "word": "in meiner Strohhütte",
@@ -9157,13 +9157,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "so / then"
+                  "meaning": "then"
                 },
                 {
                   "word": "hört'",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "would hear (hypothetical / would)",
+                  "meaning": "would hear",
                   "notes": "Archaic un-umlauted subjunctive form for 'hörte'."
                 },
                 {
@@ -9176,7 +9176,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "at least / surely"
+                  "meaning": "at least (modal)"
                 },
                 {
                   "word": "manchmahl",
@@ -9217,7 +9217,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "St",
                   "lemma": "st",
                   "pos": "interjection",
-                  "meaning": "hush / silence"
+                  "meaning": "shh!"
                 }
               ]
             }
@@ -9242,7 +9242,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "werd'",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "shall / will"
+                  "meaning": "will"
                 },
                 {
                   "word": "ich",
@@ -9254,7 +9254,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "surely / presumably"
+                  "meaning": "surely (modal)"
                 },
                 {
                   "word": "sprechen",
@@ -9298,7 +9298,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "können",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "can / are able"
+                  "meaning": "can"
                 },
                 {
                   "word": "zusammen",
@@ -9328,7 +9328,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "after all / surely (modal particle)"
+                  "meaning": "after all (modal)"
                 },
                 {
                   "word": "Männer",
@@ -9408,13 +9408,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bekommt",
                   "lemma": "bekommen",
                   "pos": "verb",
-                  "meaning": "receives / gets"
+                  "meaning": "gets"
                 },
                 {
                   "word": "man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / someone (indefinite pronoun)"
+                  "meaning": "one (you)"
                 },
                 {
                   "word": "bey diesen Leuten",
@@ -9573,13 +9573,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auf diese Art",
                   "lemma": "Art",
                   "pos": "idiom",
-                  "meaning": "in this way / fashion"
+                  "meaning": "like this"
                 },
                 {
                   "word": "bewirthet",
                   "lemma": "bewirten",
                   "pos": "verb",
-                  "meaning": "entertained / hosted",
+                  "meaning": "treated",
                   "notes": "Archaic spelling of 'bewirtet'."
                 }
               ],
@@ -9600,7 +9600,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Freylich",
                   "lemma": "freilich",
                   "pos": "adverb",
-                  "meaning": "certainly / of course",
+                  "meaning": "of course",
                   "notes": "Archaic spelling of 'freilich'."
                 },
                 {
@@ -9626,7 +9626,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "So, so",
                   "lemma": "so",
                   "pos": "interjection",
-                  "meaning": "well, well / so, so"
+                  "meaning": "oh, I see"
                 },
                 {
                   "word": "Auf die Art",
@@ -9644,7 +9644,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die Fremden",
                   "lemma": "Fremde",
                   "pos": "noun",
-                  "meaning": "the strangers / foreigners"
+                  "meaning": "visitors"
                 },
                 {
                   "word": "auch",
@@ -9681,7 +9681,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sehr wenig",
                   "lemma": "sehr wenig",
                   "pos": "adverb",
-                  "meaning": "very little / very rarely"
+                  "meaning": "very rarely"
                 }
               ]
             }
@@ -9706,7 +9706,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Geh",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "Go"
+                  "meaning": "come on"
                 },
                 {
                   "word": "Alte",
@@ -9780,7 +9780,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / ever (modal particle)"
+                  "meaning": "anyway (modal)"
                 }
               ]
             }
@@ -9926,7 +9926,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ey",
                   "lemma": "ei",
                   "pos": "interjection",
-                  "meaning": "hey / ah",
+                  "meaning": "oh",
                   "notes": "Archaic spelling of 'ei'."
                 },
                 {
@@ -9976,7 +9976,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "J' freylich",
                   "lemma": "ja freilich",
                   "pos": "idiom",
-                  "meaning": "yes indeed / of course",
+                  "meaning": "yes, of course",
                   "notes": "Viennese colloquial contraction 'J'freylich' for 'Ja, freilich'."
                 }
               ],
@@ -10034,7 +10034,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nicht gar",
                   "lemma": "nicht gar",
                   "pos": "adverb",
-                  "meaning": "not quite / not altogether"
+                  "meaning": "not quite"
                 },
                 {
                   "word": "er",
@@ -10133,13 +10133,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "nennt sich",
                   "lemma": "sich nennen",
                   "pos": "verb",
-                  "meaning": "is called / calls himself (reflexive)"
+                  "meaning": "is called"
                 },
                 {
                   "word": "denn",
@@ -10151,7 +10151,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dein Liebhaber",
                   "lemma": "Liebhaber",
                   "pos": "noun",
-                  "meaning": "your lover / suitor"
+                  "meaning": "your lover"
                 }
               ]
             }
@@ -10283,7 +10283,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wär'",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "would be (hypothetical / would)",
+                  "meaning": "would be",
                   "notes": "Shortened form of 'wäre'."
                 },
                 {
@@ -10355,7 +10355,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "heißt",
@@ -10419,7 +10419,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "O weh",
                   "lemma": "o weh",
                   "pos": "interjection",
-                  "meaning": "oh woe / alas"
+                  "meaning": "oh no!"
                 }
               ]
             }
@@ -10458,13 +10458,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kein Wort",
                   "lemma": "Wort",
                   "pos": "noun",
-                  "meaning": "no word / not a word"
+                  "meaning": "not a word"
                 },
                 {
                   "word": "mehr",
                   "lemma": "mehr",
                   "pos": "adverb",
-                  "meaning": "more / anymore"
+                  "meaning": "anymore"
                 }
               ],
               "grammarNote": "Starting with 'Nun' (Now) puts the verb before the subject. 'Sprech'' drops the final 'e' in natural spoken German."
@@ -10516,7 +10516,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "Männer",
@@ -10528,7 +10528,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "Sarastros",
@@ -10595,7 +10595,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verschmähen",
                   "lemma": "verschmähen",
                   "pos": "verb",
-                  "meaning": "to disdain / spurn"
+                  "meaning": "to turn down"
                 }
               ]
             },
@@ -10633,7 +10633,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zum",
                   "lemma": "zu + dem",
                   "pos": "preposition",
-                  "meaning": "as / to (be)"
+                  "meaning": "for the"
                 },
                 {
                   "word": "dritten",
@@ -10651,7 +10651,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "each other"
                 },
                 {
                   "word": "sehen",
@@ -10714,13 +10714,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schweige",
                   "lemma": "schweigen",
                   "pos": "verb",
-                  "meaning": "be silent! / I stay silent"
+                  "meaning": "keep quiet!"
                 },
                 {
                   "word": "still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet"
                 }
               ]
             }
@@ -10756,7 +10756,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wollen",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "want / wish (modal verb)"
+                  "meaning": "shall (want)"
                 },
                 {
                   "word": "wir",
@@ -10774,7 +10774,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "speisen",
                   "lemma": "speisen",
                   "pos": "verb",
-                  "meaning": "to dine / eat"
+                  "meaning": "to eat"
                 }
               ]
             }
@@ -10795,7 +10795,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Blase",
                   "lemma": "blasen",
                   "pos": "verb",
-                  "meaning": "Bubble"
+                  "meaning": "blow (imperative)"
                 },
                 {
                   "word": "du",
@@ -10807,13 +10807,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / ahead"
+                  "meaning": "just"
                 },
                 {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "particle",
-                  "meaning": "on / away (separable verb prefix)"
+                  "meaning": "on (keep)"
                 },
                 {
                   "word": "auf deiner Flöte",
@@ -10831,19 +10831,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / want"
+                  "meaning": "will"
                 },
                 {
                   "word": "meine Brocken",
                   "lemma": "Brocken",
                   "pos": "noun",
-                  "meaning": "my morsels / bites of food"
+                  "meaning": "my bites of food"
                 },
                 {
                   "word": "blasen",
                   "lemma": "blasen",
                   "pos": "verb",
-                  "meaning": "blow / chew (comic pun)"
+                  "meaning": "blow on (comic pun)"
                 }
               ],
               "grammarNote": "Viennese theatrical comic pun: Papageno humorously contrasts Tamino's flute playing ('auf der Flöte blasen') with his own ravenous stuffing of food ('Brocken blasen')."
@@ -10863,7 +10863,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "führt",
                   "lemma": "führen",
                   "pos": "verb",
-                  "meaning": "runs / keeps"
+                  "meaning": "runs"
                 },
                 {
                   "word": "eine gute Küche",
@@ -10883,7 +10883,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Auf die Art",
                   "lemma": "auf die Art",
                   "pos": "idiom",
-                  "meaning": "in that way / under such terms"
+                  "meaning": "like this"
                 },
                 {
                   "word": "ja da",
@@ -10907,7 +10907,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "particle",
-                  "meaning": "readily / gladly"
+                  "meaning": "gladly (modal)"
                 },
                 {
                   "word": "schweigen",
@@ -10919,7 +10919,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wenn",
                   "lemma": "wenn",
                   "pos": "conjunction",
-                  "meaning": "if / whenever"
+                  "meaning": "as long as"
                 },
                 {
                   "word": "ich",
@@ -10943,13 +10943,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bekomme",
                   "lemma": "bekommen",
                   "pos": "verb",
-                  "meaning": "receive / get"
+                  "meaning": "get"
                 },
                 {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "interjection",
-                  "meaning": "sure / yes"
+                  "meaning": "sure"
                 }
               ]
             }
@@ -10994,7 +10994,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ob",
                   "lemma": "ob",
                   "pos": "conjunction",
-                  "meaning": "whether / if"
+                  "meaning": "if"
                 },
                 {
                   "word": "auch",
@@ -11012,7 +11012,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so gut bestellt",
                   "lemma": "gut bestellt",
                   "pos": "adjective",
-                  "meaning": "so well provisioned / stocked"
+                  "meaning": "stocked just as well"
                 },
                 {
                   "word": "ist",
@@ -11032,7 +11032,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ha",
                   "lemma": "ha",
                   "pos": "interjection",
-                  "meaning": "ha / ah"
+                  "meaning": "ha!"
                 },
                 {
                   "word": "Das",
@@ -11050,7 +11050,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Götterwein",
                   "lemma": "Götterwein",
                   "pos": "noun",
-                  "meaning": "wine of the gods / nectar"
+                  "meaning": "wine of the gods"
                 }
               ]
             }
@@ -11101,7 +11101,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "mich",
@@ -11213,7 +11213,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "traurig",
                   "lemma": "traurig",
                   "pos": "adjective",
-                  "meaning": "sad / sorrowful"
+                  "meaning": "sad"
                 },
                 {
                   "word": "Sprichst",
@@ -11277,7 +11277,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wie",
                   "lemma": "wie",
                   "pos": "interjection",
-                  "meaning": "how / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "ich",
@@ -11289,7 +11289,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "am to / should"
+                  "meaning": "am supposed to"
                 },
                 {
                   "word": "dich",
@@ -11301,7 +11301,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meiden",
                   "lemma": "meiden",
                   "pos": "verb",
-                  "meaning": "to avoid / shun"
+                  "meaning": "to leave (avoid)"
                 },
                 {
                   "word": "liebst",
@@ -11325,7 +11325,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht mehr",
                   "lemma": "nicht mehr",
                   "pos": "adverb",
-                  "meaning": "no more / no longer"
+                  "meaning": "no longer"
                 }
               ]
             }
@@ -11433,7 +11433,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beleidigt",
                   "lemma": "beleidigen",
                   "pos": "verb",
-                  "meaning": "insulted / offended"
+                  "meaning": "offended"
                 },
                 {
                   "word": "O",
@@ -11445,7 +11445,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kränke",
                   "lemma": "kränken",
                   "pos": "verb",
-                  "meaning": "sick"
+                  "meaning": "hurt"
                 },
                 {
                   "word": "mein Herz",
@@ -11470,7 +11470,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Bey dir",
                   "lemma": "bei dir",
                   "pos": "pronoun",
-                  "meaning": "with you / from you",
+                  "meaning": "from you",
                   "notes": "Archaic spelling 'bey'."
                 },
                 {
@@ -11489,7 +11489,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Trost",
                   "lemma": "Trost",
                   "pos": "noun",
-                  "meaning": "solace / comfort"
+                  "meaning": "comfort"
                 },
                 {
                   "word": "Hülfe",
@@ -11532,7 +11532,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kränken",
                   "lemma": "kränken",
                   "pos": "verb",
-                  "meaning": "to grieve / wound"
+                  "meaning": "to wound"
                 },
                 {
                   "word": "Liebst",
@@ -11635,7 +11635,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wie",
                   "lemma": "wie",
                   "pos": "interjection",
-                  "meaning": "how / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "auch du",
@@ -11665,7 +11665,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die Ursache",
                   "lemma": "Ursache",
                   "pos": "noun",
-                  "meaning": "the cause / reason"
+                  "meaning": "the reason"
                 },
                 {
                   "word": "eures Stillschweigens",
@@ -11737,7 +11737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Kränkung",
                   "lemma": "Kränkung",
                   "pos": "noun",
-                  "meaning": "mortification / offense"
+                  "meaning": "heartbreak"
                 },
                 {
                   "word": "mehr als Tod",
@@ -11762,7 +11762,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "einziger",
                   "lemma": "einzig",
                   "pos": "adjective",
-                  "meaning": "only / one and only"
+                  "meaning": "one and only"
                 },
                 {
                   "word": "Tamino",
@@ -11808,13 +11808,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ewig",
                   "lemma": "ewig",
                   "pos": "adverb",
-                  "meaning": "eternally / forever"
+                  "meaning": "forever"
                 },
                 {
                   "word": "hin",
                   "lemma": "hin",
                   "pos": "adverb",
-                  "meaning": "thither / to what place"
+                  "meaning": "gone"
                 },
                 {
                   "word": "der",
@@ -11832,7 +11832,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / happiness"
+                  "meaning": "happiness"
                 }
               ]
             },
@@ -11851,13 +11851,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kommt",
                   "lemma": "kommen",
                   "pos": "verb",
-                  "meaning": "Coming"
+                  "meaning": "come"
                 },
                 {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "Wonnestunden",
@@ -11920,7 +11920,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Trauter",
                   "lemma": "traut",
                   "pos": "adjective",
-                  "meaning": "dear / beloved / intimate"
+                  "meaning": "my dear"
                 },
                 {
                   "word": "dir",
@@ -11932,7 +11932,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "allein",
                   "lemma": "allein",
                   "pos": "adverb",
-                  "meaning": "alone / by myself"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -11957,7 +11957,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "der",
@@ -11975,7 +11975,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sehnen",
                   "lemma": "Sehnen",
                   "pos": "noun",
-                  "meaning": "Tendons"
+                  "meaning": "longing"
                 }
               ]
             },
@@ -11988,7 +11988,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ruh'",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "peace / rest"
+                  "meaning": "peace"
                 },
                 {
                   "word": "im Tode",
@@ -12024,7 +12024,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nicht wahr",
                   "lemma": "nicht wahr",
                   "pos": "idiom",
-                  "meaning": "is it not true? / isn't that so?"
+                  "meaning": "isn't it true"
                 },
                 {
                   "word": "Tamino",
@@ -12060,7 +12060,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wenns",
                   "lemma": "wenn es",
                   "pos": "conjunction",
-                  "meaning": "if it / when it",
+                  "meaning": "when it",
                   "notes": "Contraction of 'wenn es'."
                 },
                 {
@@ -12099,7 +12099,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "adverb",
-                  "meaning": "there / in that case"
+                  "meaning": "then"
                 },
                 {
                   "word": "bin",
@@ -12117,7 +12117,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mann",
                   "lemma": "Mann",
                   "pos": "noun",
-                  "meaning": "a true man / resolute"
+                  "meaning": "a true man"
                 }
               ],
               "grammarNote": "Idiom 'Mann sein': to show oneself a true man of courage and resolve."
@@ -12151,7 +12151,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "der Herr Kellermeister",
                   "lemma": "Kellermeister",
                   "pos": "noun",
-                  "meaning": "the head cellarer / sommelier"
+                  "meaning": "the wine steward"
                 },
                 {
                   "word": "sollen",
@@ -12163,7 +12163,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "leben",
                   "lemma": "hochleben",
                   "pos": "verb",
-                  "meaning": "live / thrive"
+                  "meaning": "live"
                 }
               ],
               "grammarNote": "Traditional German drinking toast formula: 'jemand soll leben / hochleben' (long live... / cheers to...)."
@@ -12203,7 +12203,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "voraus",
                   "lemma": "voraus",
                   "pos": "adverb",
-                  "meaning": "ahead / on in advance"
+                  "meaning": "ahead"
                 },
                 {
                   "word": "ich",
@@ -12221,7 +12221,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "particle",
-                  "meaning": "surely / presently"
+                  "meaning": "surely (modal)"
                 },
                 {
                   "word": "nach",
@@ -12254,7 +12254,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bleibt",
                   "lemma": "bleiben",
                   "pos": "verb",
-                  "meaning": "stays / remains"
+                  "meaning": "stays"
                 },
                 {
                   "word": "da",
@@ -12306,20 +12306,20 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erst recht",
                   "lemma": "erst recht",
                   "pos": "adverb",
-                  "meaning": "all the more / truly"
+                  "meaning": "really (all the more)"
                 },
                 {
                   "word": "wohl seyn lassen",
                   "lemma": "sich wohl sein lassen",
                   "pos": "idiom",
-                  "meaning": "indulge oneself / enjoy oneself",
+                  "meaning": "enjoy myself",
                   "notes": "Archaic spelling of 'sein'."
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "well / pleasant (wohl sein lassen: enjoy oneself)"
+                  "meaning": "well"
                 }
               ],
               "grammarNote": "Idiom 'sich's wohl sein lassen' = to live well / indulge one's appetite."
@@ -12333,7 +12333,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "conjunction",
-                  "meaning": "since / as"
+                  "meaning": "since"
                 },
                 {
                   "word": "ich",
@@ -12375,13 +12375,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Das lass' ich wohl bleiben",
                   "lemma": "bleiben lassen",
                   "pos": "idiom",
-                  "meaning": "I'll do no such thing / I'll leave that alone"
+                  "meaning": "no chance of that"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "indeed / certainly (ironic modal)"
+                  "meaning": "indeed (ironic modal)"
                 }
               ],
               "grammarNote": "Colloquial German idiom 'etwas bleiben lassen' = to refrain from doing something."
@@ -12401,7 +12401,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gieng'",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "went'",
+                  "meaning": "would go (subjunctive)",
                   "notes": "Archaic spelling of 'ginge'."
                 },
                 {
@@ -12450,7 +12450,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "spannte",
                   "lemma": "spannen",
                   "pos": "verb",
-                  "meaning": "harnessed / hitched"
+                  "meaning": "hitched"
                 }
               ],
               "grammarNote": "Archaic spelling 'gieng'' for subjunctive II 'ginge', introducing a hyperbolic concessive condition ('und wenn...')."
@@ -12478,7 +12478,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Barmherzigkeit",
                   "lemma": "Barmherzigkeit",
                   "pos": "noun",
-                  "meaning": "mercy / compassion"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "ihr gütigen Götter",
@@ -12573,7 +12573,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "heiß",
                   "lemma": "heißen",
                   "pos": "verb",
-                  "meaning": "hot"
+                  "meaning": "call"
                 },
                 {
                   "word": "du",
@@ -12655,7 +12655,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geht uns an",
                   "lemma": "angehen",
                   "pos": "verb",
-                  "meaning": "concerns us / is meant for us"
+                  "meaning": "is for us"
                 },
                 {
                   "word": "Wir",
@@ -12728,7 +12728,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mit uns",
                   "lemma": "mit uns",
                   "pos": "pronoun",
-                  "meaning": "with us / of us"
+                  "meaning": "of us"
                 },
                 {
                   "word": "werden",
@@ -12762,7 +12762,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "should / shall"
+                  "meaning": "should"
                 },
                 {
                   "word": "ich",
@@ -12801,13 +12801,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "they / those (demonstrative referring to the gods)"
+                  "meaning": "they (dem. pron.)"
                 },
                 {
                   "word": "könnten",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "could (hypothetical / would)"
+                  "meaning": "could"
                 },
                 {
                   "word": "uns",
@@ -12819,7 +12819,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "freylich",
                   "lemma": "freilich",
                   "pos": "adverb",
-                  "meaning": "certainly / indeed",
+                  "meaning": "certainly",
                   "notes": "Archaic spelling 'freylich'."
                 },
                 {
@@ -12832,7 +12832,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sagen",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "say / tell"
+                  "meaning": "tell"
                 },
                 {
                   "word": "als",
@@ -12884,7 +12884,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht so",
                   "lemma": "nicht so",
                   "pos": "adverb",
-                  "meaning": "not so / not like that"
+                  "meaning": "not so"
                 },
                 {
                   "word": "wir",
@@ -12896,19 +12896,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kommen",
                   "lemma": "kommen",
                   "pos": "verb",
-                  "meaning": "come / arrive"
+                  "meaning": "get there"
                 },
                 {
                   "word": "noch immer",
                   "lemma": "noch immer",
                   "pos": "adverb",
-                  "meaning": "still / nonetheless"
+                  "meaning": "still"
                 },
                 {
                   "word": "zeitlich genug",
                   "lemma": "zeitlich",
                   "pos": "adverb",
-                  "meaning": "early enough / in good time",
+                  "meaning": "in plenty of time",
                   "notes": "Austrian/regional usage: 'zeitlich' = frühzeitig / rechtzeitig."
                 },
                 {
@@ -12927,7 +12927,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "braten",
                   "lemma": "braten",
                   "pos": "verb",
-                  "meaning": "to roast / be roasted"
+                  "meaning": "be roasted"
                 },
                 {
                   "word": "zu lassen",
@@ -12954,7 +12954,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "welche Wonne",
                   "lemma": "Wonne",
                   "pos": "noun",
-                  "meaning": "what bliss / delight (exclamation)"
+                  "meaning": "what bliss"
                 }
               ]
             },
@@ -12967,13 +12967,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "düst're",
                   "lemma": "düster",
                   "pos": "adjective",
-                  "meaning": "gloomy / dark"
+                  "meaning": "gloomy"
                 },
                 {
                   "word": "Nacht",
@@ -12997,7 +12997,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Glanz",
                   "lemma": "Glanz",
                   "pos": "noun",
-                  "meaning": "splendor / radiance"
+                  "meaning": "sunlight (radiance)"
                 },
                 {
                   "word": "Sonne",
@@ -13059,13 +13059,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dienste",
                   "lemma": "Dienst",
                   "pos": "noun",
-                  "meaning": "service / duty"
+                  "meaning": "service"
                 },
                 {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "completely / entirely"
+                  "meaning": "wholly"
                 },
                 {
                   "word": "gegeben",
@@ -13084,7 +13084,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kühn",
                   "lemma": "kühn",
                   "pos": "adjective",
-                  "meaning": "bold / brave / daring"
+                  "meaning": "bold"
                 }
               ]
             },
@@ -13140,7 +13140,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dein Betragen",
                   "lemma": "Betragen",
                   "pos": "noun",
-                  "meaning": "your conduct / behavior"
+                  "meaning": "your conduct"
                 },
                 {
                   "word": "war",
@@ -13152,14 +13152,14 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bis hieher",
                   "lemma": "bis hierher",
                   "pos": "adverb",
-                  "meaning": "until now / up to this point",
+                  "meaning": "up to now",
                   "notes": "Archaic spelling 'hieher'."
                 },
                 {
                   "word": "männlich",
                   "lemma": "männlich",
                   "pos": "adjective",
-                  "meaning": "manly / resolute"
+                  "meaning": "manly"
                 },
                 {
                   "word": "und",
@@ -13171,7 +13171,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gelassen",
                   "lemma": "gelassen",
                   "pos": "verb",
-                  "meaning": "composed / steadfast",
+                  "meaning": "calm",
                   "notes": "Past participle describing the completed action."
                 },
                 {
@@ -13196,7 +13196,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "noch",
                   "lemma": "noch",
                   "pos": "adverb",
-                  "meaning": "still / yet"
+                  "meaning": "still"
                 },
                 {
                   "word": "zwey",
@@ -13215,7 +13215,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu wandern",
                   "lemma": "wandern",
                   "pos": "verb",
-                  "meaning": "to travel / wander"
+                  "meaning": "to walk"
                 }
               ],
               "grammarNote": "Masonic didactic terminology: 'männlich und gelassen' (courageous and equanimous). Construction 'haben... zu wandern' denotes moral obligation/destiny."
@@ -13259,7 +13259,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wünschest",
                   "lemma": "wünschen",
                   "pos": "verb",
-                  "meaning": "wish / desire (2nd pers. sing. with archaic -est)"
+                  "meaning": "wish"
                 },
                 {
                   "word": "du",
@@ -13271,7 +13271,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "einst",
                   "lemma": "einst",
                   "pos": "adverb",
-                  "meaning": "one day / in the future"
+                  "meaning": "someday"
                 },
                 {
                   "word": "als ein weiser Fürst",
@@ -13283,19 +13283,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu regieren",
                   "lemma": "regieren",
                   "pos": "verb",
-                  "meaning": "to rule / reign"
+                  "meaning": "to rule"
                 },
                 {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "mögen",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may (wish / may)"
+                  "meaning": "may"
                 },
                 {
                   "word": "die Götter",
@@ -13313,13 +13313,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ferner",
                   "lemma": "fern",
                   "pos": "adverb",
-                  "meaning": "further / henceforth"
+                  "meaning": "continue to"
                 },
                 {
                   "word": "begleiten",
                   "lemma": "begleiten",
                   "pos": "verb",
-                  "meaning": "accompany / guide"
+                  "meaning": "guide"
                 },
                 {
                   "word": "eben",
@@ -13353,7 +13353,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / let someone (indefinite subject)"
+                  "meaning": "let someone"
                 },
                 {
                   "word": "bringe",
@@ -13365,7 +13365,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Paminen",
                   "lemma": "Pamina",
                   "pos": "noun",
-                  "meaning": "Pamines",
+                  "meaning": "Pamina (acc.)",
                   "notes": "Inflected with archaic weak feminine ending -en."
                 }
               ],
@@ -13412,7 +13412,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fürchterliche",
                   "lemma": "fürchterlich",
                   "pos": "adjective",
-                  "meaning": "terrifying / dreadful"
+                  "meaning": "terrifying"
                 },
                 {
                   "word": "Stille",
@@ -13431,7 +13431,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Saget",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "Sayt"
+                  "meaning": "tell"
                 },
                 {
                   "word": "wo",
@@ -13449,7 +13449,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein Jüngling",
                   "lemma": "Jüngling",
                   "pos": "noun",
-                  "meaning": "my youth / young man"
+                  "meaning": "my young man"
                 }
               ],
               "grammarNote": "Archaic elevated imperative ending '-et' in 'Saget', addressing the assembly of priests."
@@ -13613,7 +13613,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Zurück",
                   "lemma": "zurück",
                   "pos": "adverb",
-                  "meaning": "back / stand back"
+                  "meaning": "stay back!"
                 }
               ],
               "grammarNote": "Solemn ritual prohibition: Tamino must speak only this single commanding refusal, leading into Trio Nr. 19."
@@ -13634,13 +13634,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Teurer",
                   "lemma": "teuer",
                   "pos": "noun",
-                  "meaning": "More expensive"
+                  "meaning": "my love (dear one)"
                 },
                 {
                   "word": "nicht mehr",
                   "lemma": "mehr",
                   "pos": "adverb",
-                  "meaning": "no more / no longer"
+                  "meaning": "never again"
                 }
               ]
             }
@@ -13660,7 +13660,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "werdet",
@@ -13672,7 +13672,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adjective",
-                  "meaning": "glad / joyful"
+                  "meaning": "happily"
                 },
                 {
                   "word": "euch",
@@ -13684,7 +13684,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wiederseh'n",
                   "lemma": "Wiedersehen",
                   "pos": "noun",
-                  "meaning": "reunion / seeing again"
+                  "meaning": "see again"
                 }
               ]
             }
@@ -13704,7 +13704,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dein",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Yours"
+                  "meaning": "for you (archaic gen.)"
                 },
                 {
                   "word": "warten",
@@ -13737,7 +13737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Götter",
@@ -13749,7 +13749,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mögen",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may (wish / may)"
+                  "meaning": "may"
                 },
                 {
                   "word": "mich",
@@ -13761,7 +13761,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bewahren",
                   "lemma": "bewahren",
                   "pos": "verb",
-                  "meaning": "to preserve / keep safe"
+                  "meaning": "watch over"
                 }
               ]
             }
@@ -13781,7 +13781,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dein",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Yours"
+                  "meaning": "for you (archaic gen.)"
                 },
                 {
                   "word": "warten",
@@ -13793,7 +13793,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "tödliche",
                   "lemma": "tödlich",
                   "pos": "adjective",
-                  "meaning": "deadly / mortal"
+                  "meaning": "deadly"
                 },
                 {
                   "word": "Gefahren",
@@ -13819,7 +13819,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Götter",
@@ -13831,7 +13831,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mögen",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may (wish / may)"
+                  "meaning": "may"
                 },
                 {
                   "word": "mich",
@@ -13843,7 +13843,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bewahren",
                   "lemma": "bewahren",
                   "pos": "verb",
-                  "meaning": "to preserve / keep safe"
+                  "meaning": "watch over"
                 }
               ]
             }
@@ -13863,7 +13863,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Götter",
@@ -13875,7 +13875,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mögen",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may (wish / may)"
+                  "meaning": "may"
                 },
                 {
                   "word": "ihn",
@@ -13887,7 +13887,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bewahren",
                   "lemma": "bewahren",
                   "pos": "verb",
-                  "meaning": "to preserve / keep safe"
+                  "meaning": "watch over"
                 }
               ]
             }
@@ -13919,7 +13919,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "to whom (dative relative)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Tode",
@@ -13931,7 +13931,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "entgehen",
@@ -13950,7 +13950,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "flüstert",
                   "lemma": "einflüstern",
                   "pos": "verb",
-                  "meaning": "whispers / prompts (with ein)"
+                  "meaning": "whispers (with 'ein')"
                 }
               ]
             }
@@ -13988,13 +13988,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mag",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may / could (speculative modal)"
+                  "meaning": "may"
                 },
                 {
                   "word": "geschehen",
                   "lemma": "geschehen",
                   "pos": "verb",
-                  "meaning": "happen / come to pass"
+                  "meaning": "be done"
                 }
               ]
             },
@@ -14007,7 +14007,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gesetze",
                   "lemma": "Gesetz",
                   "pos": "noun",
-                  "meaning": "Laws"
+                  "meaning": "law"
                 }
               ]
             }
@@ -14045,13 +14045,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mag",
                   "lemma": "mögen",
                   "pos": "verb",
-                  "meaning": "may / could (speculative modal)"
+                  "meaning": "may"
                 },
                 {
                   "word": "geschehen",
                   "lemma": "geschehen",
                   "pos": "verb",
-                  "meaning": "happen / come to pass"
+                  "meaning": "be done"
                 }
               ]
             },
@@ -14064,19 +14064,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "their [the gods']"
                 },
                 {
                   "word": "Wink",
                   "lemma": "Wink",
                   "pos": "noun",
-                  "meaning": "sign / nod / sovereign behest"
+                  "meaning": "sign"
                 },
                 {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / am to"
+                  "meaning": "shall"
                 },
                 {
                   "word": "ihm",
@@ -14088,13 +14088,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gesetze",
                   "lemma": "Gesetz",
                   "pos": "noun",
-                  "meaning": "Laws"
+                  "meaning": "law"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -14127,7 +14127,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ruhig",
                   "lemma": "ruhig",
                   "pos": "adjective",
-                  "meaning": "calm / composed"
+                  "meaning": "calm"
                 }
               ]
             }
@@ -14147,7 +14147,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gleiche Triebe",
                   "lemma": "Trieb",
                   "pos": "noun",
-                  "meaning": "the same desires / reciprocal impulses"
+                  "meaning": "the same passion"
                 }
               ]
             },
@@ -14160,7 +14160,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Getreuer",
                   "lemma": "getreu",
                   "pos": "noun",
-                  "meaning": "faithful lover / devotee (adjective used as a noun)"
+                  "meaning": "faithful lover"
                 }
               ]
             }
@@ -14180,7 +14180,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Glaub",
                   "lemma": "glauben",
                   "pos": "verb",
-                  "meaning": "believe! / I believe"
+                  "meaning": "believe!"
                 },
                 {
                   "word": "mir",
@@ -14198,19 +14198,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fühlet",
                   "lemma": "fühlen",
                   "pos": "verb",
-                  "meaning": "feels / feel!"
+                  "meaning": "feels"
                 },
                 {
                   "word": "gleiche",
                   "lemma": "gleich",
                   "pos": "adjective",
-                  "meaning": "same / equal"
+                  "meaning": "same"
                 },
                 {
                   "word": "Triebe",
                   "lemma": "Trieb",
                   "pos": "noun",
-                  "meaning": "urges / desires / passions"
+                  "meaning": "passion"
                 }
               ]
             },
@@ -14229,25 +14229,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ewig",
                   "lemma": "ewig",
                   "pos": "adverb",
-                  "meaning": "eternally / forever"
+                  "meaning": "forever"
                 },
                 {
                   "word": "dein",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Yours"
+                  "meaning": "your"
                 },
                 {
                   "word": "Getreuer",
                   "lemma": "getreu",
                   "pos": "noun",
-                  "meaning": "faithful lover / devotee (adjective used as a noun)"
+                  "meaning": "faithful lover"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             },
@@ -14260,7 +14260,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "scheiden",
                   "lemma": "scheiden",
                   "pos": "verb",
-                  "meaning": "to part / separate"
+                  "meaning": "to part"
                 }
               ]
             }
@@ -14300,7 +14300,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adverb",
-                  "meaning": "away / depart (modal + directional adverb)"
+                  "meaning": "away"
                 }
               ]
             },
@@ -14313,7 +14313,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Stunde",
@@ -14343,13 +14343,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "scheiden",
                   "lemma": "scheiden",
                   "pos": "verb",
-                  "meaning": "to part / separate"
+                  "meaning": "to part"
                 }
               ]
             },
@@ -14362,7 +14362,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adverb",
-                  "meaning": "away / depart (modal + directional adverb)"
+                  "meaning": "away"
                 }
               ]
             },
@@ -14393,7 +14393,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "particle",
-                  "meaning": "on / away (separable verb prefix)"
+                  "meaning": "away"
                 }
               ]
             }
@@ -14413,7 +14413,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wirklich",
                   "lemma": "wirklich",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 }
               ]
             },
@@ -14439,7 +14439,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wirklich",
                   "lemma": "wirklich",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 }
               ]
             },
@@ -14470,7 +14470,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "particle",
-                  "meaning": "on / away (separable verb prefix)"
+                  "meaning": "away"
                 }
               ]
             }
@@ -14508,13 +14508,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wirklich",
                   "lemma": "wirklich",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 },
                 {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "particle",
-                  "meaning": "on / away (separable verb prefix)"
+                  "meaning": "away"
                 }
               ]
             },
@@ -14533,7 +14533,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "so (really)"
                 },
                 {
                   "word": "mußt",
@@ -14551,7 +14551,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "particle",
-                  "meaning": "on / away (separable verb prefix)"
+                  "meaning": "away"
                 }
               ]
             }
@@ -14583,7 +14583,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "perhaps / indeed (modal particle)"
+                  "meaning": "well (in 'lebe wohl')"
                 }
               ]
             }
@@ -14615,7 +14615,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "perhaps / indeed (modal particle)"
+                  "meaning": "well (in 'lebe wohl')"
                 }
               ]
             }
@@ -14648,7 +14648,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Stunde",
@@ -14678,7 +14678,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "each other"
                 },
                 {
                   "word": "wieder",
@@ -14729,7 +14729,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "perhaps / indeed (modal particle)"
+                  "meaning": "well (in 'lebe wohl')"
                 }
               ]
             }
@@ -14765,7 +14765,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "willst",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / want"
+                  "meaning": "are you going to"
                 },
                 {
                   "word": "du",
@@ -14789,13 +14789,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gänzlich",
                   "lemma": "gänzlich",
                   "pos": "adverb",
-                  "meaning": "completely / utterly"
+                  "meaning": "completely"
                 },
                 {
                   "word": "verlassen",
                   "lemma": "verlassen",
                   "pos": "verb",
-                  "meaning": "abandon / forsake"
+                  "meaning": "abandon"
                 }
               ]
             },
@@ -14826,7 +14826,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wüßte",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knew (hypothetical / would)"
+                  "meaning": "knew"
                 },
                 {
                   "word": "wo",
@@ -14844,13 +14844,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wäre",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "was (subjunctive)"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Subjunctive II expressing unreal wish/lament: 'Wenn ich nur... wüßte'."
@@ -14919,7 +14919,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mich armen Reisgefährten",
                   "lemma": "Reisegefährte",
                   "pos": "noun",
-                  "meaning": "me poor rice companion",
+                  "meaning": "me, poor traveling companion",
                   "notes": "Archaic spelling 'Reisgefährten' without epenthetic -e-."
                 },
                 {
@@ -14932,7 +14932,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "just"
                 }
               ],
               "grammarNote": "Archaic compound 'Reisgefährten' (modern 'Reisegefährten') with weak masculine accusative ending '-en'."
@@ -14954,7 +14954,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Zurück",
                   "lemma": "zurück",
                   "pos": "adverb",
-                  "meaning": "back / retreat"
+                  "meaning": "go back!"
                 }
               ]
             }
@@ -14981,7 +14981,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wo",
                   "lemma": "wo",
                   "pos": "adverb",
-                  "meaning": "whither / where"
+                  "meaning": "where (with 'hin')"
                 },
                 {
                   "word": "wend' ich mich hin",
@@ -15019,7 +15019,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wüßte",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knew (hypothetical / would)"
+                  "meaning": "knew"
                 },
                 {
                   "word": "wo",
@@ -15037,7 +15037,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "herein kam",
                   "lemma": "hereinkommen",
                   "pos": "verb",
-                  "meaning": "came in / entered"
+                  "meaning": "came in"
                 }
               ]
             }
@@ -15124,13 +15124,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "am Ende",
                   "lemma": "am Ende",
                   "pos": "idiom",
-                  "meaning": "in the end / ultimately"
+                  "meaning": "in the end"
                 },
                 {
                   "word": "gar",
                   "lemma": "gar",
                   "pos": "particle",
-                  "meaning": "even / at all"
+                  "meaning": "even"
                 },
                 {
                   "word": "verhungern",
@@ -15142,7 +15142,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schon recht",
                   "lemma": "schon recht",
                   "pos": "idiom",
-                  "meaning": "quite right / serves me right"
+                  "meaning": "serves me right"
                 },
                 {
                   "word": "Warum",
@@ -15154,7 +15154,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bin",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "did / have"
+                  "meaning": "did (have)"
                 },
                 {
                   "word": "ich",
@@ -15212,7 +15212,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auf immer",
                   "lemma": "auf immer",
                   "pos": "idiom",
-                  "meaning": "forever / for all time"
+                  "meaning": "forever"
                 },
                 {
                   "word": "in finstern Klüften",
@@ -15242,7 +15242,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "aber",
                   "lemma": "aber",
                   "pos": "conjunction",
-                  "meaning": "however / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "entlassen der Strafe dich",
@@ -15263,7 +15263,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dafür",
                   "lemma": "dafür",
                   "pos": "adverb",
-                  "meaning": "in return / for that"
+                  "meaning": "in return"
                 },
                 {
                   "word": "aber",
@@ -15305,7 +15305,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fühlen",
                   "lemma": "fühlen",
                   "pos": "verb",
-                  "meaning": "feel / experience"
+                  "meaning": "experience"
                 }
               ],
               "grammarNote": "Masonic distinction: the worldly man (Papageno) is spared suffering, but permanently excluded from the supreme illumination ('das himmlische Vergnügen der Eingeweihten')."
@@ -15325,13 +15325,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Je nun",
                   "lemma": "je nun",
                   "pos": "interjection",
-                  "meaning": "well now / ah well"
+                  "meaning": "oh well"
                 },
                 {
                   "word": "es giebt",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "there is / there are",
+                  "meaning": "there are",
                   "notes": "Archaic spelling 'giebt'."
                 },
                 {
@@ -15350,7 +15350,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meines Gleichen",
                   "lemma": "meinesgleichen",
                   "pos": "idiom",
-                  "meaning": "of my sort / like me",
+                  "meaning": "like me",
                   "notes": "Archaic split spelling 'meines Gleichen'."
                 }
               ],
@@ -15371,7 +15371,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wäre",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "would be (hypothetical / would)"
+                  "meaning": "would be"
                 },
                 {
                   "word": "jetzt",
@@ -15410,7 +15410,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sonst",
                   "lemma": "sonst",
                   "pos": "adverb",
-                  "meaning": "otherwise / beyond that"
+                  "meaning": "other"
                 },
                 {
                   "word": "hast",
@@ -15453,7 +15453,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Bis jetzt nicht",
                   "lemma": "bis jetzt nicht",
                   "pos": "adverb",
-                  "meaning": "not so far / not until now"
+                  "meaning": "not so far"
                 }
               ]
             }
@@ -15474,7 +15474,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / someone"
+                  "meaning": "one"
                 },
                 {
                   "word": "wird",
@@ -15498,7 +15498,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bedienen",
                   "lemma": "bedienen",
                   "pos": "verb",
-                  "meaning": "serve / provide"
+                  "meaning": "serve"
                 }
               ]
             }
@@ -15519,7 +15519,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Juchhe",
                   "lemma": "juchhe",
                   "pos": "interjection",
-                  "meaning": "hurrah / yippee"
+                  "meaning": "hurray!"
                 },
                 {
                   "word": "da",
@@ -15543,7 +15543,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "indeed / already"
+                  "meaning": "already (modal)"
                 },
                 {
                   "word": "schon",
@@ -15563,7 +15563,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Herrlich",
                   "lemma": "herrlich",
                   "pos": "adjective",
-                  "meaning": "glorious / splendid"
+                  "meaning": "wonderful"
                 },
                 {
                   "word": "Himmlisch",
@@ -15618,7 +15618,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so vergnügt",
                   "lemma": "vergnügt",
                   "pos": "adjective",
-                  "meaning": "so merry / happy"
+                  "meaning": "so happy"
                 },
                 {
                   "word": "daß",
@@ -15648,7 +15648,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wollte",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "would want / would fly (hypothetical / would)"
+                  "meaning": "would"
                 },
                 {
                   "word": "wenn",
@@ -15672,7 +15672,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "hätte",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "had (hypothetical / would)"
+                  "meaning": "had"
                 }
               ],
               "grammarNote": "Consecutive subordinate clause introduced by 'so... daß' followed by a hypothetical conditional clause with subjunctive II 'hätte'."
@@ -15698,7 +15698,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ganz wunderlich",
                   "lemma": "wunderlich",
                   "pos": "adjective",
-                  "meaning": "quite strange / wondrous"
+                  "meaning": "very strange"
                 },
                 {
                   "word": "ums Herz",
@@ -15722,19 +15722,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ja was denn",
                   "lemma": "was denn",
                   "pos": "idiom",
-                  "meaning": "well what then? / what actually?"
+                  "meaning": "well what is it?"
                 },
                 {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "well / then (hesitant modal)"
+                  "meaning": "well (modal)"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / really (in questions)"
+                  "meaning": "then (in questions)"
                 }
               ],
               "grammarNote": "'Ganz toll ums Herz werden' is an idiom meaning 'to feel all dizzy / lightheaded / fluttery around the heart' (literally: 'it becomes quite mad around the heart')."
@@ -15755,7 +15755,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "girl / maiden (diminutive)"
+                  "meaning": "girl"
                 },
                 {
                   "word": "Weibchen",
@@ -15814,7 +15814,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schmeckte mir",
                   "lemma": "schmecken",
                   "pos": "verb",
-                  "meaning": "I liked it"
+                  "meaning": "would taste good to me"
                 },
                 {
                   "word": "Trinken und Essen",
@@ -15834,7 +15834,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mich messen",
                   "lemma": "sich messen",
                   "pos": "verb",
-                  "meaning": "measure myself against / rival"
+                  "meaning": "measure up to"
                 },
                 {
                   "word": "Fürsten",
@@ -15865,13 +15865,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "als",
                   "lemma": "als",
                   "pos": "conjunction",
-                  "meaning": "than"
+                  "meaning": "like (as)"
                 },
                 {
                   "word": "Weiser",
                   "lemma": "Weise",
                   "pos": "noun",
-                  "meaning": "wise man / sage"
+                  "meaning": "wise man"
                 },
                 {
                   "word": "mich",
@@ -15883,7 +15883,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "freu'n",
                   "lemma": "sich freuen",
                   "pos": "verb",
-                  "meaning": "rejoice / delight in (with uns)"
+                  "meaning": "enjoy (reflexive)"
                 }
               ]
             },
@@ -15896,7 +15896,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Elysium",
                   "lemma": "Elysium",
                   "pos": "noun",
-                  "meaning": "Elysian fields / paradise"
+                  "meaning": "paradise (Elysium)"
                 }
               ]
             },
@@ -15909,7 +15909,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "Mädchen",
@@ -15921,7 +15921,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "usw",
                   "lemma": "usw.",
                   "pos": "adverb",
-                  "meaning": "etc. / and so on"
+                  "meaning": "etc."
                 }
               ]
             },
@@ -15939,8 +15939,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "denn",
                   "lemma": "denn",
-                  "pos": "conjunction",
-                  "meaning": "for / because"
+                  "pos": "particle",
+                  "meaning": "then (modal)"
                 }
               ]
             },
@@ -15953,13 +15953,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "reizenden",
                   "lemma": "reizend",
                   "pos": "adjective",
-                  "meaning": "charming / lovely"
+                  "meaning": "charming"
                 },
                 {
                   "word": "gefallen",
                   "lemma": "gefallen",
                   "pos": "verb",
-                  "meaning": "liked"
+                  "meaning": "to please"
                 }
               ],
               "grammarNote": "'Gefallen' governs the dative ('keiner von allen... gefallen')."
@@ -15979,7 +15979,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "one (fem.)"
                 },
                 {
                   "word": "mir",
@@ -15991,13 +15991,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / ahead"
+                  "meaning": "just"
                 },
                 {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "out of / from"
+                  "meaning": "out of"
                 },
                 {
                   "word": "der",
@@ -16009,7 +16009,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Not",
                   "lemma": "Not",
                   "pos": "noun",
-                  "meaning": "distress / plight / agony"
+                  "meaning": "trouble"
                 }
               ]
             },
@@ -16022,7 +16022,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gräm' ich mich",
                   "lemma": "sich grämen",
                   "pos": "verb",
-                  "meaning": "I grieve / pine away (reflexive)"
+                  "meaning": "I'll grieve (reflexive)"
                 },
                 {
                   "word": "zu Tod",
@@ -16041,7 +16041,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "Mädchen",
@@ -16053,7 +16053,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "usw",
                   "lemma": "usw.",
                   "pos": "adverb",
-                  "meaning": "etc. / and so on"
+                  "meaning": "etc."
                 }
               ]
             },
@@ -16080,7 +16080,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "muß",
@@ -16098,7 +16098,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Flamme",
@@ -16110,7 +16110,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verzehren",
                   "lemma": "verzehren",
                   "pos": "verb",
-                  "meaning": "to consume / devour"
+                  "meaning": "to consume"
                 }
               ]
             },
@@ -16123,13 +16123,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "only / indeed (modal wish particle)"
+                  "meaning": "yet"
                 },
                 {
                   "word": "küßt",
                   "lemma": "küssen",
                   "pos": "verb",
-                  "meaning": "kisses / kiss!"
+                  "meaning": "kisses"
                 },
                 {
                   "word": "mich",
@@ -16141,13 +16141,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "weiblicher",
                   "lemma": "weiblich",
                   "pos": "adjective",
-                  "meaning": "female / womanly"
+                  "meaning": "woman's"
                 },
                 {
                   "word": "Mund",
@@ -16166,13 +16166,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gesund",
                   "lemma": "gesund",
                   "pos": "adjective",
-                  "meaning": "healthy / cured"
+                  "meaning": "healthy"
                 },
                 {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "adverb",
-                  "meaning": "already / right away"
+                  "meaning": "right away"
                 }
               ]
             }
@@ -16254,14 +16254,14 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meiner",
                   "lemma": "ich",
                   "pos": "pronoun",
-                  "meaning": "mine",
+                  "meaning": "on me (gen.)",
                   "notes": "Genitive object governed by 'sich erbarmen'."
                 },
                 {
                   "word": "erbarmt",
                   "lemma": "erbarmen",
                   "pos": "verb",
-                  "meaning": "had mercy / pitied"
+                  "meaning": "taken pity"
                 }
               ],
               "grammarNote": "Classical reflexive verb governing a genitive object: 'sich jemandes (gen.) erbarmen' (meiner erbarmt)."
@@ -16318,7 +16318,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "a piece of good fortune / lucky thing"
+                  "meaning": "a stroke of luck"
                 }
               ]
             }
@@ -16415,7 +16415,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dein Weibchen",
                   "lemma": "Weibchen",
                   "pos": "noun",
-                  "meaning": "your little wife / mate (diminutive)"
+                  "meaning": "your little wife"
                 },
                 {
                   "word": "dich",
@@ -16447,7 +16447,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ey",
                   "lemma": "ei",
                   "pos": "interjection",
-                  "meaning": "hey / ah"
+                  "meaning": "oh"
                 },
                 {
                   "word": "du",
@@ -16459,13 +16459,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zärtliches",
                   "lemma": "zärtlich",
                   "pos": "adjective",
-                  "meaning": "tender / affectionate"
+                  "meaning": "tender"
                 },
                 {
                   "word": "Närrchen",
                   "lemma": "Narr",
                   "pos": "noun",
-                  "meaning": "little fool / silly creature",
+                  "meaning": "little fool",
                   "notes": "Diminutive of Narr with umlaut and -chen."
                 }
               ],
@@ -16492,7 +16492,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / desire"
+                  "meaning": "will"
                 },
                 {
                   "word": "ich",
@@ -16522,7 +16522,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "liebkosen",
                   "lemma": "liebkosen",
                   "pos": "verb",
-                  "meaning": "caress / fondle"
+                  "meaning": "caress"
                 },
                 {
                   "word": "dich",
@@ -16554,7 +16554,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / even"
+                  "meaning": "too"
                 },
                 {
                   "word": "ans Herz drücken",
@@ -16585,7 +16585,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "reiche",
                   "lemma": "reichen",
                   "pos": "verb",
-                  "meaning": "rich"
+                  "meaning": "give"
                 },
                 {
                   "word": "mir",
@@ -16597,7 +16597,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zum Pfand",
                   "lemma": "Pfand",
                   "pos": "noun",
-                  "meaning": "as a pledge / token (zu + dem)"
+                  "meaning": "as a pledge"
                 },
                 {
                   "word": "unsers Bundes",
@@ -16641,14 +16641,14 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "So ein Bündniß",
                   "lemma": "Bündnis",
                   "pos": "noun",
-                  "meaning": "such an alliance/marriage",
+                  "meaning": "such a commitment",
                   "notes": "Archaic spelling 'Bündniß'."
                 },
                 {
                   "word": "braucht",
                   "lemma": "brauchen",
                   "pos": "verb",
-                  "meaning": "needs / requires"
+                  "meaning": "takes"
                 },
                 {
                   "word": "doch auch",
@@ -16660,7 +16660,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "seine Überlegung",
                   "lemma": "Überlegung",
                   "pos": "noun",
-                  "meaning": "its consideration / thought"
+                  "meaning": "thinking over"
                 },
                 {
                   "word": "Nur",
@@ -16672,7 +16672,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "surely / indeed (modal)"
+                  "meaning": "indeed (modal)"
                 }
               ]
             }
@@ -16703,7 +16703,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "rathe",
                   "lemma": "raten",
                   "pos": "verb",
-                  "meaning": "advise / counsel",
+                  "meaning": "advise",
                   "notes": "Archaic spelling 'rathe'."
                 },
                 {
@@ -16760,7 +16760,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auf immer",
                   "lemma": "auf immer",
                   "pos": "idiom",
-                  "meaning": "forever / eternally"
+                  "meaning": "forever"
                 },
                 {
                   "word": "hier",
@@ -16772,7 +16772,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eingekerkert",
                   "lemma": "einkerkern",
                   "pos": "verb",
-                  "meaning": "imprisoned / incarcerated"
+                  "meaning": "locked up"
                 }
               ]
             }
@@ -16823,7 +16823,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "deine tägliche Kost",
                   "lemma": "Kost",
                   "pos": "noun",
-                  "meaning": "your daily food/nourishment"
+                  "meaning": "your daily meal"
                 },
                 {
                   "word": "seyn",
@@ -16929,13 +16929,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "adverb",
-                  "meaning": "then / in that case"
+                  "meaning": "then"
                 },
                 {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / want"
+                  "meaning": "want"
                 },
                 {
                   "word": "ich",
@@ -16947,7 +16947,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch lieber",
                   "lemma": "lieber",
                   "pos": "adverb",
-                  "meaning": "rather / preferably"
+                  "meaning": "rather"
                 },
                 {
                   "word": "eine Alte",
@@ -16959,7 +16959,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nehmen",
                   "lemma": "nehmen",
                   "pos": "verb",
-                  "meaning": "take / marry"
+                  "meaning": "take"
                 },
                 {
                   "word": "als",
@@ -16977,7 +16977,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "rather / after all (modal)"
+                  "meaning": "rather (modal)"
                 }
               ],
               "grammarNote": "Papageno's pragmatic folk philosophy: taking an old wife is preferable to lifelong ascetic imprisonment and drinking water."
@@ -16991,7 +16991,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nun",
                   "lemma": "nun",
                   "pos": "adverb",
-                  "meaning": "now / well"
+                  "meaning": "well"
                 },
                 {
                   "word": "da",
@@ -17021,7 +17021,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mit der Versicherung",
                   "lemma": "Versicherung",
                   "pos": "noun",
-                  "meaning": "with the assurance / pledge"
+                  "meaning": "with the promise"
                 },
                 {
                   "word": "daß",
@@ -17226,7 +17226,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "deiner",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "yours",
+                  "meaning": "of you (gen.)",
                   "notes": "Genitive object governed by adjective 'würdig'."
                 },
                 {
@@ -17306,7 +17306,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Eh'",
                   "lemma": "ehe",
                   "pos": "conjunction",
-                  "meaning": "before / ere"
+                  "meaning": "before"
                 },
                 {
                   "word": "ich",
@@ -17324,7 +17324,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zurück ziehe",
                   "lemma": "zurückziehen",
                   "pos": "verb",
-                  "meaning": "retreat / withdraw (reflexive)"
+                  "meaning": "draw back"
                 },
                 {
                   "word": "soll",
@@ -17348,7 +17348,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verschlingen",
                   "lemma": "verschlingen",
                   "pos": "verb",
-                  "meaning": "devour / swallow"
+                  "meaning": "swallow"
                 }
               ],
               "grammarNote": "Papageno swears an oath: 'Before I break my vow, may the earth swallow me up!' (And he sinks through a stage trapdoor)."
@@ -17397,13 +17397,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "prangt",
                   "lemma": "prangen",
                   "pos": "verb",
-                  "meaning": "shines resplendently / glows"
+                  "meaning": "shines"
                 },
                 {
                   "word": "den Morgen zu verkünden",
                   "lemma": "verkünden",
                   "pos": "verb",
-                  "meaning": "to proclaim / herald the morning"
+                  "meaning": "to announce the morning"
                 }
               ]
             },
@@ -17422,7 +17422,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gold'ner Bahn",
                   "lemma": "Bahn",
                   "pos": "noun",
-                  "meaning": "golden course / track"
+                  "meaning": "golden path"
                 }
               ]
             },
@@ -17441,7 +17441,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schwinden",
                   "lemma": "schwinden",
                   "pos": "verb",
-                  "meaning": "to disappear / fade away"
+                  "meaning": "fade away"
                 }
               ],
               "grammarNote": "Enlightenment theme: the triumph of reason over superstition."
@@ -17455,7 +17455,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "siegt",
                   "lemma": "siegen",
                   "pos": "verb",
-                  "meaning": "conquers / prevails / triumphs"
+                  "meaning": "will triumph"
                 },
                 {
                   "word": "weise Mann",
@@ -17563,19 +17563,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "quält",
                   "lemma": "quälen",
                   "pos": "verb",
-                  "meaning": "torments / agonizes"
+                  "meaning": "is tormenting"
                 },
                 {
                   "word": "Paminen",
                   "lemma": "Pamina",
                   "pos": "noun",
-                  "meaning": "Pamines"
+                  "meaning": "Pamina (acc.)"
                 },
                 {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "but / yet"
+                  "meaning": "though"
                 }
               ]
             }
@@ -17607,13 +17607,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "she [Pamina]"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
-                  "pos": "conjunction",
-                  "meaning": "for / because (coordinating conjunction, no inversion)"
+                  "pos": "particle",
+                  "meaning": "then (in questions)"
                 }
               ]
             }
@@ -17674,13 +17674,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "der Armen",
                   "lemma": "arm",
                   "pos": "noun",
-                  "meaning": "of the poor"
+                  "meaning": "the poor girl (dat.)"
                 },
                 {
                   "word": "Trost bereiten",
                   "lemma": "Trost",
                   "pos": "idiom",
-                  "meaning": "provide comfort / console"
+                  "meaning": "bring comfort"
                 }
               ]
             },
@@ -17693,7 +17693,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Führwahr",
                   "lemma": "fürwahr",
                   "pos": "adverb",
-                  "meaning": "truly / indeed"
+                  "meaning": "truly"
                 },
                 {
                   "word": "Schicksal",
@@ -17705,7 +17705,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geht",
                   "lemma": "nahegehen",
                   "pos": "verb",
-                  "meaning": "touches deeply / moves (with nah)"
+                  "meaning": "touches (with 'nah')"
                 }
               ],
               "grammarNote": "Idiom: 'etwas geht jemandem nah' = something deeply affects / moves someone."
@@ -17725,7 +17725,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "only (wish modal)"
                 }
               ]
             },
@@ -17738,7 +17738,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beiseite",
                   "lemma": "beiseite",
                   "pos": "adverb",
-                  "meaning": "aside / to one side"
+                  "meaning": "aside"
                 }
               ]
             },
@@ -17751,7 +17751,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "damit",
                   "lemma": "damit",
                   "pos": "conjunction",
-                  "meaning": "in order that / so that"
+                  "meaning": "so that"
                 },
                 {
                   "word": "was sie mache",
@@ -17805,13 +17805,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vollend'",
                   "lemma": "vollenden",
                   "pos": "verb",
-                  "meaning": "bring to an end / complete"
+                  "meaning": "put an end to"
                 },
                 {
                   "word": "Gram",
                   "lemma": "Gram",
                   "pos": "noun",
-                  "meaning": "grief / sorrow"
+                  "meaning": "grief"
                 }
               ]
             }
@@ -17833,7 +17833,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dunkle Worte",
                   "lemma": "Wort",
                   "pos": "noun",
-                  "meaning": "dark words / ominous speech"
+                  "meaning": "dark words"
                 }
               ]
             },
@@ -17905,13 +17905,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wahnsinn",
                   "lemma": "Wahnsinn",
                   "pos": "noun",
-                  "meaning": "madness / frenzy"
+                  "meaning": "madness"
                 },
                 {
                   "word": "tobt",
                   "lemma": "toben",
                   "pos": "verb",
-                  "meaning": "rages / storms"
+                  "meaning": "is raging"
                 },
                 {
                   "word": "ihr",
@@ -17923,7 +17923,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gehirne",
                   "lemma": "Gehirn",
                   "pos": "noun",
-                  "meaning": "Brains"
+                  "meaning": "brain"
                 }
               ],
               "grammarNote": "German uses the dative 'ihr' (to her) instead of a possessive adjective: literally 'to her in the brain' = 'in her mind'."
@@ -18023,7 +18023,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verlassen",
                   "lemma": "verlassen",
                   "pos": "verb",
-                  "meaning": "to desert / abandon"
+                  "meaning": "to abandon"
                 }
               ]
             }
@@ -18065,7 +18065,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "strafet",
                   "lemma": "strafen",
                   "pos": "verb",
-                  "meaning": "punishes / avenges"
+                  "meaning": "punishes"
                 }
               ]
             }
@@ -18085,13 +18085,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Lieber",
                   "lemma": "gern",
                   "pos": "adverb",
-                  "meaning": "rather / preferably"
+                  "meaning": "better (rather)"
                 },
                 {
                   "word": "dies Eisen",
                   "lemma": "Eisen",
                   "pos": "noun",
-                  "meaning": "this blade / iron (metonymy for dagger)"
+                  "meaning": "this blade"
                 }
               ]
             },
@@ -18110,7 +18110,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verderben",
                   "lemma": "verderben",
                   "pos": "verb",
-                  "meaning": "to perish / be ruined"
+                  "meaning": "to waste away"
                 }
               ]
             },
@@ -18142,7 +18142,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verfolget",
                   "lemma": "verfolgen",
                   "pos": "verb",
-                  "meaning": "pursues / haunts"
+                  "meaning": "pursues"
                 }
               ]
             }
@@ -18162,13 +18162,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "Girls"
+                  "meaning": "girl"
                 },
                 {
                   "word": "willst",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / want"
+                  "meaning": "will"
                 },
                 {
                   "word": "du",
@@ -18186,13 +18186,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "us"
                 },
                 {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "come (go)"
                 }
               ]
             }
@@ -18263,7 +18263,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "because of"
                 },
                 {
                   "word": "dich",
@@ -18297,7 +18297,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "töte",
                   "lemma": "töten",
                   "pos": "verb",
-                  "meaning": "may it kill (solemn wish / may)"
+                  "meaning": "let it kill"
                 }
               ],
               "grammarNote": "Pamina holds the dagger in despair: 'May this steel end my sorrow!'"
@@ -18320,25 +18320,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ha",
                   "lemma": "ha",
                   "pos": "interjection",
-                  "meaning": "ha / ah"
+                  "meaning": "ha!"
                 },
                 {
                   "word": "Unglückliche",
                   "lemma": "unglücklich",
                   "pos": "adjective",
-                  "meaning": "unhappy / wretched"
+                  "meaning": "unhappy girl"
                 },
                 {
                   "word": "halt",
                   "lemma": "halt",
-                  "pos": "particle",
-                  "meaning": "just / simply (modal particle)"
+                  "pos": "verb",
+                  "meaning": "stop! (with 'ein')"
                 },
                 {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "stop! (sep. prefix of 'einhalten')"
                 }
               ]
             },
@@ -18364,7 +18364,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vor Gram vergehen",
                   "lemma": "vergehen",
                   "pos": "idiom",
-                  "meaning": "perish / waste away from sorrow"
+                  "meaning": "waste away from grief"
                 }
               ]
             },
@@ -18383,7 +18383,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 }
               ]
             }
@@ -18405,7 +18405,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gegenliebe",
                   "lemma": "Gegenliebe",
                   "pos": "noun",
-                  "meaning": "mutual / reciprocal love (gegen + Liebe)"
+                  "meaning": "mutual love"
                 }
               ]
             },
@@ -18462,7 +18462,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
-                  "meaning": "is that not so?"
+                  "meaning": "not"
                 },
                 {
                   "word": "mit",
@@ -18494,7 +18494,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "verschweigen",
                   "lemma": "verschweigen",
                   "pos": "verb",
-                  "meaning": "to keep secret / keep silent about"
+                  "meaning": "to keep secret"
                 }
               ],
               "grammarNote": "The Three Spirits declare: 'This we must keep secret from her until the right moment'."
@@ -18514,7 +18514,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "but / yet"
+                  "meaning": "but"
                 }
               ]
             },
@@ -18527,7 +18527,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mit Staunen",
                   "lemma": "Staunen",
                   "pos": "noun",
-                  "meaning": "with wonder / astonishment"
+                  "meaning": "with amazement"
                 }
               ]
             },
@@ -18553,7 +18553,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "scheut",
                   "lemma": "scheuen",
                   "pos": "verb",
-                  "meaning": "fears / shuns"
+                  "meaning": "fears"
                 }
               ]
             },
@@ -18578,13 +18578,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wollen",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "want / wish (modal verb)"
+                  "meaning": "let's (want)"
                 },
                 {
                   "word": "zu",
                   "lemma": "zu",
-                  "pos": "adverb",
-                  "meaning": "too / to"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "ihm",
@@ -18596,7 +18596,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "go"
                 }
               ]
             }
@@ -18667,7 +18667,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trennen",
                   "lemma": "trennen",
                   "pos": "verb",
-                  "meaning": "to separate / part"
+                  "meaning": "to separate"
                 }
               ]
             },
@@ -18724,7 +18724,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Der, welcher",
                   "lemma": "derjenige",
                   "pos": "pronoun",
-                  "meaning": "he who / the one who"
+                  "meaning": "whoever"
                 },
                 {
                   "word": "wandert",
@@ -18736,7 +18736,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "voll Beschwerden",
                   "lemma": "Beschwerde",
                   "pos": "noun",
-                  "meaning": "full of tribulations / hardships"
+                  "meaning": "full of hardships"
                 }
               ],
               "grammarNote": "Lutheran chorale contrafactum: 'Ach Gott, vom Himmel sieh darein'."
@@ -18756,19 +18756,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "rein",
                   "lemma": "rein",
                   "pos": "adjective",
-                  "meaning": "pure / spotless"
+                  "meaning": "purified"
                 },
                 {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "Feuer",
                   "lemma": "Feuer",
                   "pos": "noun",
-                  "meaning": "fire / passion"
+                  "meaning": "fire"
                 },
                 {
                   "word": "Wasser",
@@ -18780,7 +18780,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Luft",
                   "lemma": "Luft",
                   "pos": "noun",
-                  "meaning": "air / breeze"
+                  "meaning": "air"
                 },
                 {
                   "word": "und",
@@ -18792,7 +18792,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Erden",
                   "lemma": "Erde",
                   "pos": "noun",
-                  "meaning": "Earths"
+                  "meaning": "earth"
                 }
               ]
             },
@@ -18828,8 +18828,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "Schrecken",
                   "lemma": "schrecken",
-                  "pos": "verb",
-                  "meaning": "frighten / scare"
+                  "pos": "noun",
+                  "meaning": "terror"
                 },
                 {
                   "word": "überwinden",
@@ -18854,7 +18854,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schwingt",
                   "lemma": "schwingen",
                   "pos": "verb",
-                  "meaning": "swings / raises"
+                  "meaning": "rises (with 'sich')"
                 },
                 {
                   "word": "er",
@@ -18866,13 +18866,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "sich",
                   "lemma": "sich",
                   "pos": "pronoun",
-                  "meaning": "itself / himself / herself / themselves"
+                  "meaning": "himself (reflexive)"
                 },
                 {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "out of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "der",
@@ -18909,7 +18909,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "im Stande sein",
                   "lemma": "imstande",
                   "pos": "idiom",
-                  "meaning": "be capable / in a state to"
+                  "meaning": "be able"
                 }
               ],
               "grammarNote": "Key Enlightenment term: 'Erleuchtet' (illuminated / enlightened)."
@@ -18929,7 +18929,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu weih'n",
                   "lemma": "weihen",
                   "pos": "verb",
-                  "meaning": "to dedicate / consecrate"
+                  "meaning": "to devote"
                 }
               ]
             }
@@ -18962,13 +18962,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "him / that one (accusative)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Weg",
                   "lemma": "Weg",
                   "pos": "noun",
-                  "meaning": "path / way"
+                  "meaning": "path"
                 },
                 {
                   "word": "der",
@@ -19018,31 +19018,31 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wage",
                   "lemma": "wagen",
                   "pos": "verb",
-                  "meaning": "dare! / I dare"
+                  "meaning": "dare"
                 },
                 {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adjective",
-                  "meaning": "glad / joyful"
+                  "meaning": "gladly"
                 },
                 {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "him / that one (accusative)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "kühnen",
                   "lemma": "kühn",
                   "pos": "adjective",
-                  "meaning": "bold / daring"
+                  "meaning": "bold"
                 },
                 {
                   "word": "Lauf",
                   "lemma": "Lauf",
                   "pos": "noun",
-                  "meaning": "course / speed / rush"
+                  "meaning": "course"
                 }
               ]
             }
@@ -19077,8 +19077,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "halt",
                   "lemma": "halt",
-                  "pos": "particle",
-                  "meaning": "just / simply (modal particle)"
+                  "pos": "verb",
+                  "meaning": "wait!"
                 },
                 {
                   "word": "ich",
@@ -19143,13 +19143,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "indeed / as you know"
+                  "meaning": "yes"
                 },
                 {
                   "word": "das",
                   "lemma": "das",
                   "pos": "pronoun",
-                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                  "meaning": "that"
                 },
                 {
                   "word": "ist",
@@ -19193,7 +19193,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "fortunate / well (wohl mir: lucky me)"
+                  "meaning": "fortunate (wohl mir)"
                 }
               ],
               "grammarNote": "Idiom: 'Wohl mir!' = Blessed am I! / Joy to me!"
@@ -19207,7 +19207,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trennet",
                   "lemma": "trennen",
                   "pos": "verb",
-                  "meaning": "parts / separates"
+                  "meaning": "separates"
                 },
                 {
                   "word": "kein Schicksal mehr",
@@ -19232,7 +19232,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "even"
                 },
                 {
                   "word": "der",
@@ -19250,13 +19250,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beschieden",
                   "lemma": "bescheiden",
                   "pos": "verb",
-                  "meaning": "decided"
+                  "meaning": "in store"
                 },
                 {
                   "word": "wär",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "were"
                 }
               ]
             }
@@ -19282,7 +19282,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "fortunate / well (wohl dir: lucky you)"
+                  "meaning": "good (wohl dir)"
                 }
               ]
             },
@@ -19301,7 +19301,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "trennet",
                   "lemma": "trennen",
                   "pos": "verb",
-                  "meaning": "parts / separates"
+                  "meaning": "separates"
                 },
                 {
                   "word": "euch",
@@ -19313,7 +19313,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kein",
                   "lemma": "kein",
                   "pos": "verb",
-                  "meaning": "no / none"
+                  "meaning": "no"
                 },
                 {
                   "word": "Schicksal",
@@ -19344,7 +19344,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "even"
                 },
                 {
                   "word": "der",
@@ -19362,13 +19362,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "beschieden",
                   "lemma": "bescheiden",
                   "pos": "verb",
-                  "meaning": "decided"
+                  "meaning": "in store"
                 },
                 {
                   "word": "wär",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "were (hypothetical / would)"
+                  "meaning": "were"
                 }
               ]
             }
@@ -19418,13 +19418,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu",
                   "lemma": "zu",
                   "pos": "adverb",
-                  "meaning": "too / to"
+                  "meaning": "to"
                 },
                 {
                   "word": "sprechen",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "to speak / say"
+                  "meaning": "to speak"
                 }
               ]
             }
@@ -19444,7 +19444,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "ist",
@@ -19474,13 +19474,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu",
                   "lemma": "zu",
                   "pos": "adverb",
-                  "meaning": "too / to"
+                  "meaning": "to"
                 },
                 {
                   "word": "sprechen",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "to speak / say"
+                  "meaning": "to speak"
                 }
               ]
             }
@@ -19500,13 +19500,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Welch",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "what / which"
+                  "meaning": "what"
                 },
                 {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / happiness"
+                  "meaning": "joy"
                 },
                 {
                   "word": "wenn",
@@ -19524,13 +19524,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "each other"
                 },
                 {
                   "word": "wiederseh'n",
                   "lemma": "Wiedersehen",
                   "pos": "noun",
-                  "meaning": "reunion / seeing again"
+                  "meaning": "see again"
                 }
               ]
             },
@@ -19543,7 +19543,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adjective",
-                  "meaning": "glad / joyful"
+                  "meaning": "happily"
                 },
                 {
                   "word": "Hand",
@@ -19555,7 +19555,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "Tempel",
@@ -19567,7 +19567,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "walk"
                 }
               ]
             },
@@ -19580,7 +19580,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "scheut",
                   "lemma": "scheuen",
                   "pos": "verb",
-                  "meaning": "shuns / fears / dreads"
+                  "meaning": "fears"
                 }
               ]
             },
@@ -19637,13 +19637,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Welch",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "what / which"
+                  "meaning": "what"
                 },
                 {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / happiness"
+                  "meaning": "joy"
                 },
                 {
                   "word": "wenn",
@@ -19667,7 +19667,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wiederseh'n",
                   "lemma": "Wiedersehen",
                   "pos": "noun",
-                  "meaning": "reunion / seeing again"
+                  "meaning": "see again"
                 }
               ]
             },
@@ -19680,7 +19680,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adjective",
-                  "meaning": "glad / joyful"
+                  "meaning": "happily"
                 },
                 {
                   "word": "Hand",
@@ -19692,7 +19692,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "Tempel",
@@ -19704,7 +19704,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "walk"
                 }
               ]
             },
@@ -19717,7 +19717,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "scheut",
                   "lemma": "scheuen",
                   "pos": "verb",
-                  "meaning": "shuns / fears / dreads"
+                  "meaning": "fears"
                 }
               ]
             },
@@ -19794,19 +19794,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "welch",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "what / which"
+                  "meaning": "what"
                 },
                 {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / happiness"
+                  "meaning": "joy"
                 }
               ]
             }
@@ -19838,19 +19838,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "welch",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "what / which"
+                  "meaning": "what"
                 },
                 {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / happiness"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -19910,13 +19910,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
-                  "meaning": "at / on"
+                  "meaning": "by"
                 },
                 {
                   "word": "deiner",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "yours"
+                  "meaning": "your"
                 },
                 {
                   "word": "Seite",
@@ -19927,8 +19927,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             },
@@ -19954,7 +19954,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Liebe",
@@ -19966,7 +19966,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "leitet",
                   "lemma": "leiten",
                   "pos": "verb",
-                  "meaning": "guides / leads"
+                  "meaning": "guides"
                 },
                 {
                   "word": "mich",
@@ -20103,7 +20103,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "out of / from"
+                  "meaning": "out (sep. prefix of 'ausschneiden')"
                 }
               ]
             },
@@ -20116,7 +20116,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bei",
                   "lemma": "bei",
                   "pos": "preposition",
-                  "meaning": "at / near / with"
+                  "meaning": "in"
                 },
                 {
                   "word": "Blitz",
@@ -20146,7 +20146,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Braus",
                   "lemma": "Braus",
                   "pos": "noun",
-                  "meaning": "roar / tumult"
+                  "meaning": "gale"
                 }
               ]
             },
@@ -20183,7 +20183,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Flöte",
@@ -20195,7 +20195,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
-                  "meaning": "at / on"
+                  "meaning": "up (sep. prefix of 'anspielen')"
                 }
               ]
             },
@@ -20208,7 +20208,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "it [the flute]"
                 },
                 {
                   "word": "leite",
@@ -20220,25 +20220,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns",
                   "lemma": "uns",
                   "pos": "pronoun",
-                  "meaning": "each other / ourselves"
+                  "meaning": "us"
                 },
                 {
                   "word": "auf",
                   "lemma": "auf",
-                  "pos": "interjection",
-                  "meaning": "up! / arise!"
+                  "pos": "preposition",
+                  "meaning": "on"
                 },
                 {
                   "word": "grauser",
                   "lemma": "graus",
                   "pos": "adjective",
-                  "meaning": "grim / dreadful"
+                  "meaning": "grim"
                 },
                 {
                   "word": "Bahn",
                   "lemma": "Bahn",
                   "pos": "noun",
-                  "meaning": "train"
+                  "meaning": "path"
                 }
               ]
             }
@@ -20292,19 +20292,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "wandelt",
                   "lemma": "wandeln",
                   "pos": "verb",
-                  "meaning": "wanders / walks solemnly"
+                  "meaning": "walk"
                 },
                 {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "through"
                 },
                 {
                   "word": "des",
@@ -20316,7 +20316,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Tones",
                   "lemma": "Ton",
                   "pos": "noun",
-                  "meaning": "of the tone / sound (gen.)"
+                  "meaning": "sound (gen.)"
                 },
                 {
                   "word": "Macht",
@@ -20382,19 +20382,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bekämpften",
                   "lemma": "bekämpfen",
                   "pos": "verb",
-                  "meaning": "fought / battled"
+                  "meaning": "faced"
                 },
                 {
                   "word": "mutig",
                   "lemma": "mutig",
                   "pos": "adverb",
-                  "meaning": "boldly / courageously"
+                  "meaning": "bravely"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Gefahr",
@@ -20426,25 +20426,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "just"
                 },
                 {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "as"
                 },
                 {
                   "word": "er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "he [Tamino]"
+                  "meaning": "it [dein Ton]"
                 },
                 {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "im",
@@ -20456,7 +20456,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Feuer",
                   "lemma": "Feuer",
                   "pos": "noun",
-                  "meaning": "fire / passion"
+                  "meaning": "fire"
                 },
                 {
                   "word": "war",
@@ -20490,7 +20490,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "Götter",
@@ -20502,19 +20502,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "welch",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "what / which"
+                  "meaning": "what"
                 },
                 {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "a (indef. art.)"
                 },
                 {
                   "word": "Augenblick",
                   "lemma": "Augenblick",
                   "pos": "noun",
-                  "meaning": "moment / instant"
+                  "meaning": "moment"
                 }
               ]
             },
@@ -20527,7 +20527,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gewähret ist",
                   "lemma": "gewähren",
                   "pos": "verb",
-                  "meaning": "granted / bestowed is"
+                  "meaning": "has been granted"
                 }
               ]
             }
@@ -20567,7 +20567,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Paar",
                   "lemma": "Paar",
                   "pos": "noun",
-                  "meaning": "pair / couple"
+                  "meaning": "pair"
                 }
               ]
             },
@@ -20580,7 +20580,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "besieget",
                   "lemma": "besiegen",
                   "pos": "verb",
-                  "meaning": "defeated / conquered"
+                  "meaning": "conquered"
                 },
                 {
                   "word": "hast",
@@ -20598,7 +20598,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Gefahr",
@@ -20630,25 +20630,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Kommt",
                   "lemma": "kommen",
                   "pos": "verb",
-                  "meaning": "Coming"
+                  "meaning": "come"
                 },
                 {
                   "word": "tretet",
                   "lemma": "treten",
                   "pos": "verb",
-                  "meaning": "step! / enter!"
+                  "meaning": "step"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "him / that one (accusative)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Tempel",
@@ -20660,7 +20660,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "in (sep. prefix of 'eintreten')"
                 }
               ]
             }
@@ -20697,7 +20697,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 }
               ]
             }
@@ -20737,7 +20737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schöne",
                   "lemma": "schön",
                   "pos": "adjective",
-                  "meaning": "fair / beautiful"
+                  "meaning": "beauty"
                 }
               ]
             },
@@ -20750,19 +20750,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Vergebens",
                   "lemma": "vergebens",
                   "pos": "adverb",
-                  "meaning": "in vain / futilely"
+                  "meaning": "in vain"
                 },
                 {
                   "word": "Ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "ah / alas"
+                  "meaning": "oh"
                 },
                 {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "she [Papagena]"
                 },
                 {
                   "word": "ist",
@@ -20799,13 +20799,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zum",
                   "lemma": "zu + dem",
                   "pos": "preposition",
-                  "meaning": "as / to (be)"
+                  "meaning": "for"
                 },
                 {
                   "word": "Unglück",
                   "lemma": "Unglück",
                   "pos": "noun",
-                  "meaning": "misfortune / disaster"
+                  "meaning": "bad luck"
                 },
                 {
                   "word": "schon",
@@ -20830,7 +20830,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "plauderte",
                   "lemma": "plaudern",
                   "pos": "verb",
-                  "meaning": "chattered / blabbed"
+                  "meaning": "blabbed"
                 }
               ]
             },
@@ -20849,19 +20849,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "drum",
                   "lemma": "darum",
                   "pos": "adverb",
-                  "meaning": "therefore / for that reason"
+                  "meaning": "so (therefore)"
                 },
                 {
                   "word": "geschieht",
                   "lemma": "geschehen",
                   "pos": "verb",
-                  "meaning": "happens / occurs"
+                  "meaning": "happens"
                 },
                 {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "mir",
@@ -20878,8 +20878,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "recht",
                   "lemma": "recht",
-                  "pos": "verb",
-                  "meaning": "right / quite"
+                  "pos": "adjective",
+                  "meaning": "right (geschieht mir recht)"
                 }
               ]
             },
@@ -20910,7 +20910,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "diesen",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (acc. / plur. dat.)"
+                  "meaning": "that (acc.)"
                 },
                 {
                   "word": "Wein",
@@ -20955,7 +20955,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zwicket's",
                   "lemma": "zwicken",
                   "pos": "verb",
-                  "meaning": "it pinches / twinges"
+                  "meaning": "it pinches"
                 }
               ]
             },
@@ -20968,7 +20968,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 },
                 {
                   "word": "Herzensweibchen",
@@ -20987,13 +20987,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 },
                 {
                   "word": "liebes",
                   "lemma": "lieb",
                   "pos": "adjective",
-                  "meaning": "dear / sweet"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Täubchen",
@@ -21018,19 +21018,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "umsonst",
                   "lemma": "umsonst",
                   "pos": "adverb",
-                  "meaning": "in vain / futilely"
+                  "meaning": "pointless"
                 },
                 {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "vergebens",
                   "lemma": "vergebens",
                   "pos": "adverb",
-                  "meaning": "in vain / futilely"
+                  "meaning": "in vain"
                 }
               ]
             },
@@ -21043,7 +21043,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "müde",
                   "lemma": "müde",
                   "pos": "adjective",
-                  "meaning": "weary of / tired of"
+                  "meaning": "tired of"
                 },
                 {
                   "word": "bin",
@@ -21061,7 +21061,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "meines",
                   "lemma": "mein",
                   "pos": "verb",
-                  "meaning": "of-my (gen.)"
+                  "meaning": "my (gen.)"
                 },
                 {
                   "word": "Lebens",
@@ -21099,7 +21099,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "noch so",
                   "lemma": "noch",
                   "pos": "adverb",
-                  "meaning": "ever so much / no matter how"
+                  "meaning": "no matter how"
                 }
               ]
             }
@@ -21121,7 +21121,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zieren",
                   "lemma": "zieren",
                   "pos": "verb",
-                  "meaning": "adorn / decorate (ironic euphemism for hanging)"
+                  "meaning": "decorate (ironic)"
                 }
               ],
               "grammarNote": "Grimly comic euphemism for hanging oneself with a rope."
@@ -21135,7 +21135,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zuschnüren",
                   "lemma": "zuschnüren",
                   "pos": "verb",
-                  "meaning": "tie shut / constrict / strangle"
+                  "meaning": "tie up"
                 }
               ]
             },
@@ -21154,7 +21154,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "das",
                   "lemma": "das",
                   "pos": "pronoun",
-                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Leben",
@@ -21203,7 +21203,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "falsche",
                   "lemma": "falsch",
                   "pos": "adjective",
-                  "meaning": "false / treacherous"
+                  "meaning": "false"
                 },
                 {
                   "word": "Welt",
@@ -21222,7 +21222,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "handelst",
                   "lemma": "handeln",
                   "pos": "verb",
-                  "meaning": "you treat / deal with (with an)"
+                  "meaning": "treat (with 'an')"
                 }
               ]
             },
@@ -21235,7 +21235,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zubandelst",
                   "lemma": "zubandeln",
                   "pos": "verb",
-                  "meaning": "you match up / hand over (Austrian dialect)"
+                  "meaning": "hand over (Austrian dialect)"
                 }
               ],
               "grammarNote": "Viennese colloquialism: 'anbandeln / zubandeln' = to match make / pair up with."
@@ -21249,7 +21249,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "ist's",
@@ -21260,8 +21260,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "aus",
                   "lemma": "aus",
-                  "pos": "preposition",
-                  "meaning": "out of / from"
+                  "pos": "adverb",
+                  "meaning": "over (ist's aus = that's it)"
                 },
                 {
                   "word": "sterbe",
@@ -21286,7 +21286,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schöne",
                   "lemma": "schön",
                   "pos": "adjective",
-                  "meaning": "fair / beautiful"
+                  "meaning": "pretty"
                 },
                 {
                   "word": "Mädchen",
@@ -21298,13 +21298,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denkt",
                   "lemma": "denken",
                   "pos": "verb",
-                  "meaning": "thinks / think!"
+                  "meaning": "think (imperative pl.)"
                 },
                 {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
-                  "meaning": "at / on"
+                  "meaning": "of"
                 },
                 {
                   "word": "mich",
@@ -21342,13 +21342,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "hänge",
                   "lemma": "hängen",
                   "pos": "verb",
-                  "meaning": "hang (from the gallows/tree)"
+                  "meaning": "hang"
                 },
                 {
                   "word": "erbarmen",
                   "lemma": "sich erbarmen",
                   "pos": "verb",
-                  "meaning": "have mercy / take pity"
+                  "meaning": "take pity"
                 }
               ]
             },
@@ -21361,13 +21361,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "laß",
                   "lemma": "sein lassen",
                   "pos": "verb",
-                  "meaning": "I leave / skip (with sein: let be)"
+                  "meaning": "skip (with 'sein')"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "interjection",
-                  "meaning": "all right / well then"
+                  "meaning": "all right"
                 }
               ],
               "grammarNote": "Idiom: 'etwas sein lassen' = to refrain from / not do something."
@@ -21381,7 +21381,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Rufet",
                   "lemma": "rufen",
                   "pos": "verb",
-                  "meaning": "Calls"
+                  "meaning": "shout out"
                 },
                 {
                   "word": "nur",
@@ -21406,7 +21406,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Keine",
                   "lemma": "kein",
                   "pos": "pronoun",
-                  "meaning": "no woman / none"
+                  "meaning": "no one (no woman)"
                 }
               ]
             },
@@ -21419,7 +21419,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Also",
                   "lemma": "also",
                   "pos": "adverb",
-                  "meaning": "so / consequently"
+                  "meaning": "so"
                 }
               ]
             },
@@ -21432,7 +21432,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "frisch hinauf",
                   "lemma": "frisch",
                   "pos": "adverb",
-                  "meaning": "briskly / boldly upwards"
+                  "meaning": "up you go"
                 }
               ]
             },
@@ -21444,8 +21444,8 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "ende",
                   "lemma": "Ende",
-                  "pos": "noun",
-                  "meaning": "end"
+                  "pos": "verb",
+                  "meaning": "end (imperative)"
                 },
                 {
                   "word": "deinen",
@@ -21494,7 +21494,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "sei",
@@ -21519,13 +21519,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / someone (indefinite pronoun)"
+                  "meaning": "one"
                 },
                 {
                   "word": "zählet",
                   "lemma": "zählen",
                   "pos": "verb",
-                  "meaning": "counts / count!"
+                  "meaning": "counts"
                 },
                 {
                   "word": "eins",
@@ -21596,25 +21596,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wohlan",
                   "lemma": "wohlan",
                   "pos": "interjection",
-                  "meaning": "come on / well then"
+                  "meaning": "well then!"
                 },
                 {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "bleibt",
                   "lemma": "bleiben",
                   "pos": "verb",
-                  "meaning": "stays / remains"
+                  "meaning": "stays"
                 },
                 {
                   "word": "dabei",
                   "lemma": "dabei",
                   "pos": "adverb",
-                  "meaning": "with it / thereby"
+                  "meaning": "settled (with 'bleiben')"
                 }
               ]
             },
@@ -21645,7 +21645,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zurücke",
                   "lemma": "zurück",
                   "pos": "interjection",
-                  "meaning": "back! / stand back!"
+                  "meaning": "back"
                 },
                 {
                   "word": "hält",
@@ -21682,7 +21682,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "falsche",
                   "lemma": "falsch",
                   "pos": "adjective",
-                  "meaning": "false / treacherous"
+                  "meaning": "false"
                 },
                 {
                   "word": "Welt",
@@ -21717,14 +21717,14 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "Halt",
                   "lemma": "halt",
-                  "pos": "particle",
-                  "meaning": "just / simply (modal particle)"
+                  "pos": "verb",
+                  "meaning": "stop! (with 'ein')"
                 },
                 {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "stop! (sep. prefix of 'einhalten')"
                 },
                 {
                   "word": "Papageno",
@@ -21748,7 +21748,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "klug",
                   "lemma": "klug",
                   "pos": "adjective",
-                  "meaning": "wise / clever"
+                  "meaning": "smart"
                 }
               ]
             },
@@ -21761,7 +21761,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Man",
                   "lemma": "man",
                   "pos": "pronoun",
-                  "meaning": "one / someone (indefinite pronoun)"
+                  "meaning": "you (one)"
                 },
                 {
                   "word": "lebt",
@@ -21773,7 +21773,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / ahead"
+                  "meaning": "only"
                 },
                 {
                   "word": "einmal",
@@ -21803,7 +21803,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "genug",
                   "lemma": "genug",
                   "pos": "adverb",
-                  "meaning": "enough / sufficient"
+                  "meaning": "enough"
                 }
               ]
             }
@@ -21824,7 +21824,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "habt",
@@ -21841,20 +21841,20 @@ export const dieZauberfloeteAct2: Act = {
                 {
                   "word": "reden",
                   "lemma": "Rede",
-                  "pos": "noun",
-                  "meaning": "discourses / speeches"
+                  "pos": "verb",
+                  "meaning": "to talk"
                 },
                 {
                   "word": "zu",
                   "lemma": "zu",
                   "pos": "adverb",
-                  "meaning": "too / to"
+                  "meaning": "to"
                 },
                 {
                   "word": "scherzen",
                   "lemma": "scherzen",
                   "pos": "verb",
-                  "meaning": "to jest / flirt"
+                  "meaning": "to joke"
                 }
               ]
             },
@@ -21867,7 +21867,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "only / indeed (modal wish particle)"
+                  "meaning": "but (yet)"
                 },
                 {
                   "word": "brennt",
@@ -21879,7 +21879,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "euch",
@@ -21891,7 +21891,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "like"
                 },
                 {
                   "word": "mich",
@@ -21923,7 +21923,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "würdet",
@@ -21935,7 +21935,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / likewise"
+                  "meaning": "too"
                 },
                 {
                   "word": "nach",
@@ -21953,7 +21953,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "chase (with 'nach')"
                 }
               ]
             }
@@ -21998,7 +21998,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dein",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Yours"
+                  "meaning": "your"
                 },
                 {
                   "word": "Weibchen",
@@ -22010,7 +22010,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zu",
                   "lemma": "zu",
                   "pos": "adverb",
-                  "meaning": "too / to"
+                  "meaning": "to"
                 },
                 {
                   "word": "dir",
@@ -22071,7 +22071,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Erklinge",
                   "lemma": "erklingen",
                   "pos": "verb",
-                  "meaning": "resound! / ring out!"
+                  "meaning": "ring out!"
                 },
                 {
                   "word": "Glockenspiel",
@@ -22102,13 +22102,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "liebes",
                   "lemma": "lieb",
                   "pos": "adjective",
-                  "meaning": "dear / sweet"
+                  "meaning": "darling"
                 },
                 {
                   "word": "Mädchen",
@@ -22142,13 +22142,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Klinget",
                   "lemma": "klingen",
                   "pos": "verb",
-                  "meaning": "chimes / sounds (archaic -et)"
+                  "meaning": "ring out!"
                 },
                 {
                   "word": "Glöckchen",
                   "lemma": "Glocke",
                   "pos": "noun",
-                  "meaning": "little bells / chimes (diminutive)"
+                  "meaning": "little bells"
                 }
               ]
             },
@@ -22161,7 +22161,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schafft",
                   "lemma": "herschaffen",
                   "pos": "verb",
-                  "meaning": "bring here / procure (imperative, with her)"
+                  "meaning": "bring (with 'her')"
                 }
               ]
             },
@@ -22174,13 +22174,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Klinget",
                   "lemma": "klingen",
                   "pos": "verb",
-                  "meaning": "chimes / sounds (archaic -et)"
+                  "meaning": "ring out!"
                 },
                 {
                   "word": "Glöckchen",
                   "lemma": "Glocke",
                   "pos": "noun",
-                  "meaning": "little bells / chimes (diminutive)"
+                  "meaning": "little bells"
                 }
               ]
             },
@@ -22193,13 +22193,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bringt",
                   "lemma": "bringen",
                   "pos": "verb",
-                  "meaning": "brings"
+                  "meaning": "bring"
                 },
                 {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Mädchen",
@@ -22224,13 +22224,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Klinget",
                   "lemma": "klingen",
                   "pos": "verb",
-                  "meaning": "chimes / sounds (archaic -et)"
+                  "meaning": "ring out!"
                 },
                 {
                   "word": "Glöckchen",
                   "lemma": "Glocke",
                   "pos": "noun",
-                  "meaning": "little bells / chimes (diminutive)"
+                  "meaning": "little bells"
                 }
               ]
             },
@@ -22243,13 +22243,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bringt",
                   "lemma": "bringen",
                   "pos": "verb",
-                  "meaning": "brings"
+                  "meaning": "bring"
                 },
                 {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Weibchen",
@@ -22274,13 +22274,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bringt",
                   "lemma": "bringen",
                   "pos": "verb",
-                  "meaning": "brings"
+                  "meaning": "bring"
                 },
                 {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "her [Papagena]"
                 },
                 {
                   "word": "her",
@@ -22299,7 +22299,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Mädchen",
@@ -22453,13 +22453,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "completely / entirely"
+                  "meaning": "completely"
                 },
                 {
                   "word": "ergeben",
                   "lemma": "sich ergeben",
                   "pos": "verb",
-                  "meaning": "we devote ourselves (with uns)"
+                  "meaning": "mine (devoted)"
                 }
               ]
             }
@@ -22479,7 +22479,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ergeben",
                   "lemma": "ergeben",
                   "pos": "verb",
-                  "meaning": "result",
+                  "meaning": "yours (devoted)",
                   "notes": "Past participle describing the completed action."
                 }
               ]
@@ -22506,7 +22506,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "sei",
@@ -22518,13 +22518,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "liebes",
                   "lemma": "lieb",
                   "pos": "adjective",
-                  "meaning": "dear / sweet"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Weibchen",
@@ -22556,7 +22556,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "sei",
@@ -22568,7 +22568,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Herzenstäubchen",
@@ -22607,7 +22607,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "bedenken",
                   "lemma": "bedenken",
                   "pos": "verb",
-                  "meaning": "bestow blessings upon / remember with gifts"
+                  "meaning": "bless"
                 }
               ]
             },
@@ -22659,7 +22659,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Erst",
                   "lemma": "erst",
                   "pos": "adverb",
-                  "meaning": "first / to begin with"
+                  "meaning": "first"
                 }
               ]
             }
@@ -22679,25 +22679,25 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dann",
                   "lemma": "dann",
                   "pos": "adverb",
-                  "meaning": "then / in that case"
+                  "meaning": "then"
                 },
                 {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a (fem.)"
                 },
                 {
                   "word": "kleine",
                   "lemma": "klein",
                   "pos": "adjective",
-                  "meaning": "little / small"
+                  "meaning": "little"
                 },
                 {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 }
               ]
             }
@@ -22717,7 +22717,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dann",
                   "lemma": "dann",
                   "pos": "adverb",
-                  "meaning": "then / in that case"
+                  "meaning": "then"
                 },
                 {
                   "word": "wieder",
@@ -22755,7 +22755,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dann",
                   "lemma": "dann",
                   "pos": "adverb",
-                  "meaning": "then / in that case"
+                  "meaning": "then"
                 },
                 {
                   "word": "wieder",
@@ -22767,13 +22767,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a (fem.)"
                 },
                 {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 }
               ]
             }
@@ -22813,7 +22813,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (proper name / anticipated mate)"
+                  "meaning": "Papagena"
                 }
               ]
             }
@@ -22833,7 +22833,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "höchste der Gefühle",
                   "lemma": "Gefühl",
                   "pos": "idiom",
-                  "meaning": "the pinnacle of emotions / supreme bliss"
+                  "meaning": "greatest feeling of all"
                 }
               ],
               "grammarNote": "Famous German idiom: 'das Höchste der Gefühle' = the ultimate happiness."
@@ -22878,13 +22878,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "are (passive auxiliary)"
+                  "meaning": "become"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -22921,13 +22921,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / ahead"
+                  "meaning": "now (urging)"
                 },
                 {
                   "word": "stille",
                   "lemma": "still",
                   "pos": "adverb",
-                  "meaning": "quietly / hush"
+                  "meaning": "quiet"
                 }
               ]
             },
@@ -22946,7 +22946,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dringen",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "penetrate / force one's way"
+                  "meaning": "break (with 'ein')"
                 },
                 {
                   "word": "wir",
@@ -22970,7 +22970,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "into (sep. prefix of 'eindringen')"
                 }
               ]
             }
@@ -22990,13 +22990,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / ahead"
+                  "meaning": "now (urging)"
                 },
                 {
                   "word": "stille",
                   "lemma": "still",
                   "pos": "adverb",
-                  "meaning": "quietly / hush"
+                  "meaning": "quiet"
                 }
               ]
             },
@@ -23015,7 +23015,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dringen",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "penetrate / force one's way"
+                  "meaning": "break (with 'ein')"
                 },
                 {
                   "word": "wir",
@@ -23027,7 +23027,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "Tempel",
@@ -23039,7 +23039,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein",
                   "lemma": "einführen",
                   "pos": "particle",
-                  "meaning": "in / into (separable prefix of einführen)"
+                  "meaning": "into (sep. prefix of 'eindringen')"
                 }
               ]
             }
@@ -23059,13 +23059,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "only / indeed (modal wish particle)"
+                  "meaning": "but"
                 },
                 {
                   "word": "Fürstin",
                   "lemma": "Fürstin",
                   "pos": "noun",
-                  "meaning": "princess / sovereign lady"
+                  "meaning": "princess"
                 },
                 {
                   "word": "halte",
@@ -23096,7 +23096,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dein",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Yours"
+                  "meaning": "your"
                 },
                 {
                   "word": "Kind",
@@ -23120,13 +23120,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gattin",
                   "lemma": "Gattin",
                   "pos": "noun",
-                  "meaning": "wife / spouse"
+                  "meaning": "wife"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -23164,7 +23164,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it"
                 },
                 {
                   "word": "ist",
@@ -23176,7 +23176,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Wille",
@@ -23195,7 +23195,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine (predicative possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Kind",
@@ -23207,7 +23207,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / am to"
+                  "meaning": "shall"
                 },
                 {
                   "word": "deine",
@@ -23219,13 +23219,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gattin",
                   "lemma": "Gattin",
                   "pos": "noun",
-                  "meaning": "wife / spouse"
+                  "meaning": "wife"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -23257,7 +23257,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / am to"
+                  "meaning": "shall"
                 },
                 {
                   "word": "deine",
@@ -23269,13 +23269,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gattin",
                   "lemma": "Gattin",
                   "pos": "noun",
-                  "meaning": "wife / spouse"
+                  "meaning": "wife"
                 },
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "pronoun",
-                  "meaning": "his"
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -23309,7 +23309,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "wait / yet"
+                  "meaning": "wait"
                 }
               ]
             },
@@ -23322,7 +23322,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "like"
                 },
                 {
                   "word": "Donnerton",
@@ -23360,7 +23360,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "fürchterlich",
                   "lemma": "fürchterlich",
                   "pos": "adjective",
-                  "meaning": "frightful / dreadful"
+                  "meaning": "terrifying"
                 },
                 {
                   "word": "Ja",
@@ -23379,13 +23379,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "how / what"
+                  "meaning": "like"
                 },
                 {
                   "word": "fernen",
                   "lemma": "Ferne",
                   "pos": "noun",
-                  "meaning": "distances / heights"
+                  "meaning": "distant"
                 },
                 {
                   "word": "Donners",
@@ -23397,7 +23397,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Widerhall",
                   "lemma": "Widerhall",
                   "pos": "noun",
-                  "meaning": "echo / reverberation"
+                  "meaning": "echo"
                 }
               ]
             }
@@ -23437,7 +23437,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "überfallen",
                   "lemma": "überfallen",
                   "pos": "verb",
-                  "meaning": "to ambush / attack by surprise"
+                  "meaning": "to ambush"
                 }
               ]
             },
@@ -23450,13 +23450,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Frömmler",
                   "lemma": "Frömmler",
                   "pos": "noun",
-                  "meaning": "pious hypocrites / bigots / sanctimonious ones"
+                  "meaning": "hypocrites"
                 },
                 {
                   "word": "tilgen",
                   "lemma": "tilgen",
                   "pos": "verb",
-                  "meaning": "to blot out / eradicate / destroy"
+                  "meaning": "wipe out"
                 }
               ]
             },
@@ -23475,7 +23475,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Feuersglut",
                   "lemma": "Feuersglut",
                   "pos": "noun",
-                  "meaning": "blazing fire / fiery glow"
+                  "meaning": "blazing fire"
                 },
                 {
                   "word": "und",
@@ -23534,7 +23534,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "uns'rer",
                   "lemma": "unser",
                   "pos": "pronoun",
-                  "meaning": "our (gen./dat.)"
+                  "meaning": "our (gen.)"
                 },
                 {
                   "word": "Rache",
@@ -23546,13 +23546,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Opfer",
                   "lemma": "Opfer",
                   "pos": "noun",
-                  "meaning": "sacrifice / offering"
+                  "meaning": "sacrifice"
                 },
                 {
                   "word": "gebracht",
                   "lemma": "bringen",
                   "pos": "verb",
-                  "meaning": "deprived / robbed (um etwas bringen)"
+                  "meaning": "offered (brought)"
                 }
               ]
             }
@@ -23580,13 +23580,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Zerschmettert",
                   "lemma": "zerschmettern",
                   "pos": "verb",
-                  "meaning": "smashed / shattered to pieces"
+                  "meaning": "shattered"
                 },
                 {
                   "word": "zernichtet",
                   "lemma": "zernichten",
                   "pos": "verb",
-                  "meaning": "reduced to nothing / annihilated (zer- + nicht)"
+                  "meaning": "destroyed"
                 }
               ],
               "grammarNote": "Fronted past participles with destructive prefix zer- (zerschmettert, zernichtet)."
@@ -23612,13 +23612,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gestürzet",
                   "lemma": "stürzen",
                   "pos": "verb",
-                  "meaning": "plunged / cast down"
+                  "meaning": "plunged"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "ewige",
@@ -23650,13 +23650,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Strahlen",
                   "lemma": "Strahl",
                   "pos": "noun",
-                  "meaning": "rays / beams"
+                  "meaning": "rays"
                 },
                 {
                   "word": "der",
@@ -23681,13 +23681,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vertreiben",
                   "lemma": "vertreiben",
                   "pos": "verb",
-                  "meaning": "drive away / banish"
+                  "meaning": "drive away"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Nacht",
@@ -23706,7 +23706,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zernichten",
                   "lemma": "zernichten",
                   "pos": "verb",
-                  "meaning": "shatter / annihilate (poetic)"
+                  "meaning": "shatter"
                 },
                 {
                   "word": "der",
@@ -23731,7 +23731,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "erschlichene",
                   "lemma": "erschleichen",
                   "pos": "adjective",
-                  "meaning": "stolen / fraudulently gained"
+                  "meaning": "stolen"
                 },
                 {
                   "word": "Macht",
@@ -23757,7 +23757,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "noun",
-                  "meaning": "salvation / blessing / hail"
+                  "meaning": "hail"
                 },
                 {
                   "word": "sei",
@@ -23775,7 +23775,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Geweihten",
                   "lemma": "Geweihte",
                   "pos": "noun",
-                  "meaning": "initiates / consecrated ones"
+                  "meaning": "initiates"
                 }
               ]
             },
@@ -23788,19 +23788,19 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "dränget",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "pressed / broke through (archaic past)"
+                  "meaning": "broke through"
                 },
                 {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "by / through"
+                  "meaning": "through"
                 },
                 {
                   "word": "Nacht",
@@ -23819,7 +23819,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dank",
                   "lemma": "Dank",
                   "pos": "noun",
-                  "meaning": "thanks / gratitude"
+                  "meaning": "thanks"
                 },
                 {
                   "word": "sei",
@@ -23850,7 +23850,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dank",
                   "lemma": "Dank",
                   "pos": "noun",
-                  "meaning": "thanks / gratitude"
+                  "meaning": "thanks"
                 },
                 {
                   "word": "dir",
@@ -23868,7 +23868,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gebracht",
                   "lemma": "bringen",
                   "pos": "verb",
-                  "meaning": "deprived / robbed (um etwas bringen)"
+                  "meaning": "offered (brought)"
                 }
               ]
             },
@@ -23881,24 +23881,24 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it [the daughter / predicate complement]"
+                  "meaning": "it (dummy subject)"
                 },
                 {
                   "word": "siegte",
                   "lemma": "siegen",
                   "pos": "verb",
-                  "meaning": "triumphed / won"
+                  "meaning": "has triumphed"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Stärke",
                   "lemma": "stärken",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "strength"
                 }
               ]
@@ -23924,13 +23924,13 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zum",
                   "lemma": "zu + dem",
                   "pos": "preposition",
-                  "meaning": "as / to (be)"
+                  "meaning": "as"
                 },
                 {
                   "word": "Lohn",
                   "lemma": "Lohn",
                   "pos": "noun",
-                  "meaning": "wages"
+                  "meaning": "reward"
                 }
               ]
             },
@@ -23943,7 +23943,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                  "meaning": "the (def. art.)"
                 },
                 {
                   "word": "Schönheit",
