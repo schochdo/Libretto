@@ -128,7 +128,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 0 | 0 |
 | [x] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 0 | 0 |
 | [x] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 0 | 0 |
-| [ ] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 1,928 | 1,132 |
+| [x] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 0 | 0 |
 | [ ] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 2,220 | 1,381 |
 | [ ] | 19 | `falstaff` | 3 | 6 | 1,846 | 5,305 | 2,918 | 1,621 |
 
@@ -431,6 +431,23 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `Furo` `"thief"` → `"were (furono)"`; `Dèe`/`Dee` `"Goddesses"` → `"must (deve)"`; `Pel` `"hair / skin"` → `"for the / through the (per il)"`; `venti` `"twenty"` → `"winds"`; `merto` `"I'm sorry"` → `"worth"` / `"merit"`; `san` `"Saint / holy"` → `"know (sanno)"`; `faci` `"do it"` → `"torches"`; `gite` `"trips"` → `"go"`; `Voli` `"Flights"` → `"let him fly"`; `Tornaro` `"I'll be back"` → `"they have returned (tornarono)"`; `Manco` `"Missing"` → `"no matter (manco mal)"`.
     - `nostri/vostri` → `"our and your"`, `li/ci` → `"them and us"`, `mia/sua` → `"my and her"` (slash-joined dual-perspective libretto tokens).
     - **Stripped redundant bios / Wiktionary stubs:** `Dorabella`, `Fiordiligi`, `Guglielmo`, `Ferrando`, `Alfonso`, `Despina`, `Despinetta`, `Don`, `Signor`, `Signora`, `Sempronio`, `Tizio`, `Penelope`, `Artemisia`, `Beccavivi`.
+  - **New traps found in `donGiovanni` (formatted `bad` → `fixed`):**
+    - **Cross-opera contamination (6th opera):** `Madama` `"madam / lady (Madama Butterfly)"` → `"madam"`.
+    - `pene` `"penis"` → `"suffering"` / `"pangs"` / `"pain"`; `bisogno` `"need / excrement, faeces"` → `"need"`.
+    - `elle` `"The name of the Latin script letter L/l."` → `"they (fem.)"`.
+    - `Sel` (`Sel trangugiò`) `"a river in Campania"` → `"him whole (se lo)"`.
+    - `Sara` (typo for `Sarà`) `"Sarah"` → `"it is probably (sarà)"`.
+    - `Nunzio` `"a male given name from the word meaning messenger of God"` → `"messenger"`.
+    - `movi` `"a surname (vi: you)"` → `"you move (muovi)"`.
+    - `passata` `"glance, look / tomato purée, pureed tomatoes"` → `"went on (passed)"`.
+    - `soletta` `"insole"` → `"alone"`; `cava` `"quarry"` → `"takes off"`; `falle` `"fail"` → `"give her (fa' + le)"`; `Giuratelo` `"guild (telo: telo)"` → `"swear it"`.
+    - `balla` `"large bundle, bale, reap / falsehood, lie, malarkey"` → `"dance"`; `giovan` `"young / youthful"` → `"do no good (giovano)"`; `brani` `"songs"` → `"pieces"`.
+    - `concio` `"ashlar"` → `"beaten up (fixed)"`; `ambascie` `"embassies"` → `"anguish"`; `inquinità` `"pollution"` → `"wickedness (iniquità)"`; `iscrizion` `"enrolment, enrollment..."` → `"inscription"`.
+    - `cangia` `"a kind of sailing boat..."` → `"change"`; `mora`/`moro` `"mulberry"`/`"mulberry tree"` → `"die (muoia)"`/`"I'm dying (muoio)"`; `veggio` `"hot water bottle"` → `"I see (vedo)"`.
+    - `tel` `"telly , TV"` → `"it to you (te lo)"`; `cogli` `"seize"` → `"with the (con gli)"`; `desso` `"now"` → `"him"`; `quai` `"quay, wharf / platform"` → `"what (quali)"`; `fiato` `"wind instrument"` → `"breath"`.
+    - `fa` (`temer mi fa`, `poco fa`) `"ago"` → `"makes"` / `"ago"`; `zi`/`Zì` `"uncles"` → `"psst"`; `faci` `"do it"` → `"torches"`; `folle` `"bellows"` → `"foolish"`; `scempio` `"single / single"` → `"slaughter"`; `vendette` `"he sold"` → `"vengeance"`; `casino` `"brothel / mess"` → `"cottage"`; `asconderò` `"I will listen"` → `"I will hide"`; `degg'io` `"I say"` → `"must I (devo io)"`.
+    - `ahbastanza` `"ahenough"` → `"enough (abbastanza)"`; `pie` (`in pie'`) `"pie'"` → `"feet"`; `trassì` `"trass"` → `"I led (trassi)"`; `ritiro` `"withdrawal / collection"` → `"convent (retreat)"`.
+    - **Stripped redundant bios / Wiktionary stubs:** `Don`, `Giovanni`, `Giovannino`, `Leporello`, `Commendatore`, `Ottavio`, `Elvira`, `Masetto`, `Zerlina`, `Poverina`, `bricconcella`, `Pluton`, `Venere`, `Signor`, `Signore`, `Signora`.
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
