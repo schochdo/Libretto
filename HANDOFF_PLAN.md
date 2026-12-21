@@ -121,7 +121,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 7 | `norma` | 2 | 20 | 1,071 | 4,682 | 0 | 0 |
 | [x] | 8 | `ilTrovatore` | 4 | 20 | 1,019 | 4,604 | 0 | 0 |
 | [x] | 9 | `tosca` | 3 | 17 | 996 | 4,468 | 0 | 0 |
-| [ ] | 10 | `aida` | 4 | 7 | 1,153 | 5,508 | 1,040 | 679 |
+| [x] | 10 | `aida` | 4 | 7 | 1,153 | 5,508 | 0 | 0 |
 | [ ] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 1,049 | 725 |
 | [ ] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 1,080 | 643 |
 | [ ] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 1,129 | 694 |
@@ -250,6 +250,37 @@ Update this section whenever a new systematic failure mode is discovered in Phas
   - `folgorare` (`"to strike / to electrocute"`) → `"blaze (flash)"`
   - `amplesso` (`"intercourse / embrace"`) → `"embrace"`
   - `drizza` (`"halyard / gear, tackle"`) → `"is raised (erected)"`
+  - **New traps found in `aida`:**
+    - `affida` (`"a tax on grazing land in the Papal States"`) → `"trust (confide)"`
+    - `restami` (`"awn, ear (mi: me)"`) → `"remains to me"`
+    - `marciano` (`"pertaining to San Marco / Venetian"`) → `"are marching"` (*marciare*)
+    - `Odimi` (`"Hate me"`) → `"listen to me"` (*udire*, not *odiare*!)
+    - `colli` (`"necks"`) → `"hills"` (*colle*, not *collo*!)
+    - `or` in `templi d'or` / `vanni d'or` (`"now"`) → `"gold (poetic 'oro')"`
+    - `Volano` (`"shuttlecock / badminton"`) → `"fly"` (*volare*)
+    - `assal` (`"axle"`) → `"seizes (assails)"`
+    - `Fissami` (`"obsession, fixation"`) → `"stare at me"`
+    - `Contesti` (`"Contexts"`) → `"woven"` (*contessere*)
+    - `rafferma` (`"reenlistment"`) → `"strengthens"`
+    - `ridona` (`"laughs"`) → `"restores"` (*ridonare*, not *ridere*!)
+    - `Struggi` (`"Struggle"`) → `"destroy"` (*struggersi* / *struggere*)
+    - `arridon` / `arridano` (`"arrive"`) → `"smile"` (*arridere*)
+    - `immite` (`"imitate"`) → `"ruthless"`
+    - `queto` (`"that's it"`) → `"quiet"`
+    - `gole` (`"throats"`) → `"gorges"`
+    - `Flutti` (`"Float"`) → `"rivers (waves)"`
+    - `scarne` (`"sparse"`) → `"skeletal"`
+    - `vezzi` (`"quirks"`) → `"charms"`
+    - `fecondator` (`"fertilizer"`) → `"life-giving"`
+    - `Arbitri` (`"Referees"`) → `"judges"`
+    - `festi` (`"celebrate"`) → `"you made"` (poetic *facesti*)
+    - `schiuso` / `schiuda` (`"hatched"` / `"hatch"`) → `"opened"` / `"may open"`
+    - `paghi` (`"you pay"`) → `"satisfied"` (adjective, *pago*)
+    - `giudici` (`"Judges, Book of Judges"`) → `"judges"`
+    - `nunzia` (`"female equivalent of nunzio"`) → `"messenger"`
+    - `gaudio` (`"overjoy, ecstasy, especially of spiritual or religious nature"`) → `"joy"`
+    - `ara` (`"the base upon which objects were sacrificed to the gods by fire"`) → `"altar"`
+    - `Nume` (`"a god, particularly that of Greco-Roman mythology"`) → `"god"`
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
@@ -269,6 +300,7 @@ Update this section whenever a new systematic failure mode is discovered in Phas
 ### 6.4 Learner Context & Gloss Style
 - The user knows German well, but is still learning Italian and French.
 - For Italian/French, prefer **plain modern English + a concise parenthetical anchor only when a form is contracted, apocopated, or poetic** (e.g. `"for the (per il)"`, `"it to you (ve lo)"`, `"must I (poetic 'devo io')"`, `"one (impersonal)"`).
+- **Non-obvious notes only:** strip junk Wiktionary name stubs (`"a male given name..."`, `"a female given name..."`), verbose encyclopedia definitions, and redundant character bios (e.g., `Aida (Ethiopian princess)` → `"Aida"`, `Radamès (captain of the Egyptian guard)` → `"Radamès"`).
 
 ### 6.5 Tooling & Validator Gotchas
 - `scripts/opera_review_tool.py extract` for 100-line chunks can exceed `run_command` inline truncation (~23KB): **always redirect `extract` to a scratch file** and read it with `read_file`.
