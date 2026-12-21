@@ -122,7 +122,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 8 | `ilTrovatore` | 4 | 20 | 1,019 | 4,604 | 0 | 0 |
 | [x] | 9 | `tosca` | 3 | 17 | 996 | 4,468 | 0 | 0 |
 | [x] | 10 | `aida` | 4 | 7 | 1,153 | 5,508 | 0 | 0 |
-| [ ] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 1,049 | 725 |
+| [x] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 0 | 0 |
 | [ ] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 1,080 | 643 |
 | [ ] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 1,129 | 694 |
 | [ ] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 1,346 | 800 |
@@ -281,6 +281,46 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `gaudio` (`"overjoy, ecstasy, especially of spiritual or religious nature"`) → `"joy"`
     - `ara` (`"the base upon which objects were sacrificed to the gods by fire"`) → `"altar"`
     - `Nume` (`"a god, particularly that of Greco-Roman mythology"`) → `"god"`
+  - **New traps found in `laBoheme`:**
+    - `becco` (`"cuckold / he-goat"`) → `"beak"` (parrot opening his beak!)
+    - `portiere` / `portier` (`"goalkeeper"`) → `"porter"` (doorman)
+    - `soletta` (`"insole"`) → `"all alone"`
+    - `moscardino` (`"octopus"`) → `"dandy"` (musky octopus vs. dandy homograph)
+    - `sgombrino` (`"mackerel"`) → `"be cleared"` (*sgombrare*, not *sgombro* the fish)
+    - `sale` (`"salt / rises"`) → `"halls"` (*sala*, pl.)
+    - `procace` (`"busty"`) → `"wanton"` (alluring)
+    - `Re` (`"king"`) in `Falso questo Re!` → `"D (musical note)"`
+    - `venti` (`"twenty"`) in `Rosa dei venti` → `"winds"`
+    - `vezzo` (`"quirk"`) → `"necklace"` / `"ribbon"` / `"charms"`
+    - `letto` (`"bed"`) → `"read"` (*leggere*)
+    - `Sò` (`"Yes"`) → `"I know"` (non-standard *so*)
+    - `alare` (`"wing"`) → `"andiron"`
+    - `vampi` (`"vampires"`) → `"let blaze"`
+    - `rivoli` (`"rivulets"`) → `"may fly back"`
+    - `esca` (`"go out"`) → `"tinder"`
+    - `Pasticcio` (`"Mess"`) → `"pastry"`
+    - `seccar` (`"dry"`) → `"pester"`
+    - `ricerca` (`"research"`) → `"searches out"`
+    - `aggira` (`"bypass"`) → `"surrounds"` / `"swirls around"`
+    - `sugge` (`"he suggests"`) → `"sucks"`
+    - `sovvenir` (`"help"`) → `"memory"`
+    - `fitta` (`"thick"`) → `"shooting pain"`
+    - `levo` (`"I get up"`) → `"I take off"`
+    - `pingere` (`"ping"`) → `"paint"`
+    - `impasti` (`"doughs"`) → `"mixes"`
+    - `allividite` (`"allivitis"`) → `"pale and frozen"`
+    - `acqueta` (`"acquata"`) → `"appeased"`
+    - `esil` (`"syl"`) → `"frail"`
+    - `sgonnella` (`"swollen"`) → `"swishes her skirts"`
+    - `frascheggia` (`"branches"`) → `"flirts"`
+    - `doglie` (`"labor pains"`) → `"aches"` / `"sorrows"`
+    - `damigella` (`"bridesmaid"`) → `"young lady"`
+    - `détto` (`"said"`) → `"I call"` (*dettare*)
+    - `Snudi` (`"snudi"`) → `"draw"` (*snudare*)
+    - `color` (`"those / they"`) → `"color"`
+    - `di` in `Io di...` / `Che m'ami di'...` → `"said"` / `"say (di')"` (*dire*)
+    - `vo'` (`"I go"`) → `"I want (voglio)"` (except in `men vo` = `"I go"`)
+    - OCR typo keys in source: `I'ardente`, `I'idea` (capital `I` for `l'`), `spettiam` (for `aspettiam`).
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
