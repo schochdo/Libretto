@@ -27,8 +27,8 @@ export const faustAct1: Act = {
                 {
                   "word": "Rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             },
@@ -40,14 +40,14 @@ export const faustAct1: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "vain",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "vain / idle (en vain: in vain)"
+                  "meaning": "vain (en vain: in vain)"
                 },
                 {
                   "word": "j",
@@ -83,7 +83,7 @@ export const faustAct1: Act = {
                   "word": "veille",
                   "lemma": "veille",
                   "pos": "noun",
-                  "meaning": "the day before, the eve"
+                  "meaning": "vigil"
                 }
               ]
             },
@@ -95,14 +95,14 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "nature",
                   "lemma": "nature",
                   "pos": "noun",
-                  "meaning": "nature / lexical category"
+                  "meaning": "nature"
                 },
                 {
                   "word": "et",
@@ -139,13 +139,13 @@ export const faustAct1: Act = {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "voix",
                   "lemma": "voix",
                   "pos": "noun",
-                  "meaning": "voice / voices"
+                  "meaning": "voice"
                 },
                 {
                   "word": "ne",
@@ -156,8 +156,8 @@ export const faustAct1: Act = {
                 {
                   "word": "glisse",
                   "lemma": "glisse",
-                  "pos": "noun",
-                  "meaning": "skiing / glide"
+                  "pos": "verb",
+                  "meaning": "glides"
                 },
                 {
                   "word": "à",
@@ -199,8 +199,8 @@ export const faustAct1: Act = {
                 {
                   "word": "consolateur",
                   "lemma": "consolateur",
-                  "pos": "noun",
-                  "meaning": "consoler, sympathizer, reliever"
+                  "pos": "adjective",
+                  "meaning": "consoling"
                 }
               ]
             },
@@ -225,13 +225,13 @@ export const faustAct1: Act = {
                   "word": "langui",
                   "lemma": "languir",
                   "pos": "verb",
-                  "meaning": "languishes"
+                  "meaning": "languished"
                 },
                 {
                   "word": "triste",
                   "lemma": "triste",
                   "pos": "adjective",
-                  "meaning": "sad / sorrowful"
+                  "meaning": "sad"
                 },
                 {
                   "word": "et",
@@ -243,7 +243,7 @@ export const faustAct1: Act = {
                   "word": "solitaire",
                   "lemma": "solitaire",
                   "pos": "adjective",
-                  "meaning": "solitary, alone"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -262,13 +262,13 @@ export const faustAct1: Act = {
                   "word": "pouvoir",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "to be able / can"
+                  "meaning": "being able"
                 },
                 {
                   "word": "briser",
                   "lemma": "briser",
                   "pos": "verb",
-                  "meaning": "to break / to shatter"
+                  "meaning": "to break"
                 },
                 {
                   "word": "le",
@@ -280,7 +280,7 @@ export const faustAct1: Act = {
                   "word": "lien",
                   "lemma": "lien",
                   "pos": "noun",
-                  "meaning": "tie, bond / link"
+                  "meaning": "bond"
                 }
               ]
             },
@@ -293,7 +293,7 @@ export const faustAct1: Act = {
                   "word": "Qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "which / that"
+                  "meaning": "that"
                 },
                 {
                   "word": "m",
@@ -304,8 +304,8 @@ export const faustAct1: Act = {
                 {
                   "word": "attache",
                   "lemma": "attache",
-                  "pos": "noun",
-                  "meaning": "Fastener."
+                  "pos": "verb",
+                  "meaning": "ties"
                 },
                 {
                   "word": "encore",
@@ -322,14 +322,14 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "terre",
                   "lemma": "terre",
                   "pos": "noun",
-                  "meaning": "earth / land / soil"
+                  "meaning": "earth"
                 }
               ]
             },
@@ -354,13 +354,13 @@ export const faustAct1: Act = {
                   "word": "vois",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see (1st/2nd sg. pres.)"
+                  "meaning": "see"
                 },
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             },
@@ -385,13 +385,13 @@ export const faustAct1: Act = {
                   "word": "sais",
                   "lemma": "savoir",
                   "pos": "verb",
-                  "meaning": "know (1st/2nd sg. pres.)"
+                  "meaning": "know"
                 },
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             },
@@ -410,7 +410,7 @@ export const faustAct1: Act = {
                   "word": "ciel",
                   "lemma": "ciel",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "sky"
                 },
                 {
                   "word": "pâlit",
@@ -422,7 +422,7 @@ export const faustAct1: Act = {
                   "word": "Devant",
                   "lemma": "devant",
                   "pos": "preposition",
-                  "meaning": "in front of / before (space)"
+                  "meaning": "before"
                 },
                 {
                   "word": "l",
@@ -434,7 +434,7 @@ export const faustAct1: Act = {
                   "word": "aube",
                   "lemma": "aube",
                   "pos": "noun",
-                  "meaning": "dawn, sunrise, daybreak / beginning"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "nouvelle",
@@ -452,14 +452,14 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "sombre",
                   "lemma": "sombre",
                   "pos": "adjective",
-                  "meaning": "dark / somber"
+                  "meaning": "dark"
                 },
                 {
                   "word": "nuit",
@@ -478,13 +478,13 @@ export const faustAct1: Act = {
                   "word": "S",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "itself (se)"
                 },
                 {
                   "word": "évanouit",
                   "lemma": "évanouir",
                   "pos": "verb",
-                  "meaning": "fainted"
+                  "meaning": "fades away"
                 }
               ]
             },
@@ -497,37 +497,37 @@ export const faustAct1: Act = {
                   "word": "Encore",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "again / still / yet / further"
+                  "meaning": "another (still)"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 },
                 {
                   "word": "encore",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "again / still / yet / further"
+                  "meaning": "another (still)"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 },
                 {
                   "word": "qui",
@@ -582,13 +582,13 @@ export const faustAct1: Act = {
                   "word": "abriter",
                   "lemma": "abriter",
                   "pos": "verb",
-                  "meaning": "to shelter, to harbour / to host"
+                  "meaning": "to shelter"
                 },
                 {
                   "word": "sous",
                   "lemma": "sous",
                   "pos": "preposition",
-                  "meaning": "under / beneath"
+                  "meaning": "under"
                 },
                 {
                   "word": "ton",
@@ -613,25 +613,25 @@ export const faustAct1: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "then (eh bien)"
                 },
                 {
                   "word": "puisque",
                   "lemma": "puisque",
                   "pos": "conjunction",
-                  "meaning": "since / seeing that"
+                  "meaning": "since"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mort",
@@ -643,7 +643,7 @@ export const faustAct1: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "fuit",
@@ -674,7 +674,7 @@ export const faustAct1: Act = {
                   "word": "allé-je",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "went I"
+                  "meaning": "should I go"
                 },
                 {
                   "word": "pas",
@@ -692,7 +692,7 @@ export const faustAct1: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "it"
                 }
               ]
             },
@@ -704,14 +704,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Salut",
                   "lemma": "salut",
-                  "pos": "noun",
-                  "meaning": "salvation / greeting / salute"
+                  "pos": "interjection",
+                  "meaning": "hail"
                 },
                 {
                   "word": "ô",
                   "lemma": "ô",
                   "pos": "interjection",
-                  "meaning": "O! / oh!"
+                  "meaning": "O"
                 },
                 {
                   "word": "mon",
@@ -723,7 +723,7 @@ export const faustAct1: Act = {
                   "word": "dernier",
                   "lemma": "dernier",
                   "pos": "adjective",
-                  "meaning": "last / final"
+                  "meaning": "final"
                 },
                 {
                   "word": "matin",
@@ -748,7 +748,7 @@ export const faustAct1: Act = {
                   "word": "arrive",
                   "lemma": "arriver",
                   "pos": "verb",
-                  "meaning": "to arrive (1st/3rd sg. pres.)"
+                  "meaning": "reach"
                 },
                 {
                   "word": "sans",
@@ -760,31 +760,31 @@ export const faustAct1: Act = {
                   "word": "terreur",
                   "lemma": "terreur",
                   "pos": "noun",
-                  "meaning": "terror / terrorcore"
+                  "meaning": "terror"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "at the"
                 },
                 {
                   "word": "terme",
                   "lemma": "terme",
                   "pos": "noun",
-                  "meaning": "terms / conclusion, end"
+                  "meaning": "end"
                 },
                 {
                   "word": "du",
                   "lemma": "du",
-                  "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "voyage",
                   "lemma": "voyage",
                   "pos": "noun",
-                  "meaning": "journey / trip / voyage"
+                  "meaning": "journey"
                 }
               ]
             },
@@ -820,14 +820,14 @@ export const faustAct1: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "breuvage",
                   "lemma": "breuvage",
                   "pos": "noun",
-                  "meaning": "beverage / concoction, potion"
+                  "meaning": "potion"
                 }
               ]
             },
@@ -846,13 +846,13 @@ export const faustAct1: Act = {
                   "word": "seul",
                   "lemma": "seul",
                   "pos": "adjective",
-                  "meaning": "alone / only / single (masc.)"
+                  "meaning": "sole"
                 },
                 {
                   "word": "maître",
                   "lemma": "maître",
                   "pos": "noun",
-                  "meaning": "master / teacher"
+                  "meaning": "master"
                 },
                 {
                   "word": "de",
@@ -870,7 +870,7 @@ export const faustAct1: Act = {
                   "word": "destin",
                   "lemma": "destin",
                   "pos": "noun",
-                  "meaning": "destiny / fate"
+                  "meaning": "fate"
                 }
               ]
             },
@@ -883,7 +883,7 @@ export const faustAct1: Act = {
                   "word": "CHŒUR",
                   "lemma": "chœur",
                   "pos": "noun",
-                  "meaning": "choir / chorus"
+                  "meaning": "chorus"
                 }
               ]
             },
@@ -908,7 +908,7 @@ export const faustAct1: Act = {
                   "word": "fille",
                   "lemma": "fille",
                   "pos": "noun",
-                  "meaning": "girl / daughter"
+                  "meaning": "girl"
                 }
               ]
             },
@@ -933,7 +933,7 @@ export const faustAct1: Act = {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still (encore)"
                 }
               ]
             },
@@ -958,13 +958,13 @@ export const faustAct1: Act = {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 },
                 {
                   "word": "brille",
                   "lemma": "briller",
                   "pos": "verb",
-                  "meaning": "to shine / to gleam (1st/3rd sg. pres.)"
+                  "meaning": "shines"
                 }
               ]
             },
@@ -977,19 +977,19 @@ export const faustAct1: Act = {
                   "word": "Sous",
                   "lemma": "sous",
                   "pos": "preposition",
-                  "meaning": "under / beneath"
+                  "meaning": "under"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "manteau",
                   "lemma": "manteau",
                   "pos": "noun",
-                  "meaning": "coat / mantle"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "d",
@@ -1001,7 +1001,7 @@ export const faustAct1: Act = {
                   "word": "or",
                   "lemma": "or",
                   "pos": "noun",
-                  "meaning": "gold / conjunction: now / yet"
+                  "meaning": "gold"
                 }
               ]
             },
@@ -1032,7 +1032,7 @@ export const faustAct1: Act = {
                   "word": "chante",
                   "lemma": "chanter",
                   "pos": "verb",
-                  "meaning": "to sing (1st/3rd sg. pres.)"
+                  "meaning": "sings"
                 }
               ]
             },
@@ -1044,14 +1044,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Ses",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (pl.)"
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "folles",
                   "lemma": "fou",
                   "pos": "adjective",
-                  "meaning": "crazy"
+                  "meaning": "wild"
                 },
                 {
                   "word": "chansons",
@@ -1076,13 +1076,13 @@ export const faustAct1: Act = {
                   "word": "aube",
                   "lemma": "aube",
                   "pos": "noun",
-                  "meaning": "dawn, sunrise, daybreak / beginning"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "caressante",
                   "lemma": "caressant",
                   "pos": "adjective",
-                  "meaning": "caressing / gentle"
+                  "meaning": "caressing"
                 }
               ]
             },
@@ -1101,7 +1101,7 @@ export const faustAct1: Act = {
                   "word": "aux",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (pl.)"
+                  "meaning": "on the"
                 },
                 {
                   "word": "moissons",
@@ -1126,13 +1126,13 @@ export const faustAct1: Act = {
                   "word": "ruisseau",
                   "lemma": "ruisseau",
                   "pos": "noun",
-                  "meaning": "stream, brook, creek"
+                  "meaning": "brook"
                 },
                 {
                   "word": "murmure",
                   "lemma": "murmure",
-                  "pos": "noun",
-                  "meaning": "murmur"
+                  "pos": "verb",
+                  "meaning": "murmurs"
                 }
               ]
             },
@@ -1144,38 +1144,38 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fleur",
                   "lemma": "fleur",
                   "pos": "noun",
-                  "meaning": "flower / blossom"
+                  "meaning": "flower"
                 },
                 {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "itself (se)"
                 },
                 {
                   "word": "ouvre",
                   "lemma": "ouvrir",
                   "pos": "verb",
-                  "meaning": "opens / open"
+                  "meaning": "opens"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 }
               ]
             },
@@ -1187,20 +1187,20 @@ export const faustAct1: Act = {
                 {
                   "word": "Toute",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / whole (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "all"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "nature",
                   "lemma": "nature",
                   "pos": "noun",
-                  "meaning": "nature / lexical category"
+                  "meaning": "nature"
                 }
               ]
             },
@@ -1213,13 +1213,13 @@ export const faustAct1: Act = {
                   "word": "S",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "itself (se)"
                 },
                 {
                   "word": "éveille",
                   "lemma": "éveiller",
                   "pos": "verb",
-                  "meaning": "awaken"
+                  "meaning": "awakens"
                 },
                 {
                   "word": "à",
@@ -1237,7 +1237,7 @@ export const faustAct1: Act = {
                   "word": "amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 }
               ]
             }
@@ -1273,8 +1273,8 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "joie",
@@ -1299,25 +1299,25 @@ export const faustAct1: Act = {
                   "word": "Passez",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (2nd pl. pres.)"
+                  "meaning": "pass on"
                 },
                 {
                   "word": "passez",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (2nd pl. pres.)"
+                  "meaning": "pass on"
                 },
                 {
                   "word": "votre",
                   "lemma": "votre",
-                  "pos": "pronoun",
-                  "meaning": "your (sg./formal)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "chemin",
                   "lemma": "chemin",
                   "pos": "noun",
-                  "meaning": "path / road / way"
+                  "meaning": "way"
                 }
               ]
             },
@@ -1335,14 +1335,14 @@ export const faustAct1: Act = {
                 {
                   "word": "coupe",
                   "lemma": "couper",
-                  "pos": "verb",
-                  "meaning": "to cut (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "cup"
                 },
                 {
                   "word": "des",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "aïeux",
@@ -1354,13 +1354,13 @@ export const faustAct1: Act = {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "that"
                 },
                 {
                   "word": "tant",
                   "lemma": "tant",
                   "pos": "adverb",
-                  "meaning": "so much / so many"
+                  "meaning": "so many"
                 },
                 {
                   "word": "de",
@@ -1372,13 +1372,13 @@ export const faustAct1: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "times"
                 },
                 {
                   "word": "fus",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (1st/2nd sg. past hist.)"
+                  "meaning": "were"
                 },
                 {
                   "word": "pleine",
@@ -1409,7 +1409,7 @@ export const faustAct1: Act = {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "ma",
@@ -1442,7 +1442,7 @@ export const faustAct1: Act = {
                   "word": "Aux",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (pl.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "champs",
@@ -1460,7 +1460,7 @@ export const faustAct1: Act = {
                   "word": "aurore",
                   "lemma": "aurore",
                   "pos": "noun",
-                  "meaning": "aurora / dawn"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "nous",
@@ -1472,7 +1472,7 @@ export const faustAct1: Act = {
                   "word": "rappelle",
                   "lemma": "rappeler",
                   "pos": "verb",
-                  "meaning": "calls back / summons"
+                  "meaning": "calls"
                 }
               ]
             },
@@ -1485,7 +1485,7 @@ export const faustAct1: Act = {
                   "word": "On",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "voit",
@@ -1497,13 +1497,13 @@ export const faustAct1: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "at (à peine: barely)"
                 },
                 {
                   "word": "peine",
                   "lemma": "peine",
                   "pos": "noun",
-                  "meaning": "pain / trouble / sorrow (à peine: scarcely)"
+                  "meaning": "pain (à peine: barely)"
                 },
                 {
                   "word": "l",
@@ -1515,7 +1515,7 @@ export const faustAct1: Act = {
                   "word": "hirondelle",
                   "lemma": "hirondelle",
                   "pos": "noun",
-                  "meaning": "swallow / alignment mark printed in the margin"
+                  "meaning": "swallow"
                 }
               ]
             },
@@ -1528,7 +1528,7 @@ export const faustAct1: Act = {
                   "word": "Qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "which / that"
+                  "meaning": "that"
                 },
                 {
                   "word": "vole",
@@ -1545,8 +1545,8 @@ export const faustAct1: Act = {
                 {
                   "word": "plonge",
                   "lemma": "plonge",
-                  "pos": "noun",
-                  "meaning": "the work of washing dishes"
+                  "pos": "verb",
+                  "meaning": "dives"
                 },
                 {
                   "word": "d",
@@ -1564,7 +1564,7 @@ export const faustAct1: Act = {
                   "word": "coup",
                   "lemma": "coup",
                   "pos": "noun",
-                  "meaning": "blow / shot / strike / stroke"
+                  "meaning": "stroke"
                 },
                 {
                   "word": "d",
@@ -1589,13 +1589,13 @@ export const faustAct1: Act = {
                   "word": "Dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "profondeur",
@@ -1606,14 +1606,14 @@ export const faustAct1: Act = {
                 {
                   "word": "du",
                   "lemma": "du",
-                  "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "ciel",
                   "lemma": "ciel",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "sky"
                 },
                 {
                   "word": "bleu",
@@ -1638,7 +1638,7 @@ export const faustAct1: Act = {
                   "word": "temps",
                   "lemma": "temps",
                   "pos": "noun",
-                  "meaning": "time / weather"
+                  "meaning": "weather"
                 },
                 {
                   "word": "est",
@@ -1650,19 +1650,19 @@ export const faustAct1: Act = {
                   "word": "beau",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome (masc.)"
+                  "meaning": "fine"
                 },
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "terre",
                   "lemma": "terre",
                   "pos": "noun",
-                  "meaning": "earth / land / soil"
+                  "meaning": "earth"
                 },
                 {
                   "word": "est",
@@ -1687,7 +1687,7 @@ export const faustAct1: Act = {
                   "word": "Aux",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (pl.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "champs",
@@ -1705,7 +1705,7 @@ export const faustAct1: Act = {
                   "word": "aurore",
                   "lemma": "aurore",
                   "pos": "noun",
-                  "meaning": "aurora / dawn"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "nous",
@@ -1717,7 +1717,7 @@ export const faustAct1: Act = {
                   "word": "rappelle",
                   "lemma": "rappeler",
                   "pos": "verb",
-                  "meaning": "calls back / summons"
+                  "meaning": "calls"
                 }
               ]
             },
@@ -1789,8 +1789,8 @@ export const faustAct1: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "Dieu",
@@ -1820,7 +1820,7 @@ export const faustAct1: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             },
@@ -1833,7 +1833,7 @@ export const faustAct1: Act = {
                   "word": "Me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "rendra-t-il",
@@ -1851,13 +1851,13 @@ export const faustAct1: Act = {
                   "word": "amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "jeunesse",
@@ -1874,14 +1874,14 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "foi",
                   "lemma": "foi",
                   "pos": "noun",
-                  "meaning": "faith / trust (ma foi: my faith)"
+                  "meaning": "faith"
                 }
               ]
             },
@@ -1912,7 +1912,7 @@ export const faustAct1: Act = {
                   "word": "ô",
                   "lemma": "ô",
                   "pos": "interjection",
-                  "meaning": "O! / oh!"
+                  "meaning": "O"
                 },
                 {
                   "word": "voluptés",
@@ -1968,31 +1968,31 @@ export const faustAct1: Act = {
                   "word": "Qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "which / that"
+                  "meaning": "that"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "font",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "do / make (3rd pl. pres.)"
+                  "meaning": "make"
                 },
                 {
                   "word": "ramper",
                   "lemma": "ramper",
                   "pos": "verb",
-                  "meaning": "to crawl, worm ; to creep"
+                  "meaning": "to crawl"
                 },
                 {
                   "word": "ici-bas",
                   "lemma": "ici-bas",
                   "pos": "adverb",
-                  "meaning": "down here, here below / yonder"
+                  "meaning": "here below"
                 }
               ]
             },
@@ -2004,8 +2004,8 @@ export const faustAct1: Act = {
                 {
                   "word": "Maudit",
                   "lemma": "maudire",
-                  "pos": "verb",
-                  "meaning": "cursed / accursed"
+                  "pos": "adjective",
+                  "meaning": "cursed"
                 },
                 {
                   "word": "soit",
@@ -2017,13 +2017,13 @@ export const faustAct1: Act = {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "meaning": "that"
                 },
                 {
                   "word": "qui",
@@ -2040,8 +2040,8 @@ export const faustAct1: Act = {
                 {
                   "word": "leurre",
                   "lemma": "leurre",
-                  "pos": "noun",
-                  "meaning": "lure, decoy / trap, snare"
+                  "pos": "verb",
+                  "meaning": "deceives"
                 }
               ]
             },
@@ -2054,7 +2054,7 @@ export const faustAct1: Act = {
                   "word": "Vain",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "vain / idle (en vain: in vain)"
+                  "meaning": "vain"
                 },
                 {
                   "word": "espoir",
@@ -2072,7 +2072,7 @@ export const faustAct1: Act = {
                   "word": "passe",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (1st/3rd sg. pres.)"
+                  "meaning": "passes"
                 },
                 {
                   "word": "avec",
@@ -2090,7 +2090,7 @@ export const faustAct1: Act = {
                   "word": "heure",
                   "lemma": "heure",
                   "pos": "noun",
-                  "meaning": "hour / time"
+                  "meaning": "hour"
                 }
               ]
             },
@@ -2102,8 +2102,8 @@ export const faustAct1: Act = {
                 {
                   "word": "Rêves",
                   "lemma": "rêver",
-                  "pos": "verb",
-                  "meaning": "to dream (2nd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "dreams"
                 },
                 {
                   "word": "d",
@@ -2115,7 +2115,7 @@ export const faustAct1: Act = {
                   "word": "amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 },
                 {
                   "word": "ou",
@@ -2133,7 +2133,7 @@ export const faustAct1: Act = {
                   "word": "combats",
                   "lemma": "combat",
                   "pos": "noun",
-                  "meaning": "fights / combats (pl.)"
+                  "meaning": "battles"
                 }
               ]
             },
@@ -2145,8 +2145,8 @@ export const faustAct1: Act = {
                 {
                   "word": "Maudit",
                   "lemma": "maudire",
-                  "pos": "verb",
-                  "meaning": "cursed / accursed"
+                  "pos": "adjective",
+                  "meaning": "cursed"
                 },
                 {
                   "word": "soit",
@@ -2164,7 +2164,7 @@ export const faustAct1: Act = {
                   "word": "bonheur",
                   "lemma": "bonheur",
                   "pos": "noun",
-                  "meaning": "happiness / joy / good fortune"
+                  "meaning": "happiness"
                 },
                 {
                   "word": "maudites",
@@ -2175,14 +2175,14 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "science",
                   "lemma": "science",
                   "pos": "noun",
-                  "meaning": "science / knowledge"
+                  "meaning": "knowledge"
                 }
               ]
             },
@@ -2194,14 +2194,14 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "prière",
                   "lemma": "prière",
                   "pos": "noun",
-                  "meaning": "prayer / plea / request"
+                  "meaning": "prayer"
                 },
                 {
                   "word": "et",
@@ -2212,8 +2212,8 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "foi",
@@ -2238,7 +2238,7 @@ export const faustAct1: Act = {
                   "word": "sois-tu",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "are you"
+                  "meaning": "be you"
                 },
                 {
                   "word": "patience",
@@ -2256,20 +2256,20 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "Satan",
                   "lemma": "Satan",
                   "pos": "noun",
-                  "meaning": "Satan / the Devil"
+                  "meaning": "Satan"
                 },
                 {
                   "word": "à",
@@ -2281,7 +2281,7 @@ export const faustAct1: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             }
@@ -2334,7 +2334,7 @@ export const faustAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "ma",
@@ -2346,7 +2346,7 @@ export const faustAct1: Act = {
                   "word": "puissance",
                   "lemma": "puissance",
                   "pos": "noun",
-                  "meaning": "power / dominion"
+                  "meaning": "power"
                 }
               ]
             }
@@ -2365,7 +2365,7 @@ export const faustAct1: Act = {
                   "word": "Peut-être",
                   "lemma": "peut-être",
                   "pos": "adverb",
-                  "meaning": "perhaps / maybe"
+                  "meaning": "perhaps"
                 }
               ]
             }
@@ -2384,13 +2384,13 @@ export const faustAct1: Act = {
                   "word": "Mets-la",
                   "lemma": "mets",
                   "pos": "verb",
-                  "meaning": "dish (mets-la)"
+                  "meaning": "put it"
                 },
                 {
                   "word": "donc",
                   "lemma": "donc",
                   "pos": "conjunction",
-                  "meaning": "therefore / then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "à",
@@ -2408,7 +2408,7 @@ export const faustAct1: Act = {
                   "word": "épreuve",
                   "lemma": "épreuve",
                   "pos": "noun",
-                  "meaning": "test / ordeal, trial"
+                  "meaning": "test"
                 }
               ]
             }
@@ -2427,13 +2427,13 @@ export const faustAct1: Act = {
                   "word": "Va-t",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes (va-t-en: go away)"
+                  "meaning": "go (va-t'en: be gone)"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "away"
                 }
               ]
             }
@@ -2482,7 +2482,7 @@ export const faustAct1: Act = {
                   "word": "reconnaissance",
                   "lemma": "reconnaissance",
                   "pos": "noun",
-                  "meaning": "recognition / reconnaissance"
+                  "meaning": "gratitude"
                 }
               ]
             },
@@ -2507,7 +2507,7 @@ export const faustAct1: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "qu",
@@ -2525,7 +2525,7 @@ export const faustAct1: Act = {
                   "word": "Satan",
                   "lemma": "Satan",
                   "pos": "noun",
-                  "meaning": "Satan / the Devil"
+                  "meaning": "Satan"
                 }
               ]
             },
@@ -2544,43 +2544,43 @@ export const faustAct1: Act = {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "of it"
                 },
                 {
                   "word": "doit",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "must / owes (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "user",
                   "lemma": "user",
                   "pos": "verb",
-                  "meaning": "to wear, wear down, wear off, wear out, grind down, run in"
+                  "meaning": "to deal"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "in (de)"
                 },
                 {
                   "word": "autre",
                   "lemma": "autre",
-                  "pos": "pronoun",
-                  "meaning": "other / another"
+                  "pos": "adjective",
+                  "meaning": "another"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "kind / sort (de sorte que: so that)"
+                  "meaning": "manner"
                 }
               ]
             },
@@ -2605,7 +2605,7 @@ export const faustAct1: Act = {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "it (il n'était pas besoin)"
                 },
                 {
                   "word": "n",
@@ -2665,14 +2665,14 @@ export const faustAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "loin",
                   "lemma": "loin",
                   "pos": "adverb",
-                  "meaning": "far / distant"
+                  "meaning": "far"
                 }
               ]
             },
@@ -2685,7 +2685,7 @@ export const faustAct1: Act = {
                   "word": "Pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "to"
                 },
                 {
                   "word": "le",
@@ -2697,13 +2697,13 @@ export const faustAct1: Act = {
                   "word": "mettre",
                   "lemma": "mettre",
                   "pos": "verb",
-                  "meaning": "to put / to place"
+                  "meaning": "to put"
                 },
                 {
                   "word": "ensuite",
                   "lemma": "ensuite",
                   "pos": "adverb",
-                  "meaning": "then / afterwards / next"
+                  "meaning": "then"
                 },
                 {
                   "word": "à",
@@ -2714,14 +2714,14 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "porte",
                   "lemma": "porte",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 }
               ]
             }
@@ -2764,7 +2764,7 @@ export const faustAct1: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             }
@@ -2783,7 +2783,7 @@ export const faustAct1: Act = {
                   "word": "Tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "Mais",
@@ -2801,13 +2801,13 @@ export const faustAct1: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "at (d'abord: first)"
                 },
                 {
                   "word": "abord",
                   "lemma": "abord",
                   "pos": "noun",
-                  "meaning": "first / approach (d'abord: at first)"
+                  "meaning": "first (d'abord)"
                 }
               ]
             },
@@ -2820,7 +2820,7 @@ export const faustAct1: Act = {
                   "word": "Ce",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "meaning": "what (ce que)"
                 },
                 {
                   "word": "que",
@@ -2838,19 +2838,19 @@ export const faustAct1: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "est-ce",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
+                  "meaning": "is it"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "some (partitive)"
                 },
                 {
                   "word": "l",
@@ -2862,7 +2862,7 @@ export const faustAct1: Act = {
                   "word": "or",
                   "lemma": "or",
                   "pos": "noun",
-                  "meaning": "gold / conjunction: now / yet"
+                  "meaning": "gold"
                 }
               ]
             }
@@ -2893,19 +2893,19 @@ export const faustAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "richesse",
                   "lemma": "richesse",
                   "pos": "noun",
-                  "meaning": "wealth / richness"
+                  "meaning": "wealth"
                 }
               ]
             }
@@ -2923,8 +2923,8 @@ export const faustAct1: Act = {
                 {
                   "word": "Bon",
                   "lemma": "bon",
-                  "pos": "adjective",
-                  "meaning": "good / kind (masc.)"
+                  "pos": "interjection",
+                  "meaning": "good"
                 },
                 {
                   "word": "je",
@@ -2936,13 +2936,13 @@ export const faustAct1: Act = {
                   "word": "vois",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see (1st/2nd sg. pres.)"
+                  "meaning": "see"
                 },
                 {
                   "word": "où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "le",
@@ -2960,13 +2960,13 @@ export const faustAct1: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "blesse",
                   "lemma": "blesser",
                   "pos": "verb",
-                  "meaning": "to wound / to hurt (1st/3rd sg. pres.)"
+                  "meaning": "pinches"
                 }
               ]
             },
@@ -2985,13 +2985,13 @@ export const faustAct1: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "gloire",
@@ -3016,13 +3016,13 @@ export const faustAct1: Act = {
                   "word": "Plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still (encore)"
                 }
               ]
             }
@@ -3040,14 +3040,14 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "puissance",
                   "lemma": "puissance",
                   "pos": "noun",
-                  "meaning": "power / dominion"
+                  "meaning": "power"
                 }
               ]
             }
@@ -3078,7 +3078,7 @@ export const faustAct1: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "un",
@@ -3090,7 +3090,7 @@ export const faustAct1: Act = {
                   "word": "trésor",
                   "lemma": "trésor",
                   "pos": "noun",
-                  "meaning": "treasure / treasure"
+                  "meaning": "treasure"
                 }
               ]
             },
@@ -3108,8 +3108,8 @@ export const faustAct1: Act = {
                 {
                   "word": "les",
                   "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "contient",
@@ -3121,7 +3121,7 @@ export const faustAct1: Act = {
                   "word": "tous",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everyone (masc. pl.)"
+                  "meaning": "all"
                 }
               ]
             },
@@ -3140,13 +3140,13 @@ export const faustAct1: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "jeunesse",
@@ -3164,14 +3164,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "les",
@@ -3220,14 +3220,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "leurs",
@@ -3239,7 +3239,7 @@ export const faustAct1: Act = {
                   "word": "caresses",
                   "lemma": "caresse",
                   "pos": "noun",
-                  "meaning": "caresses / embraces"
+                  "meaning": "caresses"
                 }
               ]
             },
@@ -3251,14 +3251,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "leurs",
@@ -3282,14 +3282,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "l",
@@ -3301,7 +3301,7 @@ export const faustAct1: Act = {
                   "word": "énergie",
                   "lemma": "énergie",
                   "pos": "noun",
-                  "meaning": "energy / energy, motivation"
+                  "meaning": "energy"
                 }
               ]
             },
@@ -3313,14 +3313,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Des",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "instincts",
                   "lemma": "instinct",
                   "pos": "noun",
-                  "meaning": "instincts / urges"
+                  "meaning": "instincts"
                 },
                 {
                   "word": "puissants",
@@ -3344,20 +3344,20 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "folle",
                   "lemma": "fou",
                   "pos": "adjective",
-                  "meaning": "mad / crazy (fem.)"
+                  "meaning": "mad"
                 },
                 {
                   "word": "orgie",
                   "lemma": "orgie",
                   "pos": "noun",
-                  "meaning": "orgy / orgy"
+                  "meaning": "revelry"
                 }
               ]
             },
@@ -3369,14 +3369,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Du",
                   "lemma": "du",
-                  "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "cœur",
                   "lemma": "cœur",
                   "pos": "noun",
-                  "meaning": "hearts (card suit) / heart"
+                  "meaning": "heart"
                 },
                 {
                   "word": "et",
@@ -3387,14 +3387,14 @@ export const faustAct1: Act = {
                 {
                   "word": "des",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "sens",
                   "lemma": "sens",
                   "pos": "noun",
-                  "meaning": "meaning, sense / sense, sensation"
+                  "meaning": "senses"
                 }
               ]
             },
@@ -3407,7 +3407,7 @@ export const faustAct1: Act = {
                   "word": "Ardente",
                   "lemma": "ardent",
                   "pos": "adjective",
-                  "meaning": "ardent / fiery"
+                  "meaning": "ardent"
                 },
                 {
                   "word": "jeunesse",
@@ -3425,14 +3425,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "les",
@@ -3456,14 +3456,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "ton",
@@ -3475,7 +3475,7 @@ export const faustAct1: Act = {
                   "word": "ivresse",
                   "lemma": "ivresse",
                   "pos": "noun",
-                  "meaning": "drunkenness / euphoria"
+                  "meaning": "intoxication"
                 }
               ]
             },
@@ -3487,14 +3487,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "les",
@@ -3524,14 +3524,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Fort",
                   "lemma": "fort",
-                  "pos": "adjective",
-                  "meaning": "strong / loud / very"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 }
               ]
             },
@@ -3556,7 +3556,7 @@ export const faustAct1: Act = {
                   "word": "contenter",
                   "lemma": "contenter",
                   "pos": "verb",
-                  "meaning": "to satisfy / please / content"
+                  "meaning": "to satisfy"
                 },
                 {
                   "word": "ton",
@@ -3568,7 +3568,7 @@ export const faustAct1: Act = {
                   "word": "caprice",
                   "lemma": "caprice",
                   "pos": "noun",
-                  "meaning": "whim; wish / tantrum"
+                  "meaning": "whim"
                 }
               ]
             }
@@ -3599,7 +3599,7 @@ export const faustAct1: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "to you"
                 },
                 {
                   "word": "donnerai-je",
@@ -3636,13 +3636,13 @@ export const faustAct1: Act = {
                   "word": "Presque",
                   "lemma": "presque",
                   "pos": "adverb",
-                  "meaning": "almost / nearly"
+                  "meaning": "almost"
                 },
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             },
@@ -3685,7 +3685,7 @@ export const faustAct1: Act = {
                   "word": "service",
                   "lemma": "service",
                   "pos": "noun",
-                  "meaning": "service / duty"
+                  "meaning": "service"
                 }
               ]
             },
@@ -3704,7 +3704,7 @@ export const faustAct1: Act = {
                   "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 },
                 {
                   "word": "tu",
@@ -3716,13 +3716,13 @@ export const faustAct1: Act = {
                   "word": "seras",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "wilt be (2nd sg. fut.)"
+                  "meaning": "will be"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "at the"
                 },
                 {
                   "word": "mien",
@@ -3747,7 +3747,7 @@ export const faustAct1: Act = {
                   "word": "Là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 }
               ]
             }
@@ -3768,7 +3768,7 @@ export const faustAct1: Act = {
                   "word": "Là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 }
               ]
             },
@@ -3780,20 +3780,20 @@ export const faustAct1: Act = {
                 {
                   "word": "Allons",
                   "lemma": "aller",
-                  "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "signe",
                   "lemma": "signe",
-                  "pos": "noun",
-                  "meaning": "sign / signal / gesture"
+                  "pos": "verb",
+                  "meaning": "sign"
                 },
                 {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "what"
                 },
                 {
                   "word": "quoi",
@@ -3816,8 +3816,8 @@ export const faustAct1: Act = {
                 {
                   "word": "tremble",
                   "lemma": "tremble",
-                  "pos": "noun",
-                  "meaning": "aspen"
+                  "pos": "verb",
+                  "meaning": "trembles"
                 }
               ]
             },
@@ -3836,25 +3836,25 @@ export const faustAct1: Act = {
                   "word": "faut-il",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must one / is it necessary"
+                  "meaning": "is needed"
                 },
                 {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "décider",
                   "lemma": "décider",
                   "pos": "verb",
-                  "meaning": "to decide / determine"
+                  "meaning": "to decide"
                 }
               ]
             },
@@ -3866,8 +3866,8 @@ export const faustAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "jeunesse",
@@ -3885,25 +3885,25 @@ export const faustAct1: Act = {
                   "word": "appelle",
                   "lemma": "appeler",
                   "pos": "verb",
-                  "meaning": "calls / call / name"
+                  "meaning": "calls"
                 },
                 {
                   "word": "ose",
                   "lemma": "oser",
                   "pos": "verb",
-                  "meaning": "dares / venture"
+                  "meaning": "dare"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "regarder",
                   "lemma": "regarder",
                   "pos": "verb",
-                  "meaning": "to look at / to watch"
+                  "meaning": "to look at"
                 }
               ]
             }
@@ -3928,7 +3928,7 @@ export const faustAct1: Act = {
                   "word": "merveille",
                   "lemma": "merveille",
                   "pos": "noun",
-                  "meaning": "marvel / wonder (à merveille: wonderfully)"
+                  "meaning": "marvel"
                 }
               ]
             }
@@ -3947,13 +3947,13 @@ export const faustAct1: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "then (eh bien)"
                 },
                 {
                   "word": "que",
@@ -3971,13 +3971,13 @@ export const faustAct1: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "of her"
                 },
                 {
                   "word": "semble",
                   "lemma": "sembler",
                   "pos": "verb",
-                  "meaning": "to seem (1st/3rd sg. pres.)"
+                  "meaning": "seems"
                 }
               ]
             }
@@ -3996,7 +3996,7 @@ export const faustAct1: Act = {
                   "word": "Donne",
                   "lemma": "donner",
                   "pos": "verb",
-                  "meaning": "to give (1st/3rd sg. pres.)"
+                  "meaning": "give"
                 }
               ]
             }
@@ -4016,14 +4016,14 @@ export const faustAct1: Act = {
                 {
                   "word": "Allons",
                   "lemma": "aller",
-                  "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "donc",
                   "lemma": "donc",
-                  "pos": "conjunction",
-                  "meaning": "therefore / then / so"
+                  "pos": "adverb",
+                  "meaning": "then (allons donc)"
                 }
               ]
             },
@@ -4042,7 +4042,7 @@ export const faustAct1: Act = {
                   "word": "maintenant",
                   "lemma": "maintenant",
                   "pos": "adverb",
-                  "meaning": "now / at present"
+                  "meaning": "now"
                 }
               ]
             },
@@ -4055,7 +4055,7 @@ export const faustAct1: Act = {
                   "word": "Maître",
                   "lemma": "maître",
                   "pos": "noun",
-                  "meaning": "master / teacher"
+                  "meaning": "Master"
                 },
                 {
                   "word": "c",
@@ -4073,7 +4073,7 @@ export const faustAct1: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "I"
                 },
                 {
                   "word": "qui",
@@ -4085,7 +4085,7 @@ export const faustAct1: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "convie",
@@ -4103,44 +4103,44 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "vider",
                   "lemma": "vider",
                   "pos": "verb",
-                  "meaning": "to empty, to empty out / to gut"
+                  "meaning": "to drain"
                 },
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "coupe",
                   "lemma": "couper",
-                  "pos": "verb",
-                  "meaning": "to cut (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "cup"
                 },
                 {
                   "word": "où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "fume",
                   "lemma": "fumer",
                   "pos": "verb",
-                  "meaning": "to smoke (1st/3rd sg. pres.)"
+                  "meaning": "steams"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "while (en bouillonnant)"
                 },
                 {
                   "word": "bouillonnant",
@@ -4165,13 +4165,13 @@ export const faustAct1: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "longer (non plus)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mort",
@@ -4189,7 +4189,7 @@ export const faustAct1: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "longer (non plus)"
                 },
                 {
                   "word": "le",
@@ -4201,7 +4201,7 @@ export const faustAct1: Act = {
                   "word": "poison",
                   "lemma": "poison",
                   "pos": "noun",
-                  "meaning": "poison / herbicide"
+                  "meaning": "poison"
                 },
                 {
                   "word": "mais",
@@ -4212,8 +4212,8 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vie",
@@ -4239,14 +4239,14 @@ export const faustAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "avoir",
-                  "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "à",
@@ -4258,7 +4258,7 @@ export const faustAct1: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "à",
@@ -4270,7 +4270,7 @@ export const faustAct1: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -4289,7 +4289,7 @@ export const faustAct1: Act = {
                   "word": "adorable",
                   "lemma": "adorable",
                   "pos": "adjective",
-                  "meaning": "adorable / lovely"
+                  "meaning": "adorable"
                 },
                 {
                   "word": "et",
@@ -4301,7 +4301,7 @@ export const faustAct1: Act = {
                   "word": "charmant",
                   "lemma": "charmant",
                   "pos": "adjective",
-                  "meaning": "charming / lovely"
+                  "meaning": "charming"
                 }
               ]
             }
@@ -4320,7 +4320,7 @@ export const faustAct1: Act = {
                   "word": "Viens",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (1st/2nd sg. pres.)"
+                  "meaning": "come"
                 }
               ]
             }
@@ -4344,8 +4344,8 @@ export const faustAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "reverrai",
@@ -4375,8 +4375,8 @@ export const faustAct1: Act = {
                 {
                   "word": "doute",
                   "lemma": "douter",
-                  "pos": "verb",
-                  "meaning": "to doubt (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "doubt"
                 }
               ]
             }
@@ -4414,7 +4414,7 @@ export const faustAct1: Act = {
                   "word": "Aujourd'hui",
                   "lemma": "aujourd'hui",
                   "pos": "adverb",
-                  "meaning": "today / nowadays"
+                  "meaning": "today"
                 }
               ]
             }
@@ -4433,7 +4433,7 @@ export const faustAct1: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
@@ -4445,7 +4445,7 @@ export const faustAct1: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "good"
                 }
               ]
             }
@@ -4463,14 +4463,14 @@ export const faustAct1: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "on (en route)"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route, way, path"
+                  "meaning": "the way (en route)"
                 }
               ]
             }

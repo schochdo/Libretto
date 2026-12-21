@@ -135,7 +135,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 ### Phase 3 — French Repertoire
 | Done | Order | Opera | Acts | Scenes | Lines | Tokens | Baseline `SlashTok` | Baseline `SlashLines` |
 | :---: | :---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ ] | 20 | `faust` | 5 | 19 | 1,087 | 5,307 | 2,246 | 951 |
+| [x] | 20 | `faust` | 5 | 19 | 1,087 | 5,307 | 0 | 0 |
 | [ ] | 21 | `carmen` | 4 | 25 | 1,491 | 10,654 | 4,635 | 1,316 |
 
 ---
