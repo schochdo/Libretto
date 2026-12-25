@@ -24,10 +24,28 @@ export const fidelioAct2: Act = {
               "literal": "God! How dark it is here!",
               "tokens": [
                 {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
+                },
+                {
+                  "word": "Welch",
+                  "lemma": "welch",
+                  "pos": "adjective",
+                  "meaning": "what"
+                },
+                {
                   "word": "Dunkel",
                   "lemma": "Dunkel",
                   "pos": "noun",
                   "meaning": "Dark"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             },
@@ -36,6 +54,12 @@ export const fidelioAct2: Act = {
               "original": "O grauenvolle Stille!",
               "literal": "Oh, dreadful silence!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "grauenvolle",
                   "lemma": "grauenvoll",
@@ -60,6 +84,18 @@ export const fidelioAct2: Act = {
                   "lemma": "öde",
                   "pos": "adjective",
                   "meaning": "desolate"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "um mich her",
@@ -102,6 +138,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh, harsh trial!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "schwere Prüfung",
                   "lemma": "Prüfung",
                   "pos": "noun",
@@ -115,6 +157,12 @@ export const fidelioAct2: Act = {
               "literal": "Yet God's will is just!",
               "tokens": [
                 {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
+                },
+                {
                   "word": "gerecht",
                   "lemma": "gerecht",
                   "pos": "adjective",
@@ -122,16 +170,16 @@ export const fidelioAct2: Act = {
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "Gottes Wille",
                   "lemma": "Wille",
                   "pos": "noun",
                   "meaning": "God's will"
-                },
-                {
-                  "word": "Doch",
-                  "lemma": "doch",
-                  "pos": "conjunction",
-                  "meaning": "yet"
                 }
               ],
               "grammarNote": "Florestan puts 'gerecht' (just / righteous) first to emphasize his acceptance of his fate: 'Just is the will of God!'"
@@ -142,10 +190,22 @@ export const fidelioAct2: Act = {
               "literal": "I do not complain!",
               "tokens": [
                 {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "murre",
                   "lemma": "murren",
                   "pos": "verb",
                   "meaning": "complain"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 }
               ]
             },
@@ -154,6 +214,12 @@ export const fidelioAct2: Act = {
               "original": "Das Maß der Leiden steht bei dir.",
               "literal": "The measure of my suffering rests in your hands.",
               "tokens": [
+                {
+                  "word": "Das",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "Maß",
                   "lemma": "Maß",
@@ -181,6 +247,12 @@ export const fidelioAct2: Act = {
               "literal": "In the springtime of my life",
               "tokens": [
                 {
+                  "word": "In",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "des Lebens",
                   "lemma": "Leben",
                   "pos": "noun",
@@ -200,10 +272,34 @@ export const fidelioAct2: Act = {
               "literal": "happiness fled from me.",
               "tokens": [
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
                   "meaning": "happiness"
+                },
+                {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 },
                 {
                   "word": "gefloh'n",
@@ -232,10 +328,28 @@ export const fidelioAct2: Act = {
                   "meaning": "dared"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "kühn",
                   "lemma": "kühn",
                   "pos": "adverb",
                   "meaning": "boldly"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "sagen",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "speak"
                 }
               ],
               "grammarNote": "Putting 'Wahrheit' (Truth) first highlights his courage: 'Truth spoke I boldly!'"
@@ -246,10 +360,34 @@ export const fidelioAct2: Act = {
               "literal": "and chains are my reward.",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Ketten",
                   "lemma": "Kette",
                   "pos": "noun",
                   "meaning": "chains"
+                },
+                {
+                  "word": "sind",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Lohn",
@@ -275,6 +413,24 @@ export const fidelioAct2: Act = {
                   "lemma": "dulden",
                   "pos": "verb",
                   "meaning": "endure"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "alle",
+                  "lemma": "all",
+                  "pos": "adjective",
+                  "meaning": "all"
+                },
+                {
+                  "word": "Schmerzen",
+                  "lemma": "Schmerz",
+                  "pos": "noun",
+                  "meaning": "pains"
                 }
               ]
             },
@@ -284,10 +440,22 @@ export const fidelioAct2: Act = {
               "literal": "and end my life's path in disgrace;",
               "tokens": [
                 {
+                  "word": "ende",
+                  "lemma": "enden",
+                  "pos": "verb",
+                  "meaning": "end"
+                },
+                {
                   "word": "schmählich",
                   "lemma": "schmählich",
                   "pos": "adverb",
                   "meaning": "in disgrace"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Bahn",
@@ -307,6 +475,24 @@ export const fidelioAct2: Act = {
                   "lemma": "Trost",
                   "pos": "noun",
                   "meaning": "sweet comfort"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "meinem",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Herzen",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
                 }
               ]
             },
@@ -316,10 +502,28 @@ export const fidelioAct2: Act = {
               "literal": "I did my duty!",
               "tokens": [
                 {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Pflicht",
                   "lemma": "Pflicht",
                   "pos": "noun",
                   "meaning": "duty"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "hab",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "getan",
@@ -336,10 +540,28 @@ export const fidelioAct2: Act = {
               "literal": "And don't I feel a mild, softly rustling breeze?",
               "tokens": [
                 {
+                  "word": "Und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "spür'",
                   "lemma": "spüren",
                   "pos": "verb",
                   "meaning": "feel"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "linde",
@@ -367,10 +589,40 @@ export const fidelioAct2: Act = {
               "literal": "And isn't my grave lit up?",
               "tokens": [
                 {
+                  "word": "Und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Grab",
                   "lemma": "Grab",
                   "pos": "noun",
                   "meaning": "grave"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 },
                 {
                   "word": "erhellet",
@@ -388,10 +640,40 @@ export const fidelioAct2: Act = {
               "literal": "I see an angel in a rosy glow",
               "tokens": [
                 {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "Engel",
                   "lemma": "Engel",
                   "pos": "noun",
                   "meaning": "angel"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "rosigen Duft",
@@ -407,6 +689,12 @@ export const fidelioAct2: Act = {
               "literal": "standing comfortingly at my side.",
               "tokens": [
                 {
+                  "word": "sich",
+                  "lemma": "sich",
+                  "pos": "pronoun",
+                  "meaning": "oneself"
+                },
+                {
                   "word": "tröstend",
                   "lemma": "trösten",
                   "pos": "verb",
@@ -417,6 +705,18 @@ export const fidelioAct2: Act = {
                   "lemma": "stellen",
                   "pos": "verb",
                   "meaning": "to stand at one's side"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "stellet",
+                  "lemma": "stellen",
+                  "pos": "verb",
+                  "meaning": "places"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich stellen' with dative pronoun 'mir'."
@@ -426,6 +726,18 @@ export const fidelioAct2: Act = {
               "original": "Ein Engel, Leonoren, der Gattin so gleich,",
               "literal": "An angel, so like Leonore, my wife,",
               "tokens": [
+                {
+                  "word": "Ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Engel",
+                  "lemma": "Engel",
+                  "pos": "noun",
+                  "meaning": "angel"
+                },
                 {
                   "word": "Leonoren",
                   "lemma": "Leonore",
@@ -437,6 +749,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Gattin",
                   "pos": "noun",
                   "meaning": "the wife"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "gleich",
@@ -453,16 +771,40 @@ export const fidelioAct2: Act = {
               "literal": "who leads me to freedom in the heavenly kingdom!",
               "tokens": [
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
                   "word": "führt",
                   "lemma": "führen",
                   "pos": "verb",
                   "meaning": "leads"
                 },
                 {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "zur",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "Freiheit",
                   "lemma": "Freiheit",
                   "pos": "noun",
                   "meaning": "freedom"
+                },
+                {
+                  "word": "ins",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "into the"
                 },
                 {
                   "word": "himmlische Reich",
@@ -502,6 +844,42 @@ export const fidelioAct2: Act = {
               "literal": "How cold it is in this underground vault!",
               "tokens": [
                 {
+                  "word": "Wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
+                {
+                  "word": "kalt",
+                  "lemma": "kalt",
+                  "pos": "adjective",
+                  "meaning": "cold"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "diesem",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
+                },
+                {
                   "word": "unterirdischen",
                   "lemma": "unterirdisch",
                   "pos": "adjective",
@@ -528,22 +906,40 @@ export const fidelioAct2: Act = {
               "literal": "That's only natural—it's deep underground.",
               "tokens": [
                 {
+                  "word": "Das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "natürlich",
                   "lemma": "natürlich",
                   "pos": "adjective",
                   "meaning": "natural"
                 },
                 {
-                  "word": "tief",
-                  "lemma": "tief",
-                  "pos": "adjective",
-                  "meaning": "deep"
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
                   "meaning": "after all (explaining the obvious)"
+                },
+                {
+                  "word": "tief",
+                  "lemma": "tief",
+                  "pos": "adjective",
+                  "meaning": "deep"
                 }
               ]
             }
@@ -568,6 +964,12 @@ export const fidelioAct2: Act = {
                   "meaning": "I"
                 },
                 {
+                  "word": "glaubte",
+                  "lemma": "glauben",
+                  "pos": "verb",
+                  "meaning": "thought"
+                },
+                {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "adverb",
@@ -578,6 +980,36 @@ export const fidelioAct2: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "we"
+                },
+                {
+                  "word": "würden",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "would"
+                },
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Eingang",
+                  "lemma": "Eingang",
+                  "pos": "noun",
+                  "meaning": "entrance"
+                },
+                {
+                  "word": "gar",
+                  "lemma": "gar",
+                  "pos": "adverb",
+                  "meaning": "at all"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "finden",
@@ -635,6 +1067,24 @@ export const fidelioAct2: Act = {
               "original": "Er scheint ganz ohne Bewegung.",
               "literal": "He seems completely motionless.",
               "tokens": [
+                {
+                  "word": "Er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "scheint",
+                  "lemma": "scheinen",
+                  "pos": "verb",
+                  "meaning": "seems"
+                },
+                {
+                  "word": "ganz",
+                  "lemma": "ganz",
+                  "pos": "adverb",
+                  "meaning": "completely"
+                },
                 {
                   "word": "ohne Bewegung",
                   "lemma": "Bewegung",
@@ -694,10 +1144,22 @@ export const fidelioAct2: Act = {
               "literal": "You think so?",
               "tokens": [
                 {
+                  "word": "Ihr",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "meint",
                   "lemma": "meinen",
                   "pos": "verb",
                   "meaning": "think"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 }
               ]
             }
@@ -740,10 +1202,40 @@ export const fidelioAct2: Act = {
                   "meaning": "he"
                 },
                 {
+                  "word": "schläft",
+                  "lemma": "schlafen",
+                  "pos": "verb",
+                  "meaning": "is sleeping"
+                },
+                {
                   "word": "Das",
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the"
+                },
+                {
+                  "word": "müssen",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "benützen",
+                  "lemma": "benützen",
+                  "pos": "verb",
+                  "meaning": "use"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "gleich",
@@ -770,10 +1262,34 @@ export const fidelioAct2: Act = {
                   "meaning": "go"
                 },
                 {
-                  "word": "wir",
-                  "lemma": "wir",
-                  "pos": "pronoun",
-                  "meaning": "we"
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
+                },
+                {
+                  "word": "keine",
+                  "lemma": "kein",
+                  "pos": "adjective",
+                  "meaning": "no"
+                },
+                {
+                  "word": "Zeit",
+                  "lemma": "Zeit",
+                  "pos": "noun",
+                  "meaning": "time"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "verlieren",
+                  "lemma": "verlieren",
+                  "pos": "verb",
+                  "meaning": "lose"
                 }
               ]
             }
@@ -804,10 +1320,52 @@ export const fidelioAct2: Act = {
                   "meaning": "is"
                 },
                 {
+                  "word": "unmöglich",
+                  "lemma": "unmöglich",
+                  "pos": "adjective",
+                  "meaning": "impossible"
+                },
+                {
                   "word": "seine",
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "his"
+                },
+                {
+                  "word": "Züge",
+                  "lemma": "Zug",
+                  "pos": "noun",
+                  "meaning": "features"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "unterscheiden",
+                  "lemma": "unterscheiden",
+                  "pos": "verb",
+                  "meaning": "make out"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
+                },
+                {
+                  "word": "steh",
+                  "lemma": "beistehen",
+                  "pos": "verb",
+                  "meaning": "stand by"
                 },
                 {
                   "word": "mir",
@@ -826,12 +1384,6 @@ export const fidelioAct2: Act = {
                   "lemma": "wenn",
                   "pos": "conjunction",
                   "meaning": "if"
-                },
-                {
-                  "word": "er",
-                  "lemma": "er",
-                  "pos": "pronoun",
-                  "meaning": "he"
                 }
               ]
             }
@@ -866,10 +1418,40 @@ export const fidelioAct2: Act = {
                   "meaning": "this (dat. pl.)"
                 },
                 {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "verb",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Trümmern",
+                  "lemma": "Trümmer",
+                  "pos": "noun",
+                  "meaning": "rubble"
+                },
+                {
                   "word": "ist",
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
+                },
+                {
+                  "word": "Zisterne",
+                  "lemma": "Zisterne",
+                  "pos": "noun",
+                  "meaning": "cistern"
+                },
+                {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "ich",
@@ -902,6 +1484,30 @@ export const fidelioAct2: Act = {
                   "meaning": "we"
                 },
                 {
+                  "word": "brauchen",
+                  "lemma": "brauchen",
+                  "pos": "verb",
+                  "meaning": "need"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "viel",
+                  "lemma": "viel",
+                  "pos": "adverb",
+                  "meaning": "much"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
                   "word": "graben",
                   "lemma": "graben",
                   "pos": "verb",
@@ -920,10 +1526,28 @@ export const fidelioAct2: Act = {
                   "meaning": "at"
                 },
                 {
-                  "word": "die",
-                  "lemma": "der",
+                  "word": "Öffnung",
+                  "lemma": "Öffnung",
+                  "pos": "noun",
+                  "meaning": "opening"
+                },
+                {
+                  "word": "kommen",
+                  "lemma": "kommen",
                   "pos": "verb",
-                  "meaning": "the"
+                  "meaning": "reach"
+                },
+                {
+                  "word": "Gib",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "hand"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 },
                 {
                   "word": "Haue",
@@ -944,10 +1568,22 @@ export const fidelioAct2: Act = {
                   "meaning": "you"
                 },
                 {
+                  "word": "stelle",
+                  "lemma": "stellen",
+                  "pos": "verb",
+                  "meaning": "place"
+                },
+                {
                   "word": "dich",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you (acc.)"
+                },
+                {
+                  "word": "hierher",
+                  "lemma": "hierher",
+                  "pos": "adverb",
+                  "meaning": "over here"
                 }
               ]
             }
@@ -993,6 +1629,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh no, it's just so cold.",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "nein",
                   "lemma": "nein",
                   "pos": "particle",
@@ -1015,6 +1657,18 @@ export const fidelioAct2: Act = {
                   "lemma": "nur",
                   "pos": "adverb",
                   "meaning": "just"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "kalt",
+                  "lemma": "kalt",
+                  "pos": "adjective",
+                  "meaning": "cold"
                 }
               ]
             }
@@ -1031,22 +1685,52 @@ export const fidelioAct2: Act = {
               "literal": "Then keep at it; working will warm you right up.",
               "tokens": [
                 {
+                  "word": "So",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then"
+                },
+                {
                   "word": "mache fort",
                   "lemma": "fortmachen",
                   "pos": "verb",
                   "meaning": "keep at it"
                 },
                 {
-                  "word": "warm werden",
-                  "lemma": "warm",
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
+                  "word": "Arbeiten",
+                  "lemma": "Arbeiten",
+                  "pos": "noun",
+                  "meaning": "working"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "get warm"
+                  "meaning": "will"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "particle",
                   "meaning": "soon enough (reassuring modal)"
+                },
+                {
+                  "word": "warm werden",
+                  "lemma": "warm",
+                  "pos": "verb",
+                  "meaning": "get warm"
                 }
               ],
               "grammarNote": "Reassuring modal 'schon' implies 'don't worry, it will happen soon enough.'"
@@ -1078,16 +1762,34 @@ export const fidelioAct2: Act = {
                   "meaning": "only"
                 },
                 {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "adverb",
+                  "meaning": "only"
+                },
+                {
+                  "word": "hurtig",
+                  "lemma": "hurtig",
+                  "pos": "adverb",
+                  "meaning": "briskly"
+                },
+                {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adverb",
                   "meaning": "away"
                 },
                 {
-                  "word": "nur",
-                  "lemma": "nur",
+                  "word": "frisch",
+                  "lemma": "frisch",
                   "pos": "adverb",
-                  "meaning": "only"
+                  "meaning": "energetically"
+                },
+                {
+                  "word": "gegraben",
+                  "lemma": "graben",
+                  "pos": "verb",
+                  "meaning": "dug"
                 }
               ]
             },
@@ -1097,10 +1799,40 @@ export const fidelioAct2: Act = {
               "literal": "it won't be long before he comes in.",
               "tokens": [
                 {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "währt",
                   "lemma": "währen",
                   "pos": "verb",
                   "meaning": "lasts"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "lang",
+                  "lemma": "lang",
+                  "pos": "adverb",
+                  "meaning": "long"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "kommt",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "comes"
                 },
                 {
                   "word": "herein",
@@ -1153,6 +1885,18 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "klagen",
+                  "lemma": "klagen",
+                  "pos": "verb",
+                  "meaning": "complain"
+                },
+                {
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 }
               ]
             },
@@ -1180,6 +1924,12 @@ export const fidelioAct2: Act = {
                   "meaning": "certainly"
                 },
                 {
+                  "word": "zufrieden",
+                  "lemma": "zufrieden",
+                  "pos": "adjective",
+                  "meaning": "satisfied"
+                },
+                {
                   "word": "sein",
                   "lemma": "sein",
                   "pos": "verb",
@@ -1200,6 +1950,18 @@ export const fidelioAct2: Act = {
               "literal": "Come, help me lift this stone!",
               "tokens": [
                 {
+                  "word": "Komm",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "come"
+                },
+                {
+                  "word": "hilf",
+                  "lemma": "helfen",
+                  "pos": "verb",
+                  "meaning": "help"
+                },
+                {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
@@ -1216,6 +1978,18 @@ export const fidelioAct2: Act = {
                   "lemma": "stein",
                   "pos": "noun",
                   "meaning": "stone"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "heben",
+                  "lemma": "heben",
+                  "pos": "verb",
+                  "meaning": "lift"
                 }
               ]
             },
@@ -1231,12 +2005,6 @@ export const fidelioAct2: Act = {
                   "meaning": "have"
                 },
                 {
-                  "word": "Acht",
-                  "lemma": "acht",
-                  "pos": "noun",
-                  "meaning": "heed (idiom: 'Hab Acht' = watch out)"
-                },
-                {
                   "word": "Hab",
                   "lemma": "haben",
                   "pos": "verb",
@@ -1249,10 +2017,28 @@ export const fidelioAct2: Act = {
                   "meaning": "heed (idiom: 'Hab Acht' = watch out)"
                 },
                 {
+                  "word": "Acht",
+                  "lemma": "acht",
+                  "pos": "noun",
+                  "meaning": "heed (idiom: 'Hab Acht' = watch out)"
+                },
+                {
                   "word": "Er",
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
+                },
+                {
+                  "word": "hat",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "has"
+                },
+                {
+                  "word": "Gewicht",
+                  "lemma": "Gewicht",
+                  "pos": "noun",
+                  "meaning": "weight"
                 }
               ]
             }
@@ -1287,10 +2073,22 @@ export const fidelioAct2: Act = {
                   "meaning": "already"
                 },
                 {
+                  "word": "sorgt",
+                  "lemma": "sorgen",
+                  "pos": "verb",
+                  "meaning": "worry"
+                },
+                {
                   "word": "Euch",
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 }
               ]
             },
@@ -1328,6 +2126,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Mühe",
                   "pos": "noun",
                   "meaning": "effort"
+                },
+                {
+                  "word": "geben",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
                 }
               ]
             }
@@ -1400,6 +2204,12 @@ export const fidelioAct2: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
+                },
+                {
+                  "word": "weicht",
+                  "lemma": "weichen",
+                  "pos": "verb",
+                  "meaning": "gives way"
                 }
               ]
             }
@@ -1500,16 +2310,34 @@ export const fidelioAct2: Act = {
                   "meaning": "only"
                 },
                 {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "adverb",
+                  "meaning": "only"
+                },
+                {
+                  "word": "hurtig",
+                  "lemma": "hurtig",
+                  "pos": "adverb",
+                  "meaning": "briskly"
+                },
+                {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adverb",
                   "meaning": "away"
                 },
                 {
-                  "word": "nur",
-                  "lemma": "nur",
+                  "word": "frisch",
+                  "lemma": "frisch",
                   "pos": "adverb",
-                  "meaning": "only"
+                  "meaning": "energetically"
+                },
+                {
+                  "word": "gegraben",
+                  "lemma": "graben",
+                  "pos": "verb",
+                  "meaning": "dug"
                 }
               ]
             },
@@ -1519,10 +2347,40 @@ export const fidelioAct2: Act = {
               "literal": "it won't be long before he comes in.",
               "tokens": [
                 {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "währt",
                   "lemma": "währen",
                   "pos": "verb",
                   "meaning": "lasts"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "lang",
+                  "lemma": "lang",
+                  "pos": "adverb",
+                  "meaning": "long"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "kommt",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "comes"
                 },
                 {
                   "word": "herein",
@@ -1573,6 +2431,12 @@ export const fidelioAct2: Act = {
                   "lemma": "kraft",
                   "pos": "noun",
                   "meaning": "strength"
+                },
+                {
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 }
               ]
             },
@@ -1604,6 +2468,18 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "Ende",
+                  "lemma": "Ende",
+                  "pos": "noun",
+                  "meaning": "end"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
                 }
               ]
             }
@@ -1640,10 +2516,34 @@ export const fidelioAct2: Act = {
                   "meaning": "also"
                 },
                 {
+                  "word": "seist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "may be"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "will",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "retten",
+                  "lemma": "retten",
+                  "pos": "verb",
+                  "meaning": "save"
                 }
               ]
             },
@@ -1681,6 +2581,18 @@ export const fidelioAct2: Act = {
                   "lemma": "kein",
                   "pos": "verb",
                   "meaning": "no"
+                },
+                {
+                  "word": "Opfer",
+                  "lemma": "Opfer",
+                  "pos": "noun",
+                  "meaning": "victim"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
                 }
               ]
             },
@@ -1700,6 +2612,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "löse",
+                  "lemma": "lösen",
+                  "pos": "verb",
+                  "meaning": "undo"
                 },
                 {
                   "word": "deine",
@@ -1749,6 +2667,12 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you (acc.)"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -1767,10 +2691,34 @@ export const fidelioAct2: Act = {
               "literal": "Why are you hesitating in your duty?",
               "tokens": [
                 {
+                  "word": "Was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
                   "word": "zauderst",
                   "lemma": "zaudern",
                   "pos": "verb",
                   "meaning": "hesitate"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "deiner",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Pflicht",
@@ -1802,22 +2750,34 @@ export const fidelioAct2: Act = {
                   "meaning": "no"
                 },
                 {
-                  "word": "Vater",
-                  "lemma": "Vater",
-                  "pos": "noun",
-                  "meaning": "father"
-                },
-                {
                   "word": "nein",
                   "lemma": "nein",
                   "pos": "particle",
                   "meaning": "no"
                 },
                 {
+                  "word": "Vater",
+                  "lemma": "Vater",
+                  "pos": "noun",
+                  "meaning": "father"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "zaud're",
+                  "lemma": "zaudern",
+                  "pos": "verb",
+                  "meaning": "hesitate"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 }
               ]
             }
@@ -1840,16 +2800,34 @@ export const fidelioAct2: Act = {
                   "meaning": "only"
                 },
                 {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "adverb",
+                  "meaning": "only"
+                },
+                {
+                  "word": "hurtig",
+                  "lemma": "hurtig",
+                  "pos": "adverb",
+                  "meaning": "briskly"
+                },
+                {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adverb",
                   "meaning": "away"
                 },
                 {
-                  "word": "nur",
-                  "lemma": "nur",
+                  "word": "frisch",
+                  "lemma": "frisch",
                   "pos": "adverb",
-                  "meaning": "only"
+                  "meaning": "energetically"
+                },
+                {
+                  "word": "gegraben",
+                  "lemma": "graben",
+                  "pos": "verb",
+                  "meaning": "dug"
                 }
               ]
             },
@@ -1887,6 +2865,24 @@ export const fidelioAct2: Act = {
                   "lemma": "so",
                   "pos": "adverb",
                   "meaning": "so"
+                },
+                {
+                  "word": "kommt",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "comes"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             }
@@ -1931,6 +2927,18 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "klagen",
+                  "lemma": "klagen",
+                  "pos": "verb",
+                  "meaning": "complain"
+                },
+                {
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 }
               ]
             },
@@ -1968,6 +2976,12 @@ export const fidelioAct2: Act = {
                   "lemma": "kraft",
                   "pos": "noun",
                   "meaning": "strength"
+                },
+                {
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 }
               ]
             },
@@ -2005,6 +3019,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Arbeit",
                   "pos": "noun",
                   "meaning": "work"
+                },
+                {
+                  "word": "schwer",
+                  "lemma": "schwer",
+                  "pos": "adjective",
+                  "meaning": "hard"
                 }
               ]
             }
@@ -2033,6 +3053,12 @@ export const fidelioAct2: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
+                },
+                {
+                  "word": "erwacht",
+                  "lemma": "erwachen",
+                  "pos": "verb",
+                  "meaning": "is waking up"
                 }
               ]
             }
@@ -2053,6 +3079,12 @@ export const fidelioAct2: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
+                },
+                {
+                  "word": "erwacht",
+                  "lemma": "erwachen",
+                  "pos": "verb",
+                  "meaning": "is waking up"
                 },
                 {
                   "word": "sagst",
@@ -2099,16 +3131,46 @@ export const fidelioAct2: Act = {
                   "meaning": "has"
                 },
                 {
+                  "word": "eben",
+                  "lemma": "eben",
+                  "pos": "adverb",
+                  "meaning": "just now"
+                },
+                {
                   "word": "den",
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
                 },
                 {
-                  "word": "eben",
-                  "lemma": "eben",
-                  "pos": "adverb",
-                  "meaning": "just now"
+                  "word": "Kopf",
+                  "lemma": "Kopf",
+                  "pos": "noun",
+                  "meaning": "head"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Höhe",
+                  "lemma": "Höhe",
+                  "pos": "noun",
+                  "meaning": "air"
+                },
+                {
+                  "word": "gehoben",
+                  "lemma": "heben",
+                  "pos": "verb",
+                  "meaning": "lifted"
                 }
               ]
             }
@@ -2131,6 +3193,12 @@ export const fidelioAct2: Act = {
                   "meaning": "without"
                 },
                 {
+                  "word": "Zweifel",
+                  "lemma": "Zweifel",
+                  "pos": "noun",
+                  "meaning": "doubt"
+                },
+                {
                   "word": "wird",
                   "lemma": "werden",
                   "pos": "verb",
@@ -2149,10 +3217,40 @@ export const fidelioAct2: Act = {
                   "meaning": "again"
                 },
                 {
+                  "word": "tausend",
+                  "lemma": "tausend",
+                  "pos": "adjective",
+                  "meaning": "thousand"
+                },
+                {
+                  "word": "Fragen",
+                  "lemma": "Frage",
+                  "pos": "noun",
+                  "meaning": "questions"
+                },
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "Ich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "stellen",
+                  "lemma": "stellen",
+                  "pos": "verb",
+                  "meaning": "ask"
                 },
                 {
                   "word": "muß",
@@ -2171,6 +3269,48 @@ export const fidelioAct2: Act = {
                   "lemma": "mit",
                   "pos": "preposition",
                   "meaning": "with"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him"
+                },
+                {
+                  "word": "reden",
+                  "lemma": "reden",
+                  "pos": "verb",
+                  "meaning": "speak"
+                },
+                {
+                  "word": "Steig",
+                  "lemma": "hinaufsteigen",
+                  "pos": "verb",
+                  "meaning": "climb"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "statt",
+                  "lemma": "statt",
+                  "pos": "preposition",
+                  "meaning": "instead of"
+                },
+                {
+                  "word": "meiner",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "hinauf",
+                  "lemma": "hinauf",
+                  "pos": "adverb",
+                  "meaning": "up"
                 }
               ]
             },
@@ -2198,10 +3338,46 @@ export const fidelioAct2: Act = {
                   "meaning": "and"
                 },
                 {
+                  "word": "räume",
+                  "lemma": "hinwegräumen",
+                  "pos": "verb",
+                  "meaning": "clear"
+                },
+                {
                   "word": "noch",
                   "lemma": "noch",
                   "pos": "adverb",
                   "meaning": "still"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "viel",
+                  "lemma": "viel",
+                  "pos": "pronoun",
+                  "meaning": "much"
+                },
+                {
+                  "word": "hinweg",
+                  "lemma": "hinweg",
+                  "pos": "adverb",
+                  "meaning": "away"
+                },
+                {
+                  "word": "daß",
+                  "lemma": "dass",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
+                  "word": "man",
+                  "lemma": "man",
+                  "pos": "pronoun",
+                  "meaning": "one"
                 },
                 {
                   "word": "die",
@@ -2226,6 +3402,12 @@ export const fidelioAct2: Act = {
                   "lemma": "öffnen",
                   "pos": "verb",
                   "meaning": "to open"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
                 }
               ]
             }
@@ -2262,10 +3444,22 @@ export const fidelioAct2: Act = {
                   "meaning": "to me (dat.)"
                 },
                 {
+                  "word": "vorgeht",
+                  "lemma": "vorgehen",
+                  "pos": "verb",
+                  "meaning": "goes on"
+                },
+                {
                   "word": "ist",
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
+                },
+                {
+                  "word": "unaussprechlich",
+                  "lemma": "unaussprechlich",
+                  "pos": "adjective",
+                  "meaning": "beyond words"
                 }
               ]
             }
@@ -2306,6 +3500,24 @@ export const fidelioAct2: Act = {
                   "lemma": "wieder",
                   "pos": "adverb",
                   "meaning": "again"
+                },
+                {
+                  "word": "einige",
+                  "lemma": "einige",
+                  "pos": "adjective",
+                  "meaning": "a few"
+                },
+                {
+                  "word": "Augenblicke",
+                  "lemma": "Augenblick",
+                  "pos": "noun",
+                  "meaning": "moments"
+                },
+                {
+                  "word": "geruht",
+                  "lemma": "ruhen",
+                  "pos": "verb",
+                  "meaning": "rested"
                 }
               ]
             }
@@ -2322,10 +3534,22 @@ export const fidelioAct2: Act = {
               "literal": "Rest? How could I find rest?",
               "tokens": [
                 {
+                  "word": "Geruht",
+                  "lemma": "ruhen",
+                  "pos": "verb",
+                  "meaning": "rested"
+                },
+                {
                   "word": "Wie",
                   "lemma": "wie",
                   "pos": "adverb",
                   "meaning": "how"
+                },
+                {
+                  "word": "fände",
+                  "lemma": "finden",
+                  "pos": "verb",
+                  "meaning": "could find"
                 },
                 {
                   "word": "ich",
@@ -2386,6 +3610,30 @@ export const fidelioAct2: Act = {
                   "meaning": "just"
                 },
                 {
+                  "word": "einen",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Augenblick",
+                  "lemma": "Augenblick",
+                  "pos": "noun",
+                  "meaning": "moment"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "adjective",
+                  "meaning": "his"
+                },
+                {
+                  "word": "Gesicht",
+                  "lemma": "Gesicht",
+                  "pos": "noun",
+                  "meaning": "face"
+                },
+                {
                   "word": "sehen",
                   "lemma": "sehen",
                   "pos": "verb",
@@ -2412,6 +3660,12 @@ export const fidelioAct2: Act = {
               "literal": "Will you always be deaf to my pleas, hard-hearted man?",
               "tokens": [
                 {
+                  "word": "Werdet",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
@@ -2434,6 +3688,36 @@ export const fidelioAct2: Act = {
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my (acc.)"
+                },
+                {
+                  "word": "Klagen",
+                  "lemma": "Klage",
+                  "pos": "noun",
+                  "meaning": "pleas"
+                },
+                {
+                  "word": "taub",
+                  "lemma": "taub",
+                  "pos": "adjective",
+                  "meaning": "deaf"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "hartherziger",
+                  "lemma": "hartherzig",
+                  "pos": "adjective",
+                  "meaning": "hard-hearted"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             }
@@ -2457,6 +3741,12 @@ export const fidelioAct2: Act = {
               "original": "Gott! Er ist's!",
               "literal": "God! It's him!",
               "tokens": [
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
+                },
                 {
                   "word": "Er ist's",
                   "lemma": "sein",
@@ -2498,16 +3788,52 @@ export const fidelioAct2: Act = {
                   "meaning": "to me (dat.)"
                 },
                 {
+                  "word": "endlich",
+                  "lemma": "endlich",
+                  "pos": "adverb",
+                  "meaning": "at last"
+                },
+                {
+                  "word": "einmal",
+                  "lemma": "einmal",
+                  "pos": "adverb",
+                  "meaning": "once"
+                },
+                {
                   "word": "wer",
                   "lemma": "wer",
                   "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Gouverneur",
+                  "lemma": "Gouverneur",
+                  "pos": "noun",
+                  "meaning": "governor"
+                },
+                {
                   "word": "dieses",
                   "lemma": "dieser",
                   "pos": "verb",
                   "meaning": "this (neut.)"
+                },
+                {
+                  "word": "Gefängnisses",
+                  "lemma": "Gefängnis",
+                  "pos": "noun",
+                  "meaning": "prison"
                 }
               ]
             }
@@ -2542,10 +3868,28 @@ export const fidelioAct2: Act = {
                   "meaning": "this (neut.)"
                 },
                 {
+                  "word": "Gefängnisses",
+                  "lemma": "Gefängnis",
+                  "pos": "noun",
+                  "meaning": "prison"
+                },
+                {
                   "word": "ist",
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
+                },
+                {
+                  "word": "Don",
+                  "lemma": "Don",
+                  "pos": "noun",
+                  "meaning": "Don"
+                },
+                {
+                  "word": "Pizarro",
+                  "lemma": "Pizarro",
+                  "pos": "noun",
+                  "meaning": "Pizarro"
                 }
               ]
             }
@@ -2561,6 +3905,12 @@ export const fidelioAct2: Act = {
               "original": "Pizarro! Er ist es, dessen Verbrechen ich zu entdecken wagte.",
               "literal": "Pizarro! He's the one whose crimes I dared to expose.",
               "tokens": [
+                {
+                  "word": "Pizarro",
+                  "lemma": "Pizarro",
+                  "pos": "noun",
+                  "meaning": "Pizarro"
+                },
                 {
                   "word": "Er",
                   "lemma": "er",
@@ -2578,6 +3928,42 @@ export const fidelioAct2: Act = {
                   "lemma": "es",
                   "pos": "pronoun",
                   "meaning": "it"
+                },
+                {
+                  "word": "dessen",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "whose"
+                },
+                {
+                  "word": "Verbrechen",
+                  "lemma": "Verbrechen",
+                  "pos": "noun",
+                  "meaning": "crimes"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "entdecken",
+                  "lemma": "entdecken",
+                  "pos": "verb",
+                  "meaning": "expose"
+                },
+                {
+                  "word": "wagte",
+                  "lemma": "wagen",
+                  "pos": "verb",
+                  "meaning": "dared"
                 }
               ]
             }
@@ -2596,16 +3982,52 @@ export const fidelioAct2: Act = {
               "literal": "Oh, savage! Your cruelty gives me back my strength.",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Barbar",
+                  "lemma": "Barbar",
+                  "pos": "noun",
+                  "meaning": "savage"
+                },
+                {
                   "word": "Deine",
                   "lemma": "dein",
                   "pos": "noun",
                   "meaning": "your"
                 },
                 {
+                  "word": "Grausamkeit",
+                  "lemma": "Grausamkeit",
+                  "pos": "noun",
+                  "meaning": "cruelty"
+                },
+                {
                   "word": "gibt",
                   "lemma": "geben",
                   "pos": "verb",
                   "meaning": "gives"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Kräfte",
+                  "lemma": "Kraft",
+                  "pos": "noun",
+                  "meaning": "strength"
                 },
                 {
                   "word": "wieder",
@@ -2628,6 +4050,18 @@ export const fidelioAct2: Act = {
               "literal": "Oh, send word to Seville as soon as possible; ask for Leonore Florestan.",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "schickt",
+                  "lemma": "schicken",
+                  "pos": "verb",
+                  "meaning": "send"
+                },
+                {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
@@ -2646,10 +4080,40 @@ export const fidelioAct2: Act = {
                   "meaning": "as"
                 },
                 {
+                  "word": "möglich",
+                  "lemma": "möglich",
+                  "pos": "adjective",
+                  "meaning": "possible"
+                },
+                {
                   "word": "nach",
                   "lemma": "nach",
                   "pos": "preposition",
                   "meaning": "to (place); for (with 'fragt')"
+                },
+                {
+                  "word": "Sevilla",
+                  "lemma": "Sevilla",
+                  "pos": "noun",
+                  "meaning": "Seville"
+                },
+                {
+                  "word": "fragt",
+                  "lemma": "fragen",
+                  "pos": "verb",
+                  "meaning": "ask"
+                },
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
+                },
+                {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
                 }
               ]
             }
@@ -2678,6 +4142,12 @@ export const fidelioAct2: Act = {
                   "meaning": "he"
                 },
                 {
+                  "word": "ahnt",
+                  "lemma": "ahnen",
+                  "pos": "verb",
+                  "meaning": "suspects"
+                },
+                {
                   "word": "nicht",
                   "lemma": "nicht",
                   "pos": "particle",
@@ -2688,6 +4158,36 @@ export const fidelioAct2: Act = {
                   "lemma": "daß",
                   "pos": "conjunction",
                   "meaning": "that"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "she"
+                },
+                {
+                  "word": "jetzt",
+                  "lemma": "jetzt",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "adjective",
+                  "meaning": "his"
+                },
+                {
+                  "word": "Grab",
+                  "lemma": "Grab",
+                  "pos": "noun",
+                  "meaning": "grave"
+                },
+                {
+                  "word": "gräbt",
+                  "lemma": "graben",
+                  "pos": "verb",
+                  "meaning": "is digging"
                 }
               ]
             }
@@ -2732,6 +4232,24 @@ export const fidelioAct2: Act = {
                   "lemma": "hier",
                   "pos": "adverb",
                   "meaning": "here"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "Ketten",
+                  "lemma": "Kette",
+                  "pos": "noun",
+                  "meaning": "chains"
+                },
+                {
+                  "word": "liege",
+                  "lemma": "liegen",
+                  "pos": "verb",
+                  "meaning": "lie"
                 }
               ]
             }
@@ -2760,10 +4278,46 @@ export const fidelioAct2: Act = {
                   "meaning": "is"
                 },
                 {
+                  "word": "unmöglich",
+                  "lemma": "unmöglich",
+                  "pos": "adjective",
+                  "meaning": "impossible"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "tell"
+                },
+                {
+                  "word": "Euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "würde",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "would"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "ins",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "into the"
                 },
                 {
                   "word": "Verderben",
@@ -2772,16 +4326,34 @@ export const fidelioAct2: Act = {
                   "meaning": "ruin"
                 },
                 {
+                  "word": "stürzen",
+                  "lemma": "stürzen",
+                  "pos": "verb",
+                  "meaning": "plunge"
+                },
+                {
                   "word": "ohne",
                   "lemma": "ohne",
                   "pos": "preposition",
                   "meaning": "without"
                 },
                 {
-                  "word": "Euch",
-                  "lemma": "ihr",
-                  "pos": "pronoun",
-                  "meaning": "you"
+                  "word": "genützt",
+                  "lemma": "nützen",
+                  "pos": "verb",
+                  "meaning": "helped"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "haben",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
                 }
               ]
             }
@@ -2816,10 +4388,46 @@ export const fidelioAct2: Act = {
                   "meaning": "then (modal)"
                 },
                 {
+                  "word": "verdammt",
+                  "lemma": "verdammen",
+                  "pos": "adjective",
+                  "meaning": "condemned"
+                },
+                {
                   "word": "bin",
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "am"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Leben",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "enden",
+                  "lemma": "enden",
+                  "pos": "verb",
+                  "meaning": "end"
                 },
                 {
                   "word": "so",
@@ -2844,6 +4452,18 @@ export const fidelioAct2: Act = {
                   "lemma": "nicht",
                   "pos": "particle",
                   "meaning": "not"
+                },
+                {
+                  "word": "langsam",
+                  "lemma": "langsam",
+                  "pos": "adverb",
+                  "meaning": "slowly"
+                },
+                {
+                  "word": "verschmachten",
+                  "lemma": "verschmachten",
+                  "pos": "verb",
+                  "meaning": "waste away"
                 }
               ]
             }
@@ -2861,6 +4481,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott! Wer kann das ertragen?",
               "literal": "Oh God! Who can bear this?",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -2884,6 +4510,12 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "ertragen",
+                  "lemma": "ertragen",
+                  "pos": "verb",
+                  "meaning": "bear"
                 }
               ]
             }
@@ -2906,6 +4538,18 @@ export const fidelioAct2: Act = {
                   "meaning": "from"
                 },
                 {
+                  "word": "Barmherzigkeit",
+                  "lemma": "Barmherzigkeit",
+                  "pos": "noun",
+                  "meaning": "mercy"
+                },
+                {
+                  "word": "gebt",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
+                },
+                {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -2916,6 +4560,18 @@ export const fidelioAct2: Act = {
                   "lemma": "nur",
                   "pos": "adverb",
                   "meaning": "just"
+                },
+                {
+                  "word": "einen",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Tropfen",
+                  "lemma": "Tropfen",
+                  "pos": "noun",
+                  "meaning": "drop"
                 }
               ]
             },
@@ -2953,6 +4609,12 @@ export const fidelioAct2: Act = {
                   "lemma": "so",
                   "pos": "adverb",
                   "meaning": "so"
+                },
+                {
+                  "word": "wenig",
+                  "lemma": "wenig",
+                  "pos": "pronoun",
+                  "meaning": "little"
                 }
               ]
             }
@@ -2989,10 +4651,34 @@ export const fidelioAct2: Act = {
                   "meaning": "to me (dat.)"
                 },
                 {
+                  "word": "wider",
+                  "lemma": "wider",
+                  "pos": "preposition",
+                  "meaning": "against"
+                },
+                {
                   "word": "meinen",
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my (acc.)"
+                },
+                {
+                  "word": "Willen",
+                  "lemma": "Wille",
+                  "pos": "noun",
+                  "meaning": "will"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
+                  "word": "Herzen",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
                 }
               ]
             }
@@ -3008,6 +4694,30 @@ export const fidelioAct2: Act = {
               "original": "Er scheint sich zu erweichen.",
               "literal": "He seems to be softening.",
               "tokens": [
+                {
+                  "word": "Er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "scheint",
+                  "lemma": "scheinen",
+                  "pos": "verb",
+                  "meaning": "seems"
+                },
+                {
+                  "word": "sich",
+                  "lemma": "sich",
+                  "pos": "pronoun",
+                  "meaning": "oneself"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
                 {
                   "word": "erweichen",
                   "lemma": "sich erweichen",
@@ -3028,6 +4738,30 @@ export const fidelioAct2: Act = {
               "original": "Du gibst mir keine Antwort?",
               "literal": "You aren't giving me an answer?",
               "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "gibst",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "keine",
+                  "lemma": "kein",
+                  "pos": "adjective",
+                  "meaning": "no"
+                },
                 {
                   "word": "Antwort",
                   "lemma": "Antwort",
@@ -3071,6 +4805,30 @@ export const fidelioAct2: Act = {
                   "lemma": "nicht",
                   "pos": "particle",
                   "meaning": "not"
+                },
+                {
+                  "word": "verschaffen",
+                  "lemma": "verschaffen",
+                  "pos": "verb",
+                  "meaning": "get"
+                },
+                {
+                  "word": "was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
+                  "word": "Ihr",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "verlangt",
+                  "lemma": "verlangen",
+                  "pos": "verb",
+                  "meaning": "ask for"
                 }
               ]
             },
@@ -3102,6 +4860,36 @@ export const fidelioAct2: Act = {
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "anbieten",
+                  "lemma": "anbieten",
+                  "pos": "verb",
+                  "meaning": "offer"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Restchen",
+                  "lemma": "Restchen",
+                  "pos": "noun",
+                  "meaning": "little bit"
                 }
               ]
             },
@@ -3117,6 +4905,12 @@ export const fidelioAct2: Act = {
                   "meaning": "wine"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "das",
                   "lemma": "der",
                   "pos": "verb",
@@ -3129,16 +4923,28 @@ export const fidelioAct2: Act = {
                   "meaning": "I"
                 },
                 {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
-                },
-                {
                   "word": "meinem",
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "to my (dat.)"
+                },
+                {
+                  "word": "Krug",
+                  "lemma": "Krug",
+                  "pos": "noun",
+                  "meaning": "pitcher"
+                },
+                {
+                  "word": "habe",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
+                },
+                {
+                  "word": "Fidelio",
+                  "lemma": "Fidelio",
+                  "pos": "noun",
+                  "meaning": "Fidelio"
                 }
               ]
             }
@@ -3241,16 +5047,40 @@ export const fidelioAct2: Act = {
                   "meaning": "my"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "Schließer",
+                  "lemma": "Schließer",
+                  "pos": "noun",
+                  "meaning": "turnkey"
+                },
+                {
                   "word": "und",
                   "lemma": "und",
                   "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
+                  "word": "wenigen",
+                  "lemma": "wenig",
+                  "pos": "adjective",
+                  "meaning": "few"
+                },
+                {
+                  "word": "Tagen",
+                  "lemma": "Tag",
+                  "pos": "noun",
+                  "meaning": "days"
+                },
+                {
+                  "word": "Eidam",
+                  "lemma": "Eidam",
+                  "pos": "noun",
+                  "meaning": "son-in-law"
                 }
               ]
             }
@@ -3287,6 +5117,12 @@ export const fidelioAct2: Act = {
                   "meaning": "of course"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "adverb",
@@ -3297,6 +5133,36 @@ export const fidelioAct2: Act = {
                   "lemma": "wenig",
                   "pos": "adverb",
                   "meaning": "little"
+                },
+                {
+                  "word": "Wein",
+                  "lemma": "Wein",
+                  "pos": "noun",
+                  "meaning": "wine"
+                },
+                {
+                  "word": "aber",
+                  "lemma": "aber",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
+                  "word": "gebe",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
+                },
+                {
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him"
+                },
+                {
+                  "word": "Euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "gerne",
@@ -3349,6 +5215,12 @@ export const fidelioAct2: Act = {
                   "lemma": "in",
                   "pos": "preposition",
                   "meaning": "in"
+                },
+                {
+                  "word": "Bewegung",
+                  "lemma": "Bewegung",
+                  "pos": "noun",
+                  "meaning": "agitation"
                 }
               ]
             }
@@ -3395,6 +5267,30 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "to be"
+                },
+                {
+                  "word": "Ihr",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "selbst",
+                  "lemma": "selbst",
+                  "pos": "pronoun",
+                  "meaning": "yourself"
+                },
+                {
+                  "word": "Meister",
+                  "lemma": "Meister",
+                  "pos": "noun",
+                  "meaning": "master"
+                },
+                {
+                  "word": "Rocco",
+                  "lemma": "Rocco",
+                  "pos": "noun",
+                  "meaning": "Rocco"
                 }
               ]
             }
@@ -3439,6 +5335,36 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Mensch",
+                  "lemma": "Mensch",
+                  "pos": "noun",
+                  "meaning": "man"
+                },
+                {
+                  "word": "hat",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "has"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "such"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Stimme",
+                  "lemma": "Stimme",
+                  "pos": "noun",
+                  "meaning": "voice"
                 }
               ]
             }
@@ -3467,6 +5393,12 @@ export const fidelioAct2: Act = {
                   "meaning": "it (the voice)"
                 },
                 {
+                  "word": "dringt",
+                  "lemma": "dringen",
+                  "pos": "verb",
+                  "meaning": "pierces"
+                },
+                {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
@@ -3477,6 +5409,24 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Tiefe",
+                  "lemma": "Tiefe",
+                  "pos": "noun",
+                  "meaning": "depths"
+                },
+                {
+                  "word": "des",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Herzens",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
                 }
               ]
             }
@@ -3534,10 +5484,22 @@ export const fidelioAct2: Act = {
               "literal": "heaven has sent you to me.",
               "tokens": [
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
                   "meaning": "Heaven"
+                },
+                {
+                  "word": "hat",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "has"
                 },
                 {
                   "word": "euch",
@@ -3565,6 +5527,18 @@ export const fidelioAct2: Act = {
               "literal": "Oh, thank you! You've sweetly refreshed me;",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks"
+                },
+                {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
@@ -3581,6 +5555,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
+                },
+                {
+                  "word": "süß",
+                  "lemma": "süß",
+                  "pos": "adverb",
+                  "meaning": "sweetly"
+                },
+                {
+                  "word": "erquickt",
+                  "lemma": "erquicken",
+                  "pos": "verb",
+                  "meaning": "refreshed"
                 }
               ]
             },
@@ -3590,10 +5576,34 @@ export const fidelioAct2: Act = {
               "literal": "I can never repay this kindness.",
               "tokens": [
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Wohltat",
                   "lemma": "Wohltat",
                   "pos": "noun",
                   "meaning": "kindness"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "vergelten",
@@ -3624,6 +5634,12 @@ export const fidelioAct2: Act = {
                   "meaning": "I"
                 },
                 {
+                  "word": "labt",
+                  "lemma": "laben",
+                  "pos": "verb",
+                  "meaning": "comforted"
+                },
+                {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
@@ -3640,6 +5656,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "armen",
+                  "lemma": "arm",
+                  "pos": "adjective",
+                  "meaning": "poor"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             },
@@ -3677,6 +5705,18 @@ export const fidelioAct2: Act = {
                   "lemma": "um",
                   "pos": "preposition",
                   "meaning": "for"
+                },
+                {
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him"
+                },
+                {
+                  "word": "getan",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "over"
                 }
               ]
             }
@@ -3732,10 +5772,34 @@ export const fidelioAct2: Act = {
               "literal": "It surges with joy and sharp pain!",
               "tokens": [
                 {
+                  "word": "Es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "wogt",
                   "lemma": "wogen",
                   "pos": "verb",
                   "meaning": "surges"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "Freud",
+                  "lemma": "Freude",
+                  "pos": "noun",
+                  "meaning": "joy"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "scharfem Schmerz",
@@ -3767,6 +5831,12 @@ export const fidelioAct2: Act = {
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -3783,6 +5853,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Jüngling",
                   "pos": "noun",
                   "meaning": "young man"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             },
@@ -3792,10 +5868,28 @@ export const fidelioAct2: Act = {
               "literal": "and this man shows emotion too.",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Rührung",
                   "lemma": "Rührung",
                   "pos": "noun",
                   "meaning": "emotion"
+                },
+                {
+                  "word": "zeigt",
+                  "lemma": "zeigen",
+                  "pos": "verb",
+                  "meaning": "shows"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
                 },
                 {
                   "word": "dieser Mann",
@@ -3812,6 +5906,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh God, you send me hope",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Gott",
                   "lemma": "Gott",
                   "pos": "noun",
@@ -3824,10 +5924,22 @@ export const fidelioAct2: Act = {
                   "meaning": "you"
                 },
                 {
+                  "word": "sendest",
+                  "lemma": "senden",
+                  "pos": "verb",
+                  "meaning": "send"
+                },
+                {
                   "word": "Hoffnung",
                   "lemma": "Hoffnung",
                   "pos": "noun",
                   "meaning": "hope"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 }
               ]
             },
@@ -3859,6 +5971,18 @@ export const fidelioAct2: Act = {
                   "lemma": "noch",
                   "pos": "adverb",
                   "meaning": "yet"
+                },
+                {
+                  "word": "gewinnen",
+                  "lemma": "gewinnen",
+                  "pos": "verb",
+                  "meaning": "win over"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
                 }
               ]
             }
@@ -3914,6 +6038,12 @@ export const fidelioAct2: Act = {
               "literal": "the solemn, anxious hour is beckoning",
               "tokens": [
                 {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "hehre",
                   "lemma": "hehr",
                   "pos": "adjective",
@@ -3924,6 +6054,12 @@ export const fidelioAct2: Act = {
                   "lemma": "bange",
                   "pos": "adjective",
                   "meaning": "anxious"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
                 },
                 {
                   "word": "winkt",
@@ -3939,16 +6075,40 @@ export const fidelioAct2: Act = {
               "literal": "that brings me either death or rescue.",
               "tokens": [
                 {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
                   "word": "Tod",
                   "lemma": "Tod",
                   "pos": "noun",
                   "meaning": "death"
                 },
                 {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "oder",
+                  "lemma": "oder",
+                  "pos": "conjunction",
+                  "meaning": "or"
+                },
+                {
                   "word": "Rettung",
                   "lemma": "Rettung",
                   "pos": "noun",
                   "meaning": "deliverance"
+                },
+                {
+                  "word": "bringt",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "brings"
                 }
               ]
             }
@@ -3973,6 +6133,12 @@ export const fidelioAct2: Act = {
                   "meaning": "I"
                 },
                 {
+                  "word": "tu",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "do"
+                },
+                {
                   "word": "was",
                   "lemma": "was",
                   "pos": "pronoun",
@@ -3989,6 +6155,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Pflicht",
                   "pos": "noun",
                   "meaning": "duty"
+                },
+                {
+                  "word": "gebeut",
+                  "lemma": "gebieten",
+                  "pos": "verb",
+                  "meaning": "commands"
                 }
               ]
             },
@@ -4004,6 +6176,12 @@ export const fidelioAct2: Act = {
                   "meaning": "yet"
                 },
                 {
+                  "word": "hass",
+                  "lemma": "hassen",
+                  "pos": "verb",
+                  "meaning": "hate"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -4014,6 +6192,12 @@ export const fidelioAct2: Act = {
                   "lemma": "all",
                   "pos": "verb",
                   "meaning": "all"
+                },
+                {
+                  "word": "Grausamkeit",
+                  "lemma": "Grausamkeit",
+                  "pos": "noun",
+                  "meaning": "cruelty"
                 }
               ]
             }
@@ -4032,6 +6216,18 @@ export const fidelioAct2: Act = {
               "literal": "This little piece of bread—yes, for two days",
               "tokens": [
                 {
+                  "word": "Dies",
+                  "lemma": "dies",
+                  "pos": "pronoun",
+                  "meaning": "this"
+                },
+                {
+                  "word": "Stückchen",
+                  "lemma": "Stückchen",
+                  "pos": "noun",
+                  "meaning": "little piece"
+                },
+                {
                   "word": "Brot",
                   "lemma": "Brot",
                   "pos": "noun",
@@ -4048,6 +6244,18 @@ export const fidelioAct2: Act = {
                   "lemma": "seit",
                   "pos": "verb",
                   "meaning": "since"
+                },
+                {
+                  "word": "zwei",
+                  "lemma": "zwei",
+                  "pos": "adjective",
+                  "meaning": "two"
+                },
+                {
+                  "word": "Tagen",
+                  "lemma": "Tag",
+                  "pos": "noun",
+                  "meaning": "days"
                 }
               ]
             },
@@ -4056,6 +6264,12 @@ export const fidelioAct2: Act = {
               "original": "trag' ich es immer schon bei mir.",
               "literal": "I've kept it with me all along.",
               "tokens": [
+                {
+                  "word": "trag",
+                  "lemma": "tragen",
+                  "pos": "verb",
+                  "meaning": "carry"
+                },
                 {
                   "word": "ich",
                   "lemma": "ich",
@@ -4079,6 +6293,18 @@ export const fidelioAct2: Act = {
                   "lemma": "schon",
                   "pos": "adverb",
                   "meaning": "already"
+                },
+                {
+                  "word": "bei",
+                  "lemma": "bei",
+                  "pos": "preposition",
+                  "meaning": "by"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 }
               ]
             }
@@ -4117,6 +6343,18 @@ export const fidelioAct2: Act = {
                   "lemma": "doch",
                   "pos": "particle",
                   "meaning": "yet"
+                },
+                {
+                  "word": "sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "tell"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 }
               ]
             },
@@ -4132,6 +6370,18 @@ export const fidelioAct2: Act = {
                   "meaning": "the"
                 },
                 {
+                  "word": "hieße",
+                  "lemma": "heißen",
+                  "pos": "verb",
+                  "meaning": "would mean"
+                },
+                {
+                  "word": "wirklich",
+                  "lemma": "wirklich",
+                  "pos": "adverb",
+                  "meaning": "really"
+                },
+                {
                   "word": "zu",
                   "lemma": "zu",
                   "pos": "adverb",
@@ -4142,6 +6392,12 @@ export const fidelioAct2: Act = {
                   "lemma": "viel",
                   "pos": "adverb",
                   "meaning": "much"
+                },
+                {
+                  "word": "wagen",
+                  "lemma": "wagen",
+                  "pos": "verb",
+                  "meaning": "risk"
                 }
               ]
             }
@@ -4170,6 +6426,12 @@ export const fidelioAct2: Act = {
                   "meaning": "you (formal, archaic)"
                 },
                 {
+                  "word": "labtet",
+                  "lemma": "laben",
+                  "pos": "verb",
+                  "meaning": "would comfort"
+                },
+                {
                   "word": "gern",
                   "lemma": "gern",
                   "pos": "adverb",
@@ -4180,6 +6442,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "armen",
+                  "lemma": "arm",
+                  "pos": "adjective",
+                  "meaning": "poor"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             }
@@ -4268,6 +6542,18 @@ export const fidelioAct2: Act = {
                   "lemma": "um",
                   "pos": "preposition",
                   "meaning": "for"
+                },
+                {
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him"
+                },
+                {
+                  "word": "getan",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "over"
                 }
               ]
             }
@@ -4290,16 +6576,28 @@ export const fidelioAct2: Act = {
                   "meaning": "So be it"
                 },
                 {
-                  "word": "wagen",
-                  "lemma": "wagen",
-                  "pos": "verb",
-                  "meaning": "risk"
-                },
-                {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "interjection",
                   "meaning": "yes"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "kannst",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "wagen",
+                  "lemma": "wagen",
+                  "pos": "verb",
+                  "meaning": "risk"
                 }
               ]
             }
@@ -4316,16 +6614,46 @@ export const fidelioAct2: Act = {
               "literal": "Here, take the bread, you poor man!",
               "tokens": [
                 {
+                  "word": "Da",
+                  "lemma": "da",
+                  "pos": "adverb",
+                  "meaning": "here"
+                },
+                {
                   "word": "nimm",
                   "lemma": "nehmen",
                   "pos": "verb",
                   "meaning": "take"
                 },
                 {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Brot",
                   "lemma": "Brot",
                   "pos": "noun",
                   "meaning": "bread"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "armer",
+                  "lemma": "arm",
+                  "pos": "adjective",
+                  "meaning": "poor"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             }
@@ -4343,6 +6671,18 @@ export const fidelioAct2: Act = {
               "original": "O, Dank dir, Dank! O Dank!",
               "literal": "Oh, thank you, thank you! Oh, thank you!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks"
+                },
                 {
                   "word": "dir",
                   "lemma": "du",
@@ -4379,6 +6719,18 @@ export const fidelioAct2: Act = {
                   "lemma": "in",
                   "pos": "preposition",
                   "meaning": "in"
+                },
+                {
+                  "word": "besser'n",
+                  "lemma": "gut",
+                  "pos": "adjective",
+                  "meaning": "better"
+                },
+                {
+                  "word": "Welten",
+                  "lemma": "Welt",
+                  "pos": "noun",
+                  "meaning": "worlds"
                 }
               ]
             },
@@ -4416,6 +6768,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "to me (dat.)"
+                },
+                {
+                  "word": "geschickt",
+                  "lemma": "schicken",
+                  "pos": "verb",
+                  "meaning": "sent"
                 }
               ]
             },
@@ -4424,6 +6782,18 @@ export const fidelioAct2: Act = {
               "original": "O Dank! Ihr habt mich süß erquickt.",
               "literal": "Oh, thank you! You've sweetly refreshed me.",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks"
+                },
                 {
                   "word": "Ihr",
                   "lemma": "ihr",
@@ -4441,6 +6811,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
+                },
+                {
+                  "word": "süß",
+                  "lemma": "süß",
+                  "pos": "adverb",
+                  "meaning": "sweetly"
+                },
+                {
+                  "word": "erquickt",
+                  "lemma": "erquicken",
+                  "pos": "verb",
+                  "meaning": "refreshed"
                 }
               ]
             }
@@ -4467,6 +6849,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Himmel",
                   "pos": "noun",
                   "meaning": "heaven"
+                },
+                {
+                  "word": "schicke",
+                  "lemma": "schicken",
+                  "pos": "verb",
+                  "meaning": "may send"
                 },
                 {
                   "word": "Rettung",
@@ -4506,10 +6894,22 @@ export const fidelioAct2: Act = {
                   "meaning": "to me (dat.)"
                 },
                 {
+                  "word": "hoher",
+                  "lemma": "hoch",
+                  "pos": "adjective",
+                  "meaning": "great"
+                },
+                {
                   "word": "Lohn",
                   "lemma": "Lohn",
                   "pos": "noun",
                   "meaning": "reward"
+                },
+                {
+                  "word": "gewährt",
+                  "lemma": "gewähren",
+                  "pos": "verb",
+                  "meaning": "granted"
                 }
               ]
             }
@@ -4532,6 +6932,12 @@ export const fidelioAct2: Act = {
                   "meaning": "me (acc.)"
                 },
                 {
+                  "word": "rührte",
+                  "lemma": "rühren",
+                  "pos": "verb",
+                  "meaning": "moved"
+                },
+                {
                   "word": "oft",
                   "lemma": "oft",
                   "pos": "adverb",
@@ -4548,6 +6954,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Leiden",
                   "pos": "noun",
                   "meaning": "suffering"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             },
@@ -4579,6 +6991,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "to me (dat.)"
+                },
+                {
+                  "word": "streng",
+                  "lemma": "streng",
+                  "pos": "adverb",
+                  "meaning": "strictly"
+                },
+                {
+                  "word": "verwehrt",
+                  "lemma": "verwehren",
+                  "pos": "verb",
+                  "meaning": "forbidden"
                 }
               ]
             }
@@ -4602,6 +7026,12 @@ export const fidelioAct2: Act = {
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -4618,6 +7048,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Jüngling",
                   "pos": "noun",
                   "meaning": "young man"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             },
@@ -4627,10 +7063,28 @@ export const fidelioAct2: Act = {
               "literal": "and this man shows emotion too—",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Rührung",
                   "lemma": "Rührung",
                   "pos": "noun",
                   "meaning": "emotion"
+                },
+                {
+                  "word": "zeigt",
+                  "lemma": "zeigen",
+                  "pos": "verb",
+                  "meaning": "shows"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
                 },
                 {
                   "word": "dieser Mann",
@@ -4646,6 +7100,12 @@ export const fidelioAct2: Act = {
               "original": "o wenn ich sie gewinnen kann!",
               "literal": "oh, if only I can win them over!",
               "tokens": [
+                {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "wenn",
                   "lemma": "wenn",
@@ -4663,6 +7123,18 @@ export const fidelioAct2: Act = {
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "them"
+                },
+                {
+                  "word": "gewinnen",
+                  "lemma": "gewinnen",
+                  "pos": "verb",
+                  "meaning": "win over"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
                 }
               ]
             }
@@ -4685,6 +7157,12 @@ export const fidelioAct2: Act = {
                   "meaning": "you (formal, archaic)"
                 },
                 {
+                  "word": "labt't",
+                  "lemma": "laben",
+                  "pos": "verb",
+                  "meaning": "comforted"
+                },
+                {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
@@ -4701,6 +7179,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "armen",
+                  "lemma": "arm",
+                  "pos": "adjective",
+                  "meaning": "poor"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             }
@@ -4723,6 +7213,12 @@ export const fidelioAct2: Act = {
                   "meaning": "I"
                 },
                 {
+                  "word": "labt",
+                  "lemma": "laben",
+                  "pos": "verb",
+                  "meaning": "comforted"
+                },
+                {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
@@ -4739,6 +7235,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "armen",
+                  "lemma": "arm",
+                  "pos": "adjective",
+                  "meaning": "poor"
+                },
+                {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "man"
                 }
               ]
             },
@@ -4776,6 +7284,18 @@ export const fidelioAct2: Act = {
                   "lemma": "um",
                   "pos": "preposition",
                   "meaning": "for"
+                },
+                {
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him"
+                },
+                {
+                  "word": "getan",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "over"
                 }
               ]
             }
@@ -4822,6 +7342,30 @@ export const fidelioAct2: Act = {
                   "lemma": "gehen",
                   "pos": "verb",
                   "meaning": "go"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Signal",
+                  "lemma": "Signal",
+                  "pos": "noun",
+                  "meaning": "signal"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "geben",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
                 }
               ]
             }
@@ -4846,10 +7390,22 @@ export const fidelioAct2: Act = {
               "literal": "Oh God, give me courage and strength!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Gott",
                   "lemma": "Gott",
                   "pos": "noun",
                   "meaning": "God"
+                },
+                {
+                  "word": "gib",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "give"
                 },
                 {
                   "word": "mir",
@@ -4862,6 +7418,18 @@ export const fidelioAct2: Act = {
                   "lemma": "Mut",
                   "pos": "noun",
                   "meaning": "courage"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Kraft",
+                  "lemma": "Kraft",
+                  "pos": "noun",
+                  "meaning": "strength"
                 }
               ]
             }
@@ -4938,10 +7506,22 @@ export const fidelioAct2: Act = {
                   "meaning": "the"
                 },
                 {
+                  "word": "Vorbote",
+                  "lemma": "Vorbote",
+                  "pos": "noun",
+                  "meaning": "harbinger"
+                },
+                {
                   "word": "meines",
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "of my (gen.)"
+                },
+                {
+                  "word": "Todes",
+                  "lemma": "Tod",
+                  "pos": "noun",
+                  "meaning": "death"
                 }
               ]
             }
@@ -4972,6 +7552,12 @@ export const fidelioAct2: Act = {
                   "meaning": "no"
                 },
                 {
+                  "word": "Beruhige",
+                  "lemma": "beruhigen",
+                  "pos": "verb",
+                  "meaning": "calm down"
+                },
+                {
                   "word": "dich",
                   "lemma": "du",
                   "pos": "pronoun",
@@ -4982,6 +7568,12 @@ export const fidelioAct2: Act = {
                   "lemma": "lieb",
                   "pos": "adjective",
                   "meaning": "dear"
+                },
+                {
+                  "word": "Gefangener",
+                  "lemma": "Gefangene",
+                  "pos": "noun",
+                  "meaning": "prisoner"
                 }
               ]
             }
@@ -4998,10 +7590,58 @@ export const fidelioAct2: Act = {
               "literal": "Oh, my Leonore, am I never to see you again?",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "am to"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "nie wieder",
                   "lemma": "wieder",
                   "pos": "adverb",
                   "meaning": "never again"
+                },
+                {
+                  "word": "sehen",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
                 }
               ]
             }
@@ -5034,16 +7674,46 @@ export const fidelioAct2: Act = {
                   "meaning": "my"
                 },
                 {
+                  "word": "ganzes",
+                  "lemma": "ganz",
+                  "pos": "adjective",
+                  "meaning": "whole"
+                },
+                {
                   "word": "Herz",
                   "lemma": "Herz",
                   "pos": "noun",
                   "meaning": "heart"
                 },
                 {
+                  "word": "reißt",
+                  "lemma": "reißen",
+                  "pos": "verb",
+                  "meaning": "pulls"
+                },
+                {
                   "word": "mich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "toward"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him"
+                },
+                {
+                  "word": "hin",
+                  "lemma": "hin",
+                  "pos": "adverb",
+                  "meaning": "over"
                 }
               ]
             }
@@ -5074,6 +7744,12 @@ export const fidelioAct2: Act = {
                   "meaning": "calm"
                 },
                 {
+                  "word": "sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "tell"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -5086,10 +7762,52 @@ export const fidelioAct2: Act = {
                   "meaning": "to you (dat.)"
                 },
                 {
+                  "word": "Was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
+                },
+                {
+                  "word": "hören",
+                  "lemma": "hören",
+                  "pos": "verb",
+                  "meaning": "hear"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "sehen",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
                   "word": "magst",
                   "lemma": "mögen",
                   "pos": "verb",
                   "meaning": "may"
+                },
+                {
+                  "word": "vergiß",
+                  "lemma": "vergessen",
+                  "pos": "verb",
+                  "meaning": "forget"
                 },
                 {
                   "word": "nicht",
@@ -5102,6 +7820,30 @@ export const fidelioAct2: Act = {
                   "lemma": "daß",
                   "pos": "conjunction",
                   "meaning": "that"
+                },
+                {
+                  "word": "überall",
+                  "lemma": "überall",
+                  "pos": "adverb",
+                  "meaning": "everywhere"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Vorsehung",
+                  "lemma": "Vorsehung",
+                  "pos": "noun",
+                  "meaning": "Providence"
+                },
+                {
+                  "word": "herrscht",
+                  "lemma": "herrschen",
+                  "pos": "verb",
+                  "meaning": "rules"
                 },
                 {
                   "word": "Ja",
@@ -5206,6 +7948,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Ketten",
+                  "lemma": "Kette",
+                  "pos": "noun",
+                  "meaning": "chains"
+                },
+                {
+                  "word": "abnehmen",
+                  "lemma": "abnehmen",
+                  "pos": "verb",
+                  "meaning": "take off"
                 }
               ]
             }
@@ -5234,6 +7988,12 @@ export const fidelioAct2: Act = {
                   "meaning": "but"
                 },
                 {
+                  "word": "schließe",
+                  "lemma": "losschließen",
+                  "pos": "verb",
+                  "meaning": "unchain"
+                },
+                {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
@@ -5244,6 +8004,36 @@ export const fidelioAct2: Act = {
                   "lemma": "von",
                   "pos": "preposition",
                   "meaning": "from the"
+                },
+                {
+                  "word": "Stein",
+                  "lemma": "Stein",
+                  "pos": "noun",
+                  "meaning": "rock"
+                },
+                {
+                  "word": "los",
+                  "lemma": "los",
+                  "pos": "particle",
+                  "meaning": "loose"
+                },
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Zeit",
+                  "lemma": "Zeit",
+                  "pos": "noun",
+                  "meaning": "time"
+                },
+                {
+                  "word": "drängt",
+                  "lemma": "drängen",
+                  "pos": "verb",
+                  "meaning": "presses"
                 }
               ]
             }
@@ -5283,6 +8073,18 @@ export const fidelioAct2: Act = {
                   "meaning": "let him die (jussive)"
                 },
                 {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "should"
+                },
+                {
                   "word": "erst",
                   "lemma": "erst",
                   "pos": "adverb",
@@ -5293,12 +8095,6 @@ export const fidelioAct2: Act = {
                   "lemma": "wissen",
                   "pos": "verb",
                   "meaning": "to know"
-                },
-                {
-                  "word": "Doch",
-                  "lemma": "doch",
-                  "pos": "conjunction",
-                  "meaning": "yet"
                 }
               ],
               "grammarNote": "Jussive subjunctive I expressing a lethal command."
@@ -5313,6 +8109,30 @@ export const fidelioAct2: Act = {
                   "lemma": "wer",
                   "pos": "pronoun",
                   "meaning": "whose"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "adjective",
+                  "meaning": "his"
+                },
+                {
+                  "word": "stolzes",
+                  "lemma": "stolz",
+                  "pos": "adjective",
+                  "meaning": "proud"
+                },
+                {
+                  "word": "Herz",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
                 },
                 {
                   "word": "zerfleischt",
@@ -5366,6 +8186,12 @@ export const fidelioAct2: Act = {
               "literal": "Look here! You didn't fool me!",
               "tokens": [
                 {
+                  "word": "Sieh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "look"
+                },
+                {
                   "word": "her",
                   "lemma": "her",
                   "pos": "adverb",
@@ -5388,6 +8214,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "getäuscht",
+                  "lemma": "täuschen",
+                  "pos": "verb",
+                  "meaning": "fooled"
                 }
               ]
             }
@@ -5406,6 +8244,12 @@ export const fidelioAct2: Act = {
               "literal": "Pizarro, whom you wanted to bring down,",
               "tokens": [
                 {
+                  "word": "Pizarro",
+                  "lemma": "Pizarro",
+                  "pos": "noun",
+                  "meaning": "Pizarro"
+                },
+                {
                   "word": "den",
                   "lemma": "der",
                   "pos": "verb",
@@ -5416,6 +8260,18 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "stürzen",
+                  "lemma": "stürzen",
+                  "pos": "verb",
+                  "meaning": "bring down"
+                },
+                {
+                  "word": "wolltest",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "wanted to"
                 }
               ]
             },
@@ -5425,6 +8281,12 @@ export const fidelioAct2: Act = {
               "literal": "Pizarro, whom you should have feared,",
               "tokens": [
                 {
+                  "word": "Pizarro",
+                  "lemma": "Pizarro",
+                  "pos": "noun",
+                  "meaning": "Pizarro"
+                },
+                {
                   "word": "den",
                   "lemma": "der",
                   "pos": "verb",
@@ -5435,6 +8297,18 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "fürchten",
+                  "lemma": "fürchten",
+                  "pos": "verb",
+                  "meaning": "fear"
+                },
+                {
+                  "word": "solltest",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "should have"
                 }
               ]
             },
@@ -5536,6 +8410,18 @@ export const fidelioAct2: Act = {
                   "lemma": "noch",
                   "pos": "adverb",
                   "meaning": "still"
+                },
+                {
+                  "word": "einmal",
+                  "lemma": "einmal",
+                  "pos": "adverb",
+                  "meaning": "once"
+                },
+                {
+                  "word": "ruf",
+                  "lemma": "rufen",
+                  "pos": "verb",
+                  "meaning": "call"
                 },
                 {
                   "word": "ich",
@@ -5679,6 +8565,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh God!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Gott",
                   "lemma": "Gott",
                   "pos": "noun",
@@ -5703,6 +8595,12 @@ export const fidelioAct2: Act = {
                   "lemma": "was",
                   "pos": "pronoun",
                   "meaning": "what"
+                },
+                {
+                  "word": "soll's",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "does it mean"
                 }
               ]
             }
@@ -5742,6 +8640,12 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "erst",
+                  "lemma": "erst",
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "diese",
@@ -5810,6 +8714,12 @@ export const fidelioAct2: Act = {
                   "lemma": "dein",
                   "pos": "verb",
                   "meaning": "your"
+                },
+                {
+                  "word": "Mörderlust",
+                  "lemma": "Mörderlust",
+                  "pos": "noun",
+                  "meaning": "lust for murder"
                 }
               ]
             }
@@ -5888,6 +8798,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh God!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Gott",
                   "lemma": "Gott",
                   "pos": "noun",
@@ -5908,10 +8824,28 @@ export const fidelioAct2: Act = {
               "literal": "He will be punished!",
               "tokens": [
                 {
+                  "word": "Er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall"
+                },
+                {
                   "word": "bestrafet",
                   "lemma": "bestrafen",
                   "pos": "verb",
                   "meaning": "punished (passive with sein)"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
                 }
               ]
             }
@@ -6031,10 +8965,22 @@ export const fidelioAct2: Act = {
                   "meaning": "yes"
                 },
                 {
+                  "word": "sieh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "look"
+                },
+                {
                   "word": "hier",
                   "lemma": "hier",
                   "pos": "adverb",
                   "meaning": "here"
+                },
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
                 }
               ]
             }
@@ -6049,7 +8995,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s4_c20_l1",
               "original": "Leonore!",
               "literal": "Leonore!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
+                }
+              ]
             }
           ]
         },
@@ -6326,6 +9279,12 @@ export const fidelioAct2: Act = {
                   "meaning": "what"
                 },
                 {
+                  "word": "unerhörter",
+                  "lemma": "unerhört",
+                  "pos": "adjective",
+                  "meaning": "unheard-of"
+                },
+                {
                   "word": "Mut",
                   "lemma": "Mut",
                   "pos": "noun",
@@ -6356,6 +9315,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Freude",
                   "pos": "noun",
                   "meaning": "joy"
+                },
+                {
+                  "word": "starrt",
+                  "lemma": "starren",
+                  "pos": "verb",
+                  "meaning": "freezes"
                 },
                 {
                   "word": "mein",
@@ -6390,6 +9355,12 @@ export const fidelioAct2: Act = {
                   "meaning": "to me (dat.)"
                 },
                 {
+                  "word": "starrt",
+                  "lemma": "starren",
+                  "pos": "verb",
+                  "meaning": "freezes"
+                },
+                {
                   "word": "vor",
                   "lemma": "vor",
                   "pos": "preposition",
@@ -6406,6 +9377,12 @@ export const fidelioAct2: Act = {
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my"
+                },
+                {
+                  "word": "Blut",
+                  "lemma": "Blut",
+                  "pos": "noun",
+                  "meaning": "blood"
                 }
               ]
             }
@@ -6512,6 +9489,12 @@ export const fidelioAct2: Act = {
               "literal": "Ha! Should I cower before a woman?",
               "tokens": [
                 {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
+                {
                   "word": "Soll",
                   "lemma": "sollen",
                   "pos": "verb",
@@ -6534,6 +9517,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "to a (dat.)"
+                },
+                {
+                  "word": "Weibe",
+                  "lemma": "Weib",
+                  "pos": "noun",
+                  "meaning": "woman"
+                },
+                {
+                  "word": "beben",
+                  "lemma": "beben",
+                  "pos": "verb",
+                  "meaning": "tremble"
                 }
               ]
             },
@@ -6547,6 +9542,12 @@ export const fidelioAct2: Act = {
                   "lemma": "so",
                   "pos": "adverb",
                   "meaning": "then"
+                },
+                {
+                  "word": "opfr",
+                  "lemma": "opfern",
+                  "pos": "verb",
+                  "meaning": "sacrifice"
                 },
                 {
                   "word": "ich",
@@ -6565,6 +9566,12 @@ export const fidelioAct2: Act = {
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "to my (dat.)"
+                },
+                {
+                  "word": "Grimm",
+                  "lemma": "Grimm",
+                  "pos": "noun",
+                  "meaning": "fury"
                 }
               ]
             },
@@ -6573,6 +9580,12 @@ export const fidelioAct2: Act = {
               "original": "Geteilt hast du mit ihm das Leben,",
               "literal": "You shared life with him,",
               "tokens": [
+                {
+                  "word": "Geteilt",
+                  "lemma": "teilen",
+                  "pos": "verb",
+                  "meaning": "shared"
+                },
                 {
                   "word": "hast",
                   "lemma": "haben",
@@ -6596,6 +9609,18 @@ export const fidelioAct2: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "to him"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Leben",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
                 }
               ]
             },
@@ -6633,6 +9658,18 @@ export const fidelioAct2: Act = {
                   "lemma": "Tod",
                   "pos": "noun",
                   "meaning": "death"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 }
               ]
             }
@@ -6686,22 +9723,40 @@ export const fidelioAct2: Act = {
               "literal": "you must pierce this breast first!",
               "tokens": [
                 {
-                  "word": "mußt",
-                  "lemma": "müssen",
-                  "pos": "verb",
-                  "meaning": "must"
-                },
-                {
                   "word": "du",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
+                  "word": "durchbohren",
+                  "lemma": "durchbohren",
+                  "pos": "verb",
+                  "meaning": "pierce"
+                },
+                {
+                  "word": "mußt",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "erst",
+                  "lemma": "erst",
+                  "pos": "adverb",
+                  "meaning": "first"
+                },
+                {
                   "word": "diese",
                   "lemma": "dieser",
                   "pos": "verb",
                   "meaning": "this"
+                },
+                {
+                  "word": "Brust",
+                  "lemma": "Brust",
+                  "pos": "noun",
+                  "meaning": "breast"
                 }
               ]
             }
@@ -6732,10 +9787,34 @@ export const fidelioAct2: Act = {
                   "meaning": "a (masc. acc.)"
                 },
                 {
+                  "word": "Laut",
+                  "lemma": "Laut",
+                  "pos": "noun",
+                  "meaning": "sound"
+                },
+                {
                   "word": "und",
                   "lemma": "und",
                   "pos": "conjunction",
                   "meaning": "and"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "tot",
+                  "lemma": "tot",
+                  "pos": "adjective",
+                  "meaning": "dead"
                 }
               ]
             }
@@ -6754,10 +9833,40 @@ export const fidelioAct2: Act = {
               "literal": "Ah! You're saved! Great God!",
               "tokens": [
                 {
+                  "word": "Ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
                   "word": "gerettet",
                   "lemma": "retten",
                   "pos": "verb",
                   "meaning": "saved"
+                },
+                {
+                  "word": "Großer",
+                  "lemma": "groß",
+                  "pos": "adjective",
+                  "meaning": "great"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
                 }
               ]
             }
@@ -6802,6 +9911,12 @@ export const fidelioAct2: Act = {
                   "lemma": "groß",
                   "pos": "adjective",
                   "meaning": "great"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
                 }
               ]
             }
@@ -6817,6 +9932,18 @@ export const fidelioAct2: Act = {
               "original": "Ha! Der Minister! Höll' und Tod!",
               "literal": "Ha! The Minister! Hell and death!",
               "tokens": [
+                {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
+                {
+                  "word": "Der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "Minister",
                   "lemma": "Minister",
@@ -6845,6 +9972,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh! What is that? Righteous God!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Was",
                   "lemma": "was",
                   "pos": "pronoun",
@@ -6861,6 +9994,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Gerechter",
+                  "lemma": "gerecht",
+                  "pos": "adjective",
+                  "meaning": "righteous"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
                 }
               ]
             }
@@ -6897,16 +10042,52 @@ export const fidelioAct2: Act = {
                   "meaning": "father"
                 },
                 {
+                  "word": "Rocco",
+                  "lemma": "Rocco",
+                  "pos": "noun",
+                  "meaning": "Rocco"
+                },
+                {
                   "word": "Der",
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the"
                 },
                 {
+                  "word": "Herr",
+                  "lemma": "Herr",
+                  "pos": "noun",
+                  "meaning": "lord"
+                },
+                {
+                  "word": "Minister",
+                  "lemma": "Minister",
+                  "pos": "noun",
+                  "meaning": "minister"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "angekommen",
+                  "lemma": "ankommen",
+                  "pos": "verb",
+                  "meaning": "arrived"
+                },
+                {
                   "word": "Sein",
                   "lemma": "sein",
                   "pos": "pronoun",
                   "meaning": "his"
+                },
+                {
+                  "word": "Gefolge",
+                  "lemma": "Gefolge",
+                  "pos": "noun",
+                  "meaning": "retinue"
                 },
                 {
                   "word": "wartet",
@@ -6919,6 +10100,18 @@ export const fidelioAct2: Act = {
                   "lemma": "schon",
                   "pos": "adverb",
                   "meaning": "already"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
+                  "word": "Schloßhof",
+                  "lemma": "Schlosshof",
+                  "pos": "noun",
+                  "meaning": "castle courtyard"
                 }
               ]
             }
@@ -6936,6 +10129,12 @@ export const fidelioAct2: Act = {
               "original": "Gelobt sei Gott!",
               "literal": "Praise be to God!",
               "tokens": [
+                {
+                  "word": "Gelobt",
+                  "lemma": "loben",
+                  "pos": "verb",
+                  "meaning": "praised"
+                },
                 {
                   "word": "sei",
                   "lemma": "sein",
@@ -6971,6 +10170,18 @@ export const fidelioAct2: Act = {
                   "meaning": "we"
                 },
                 {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "kommen",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "to come"
+                },
+                {
                   "word": "kommen",
                   "lemma": "kommen",
                   "pos": "verb",
@@ -6983,16 +10194,16 @@ export const fidelioAct2: Act = {
                   "meaning": "yes"
                 },
                 {
-                  "word": "wir",
-                  "lemma": "wir",
-                  "pos": "pronoun",
-                  "meaning": "we"
+                  "word": "augenblicklich",
+                  "lemma": "augenblicklich",
+                  "pos": "adverb",
+                  "meaning": "immediately"
                 },
                 {
-                  "word": "kommen",
-                  "lemma": "kommen",
-                  "pos": "verb",
-                  "meaning": "to come"
+                  "word": "Und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "diese",
@@ -7013,10 +10224,22 @@ export const fidelioAct2: Act = {
                   "meaning": "with"
                 },
                 {
+                  "word": "Fackeln",
+                  "lemma": "Fackel",
+                  "pos": "noun",
+                  "meaning": "torches"
+                },
+                {
                   "word": "sollen",
                   "lemma": "sollen",
                   "pos": "verb",
                   "meaning": "should"
+                },
+                {
+                  "word": "heruntersteigen",
+                  "lemma": "heruntersteigen",
+                  "pos": "verb",
+                  "meaning": "come down"
                 },
                 {
                   "word": "den",
@@ -7025,10 +10248,22 @@ export const fidelioAct2: Act = {
                   "meaning": "the"
                 },
                 {
+                  "word": "Herrn",
+                  "lemma": "Herr",
+                  "pos": "noun",
+                  "meaning": "lord"
+                },
+                {
                   "word": "Gouverneur",
                   "lemma": "Gouverneur",
                   "pos": "noun",
                   "meaning": "governor"
+                },
+                {
+                  "word": "hinaufbegleiten",
+                  "lemma": "hinaufbegleiten",
+                  "pos": "verb",
+                  "meaning": "escort upstairs"
                 }
               ]
             }
@@ -7052,6 +10287,12 @@ export const fidelioAct2: Act = {
               "original": "Es schlägt der Rache Stunde!",
               "literal": "The hour of vengeance is striking!",
               "tokens": [
+                {
+                  "word": "Es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
                 {
                   "word": "schlägt",
                   "lemma": "schlagen",
@@ -7110,6 +10351,12 @@ export const fidelioAct2: Act = {
               "literal": "The hour of vengeance is striking!",
               "tokens": [
                 {
+                  "word": "Es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "schlägt",
                   "lemma": "schlagen",
                   "pos": "verb",
@@ -7128,6 +10375,18 @@ export const fidelioAct2: Act = {
               "original": "Ich soll gerettet sein!",
               "literal": "I'm going to be saved!",
               "tokens": [
+                {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "am to"
+                },
                 {
                   "word": "gerettet sein",
                   "lemma": "retten",
@@ -7153,6 +10412,18 @@ export const fidelioAct2: Act = {
                   "lemma": "verfluchen",
                   "pos": "noun",
                   "meaning": "Cursed be it"
+                },
+                {
+                  "word": "diese",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
                 }
               ]
             },
@@ -7166,6 +10437,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the"
+                },
+                {
+                  "word": "Heuchler",
+                  "lemma": "Heuchler",
+                  "pos": "noun",
+                  "meaning": "hypocrites"
+                },
+                {
+                  "word": "spotten",
+                  "lemma": "spotten",
+                  "pos": "verb",
+                  "meaning": "mock"
                 },
                 {
                   "word": "mein",
@@ -7188,6 +10471,18 @@ export const fidelioAct2: Act = {
               "literal": "Oh, terrifying hour,",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "fürchterliche",
+                  "lemma": "fürchterlich",
+                  "pos": "adjective",
+                  "meaning": "terrifying"
+                },
+                {
                   "word": "Stunde",
                   "lemma": "Stunde",
                   "pos": "noun",
@@ -7200,6 +10495,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott, was wartet mein?",
               "literal": "oh God, what awaits me?",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -7239,6 +10540,12 @@ export const fidelioAct2: Act = {
               "literal": "Despair will join forces",
               "tokens": [
                 {
+                  "word": "Verzweiflung",
+                  "lemma": "Verzweiflung",
+                  "pos": "noun",
+                  "meaning": "despair"
+                },
+                {
                   "word": "wird",
                   "lemma": "werden",
                   "pos": "verb",
@@ -7249,6 +10556,12 @@ export const fidelioAct2: Act = {
                   "lemma": "in",
                   "pos": "preposition",
                   "meaning": "in the"
+                },
+                {
+                  "word": "Bunde",
+                  "lemma": "Bund",
+                  "pos": "noun",
+                  "meaning": "league"
                 }
               ]
             },
@@ -7293,6 +10606,18 @@ export const fidelioAct2: Act = {
                   "lemma": "verfluchen",
                   "pos": "noun",
                   "meaning": "Cursed be it"
+                },
+                {
+                  "word": "diese",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
                 }
               ]
             },
@@ -7306,6 +10631,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the"
+                },
+                {
+                  "word": "Heuchler",
+                  "lemma": "Heuchler",
+                  "pos": "noun",
+                  "meaning": "hypocrites"
+                },
+                {
+                  "word": "spotten",
+                  "lemma": "spotten",
+                  "pos": "verb",
+                  "meaning": "mock"
                 },
                 {
                   "word": "mein",
@@ -7328,6 +10665,24 @@ export const fidelioAct2: Act = {
               "literal": "Love, joined with courage,",
               "tokens": [
                 {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
                   "word": "im Bunde",
                   "lemma": "Bund",
                   "pos": "noun",
@@ -7347,10 +10702,22 @@ export const fidelioAct2: Act = {
                   "meaning": "with"
                 },
                 {
+                  "word": "Mute",
+                  "lemma": "Mut",
+                  "pos": "noun",
+                  "meaning": "courage"
+                },
+                {
                   "word": "dich",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you (acc.)"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -7366,6 +10733,24 @@ export const fidelioAct2: Act = {
               "original": "Die Liebe wird im Bunde",
               "literal": "Love, joined with courage,",
               "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
                 {
                   "word": "im Bunde",
                   "lemma": "Bund",
@@ -7386,10 +10771,22 @@ export const fidelioAct2: Act = {
                   "meaning": "with"
                 },
                 {
+                  "word": "Mute",
+                  "lemma": "Mut",
+                  "pos": "noun",
+                  "meaning": "courage"
+                },
+                {
                   "word": "mich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             },
@@ -7474,10 +10871,34 @@ export const fidelioAct2: Act = {
               "literal": "I'll no longer be in league",
               "tokens": [
                 {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "will",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "want to"
+                },
+                {
                   "word": "nicht mehr",
                   "lemma": "mehr",
                   "pos": "verb",
                   "meaning": "no longer"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
+                  "word": "Bunde",
+                  "lemma": "Bund",
+                  "pos": "noun",
+                  "meaning": "league"
                 }
               ]
             },
@@ -7499,6 +10920,12 @@ export const fidelioAct2: Act = {
                   "meaning": "to this (dat.)"
                 },
                 {
+                  "word": "Wütrich",
+                  "lemma": "Wüterich",
+                  "pos": "noun",
+                  "meaning": "tyrant"
+                },
+                {
                   "word": "sein",
                   "lemma": "sein",
                   "pos": "verb",
@@ -7512,6 +10939,12 @@ export const fidelioAct2: Act = {
               "literal": "Oh, terrifying hour!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "fürchterliche Stunde",
                   "lemma": "Stunde",
                   "pos": "noun",
@@ -7524,6 +10957,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott, was wartet mein?",
               "literal": "Oh God, what awaits me?",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -7571,10 +11010,22 @@ export const fidelioAct2: Act = {
               "literal": "Oh, my Leonore, what have you done for me?",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "meine",
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my"
+                },
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
                 },
                 {
                   "word": "was",
@@ -7587,6 +11038,30 @@ export const fidelioAct2: Act = {
                   "lemma": "haben",
                   "pos": "verb",
                   "meaning": "have"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "für",
+                  "lemma": "für",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "getan",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "done"
                 }
               ]
             }
@@ -7619,6 +11094,12 @@ export const fidelioAct2: Act = {
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my"
+                },
+                {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
                 }
               ]
             }
@@ -7643,6 +11124,12 @@ export const fidelioAct2: Act = {
               "original": "O namenlose Freude!",
               "literal": "Oh, joy beyond words!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "namenlose",
                   "lemma": "namenlos",
@@ -7670,10 +11157,28 @@ export const fidelioAct2: Act = {
               "literal": "My husband against my heart!",
               "tokens": [
                 {
+                  "word": "Mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Mann",
                   "lemma": "Mann",
                   "pos": "noun",
                   "meaning": "husband"
+                },
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "against"
+                },
+                {
+                  "word": "meiner",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Brust",
@@ -7702,6 +11207,12 @@ export const fidelioAct2: Act = {
                   "meaning": "at"
                 },
                 {
+                  "word": "Leonorens",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore's"
+                },
+                {
                   "word": "Brust",
                   "lemma": "Brust",
                   "pos": "noun",
@@ -7728,6 +11239,12 @@ export const fidelioAct2: Act = {
                   "meaning": "after"
                 },
                 {
+                  "word": "unnennbaren",
+                  "lemma": "unnennbar",
+                  "pos": "adjective",
+                  "meaning": "unspeakable"
+                },
+                {
                   "word": "Leiden",
                   "lemma": "Leiden",
                   "pos": "noun",
@@ -7740,6 +11257,12 @@ export const fidelioAct2: Act = {
               "original": "so übergroße Lust!",
               "literal": "such overwhelming joy!",
               "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "such"
+                },
                 {
                   "word": "übergroße",
                   "lemma": "übergroß",
@@ -7767,6 +11290,36 @@ export const fidelioAct2: Act = {
               "literal": "You, back in my arms again!",
               "tokens": [
                 {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "wieder",
+                  "lemma": "wieder",
+                  "pos": "adverb",
+                  "meaning": "again"
+                },
+                {
+                  "word": "nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "meinen",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Armen",
                   "lemma": "Arm",
                   "pos": "noun",
@@ -7786,6 +11339,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott! Wie groß ist dein Erbarmen!",
               "literal": "Oh God! How great is your mercy!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -7809,6 +11368,18 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
+                  "word": "Erbarmen",
+                  "lemma": "Erbarmen",
+                  "pos": "noun",
+                  "meaning": "mercy"
                 }
               ]
             }
@@ -7824,6 +11395,18 @@ export const fidelioAct2: Act = {
               "original": "O Dank dir, Gott, für diese Lust!",
               "literal": "Oh, thank you, God, for this joy!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks"
+                },
                 {
                   "word": "dir",
                   "lemma": "du",
@@ -7841,6 +11424,18 @@ export const fidelioAct2: Act = {
                   "lemma": "für",
                   "pos": "preposition",
                   "meaning": "for"
+                },
+                {
+                  "word": "diese",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
+                },
+                {
+                  "word": "Lust",
+                  "lemma": "Lust",
+                  "pos": "noun",
+                  "meaning": "joy"
                 }
               ]
             }
@@ -7863,12 +11458,6 @@ export const fidelioAct2: Act = {
                   "meaning": "my"
                 },
                 {
-                  "word": "Mann",
-                  "lemma": "Mann",
-                  "pos": "noun",
-                  "meaning": "husband"
-                },
-                {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "verb",
@@ -7881,10 +11470,28 @@ export const fidelioAct2: Act = {
                   "meaning": "husband"
                 },
                 {
+                  "word": "Mann",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "husband"
+                },
+                {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
                   "meaning": "at"
+                },
+                {
+                  "word": "meiner",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Brust",
+                  "lemma": "Brust",
+                  "pos": "noun",
+                  "meaning": "heart"
                 }
               ]
             }
@@ -7907,12 +11514,6 @@ export const fidelioAct2: Act = {
                   "meaning": "my"
                 },
                 {
-                  "word": "Weib",
-                  "lemma": "Weib",
-                  "pos": "noun",
-                  "meaning": "wife"
-                },
-                {
                   "word": "mein",
                   "lemma": "mein",
                   "pos": "verb",
@@ -7925,10 +11526,28 @@ export const fidelioAct2: Act = {
                   "meaning": "wife"
                 },
                 {
+                  "word": "Weib",
+                  "lemma": "Weib",
+                  "pos": "noun",
+                  "meaning": "wife"
+                },
+                {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
                   "meaning": "at"
+                },
+                {
+                  "word": "meiner",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Brust",
+                  "lemma": "Brust",
+                  "pos": "noun",
+                  "meaning": "heart"
                 }
               ]
             },
@@ -7942,6 +11561,12 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "bist's",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are really it"
                 }
               ]
             }
@@ -7962,6 +11587,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "bin's",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am it"
                 }
               ]
             }
@@ -7977,6 +11608,12 @@ export const fidelioAct2: Act = {
               "original": "O himmlisches Entzücken!",
               "literal": "Oh, heavenly delight!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "himmlisches",
                   "lemma": "himmlisch",
@@ -7995,7 +11632,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s5_c11_l2",
               "original": "Leonore!",
               "literal": "Leonore!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
+                }
+              ]
             }
           ]
         },
@@ -8008,7 +11652,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s5_c12_l1",
               "original": "Florestan!",
               "literal": "Florestan!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
+                }
+              ]
             }
           ]
         },
@@ -8022,6 +11673,18 @@ export const fidelioAct2: Act = {
               "original": "O namenlose Freude,",
               "literal": "Oh, joy beyond words,",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "namenlose",
+                  "lemma": "namenlos",
+                  "pos": "adjective",
+                  "meaning": "wordless"
+                },
                 {
                   "word": "Freude",
                   "lemma": "Freude",
@@ -8042,6 +11705,12 @@ export const fidelioAct2: Act = {
                   "meaning": "after"
                 },
                 {
+                  "word": "unnennbaren",
+                  "lemma": "unnennbar",
+                  "pos": "adjective",
+                  "meaning": "unspeakable"
+                },
+                {
                   "word": "Leiden",
                   "lemma": "Leiden",
                   "pos": "noun",
@@ -8054,6 +11723,12 @@ export const fidelioAct2: Act = {
               "original": "so übergroße Lust!",
               "literal": "such overwhelming joy!",
               "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "such"
+                },
                 {
                   "word": "übergroße",
                   "lemma": "übergroß",
@@ -8167,10 +11842,34 @@ export const fidelioAct2: Act = {
               "literal": "as justice, allied with mercy,",
               "tokens": [
                 {
+                  "word": "Gerechtigkeit",
+                  "lemma": "Gerechtigkeit",
+                  "pos": "noun",
+                  "meaning": "justice"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
                   "word": "Huld",
                   "lemma": "Huld",
                   "pos": "noun",
                   "meaning": "mercy"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
+                  "word": "Bunde",
+                  "lemma": "Bund",
+                  "pos": "noun",
+                  "meaning": "alliance"
                 }
               ]
             },
@@ -8186,6 +11885,12 @@ export const fidelioAct2: Act = {
                   "meaning": "before"
                 },
                 {
+                  "word": "unseres",
+                  "lemma": "unser",
+                  "pos": "adjective",
+                  "meaning": "of our"
+                },
+                {
                   "word": "Grabes",
                   "lemma": "Grab",
                   "pos": "noun",
@@ -8196,6 +11901,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Tor",
                   "pos": "noun",
                   "meaning": "gate"
+                },
+                {
+                  "word": "erscheint",
+                  "lemma": "erscheinen",
+                  "pos": "verb",
+                  "meaning": "appears"
                 }
               ]
             }
@@ -8222,6 +11933,18 @@ export const fidelioAct2: Act = {
                   "lemma": "Wink",
                   "pos": "noun",
                   "meaning": "command"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Wille",
+                  "lemma": "Wille",
+                  "pos": "noun",
+                  "meaning": "will"
                 }
               ]
             },
@@ -8259,6 +11982,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "Armen",
+                  "lemma": "Arme",
+                  "pos": "noun",
+                  "meaning": "poor souls"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             },
@@ -8296,6 +12031,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Nacht",
                   "pos": "noun",
                   "meaning": "night"
+                },
+                {
+                  "word": "enthülle",
+                  "lemma": "enthüllen",
+                  "pos": "verb",
+                  "meaning": "uncover"
                 }
               ]
             },
@@ -8305,10 +12046,40 @@ export const fidelioAct2: Act = {
               "literal": "that enveloped everyone, black and heavy.",
               "tokens": [
                 {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "all",
+                  "lemma": "alle",
+                  "pos": "pronoun",
+                  "meaning": "everyone"
+                },
+                {
                   "word": "umfangen",
                   "lemma": "umfangen",
                   "pos": "verb",
                   "meaning": "enveloped"
+                },
+                {
+                  "word": "schwarz",
+                  "lemma": "schwarz",
+                  "pos": "adjective",
+                  "meaning": "black"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "schwer",
+                  "lemma": "schwer",
+                  "pos": "adjective",
+                  "meaning": "heavy"
                 }
               ]
             },
@@ -8336,10 +12107,22 @@ export const fidelioAct2: Act = {
                   "meaning": "longer"
                 },
                 {
+                  "word": "kniet",
+                  "lemma": "niederknien",
+                  "pos": "verb",
+                  "meaning": "kneel"
+                },
+                {
                   "word": "sklavisch",
                   "lemma": "sklavisch",
                   "pos": "adverb",
                   "meaning": "slavishly"
+                },
+                {
+                  "word": "nieder",
+                  "lemma": "nieder",
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             },
@@ -8365,6 +12148,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "to me (dat.)"
+                },
+                {
+                  "word": "fern",
+                  "lemma": "fern",
+                  "pos": "adjective",
+                  "meaning": "far"
                 }
               ]
             },
@@ -8378,6 +12167,12 @@ export const fidelioAct2: Act = {
                   "lemma": "es",
                   "pos": "pronoun",
                   "meaning": "it"
+                },
+                {
+                  "word": "sucht",
+                  "lemma": "suchen",
+                  "pos": "verb",
+                  "meaning": "seeks"
                 },
                 {
                   "word": "der",
@@ -8396,6 +12191,12 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "his"
+                },
+                {
+                  "word": "Brüder",
+                  "lemma": "Bruder",
+                  "pos": "noun",
+                  "meaning": "brothers"
                 }
               ]
             },
@@ -8404,6 +12205,24 @@ export const fidelioAct2: Act = {
               "original": "und kann er helfen, hilft er gern.",
               "literal": "and wherever he can help, he gladly helps.",
               "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "helfen",
+                  "lemma": "helfen",
+                  "pos": "verb",
+                  "meaning": "help"
+                },
                 {
                   "word": "hilft er gern",
                   "lemma": "helfen",
@@ -8460,6 +12279,24 @@ export const fidelioAct2: Act = {
                   "lemma": "Heil",
                   "pos": "noun",
                   "meaning": "hail"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
                 }
               ]
             }
@@ -8482,6 +12319,12 @@ export const fidelioAct2: Act = {
                   "meaning": "it"
                 },
                 {
+                  "word": "sucht",
+                  "lemma": "suchen",
+                  "pos": "verb",
+                  "meaning": "seeks"
+                },
+                {
                   "word": "der",
                   "lemma": "der",
                   "pos": "verb",
@@ -8498,6 +12341,12 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "his"
+                },
+                {
+                  "word": "Brüder",
+                  "lemma": "Bruder",
+                  "pos": "noun",
+                  "meaning": "brothers"
                 }
               ]
             },
@@ -8506,6 +12355,24 @@ export const fidelioAct2: Act = {
               "original": "und kann er helfen, hilft er gern.",
               "literal": "and wherever he can help, he gladly helps.",
               "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "helfen",
+                  "lemma": "helfen",
+                  "pos": "verb",
+                  "meaning": "help"
+                },
                 {
                   "word": "hilft er gern",
                   "lemma": "helfen",
@@ -8535,16 +12402,34 @@ export const fidelioAct2: Act = {
               "literal": "Come then! Help, help these poor souls!",
               "tokens": [
                 {
+                  "word": "Wohlan",
+                  "lemma": "wohlan",
+                  "pos": "interjection",
+                  "meaning": "come then"
+                },
+                {
                   "word": "So",
                   "lemma": "so",
                   "pos": "adverb",
                   "meaning": "then"
                 },
                 {
+                  "word": "helfet",
+                  "lemma": "helfen",
+                  "pos": "verb",
+                  "meaning": "help"
+                },
+                {
                   "word": "den",
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Armen",
+                  "lemma": "Arme",
+                  "pos": "noun",
+                  "meaning": "poor souls"
                 }
               ]
             }
@@ -8567,10 +12452,22 @@ export const fidelioAct2: Act = {
                   "meaning": "what"
                 },
                 {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
                   "word": "ich",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
                 }
               ]
             }
@@ -8682,6 +12579,12 @@ export const fidelioAct2: Act = {
                   "lemma": "all",
                   "pos": "noun",
                   "meaning": "all"
+                },
+                {
+                  "word": "Erbarmen",
+                  "lemma": "Erbarmen",
+                  "pos": "noun",
+                  "meaning": "mercy"
                 }
               ]
             },
@@ -8691,10 +12594,22 @@ export const fidelioAct2: Act = {
               "literal": "be granted to this couple!",
               "tokens": [
                 {
+                  "word": "vereine",
+                  "lemma": "vereinen",
+                  "pos": "verb",
+                  "meaning": "unite"
+                },
+                {
                   "word": "diesem",
                   "lemma": "dieser",
                   "pos": "verb",
                   "meaning": "to this (dat.)"
+                },
+                {
+                  "word": "Paare",
+                  "lemma": "Paar",
+                  "pos": "noun",
+                  "meaning": "couple"
                 },
                 {
                   "word": "sich",
@@ -8708,7 +12623,20 @@ export const fidelioAct2: Act = {
               "id": "a2_s6_c11_l3",
               "original": "Don Florestan ...",
               "literal": "Don Florestan...",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Don",
+                  "lemma": "Don",
+                  "pos": "noun",
+                  "meaning": "Don"
+                },
+                {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
+                }
+              ]
             }
           ]
         },
@@ -8750,16 +12678,16 @@ export const fidelioAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "Edle",
-                  "lemma": "edel",
-                  "pos": "adjective",
-                  "meaning": "noble"
-                },
-                {
                   "word": "der",
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Edle",
+                  "lemma": "edel",
+                  "pos": "adjective",
+                  "meaning": "noble"
                 },
                 {
                   "word": "für",
@@ -8772,6 +12700,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Wahrheit",
                   "pos": "noun",
                   "meaning": "truth"
+                },
+                {
+                  "word": "stritt",
+                  "lemma": "streiten",
+                  "pos": "verb",
+                  "meaning": "fought"
                 }
               ]
             }
@@ -8804,6 +12738,18 @@ export const fidelioAct2: Act = {
                   "lemma": "ohne",
                   "pos": "preposition",
                   "meaning": "without"
+                },
+                {
+                  "word": "Zahl",
+                  "lemma": "Zahl",
+                  "pos": "noun",
+                  "meaning": "number"
+                },
+                {
+                  "word": "erlitt",
+                  "lemma": "erleiden",
+                  "pos": "verb",
+                  "meaning": "suffered"
                 }
               ]
             }
@@ -8824,6 +12770,18 @@ export const fidelioAct2: Act = {
                   "lemma": "Freund",
                   "pos": "noun",
                   "meaning": "my friend"
+                },
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Totgeglaubte",
+                  "lemma": "Totgeglaubte",
+                  "pos": "noun",
+                  "meaning": "one thought dead"
                 }
               ]
             },
@@ -8861,6 +12819,12 @@ export const fidelioAct2: Act = {
                   "lemma": "vor",
                   "pos": "preposition",
                   "meaning": "before"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 }
               ]
             }
@@ -8883,16 +12847,34 @@ export const fidelioAct2: Act = {
                   "meaning": "yes"
                 },
                 {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
+                },
+                {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
+                  "word": "seht",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "him (acc.)"
+                },
+                {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             }
@@ -8913,6 +12895,12 @@ export const fidelioAct2: Act = {
                   "lemma": "und",
                   "pos": "conjunction",
                   "meaning": "and"
+                },
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
                 }
               ]
             }
@@ -8929,7 +12917,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s6_c17_l1",
               "original": "Leonore!",
               "literal": "Leonore!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Leonore",
+                  "lemma": "Leonore",
+                  "pos": "noun",
+                  "meaning": "Leonore"
+                }
+              ]
             }
           ]
         },
@@ -8948,6 +12943,36 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Frauen",
+                  "lemma": "Frau",
+                  "pos": "noun",
+                  "meaning": "of women"
+                },
+                {
+                  "word": "Zierde",
+                  "lemma": "Zierde",
+                  "pos": "noun",
+                  "meaning": "pride"
+                },
+                {
+                  "word": "führ",
+                  "lemma": "vorführen",
+                  "pos": "verb",
+                  "meaning": "present"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "vor",
+                  "lemma": "vor",
+                  "pos": "preposition",
+                  "meaning": "before"
                 }
               ]
             },
@@ -8967,6 +12992,12 @@ export const fidelioAct2: Act = {
                   "lemma": "kommen",
                   "pos": "verb",
                   "meaning": "came"
+                },
+                {
+                  "word": "hierher",
+                  "lemma": "hierher",
+                  "pos": "adverb",
+                  "meaning": "here"
                 }
               ]
             }
@@ -9100,6 +13131,24 @@ export const fidelioAct2: Act = {
               "literal": "and entered my service as a helper,",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "trat",
+                  "lemma": "treten",
+                  "pos": "verb",
+                  "meaning": "entered"
+                },
+                {
+                  "word": "als",
+                  "lemma": "als",
+                  "pos": "conjunction",
+                  "meaning": "as"
+                },
+                {
                   "word": "Knecht",
                   "lemma": "Knecht",
                   "pos": "noun",
@@ -9119,10 +13168,40 @@ export const fidelioAct2: Act = {
               "literal": "and gave such honest, faithful service",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "tat",
+                  "lemma": "tun",
+                  "pos": "verb",
+                  "meaning": "gave"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "such"
+                },
+                {
                   "word": "brave",
                   "lemma": "brav",
                   "pos": "adjective",
                   "meaning": "honest"
+                },
+                {
+                  "word": "treue",
+                  "lemma": "treu",
+                  "pos": "adjective",
+                  "meaning": "faithful"
+                },
+                {
+                  "word": "Dienste",
+                  "lemma": "Dienst",
+                  "pos": "noun",
+                  "meaning": "service"
                 }
               ]
             },
@@ -9160,6 +13239,12 @@ export const fidelioAct2: Act = {
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "her"
+                },
+                {
+                  "word": "erkor",
+                  "lemma": "erkiesen",
+                  "pos": "verb",
+                  "meaning": "chose"
                 }
               ]
             }
@@ -9176,6 +13261,18 @@ export const fidelioAct2: Act = {
               "literal": "Oh no! What am I hearing!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "weh",
+                  "lemma": "weh",
+                  "pos": "interjection",
+                  "meaning": "oh no"
+                },
+                {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -9186,6 +13283,24 @@ export const fidelioAct2: Act = {
                   "lemma": "was",
                   "pos": "pronoun",
                   "meaning": "what"
+                },
+                {
+                  "word": "vernimmt",
+                  "lemma": "vernehmen",
+                  "pos": "verb",
+                  "meaning": "hears"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Ohr",
+                  "lemma": "Ohr",
+                  "pos": "noun",
+                  "meaning": "ear"
                 }
               ]
             }
@@ -9202,10 +13317,40 @@ export const fidelioAct2: Act = {
               "literal": "This monster wanted, in this very hour,",
               "tokens": [
                 {
+                  "word": "Der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "this"
+                },
+                {
                   "word": "Unmensch",
                   "lemma": "Unmensch",
                   "pos": "noun",
                   "meaning": "monster"
+                },
+                {
+                  "word": "wollt",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "wanted"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "dieser",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
                 }
               ]
             },
@@ -9215,16 +13360,34 @@ export const fidelioAct2: Act = {
               "literal": "to carry out the murder of Florestan.",
               "tokens": [
                 {
+                  "word": "vollzieh'n",
+                  "lemma": "vollziehen",
+                  "pos": "verb",
+                  "meaning": "carry out"
+                },
+                {
                   "word": "an",
                   "lemma": "an",
                   "pos": "preposition",
                   "meaning": "at"
                 },
                 {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
+                },
+                {
                   "word": "den",
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Mord",
+                  "lemma": "Mord",
+                  "pos": "noun",
+                  "meaning": "murder"
                 }
               ]
             }
@@ -9240,6 +13403,12 @@ export const fidelioAct2: Act = {
               "original": "Vollzieh'n, mit ihm!",
               "literal": "Carry it out—with him!",
               "tokens": [
+                {
+                  "word": "Vollzieh'n",
+                  "lemma": "vollziehen",
+                  "pos": "verb",
+                  "meaning": "carry out"
+                },
                 {
                   "word": "mit",
                   "lemma": "mit",
@@ -9267,6 +13436,18 @@ export const fidelioAct2: Act = {
               "literal": "With us involved—",
               "tokens": [
                 {
+                  "word": "Mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "us"
+                },
+                {
                   "word": "im Bunde",
                   "lemma": "Bund",
                   "pos": "verb",
@@ -9289,6 +13470,12 @@ export const fidelioAct2: Act = {
               "literal": "only your arrival drove him away.",
               "tokens": [
                 {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
+                },
+                {
                   "word": "euer Kommen",
                   "lemma": "Kommen",
                   "pos": "noun",
@@ -9301,10 +13488,10 @@ export const fidelioAct2: Act = {
                   "meaning": "summoned away"
                 },
                 {
-                  "word": "nur",
-                  "lemma": "nur",
-                  "pos": "particle",
-                  "meaning": "only"
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him"
                 }
               ]
             }
@@ -9320,6 +13507,12 @@ export const fidelioAct2: Act = {
               "original": "Bestrafet sei der Bösewicht,",
               "literal": "Let the villain be punished",
               "tokens": [
+                {
+                  "word": "Bestrafet",
+                  "lemma": "bestrafen",
+                  "pos": "verb",
+                  "meaning": "punished"
+                },
                 {
                   "word": "sei",
                   "lemma": "sein",
@@ -9350,6 +13543,18 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the"
+                },
+                {
+                  "word": "Unschuld",
+                  "lemma": "Unschuld",
+                  "pos": "noun",
+                  "meaning": "innocence"
+                },
+                {
+                  "word": "unterdrückt",
+                  "lemma": "unterdrücken",
+                  "pos": "verb",
+                  "meaning": "oppresses"
                 }
               ]
             },
@@ -9399,6 +13604,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Schwert",
                   "pos": "noun",
                   "meaning": "sword"
+                },
+                {
+                  "word": "gezückt",
+                  "lemma": "zücken",
+                  "pos": "verb",
+                  "meaning": "drawn"
                 }
               ]
             }
@@ -9453,6 +13664,12 @@ export const fidelioAct2: Act = {
                   "lemma": "edel",
                   "pos": "adjective",
                   "meaning": "noble"
+                },
+                {
+                  "word": "Grab",
+                  "lemma": "Grab",
+                  "pos": "noun",
+                  "meaning": "grave"
                 }
               ]
             },
@@ -9466,6 +13683,12 @@ export const fidelioAct2: Act = {
                   "lemma": "jetzt",
                   "pos": "adverb",
                   "meaning": "now"
+                },
+                {
+                  "word": "nimm",
+                  "lemma": "abnehmen",
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "ihm",
@@ -9484,6 +13707,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Kette",
                   "pos": "noun",
                   "meaning": "chains"
+                },
+                {
+                  "word": "ab",
+                  "lemma": "ab",
+                  "pos": "particle",
+                  "meaning": "off"
                 }
               ]
             },
@@ -9497,6 +13726,12 @@ export const fidelioAct2: Act = {
                   "lemma": "doch",
                   "pos": "particle",
                   "meaning": "indeed (modal)"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "halten",
+                  "pos": "interjection",
+                  "meaning": "stop!"
                 },
                 {
                   "word": "Euch",
@@ -9517,10 +13752,10 @@ export const fidelioAct2: Act = {
                   "meaning": "lady"
                 },
                 {
-                  "word": "halt",
-                  "lemma": "halten",
-                  "pos": "interjection",
-                  "meaning": "stop!"
+                  "word": "allein",
+                  "lemma": "allein",
+                  "pos": "adverb",
+                  "meaning": "alone"
                 }
               ]
             },
@@ -9534,6 +13769,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "ziemt",
+                  "lemma": "ziemen",
+                  "pos": "verb",
+                  "meaning": "is fitting"
                 },
                 {
                   "word": "es",
@@ -9552,6 +13793,18 @@ export const fidelioAct2: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "him (acc.)"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -9567,6 +13820,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott! O welch' ein Augenblick!",
               "literal": "Oh God! Oh, what a moment!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -9584,6 +13843,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "a"
+                },
+                {
+                  "word": "Augenblick",
+                  "lemma": "Augenblick",
+                  "pos": "noun",
+                  "meaning": "moment"
                 }
               ]
             }
@@ -9600,10 +13865,22 @@ export const fidelioAct2: Act = {
               "literal": "Oh, unspeakably sweet happiness!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "unaussprechlich",
                   "lemma": "unaussprechlich",
                   "pos": "verb",
                   "meaning": "inexpressibly"
+                },
+                {
+                  "word": "süßes",
+                  "lemma": "süß",
+                  "pos": "adjective",
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Glück",
@@ -9624,6 +13901,36 @@ export const fidelioAct2: Act = {
               "original": "Gerecht, o Gott, ist dein Gericht!",
               "literal": "Just, oh God, is your judgment!",
               "tokens": [
+                {
+                  "word": "Gerecht",
+                  "lemma": "gerecht",
+                  "pos": "adjective",
+                  "meaning": "just"
+                },
+                {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "God"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
                 {
                   "word": "Gericht",
                   "lemma": "Gericht",
@@ -9651,16 +13958,16 @@ export const fidelioAct2: Act = {
                   "meaning": "you"
                 },
                 {
-                  "word": "prüfest",
-                  "lemma": "prüfest",
-                  "pos": "verb",
-                  "meaning": "test"
-                },
-                {
                   "word": "du",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "prüfest",
+                  "lemma": "prüfest",
+                  "pos": "verb",
+                  "meaning": "test"
                 },
                 {
                   "word": "verläßt",
@@ -9673,6 +13980,12 @@ export const fidelioAct2: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "us"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 }
               ]
             }
@@ -9688,6 +14001,12 @@ export const fidelioAct2: Act = {
               "original": "O Gott! O welch' ein Augenblick!",
               "literal": "Oh God! Oh, what a moment!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "Gott",
                   "lemma": "Gott",
@@ -9705,6 +14024,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "a"
+                },
+                {
+                  "word": "Augenblick",
+                  "lemma": "Augenblick",
+                  "pos": "noun",
+                  "meaning": "moment"
                 }
               ]
             },
@@ -9714,10 +14039,22 @@ export const fidelioAct2: Act = {
               "literal": "Oh, unspeakably sweet happiness!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "unaussprechlich",
                   "lemma": "unaussprechlich",
                   "pos": "verb",
                   "meaning": "inexpressibly"
+                },
+                {
+                  "word": "süßes",
+                  "lemma": "süß",
+                  "pos": "adjective",
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Glück",
@@ -9740,6 +14077,12 @@ export const fidelioAct2: Act = {
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "Gott",
                   "lemma": "Gott",
                   "pos": "noun",
@@ -9756,6 +14099,12 @@ export const fidelioAct2: Act = {
                   "lemma": "dein",
                   "pos": "verb",
                   "meaning": "your"
+                },
+                {
+                  "word": "Gericht",
+                  "lemma": "Gericht",
+                  "pos": "noun",
+                  "meaning": "judgment"
                 }
               ]
             },
@@ -9771,16 +14120,16 @@ export const fidelioAct2: Act = {
                   "meaning": "you"
                 },
                 {
-                  "word": "prüfest",
-                  "lemma": "prüfest",
-                  "pos": "verb",
-                  "meaning": "test"
-                },
-                {
                   "word": "du",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "prüfest",
+                  "lemma": "prüfest",
+                  "pos": "verb",
+                  "meaning": "test"
                 },
                 {
                   "word": "verläßt",
@@ -9793,6 +14142,12 @@ export const fidelioAct2: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "us"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 }
               ]
             }
@@ -9819,6 +14174,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "a"
+                },
+                {
+                  "word": "holdes",
+                  "lemma": "hold",
+                  "pos": "adjective",
+                  "meaning": "devoted"
                 },
                 {
                   "word": "Weib",
@@ -9852,6 +14213,12 @@ export const fidelioAct2: Act = {
                   "meaning": "in"
                 },
                 {
+                  "word": "unser'n",
+                  "lemma": "unser",
+                  "pos": "adjective",
+                  "meaning": "our"
+                },
+                {
                   "word": "Jubel",
                   "lemma": "jubel",
                   "pos": "noun",
@@ -9870,6 +14237,36 @@ export const fidelioAct2: Act = {
               "original": "Nie wird es zu hoch besungen,",
               "literal": "It can never be praised too highly,",
               "tokens": [
+                {
+                  "word": "Nie",
+                  "lemma": "nie",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too"
+                },
+                {
+                  "word": "hoch",
+                  "lemma": "hoch",
+                  "pos": "adverb",
+                  "meaning": "highly"
+                },
                 {
                   "word": "besungen",
                   "lemma": "besingen",
@@ -9895,6 +14292,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Gatte",
                   "pos": "noun",
                   "meaning": "of the husband"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -9911,6 +14314,12 @@ export const fidelioAct2: Act = {
               "literal": "Your faithfulness saved my life,",
               "tokens": [
                 {
+                  "word": "Deine",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "Treu'",
                   "lemma": "Treue",
                   "pos": "noun",
@@ -9921,6 +14330,18 @@ export const fidelioAct2: Act = {
                   "lemma": "erhalten",
                   "pos": "verb",
                   "meaning": "preserved"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "Leben",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
                 }
               ]
             },
@@ -9929,6 +14350,18 @@ export const fidelioAct2: Act = {
               "original": "Tugend schreckt den Bösewicht.",
               "literal": "virtue strikes terror into the wicked.",
               "tokens": [
+                {
+                  "word": "Tugend",
+                  "lemma": "Tugend",
+                  "pos": "noun",
+                  "meaning": "virtue"
+                },
+                {
+                  "word": "schreckt",
+                  "lemma": "schrecken",
+                  "pos": "verb",
+                  "meaning": "frightens"
+                },
                 {
                   "word": "den",
                   "lemma": "der",
@@ -9972,6 +14405,12 @@ export const fidelioAct2: Act = {
                   "lemma": "mein",
                   "pos": "verb",
                   "meaning": "my"
+                },
+                {
+                  "word": "Bestreben",
+                  "lemma": "Bestreben",
+                  "pos": "noun",
+                  "meaning": "efforts"
                 }
               ]
             },
@@ -9981,10 +14420,22 @@ export const fidelioAct2: Act = {
               "literal": "true love knows no fear.",
               "tokens": [
                 {
+                  "word": "wahre",
+                  "lemma": "wahr",
+                  "pos": "adjective",
+                  "meaning": "true"
+                },
+                {
                   "word": "Liebe",
                   "lemma": "Liebe",
                   "pos": "noun",
                   "meaning": "love"
+                },
+                {
+                  "word": "fürchtet",
+                  "lemma": "fürchten",
+                  "pos": "verb",
+                  "meaning": "fears"
                 },
                 {
                   "word": "nicht",
@@ -10019,10 +14470,22 @@ export const fidelioAct2: Act = {
                   "meaning": "with"
                 },
                 {
+                  "word": "hoher",
+                  "lemma": "hoch",
+                  "pos": "adjective",
+                  "meaning": "supreme"
+                },
+                {
                   "word": "Freude",
                   "lemma": "Freude",
                   "pos": "noun",
                   "meaning": "joy"
+                },
+                {
+                  "word": "Glut",
+                  "lemma": "Glut",
+                  "pos": "noun",
+                  "meaning": "glow"
                 }
               ]
             },
@@ -10058,6 +14521,18 @@ export const fidelioAct2: Act = {
               "literal": "Whoever has won such a wife,",
               "tokens": [
                 {
+                  "word": "Wer",
+                  "lemma": "wer",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "solches Weib",
                   "lemma": "Weib",
                   "pos": "noun",
@@ -10088,6 +14563,12 @@ export const fidelioAct2: Act = {
                   "lemma": "in",
                   "pos": "preposition",
                   "meaning": "in"
+                },
+                {
+                  "word": "unser'n",
+                  "lemma": "unser",
+                  "pos": "adjective",
+                  "meaning": "our"
                 },
                 {
                   "word": "Jubel",
@@ -10137,6 +14618,12 @@ export const fidelioAct2: Act = {
                   "lemma": "hoch",
                   "pos": "adjective",
                   "meaning": "high"
+                },
+                {
+                  "word": "besungen",
+                  "lemma": "besingen",
+                  "pos": "verb",
+                  "meaning": "praised"
                 }
               ]
             },
@@ -10156,6 +14643,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Gatte",
                   "pos": "noun",
                   "meaning": "of the husband"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -10170,6 +14663,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend ist es mir gelungen,",
               "literal": "Through love I succeeded",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10224,6 +14723,12 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             },
@@ -10232,6 +14737,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend sei es hoch besungen,",
               "literal": "Lovingly let it be praised to the skies:",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "sei",
                   "lemma": "sein",
@@ -10263,6 +14774,12 @@ export const fidelioAct2: Act = {
               "original": "Florestan ist wieder mein!",
               "literal": "Florestan is mine again!",
               "tokens": [
+                {
+                  "word": "Florestan",
+                  "lemma": "Florestan",
+                  "pos": "noun",
+                  "meaning": "Florestan"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10297,6 +14814,18 @@ export const fidelioAct2: Act = {
               "literal": "Whoever has won such a wife,",
               "tokens": [
                 {
+                  "word": "Wer",
+                  "lemma": "wer",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "solches Weib",
                   "lemma": "Weib",
                   "pos": "noun",
@@ -10329,6 +14858,12 @@ export const fidelioAct2: Act = {
                   "meaning": "in"
                 },
                 {
+                  "word": "unser'n",
+                  "lemma": "unser",
+                  "pos": "adjective",
+                  "meaning": "our"
+                },
+                {
                   "word": "Jubel",
                   "lemma": "jubel",
                   "pos": "noun",
@@ -10347,6 +14882,36 @@ export const fidelioAct2: Act = {
               "original": "Nie wird es zu hoch besungen,",
               "literal": "It can never be praised too highly,",
               "tokens": [
+                {
+                  "word": "Nie",
+                  "lemma": "nie",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too"
+                },
+                {
+                  "word": "hoch",
+                  "lemma": "hoch",
+                  "pos": "adverb",
+                  "meaning": "highly"
+                },
                 {
                   "word": "besungen",
                   "lemma": "besingen",
@@ -10372,6 +14937,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Gatte",
                   "pos": "noun",
                   "meaning": "of the husband"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -10398,6 +14969,12 @@ export const fidelioAct2: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "a"
+                },
+                {
+                  "word": "holdes",
+                  "lemma": "hold",
+                  "pos": "adjective",
+                  "meaning": "devoted"
                 },
                 {
                   "word": "Weib",
@@ -10431,6 +15008,12 @@ export const fidelioAct2: Act = {
                   "meaning": "in"
                 },
                 {
+                  "word": "unser'n",
+                  "lemma": "unser",
+                  "pos": "adjective",
+                  "meaning": "our"
+                },
+                {
                   "word": "Jubel",
                   "lemma": "jubel",
                   "pos": "noun",
@@ -10449,6 +15032,36 @@ export const fidelioAct2: Act = {
               "original": "Nie wird es zu hoch besungen,",
               "literal": "It can never be praised too highly,",
               "tokens": [
+                {
+                  "word": "Nie",
+                  "lemma": "nie",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too"
+                },
+                {
+                  "word": "hoch",
+                  "lemma": "hoch",
+                  "pos": "adverb",
+                  "meaning": "highly"
+                },
                 {
                   "word": "besungen",
                   "lemma": "besingen",
@@ -10474,6 +15087,12 @@ export const fidelioAct2: Act = {
                   "lemma": "Gatte",
                   "pos": "noun",
                   "meaning": "of the husband"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "to be"
                 }
               ]
             }
@@ -10489,6 +15108,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend ist es mir gelungen,",
               "literal": "Through love I succeeded",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10543,6 +15168,12 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -10558,6 +15189,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend ist es ihr gelungen,",
               "literal": "Through love she succeeded",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10612,6 +15249,12 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -10627,6 +15270,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend ist es dir gelungen,",
               "literal": "Through love you succeeded",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10681,6 +15330,12 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -10696,6 +15351,12 @@ export const fidelioAct2: Act = {
               "original": "Liebend ist es ihr gelungen,",
               "literal": "Through love she succeeded",
               "tokens": [
+                {
+                  "word": "Liebend",
+                  "lemma": "lieben",
+                  "pos": "adverb",
+                  "meaning": "lovingly"
+                },
                 {
                   "word": "ist",
                   "lemma": "sein",
@@ -10750,6 +15411,12 @@ export const fidelioAct2: Act = {
                   "lemma": "zu",
                   "pos": "adverb",
                   "meaning": "to"
+                },
+                {
+                  "word": "befrei'n",
+                  "lemma": "befreien",
+                  "pos": "verb",
+                  "meaning": "free"
                 }
               ]
             }
@@ -10765,6 +15432,36 @@ export const fidelioAct2: Act = {
               "original": "Nie wird es zu hoch besungen,",
               "literal": "It can never be praised too highly,",
               "tokens": [
+                {
+                  "word": "Nie",
+                  "lemma": "nie",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too"
+                },
+                {
+                  "word": "hoch",
+                  "lemma": "hoch",
+                  "pos": "adverb",
+                  "meaning": "highly"
+                },
                 {
                   "word": "besungen",
                   "lemma": "besingen",

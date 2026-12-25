@@ -247,10 +247,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "say"
                 },
                 {
+                  "word": "wo",
+                  "lemma": "wo",
+                  "pos": "adverb",
+                  "meaning": "where"
+                },
+                {
                   "word": "weilt",
                   "lemma": "weilen",
                   "pos": "verb",
                   "meaning": "lingers"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Sinn",
@@ -303,10 +315,22 @@ export const tannhaeuserAct1: Act = {
               "literal": "Oh, if only I could wake up now!",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "dass",
                   "lemma": "dass",
                   "pos": "conjunction",
                   "meaning": "that (wish: if only)"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "nun",
@@ -349,6 +373,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "me"
                 },
                 {
+                  "word": "was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "mühet",
                   "lemma": "mühen",
                   "pos": "verb",
@@ -369,6 +405,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "In my dream it seemed as if I heard",
               "tokens": [
                 {
+                  "word": "Im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "Traum",
                   "lemma": "Traum",
                   "pos": "noun",
@@ -385,6 +427,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "hören",
                   "pos": "verb",
                   "meaning": "as heard"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 }
               ],
               "grammarNote": "Impersonal construction 'war mir's' with comparative clause in Konjunktiv II."
@@ -394,6 +442,12 @@ export const tannhaeuserAct1: Act = {
               "original": "was meinem Ohr so lange fremd!",
               "literal": "what has been unfamiliar to my ears for so long!",
               "tokens": [
+                {
+                  "word": "was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
                 {
                   "word": "meinem Ohr",
                   "lemma": "Ohr",
@@ -421,10 +475,22 @@ export const tannhaeuserAct1: Act = {
               "literal": "As if I heard the joyful ringing of bells!",
               "tokens": [
                 {
+                  "word": "als",
+                  "lemma": "als",
+                  "pos": "conjunction",
+                  "meaning": "as if"
+                },
+                {
                   "word": "hörte",
                   "lemma": "hören",
                   "pos": "verb",
                   "meaning": "heard"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "der Glocken",
@@ -453,6 +519,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "Oh tell me, how long has it been since I heard them?",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "sag",
                   "lemma": "sagen",
                   "pos": "verb",
@@ -471,16 +543,16 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "have I heard it (hörte ich es)"
                 },
                 {
-                  "word": "nicht mehr",
-                  "lemma": "nicht mehr",
-                  "pos": "adverb",
-                  "meaning": "no longer"
-                },
-                {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
                   "meaning": "really (wistful modal)"
+                },
+                {
+                  "word": "nicht mehr",
+                  "lemma": "nicht mehr",
+                  "pos": "adverb",
+                  "meaning": "no longer"
                 }
               ],
               "grammarNote": "Modal particle 'doch' conveys emotional disbelief and longing."
@@ -498,6 +570,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Was fasst dich an?",
               "literal": "What has come over you?",
               "tokens": [
+                {
+                  "word": "Was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
                 {
                   "word": "fasst ... an",
                   "lemma": "anfassen",
@@ -572,6 +650,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "here"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "verweil'",
                   "lemma": "verweilen",
                   "pos": "verb",
@@ -585,6 +669,12 @@ export const tannhaeuserAct1: Act = {
               "original": "ich kann sie nicht ermessen:",
               "literal": "I cannot measure it:",
               "tokens": [
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
                 {
                   "word": "kann",
                   "lemma": "können",
@@ -636,6 +726,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "exist (es gibt)"
                 },
                 {
+                  "word": "für",
+                  "lemma": "für",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "nicht mehr",
                   "lemma": "nicht mehr",
                   "pos": "adverb",
@@ -668,6 +770,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "see"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "die Sonne",
                   "lemma": "Sonne",
                   "pos": "noun",
@@ -681,6 +789,18 @@ export const tannhaeuserAct1: Act = {
               "original": "nicht mehr des Himmels freundliche Gestirne;",
               "literal": "no longer the friendly stars of heaven;",
               "tokens": [
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "mehr",
+                  "lemma": "mehr",
+                  "pos": "adverb",
+                  "meaning": "more"
+                },
                 {
                   "word": "des Himmels",
                   "lemma": "Himmel",
@@ -712,6 +832,30 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Halm",
                   "pos": "noun",
                   "meaning": "the stalk"
+                },
+                {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "mehr",
+                  "lemma": "mehr",
+                  "pos": "adverb",
+                  "meaning": "more"
                 },
                 {
                   "word": "der",
@@ -779,6 +923,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "hear (höre)"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "nicht mehr",
                   "lemma": "nicht mehr",
                   "pos": "adverb",
@@ -825,16 +975,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "Will I never hear them, never see them again?",
               "tokens": [
                 {
-                  "word": "nie",
-                  "lemma": "nie",
-                  "pos": "adverb",
-                  "meaning": "never"
+                  "word": "Hör",
+                  "lemma": "hören",
+                  "pos": "verb",
+                  "meaning": "hear"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "them (voices of spring and nature)"
+                },
+                {
+                  "word": "nie",
+                  "lemma": "nie",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "seh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "niemals mehr",
@@ -859,10 +1027,28 @@ export const tannhaeuserAct1: Act = {
               "literal": "Ha! What am I hearing? What foolish complaints!",
               "tokens": [
                 {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
+                {
+                  "word": "Was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
                   "word": "vernehm'",
                   "lemma": "vernehmen",
                   "pos": "verb",
                   "meaning": "hear"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "Welch'",
@@ -891,10 +1077,28 @@ export const tannhaeuserAct1: Act = {
               "literal": "Are you already tired of the lovely wonders",
               "tokens": [
                 {
+                  "word": "Bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "so bald",
                   "lemma": "so bald",
                   "pos": "adverb",
                   "meaning": "so soon"
+                },
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "holden",
@@ -973,6 +1177,36 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "god"
                 },
                 {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "particle",
+                  "meaning": "to"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "to be"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "sehr",
+                  "lemma": "sehr",
+                  "pos": "adverb",
+                  "meaning": "very"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "reu'n",
                   "lemma": "reuen",
                   "pos": "verb",
@@ -987,6 +1221,18 @@ export const tannhaeuserAct1: Act = {
               "literal": "Have you forgotten so soon how you once",
               "tokens": [
                 {
+                  "word": "Hast",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "so bald",
                   "lemma": "so bald",
                   "pos": "adverb",
@@ -997,6 +1243,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "vergessen",
                   "pos": "verb",
                   "meaning": "forgotten"
+                },
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
                 },
                 {
                   "word": "einst",
@@ -1031,6 +1283,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "now"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "dich erfreust",
                   "lemma": "sich erfreuen",
                   "pos": "verb",
@@ -1052,6 +1310,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Mein Sänger, auf!",
               "literal": "Rise up, my minstrel!",
               "tokens": [
+                {
+                  "word": "Mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
                 {
                   "word": "Sänger",
                   "lemma": "Sänger",
@@ -1087,10 +1351,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "up!"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "ergreif'",
                   "lemma": "ergreifen",
                   "pos": "verb",
                   "meaning": "seize"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Harfe",
@@ -1119,10 +1395,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "celebrate"
                 },
                 {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
                   "word": "herrlich",
                   "lemma": "herrlich",
                   "pos": "adverb",
                   "meaning": "gloriously"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "besingst",
@@ -1138,6 +1426,18 @@ export const tannhaeuserAct1: Act = {
               "original": "dass du der Liebe Göttin selber dir gewannst!",
               "literal": "so much so that you won the goddess of love herself!",
               "tokens": [
+                {
+                  "word": "dass",
+                  "lemma": "dass",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
                 {
                   "word": "der Liebe",
                   "lemma": "Liebe",
@@ -1155,6 +1455,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "selber",
                   "pos": "pronoun",
                   "meaning": "herself"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "gewannst",
@@ -1183,10 +1489,28 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "celebrate"
                 },
                 {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "conjunction",
+                  "meaning": "since"
+                },
+                {
+                  "word": "ihr",
+                  "lemma": "ihr",
+                  "pos": "adjective",
+                  "meaning": "its"
+                },
+                {
                   "word": "höchster Preis",
                   "lemma": "Preis",
                   "pos": "noun",
                   "meaning": "highest prize"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "ward",
@@ -1230,6 +1554,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "praise"
                 },
                 {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Wunder",
+                  "lemma": "Wunder",
+                  "pos": "noun",
+                  "meaning": "wonders"
+                },
+                {
                   "word": "sei'n gepriesen",
                   "lemma": "preisen",
                   "pos": "verb",
@@ -1248,6 +1584,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "the"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Macht",
@@ -1275,6 +1617,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Die Wonnen süss, die deiner Huld entspriessen,",
               "literal": "The sweet delights that spring from your grace,",
               "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "Wonnen",
                   "lemma": "Wonne",
@@ -1314,10 +1662,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "rise"
                 },
                 {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Lied",
                   "lemma": "Lied",
                   "pos": "noun",
                   "meaning": "song"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "lautem",
@@ -1378,10 +1738,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "longed"
                 },
                 {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Herz",
                   "lemma": "Herz",
                   "pos": "noun",
                   "meaning": "heart"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "dürstete",
@@ -1410,6 +1782,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "then"
                 },
                 {
+                  "word": "was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
+                },
+                {
                   "word": "Göttern",
                   "lemma": "Gott",
                   "pos": "noun",
@@ -1422,16 +1806,16 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "once"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "erwiesen",
                   "lemma": "erweisen",
                   "pos": "verb",
                   "meaning": "proven"
-                },
-                {
-                  "word": "nur",
-                  "lemma": "nur",
-                  "pos": "particle",
-                  "meaning": "only"
                 }
               ],
               "grammarNote": "Elliptical relative clause with omitted auxiliary: 'erwiesen [hast]'."
@@ -1446,6 +1830,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "dahingeben",
                   "pos": "verb",
                   "meaning": "bestowed"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Gunst",
@@ -1480,6 +1870,24 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "mortal"
                 },
                 {
+                  "word": "ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "bin",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "geblieben",
                   "lemma": "bleiben",
                   "pos": "verb",
@@ -1494,16 +1902,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "and your love is overwhelming for me;",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "übergross",
                   "lemma": "übergross",
                   "pos": "adjective",
                   "meaning": "overwhelming"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Lieben",
@@ -1532,6 +1958,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "always"
                 },
                 {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "Gott",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "god"
+                },
+                {
                   "word": "geniessen",
                   "lemma": "geniessen",
                   "pos": "verb",
@@ -1551,6 +1989,18 @@ export const tannhaeuserAct1: Act = {
               "original": "bin ich dem Wechsel untertan;",
               "literal": "I am subject to change;",
               "tokens": [
+                {
+                  "word": "bin",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
                 {
                   "word": "dem Wechsel",
                   "lemma": "Wechsel",
@@ -1572,6 +2022,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "pleasure alone is not all my heart desires,",
               "tokens": [
                 {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
@@ -1588,6 +2044,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "am Herzen liegen",
                   "pos": "idiom",
                   "meaning": "matters to"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 }
               ],
               "grammarNote": "Idiom 'am Herzen liegen' indicating true existential desire."
@@ -1597,6 +2059,12 @@ export const tannhaeuserAct1: Act = {
               "original": "aus Freuden sehn'ich mich nach Schmerzen.",
               "literal": "out of joy I long for pain.",
               "tokens": [
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
                 {
                   "word": "Freuden",
                   "lemma": "Freude",
@@ -1624,6 +2092,18 @@ export const tannhaeuserAct1: Act = {
               "literal": "I must flee from your realm,",
               "tokens": [
                 {
+                  "word": "Aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
+                  "word": "deinem",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "Reiche",
                   "lemma": "Reich",
                   "pos": "noun",
@@ -1634,6 +2114,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "müssen",
                   "pos": "verb",
                   "meaning": "must"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "fliehn",
@@ -1681,6 +2167,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "let"
                 },
                 {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "ziehn",
                   "lemma": "ziehen",
                   "pos": "verb",
@@ -1715,6 +2207,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "must"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "hören",
                   "lemma": "hören",
                   "pos": "verb",
@@ -1747,6 +2245,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "Into what gloomy tone is your song falling?",
               "tokens": [
                 {
+                  "word": "Welch",
+                  "lemma": "welch",
+                  "pos": "adjective",
+                  "meaning": "what"
+                },
+                {
                   "word": "trübem",
                   "lemma": "trüb",
                   "pos": "adjective",
@@ -1763,6 +2267,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "verfallen",
                   "pos": "verb",
                   "meaning": "falls into"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "Lied",
@@ -1789,6 +2299,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "fliehen",
                   "pos": "verb",
                   "meaning": "fled"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Begeistrung",
@@ -1823,16 +2339,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "song of bliss"
                 },
                 {
-                  "word": "gebot",
-                  "lemma": "gebieten",
-                  "pos": "verb",
-                  "meaning": "bid"
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
                   "meaning": "only"
+                },
+                {
+                  "word": "gebot",
+                  "lemma": "gebieten",
+                  "pos": "verb",
+                  "meaning": "bid"
                 }
               ],
               "grammarNote": "Relative clause modifying 'Begeistrung'."
@@ -1843,10 +2365,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "What is it? How was my love neglectful?",
               "tokens": [
                 {
+                  "word": "Was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
+                  "word": "ist's",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is it"
+                },
+                {
                   "word": "Worin",
                   "lemma": "worin",
                   "pos": "adverb",
                   "meaning": "in what"
+                },
+                {
+                  "word": "war",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "was"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Liebe",
@@ -1885,6 +2431,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "anklagen",
                   "pos": "verb",
                   "meaning": "accuse (separable verb)"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
                 }
               ],
               "grammarNote": "Genitive construction 'jemanden [mich] einer Sache [wessen] anklagen'."
@@ -1953,6 +2511,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "whoever"
                 },
                 {
+                  "word": "bei",
+                  "lemma": "bei",
+                  "pos": "preposition",
+                  "meaning": "by"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
+                },
+                {
                   "word": "geweilt",
                   "lemma": "weilen",
                   "pos": "verb",
@@ -1983,6 +2553,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wer",
                   "pos": "pronoun",
                   "meaning": "whoever"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "warmen Trieben",
@@ -2031,6 +2607,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "enchanting"
                 },
                 {
+                  "word": "sind",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Wunder",
                   "lemma": "Wunder",
                   "pos": "noun",
@@ -2067,6 +2655,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "atmen",
                   "pos": "verb",
                   "meaning": "breathe (atme)"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "hier",
@@ -2133,6 +2727,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "possesses"
                 },
                 {
+                  "word": "scheint",
+                  "lemma": "scheinen",
+                  "pos": "verb",
+                  "meaning": "seems"
+                },
+                {
                   "word": "leicht",
                   "lemma": "leicht",
                   "pos": "adverb",
@@ -2143,6 +2743,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "entbehrlich",
                   "pos": "adjective",
                   "meaning": "dispensable"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 }
               ],
               "grammarNote": "Pronoun 'sie' refers to 'die weite Erde' ('it [the earth]')."
@@ -2163,6 +2769,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
+                  "word": "diesen",
+                  "lemma": "dieser",
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "ros'gen",
@@ -2211,6 +2829,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "for the clear blue of our sky,",
               "tokens": [
                 {
+                  "word": "nach",
+                  "lemma": "nach",
+                  "pos": "preposition",
+                  "meaning": "after"
+                },
+                {
                   "word": "unsres Himmels",
                   "lemma": "Himmel",
                   "pos": "noun",
@@ -2236,6 +2860,12 @@ export const tannhaeuserAct1: Act = {
               "original": "nach unserm frischen Grün der Au',",
               "literal": "for the fresh green of our meadows,",
               "tokens": [
+                {
+                  "word": "nach",
+                  "lemma": "nach",
+                  "pos": "preposition",
+                  "meaning": "after"
+                },
                 {
                   "word": "unserm frischen",
                   "lemma": "frisch",
@@ -2263,6 +2893,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "for the sweet singing of our little birds,",
               "tokens": [
                 {
+                  "word": "nach",
+                  "lemma": "nach",
+                  "pos": "preposition",
+                  "meaning": "after"
+                },
+                {
                   "word": "unsrer Vöglein",
                   "lemma": "Vöglein",
                   "pos": "noun",
@@ -2288,6 +2924,12 @@ export const tannhaeuserAct1: Act = {
               "original": "nach unsrer Glocken trautem Klange:",
               "literal": "for the familiar ringing of our bells:",
               "tokens": [
+                {
+                  "word": "nach",
+                  "lemma": "nach",
+                  "pos": "preposition",
+                  "meaning": "after"
+                },
                 {
                   "word": "unsrer Glocken",
                   "lemma": "Glocke",
@@ -2315,6 +2957,18 @@ export const tannhaeuserAct1: Act = {
               "literal": "I must flee from your realm!",
               "tokens": [
                 {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
+                  "word": "deinem",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "Reiche",
                   "lemma": "Reich",
                   "pos": "noun",
@@ -2325,6 +2979,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "müssen",
                   "pos": "verb",
                   "meaning": "must"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "fliehn",
@@ -2372,6 +3032,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "let"
                 },
                 {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "ziehn",
                   "lemma": "ziehen",
                   "pos": "verb",
@@ -2406,10 +3072,28 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "oh no!"
                 },
                 {
+                  "word": "was",
+                  "lemma": "was",
+                  "pos": "pronoun",
+                  "meaning": "what"
+                },
+                {
                   "word": "lässest",
                   "lemma": "lassen",
                   "pos": "verb",
                   "meaning": "lets"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
                 },
                 {
                   "word": "hören",
@@ -2425,6 +3109,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Du wagest meine Liebe zu verhöhnen?",
               "literal": "You dare to mock my love?",
               "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
                 {
                   "word": "wagest",
                   "lemma": "wagen",
@@ -2452,6 +3142,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "You praise it, and yet you want to flee from it?",
               "tokens": [
                 {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "preisest",
                   "lemma": "preisen",
                   "pos": "verb",
@@ -2462,6 +3158,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "it (referring to 'meine Liebe')"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "willst",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "want"
                 },
                 {
                   "word": "dennoch",
@@ -2490,10 +3198,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "tiresome (lit. to surfeit)"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "dir",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Reiz",
@@ -2522,6 +3242,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "Ah, lovely goddess, please do not be angry with me!",
               "tokens": [
                 {
+                  "word": "Ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
                   "word": "schöne",
                   "lemma": "schön",
                   "pos": "adjective",
@@ -2538,6 +3264,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wollen",
                   "pos": "verb",
                   "meaning": "be willing (polite request)"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "zürnen",
@@ -2566,10 +3304,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "tiresome (lit. to surfeit)"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "dir",
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "you"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Reiz",
@@ -2598,6 +3348,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "It is your overwhelming charm that I am fleeing!",
               "tokens": [
                 {
+                  "word": "Dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "übergrosser",
                   "lemma": "übergross",
                   "pos": "adjective",
@@ -2620,6 +3376,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "the"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "fliehe",
+                  "lemma": "fliehen",
+                  "pos": "verb",
+                  "meaning": "flee"
                 }
               ],
               "grammarNote": "Cleft sentence focalizing 'Dein übergrosser Reiz' via relative pronoun 'den'."
@@ -2668,10 +3436,28 @@ export const tannhaeuserAct1: Act = {
               "literal": "I won't let you go! You may not leave me!",
               "tokens": [
                 {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "lass'",
                   "lemma": "lassen",
                   "pos": "verb",
                   "meaning": "let"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "darfst nicht",
@@ -2712,6 +3498,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "never"
                 },
                 {
+                  "word": "war",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "was"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Lieben",
                   "lemma": "Lieben",
                   "pos": "noun",
@@ -2722,6 +3520,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "gross",
                   "pos": "adjective",
                   "meaning": "greater (comparative)"
+                },
+                {
+                  "word": "niemals",
+                  "lemma": "niemals",
+                  "pos": "adverb",
+                  "meaning": "never"
                 },
                 {
                   "word": "wahrer",
@@ -2750,10 +3554,28 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "when"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "für ewig",
                   "lemma": "für ewig",
                   "pos": "adverb",
                   "meaning": "forever"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "muss",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
                 },
                 {
                   "word": "fliehn",
@@ -2803,6 +3625,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "see"
                 },
                 {
+                  "word": "dort",
+                  "lemma": "dort",
+                  "pos": "adverb",
+                  "meaning": "there"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Grotte",
                   "lemma": "Grotte",
                   "pos": "noun",
@@ -2816,6 +3650,12 @@ export const tannhaeuserAct1: Act = {
               "original": "von ros'gen Düften mild durchwallt;",
               "literal": "gently filled with rosy fragrance;",
               "tokens": [
+                {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from"
+                },
                 {
                   "word": "ros'gen",
                   "lemma": "rosig",
@@ -2881,6 +3721,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "that home of the sweetest joys!",
               "tokens": [
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "süss'sten",
                   "lemma": "süss",
                   "pos": "adjective",
@@ -2912,6 +3758,18 @@ export const tannhaeuserAct1: Act = {
                   "pos": "verb",
                   "meaning": "Soothed",
                   "notes": "Past participle (Partizip II) in verbal predicate."
+                },
+                {
+                  "word": "auf",
+                  "lemma": "auf",
+                  "pos": "preposition",
+                  "meaning": "on"
+                },
+                {
+                  "word": "dem",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "weichsten",
@@ -2959,6 +3817,12 @@ export const tannhaeuserAct1: Act = {
               "original": "dein brennend Haupt umwehe Kühle,",
               "literal": "a cool breeze will fan your burning head,",
               "tokens": [
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
                 {
                   "word": "brennend",
                   "lemma": "brennen",
@@ -3092,6 +3956,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "From the lovely distance sweet sounds urge",
               "tokens": [
                 {
+                  "word": "Aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
                   "word": "holder",
                   "lemma": "hold",
                   "pos": "adjective",
@@ -3130,10 +4000,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "so that"
                 },
                 {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "mein Arm",
                   "lemma": "Arm",
                   "pos": "noun",
                   "meaning": "my arm"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "trauter Näh'",
@@ -3182,6 +4064,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "drink deeply"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Göttertrank",
                   "lemma": "Göttertrank",
                   "pos": "noun",
@@ -3208,6 +4102,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "you"
                 },
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Liebesdank",
                   "lemma": "Liebesdank",
                   "pos": "noun",
@@ -3221,6 +4121,12 @@ export const tannhaeuserAct1: Act = {
               "original": "ein Freudenfest soll unsrem Bund entstehen,",
               "literal": "a festival of joy will rise from our bond,",
               "tokens": [
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
                 {
                   "word": "Freudenfest",
                   "lemma": "Freudenfest",
@@ -3304,10 +4210,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "should"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "her"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "scheues Opfer",
@@ -3329,6 +4247,12 @@ export const tannhaeuserAct1: Act = {
               "original": "mit der Liebe Göttin schwelge im Verein!",
               "literal": "revel together with the goddess of love!",
               "tokens": [
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
                 {
                   "word": "der Liebe",
                   "lemma": "Liebe",
@@ -3378,6 +4302,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Freund",
                   "pos": "noun",
                   "meaning": "friend"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Geliebter",
@@ -3516,6 +4446,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "Your sweet charm is the source of all beauty,",
               "tokens": [
                 {
+                  "word": "Dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "süsser",
                   "lemma": "süss",
                   "pos": "adjective",
@@ -3528,10 +4464,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "charm"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "Quelle",
                   "lemma": "Quelle",
                   "pos": "noun",
                   "meaning": "source"
+                },
+                {
+                  "word": "alles",
+                  "lemma": "all",
+                  "pos": "pronoun",
+                  "meaning": "everything"
                 },
                 {
                   "word": "Schönen",
@@ -3547,6 +4495,12 @@ export const tannhaeuserAct1: Act = {
               "original": "und jedes holde Wunder stammt von dir.",
               "literal": "and every lovely wonder comes from you.",
               "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "jedes",
                   "lemma": "jeder",
@@ -3570,6 +4524,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "stammen",
                   "pos": "verb",
                   "meaning": "comes from"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 }
               ],
               "grammarNote": "Prepositional verb 'stammen von'."
@@ -3592,6 +4552,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "the"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
                   "word": "in das Herz",
                   "lemma": "Herz",
                   "pos": "noun",
@@ -3611,6 +4583,12 @@ export const tannhaeuserAct1: Act = {
               "original": "als Flamme lodre hell sie dir allein!",
               "literal": "let it blaze brightly as a flame for you alone!",
               "tokens": [
+                {
+                  "word": "als",
+                  "lemma": "als",
+                  "pos": "conjunction",
+                  "meaning": "as"
+                },
                 {
                   "word": "Flamme",
                   "lemma": "Flamme",
@@ -3634,6 +4612,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "it (die Glut)"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
+                },
+                {
+                  "word": "allein",
+                  "lemma": "allein",
+                  "pos": "adverb",
+                  "meaning": "alone"
                 }
               ],
               "grammarNote": "Subjunctive wish: 'lodre' expresses a prayer or gentle hope. with pronoun 'sie' referring back to 'die Glut'."
@@ -3682,6 +4672,24 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "from now on"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "kühner",
                   "lemma": "kühn",
                   "pos": "adjective",
@@ -3726,6 +4734,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "must (with implied verb of motion)"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "zur",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "Welt der Erden",
                   "lemma": "Erde",
                   "pos": "noun",
@@ -3750,6 +4770,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "können",
                   "pos": "verb",
                   "meaning": "can"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "nur",
@@ -3814,6 +4840,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "dürsten",
                   "pos": "verb",
                   "meaning": "thirst"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 }
               ],
               "grammarNote": "Prepositional verb 'dürsten nach' with emphatic repetition."
@@ -3824,10 +4856,22 @@ export const tannhaeuserAct1: Act = {
               "literal": "I want to stand in battle and strife,",
               "tokens": [
                 {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
                   "word": "Kampf",
                   "lemma": "Kampf",
                   "pos": "noun",
                   "meaning": "battle"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Streite",
@@ -3840,6 +4884,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wollen",
                   "pos": "verb",
                   "meaning": "want to"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "stehn",
@@ -3868,10 +4918,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "even"
                 },
                 {
+                  "word": "auf",
+                  "lemma": "auf",
+                  "pos": "preposition",
+                  "meaning": "on"
+                },
+                {
                   "word": "Tod",
                   "lemma": "Tod",
                   "pos": "noun",
                   "meaning": "death"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Untergehn",
@@ -3894,10 +4956,34 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "therefore"
                 },
                 {
+                  "word": "muss",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
+                  "word": "deinem",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "Reich",
                   "lemma": "Reich",
                   "pos": "noun",
                   "meaning": "realm"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "fliehn",
@@ -3944,6 +5030,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "lassen",
                   "pos": "verb",
                   "meaning": "let"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
                 },
                 {
                   "word": "ziehn",
@@ -4016,6 +5108,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "halten",
                   "pos": "verb",
                   "meaning": "hold back"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 }
               ]
             },
@@ -4031,10 +5129,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "Flee"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "geb ... frei",
                   "lemma": "freigeben",
                   "pos": "verb",
                   "meaning": "set free"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 }
               ],
               "grammarNote": "Separable verb 'freigeben'."
@@ -4068,6 +5178,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "was",
                   "pos": "pronoun",
                   "meaning": "what"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "verlangst",
@@ -4121,6 +5237,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "back to"
                 },
                 {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "kalten",
                   "lemma": "kalt",
                   "pos": "adjective",
@@ -4146,6 +5268,12 @@ export const tannhaeuserAct1: Act = {
               "original": "vor deren blödem, trüben Wahn",
               "literal": "from whose dull, gloomy delusion",
               "tokens": [
+                {
+                  "word": "vor",
+                  "lemma": "vor",
+                  "pos": "preposition",
+                  "meaning": "before"
+                },
                 {
                   "word": "deren",
                   "lemma": "der",
@@ -4191,6 +5319,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "gods"
                 },
                 {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
                   "word": "entflohn",
                   "lemma": "entfliehen",
                   "pos": "verb",
@@ -4209,6 +5343,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "tief",
                   "pos": "adverb",
                   "meaning": "deep"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "der Erde",
@@ -4274,16 +5414,34 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "search"
                 },
                 {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "noun",
                   "meaning": "salvation"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "find'",
                   "lemma": "finden",
                   "pos": "verb",
                   "meaning": "find"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "nie",
@@ -4312,10 +5470,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "the"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "siegend",
                   "lemma": "siegen",
                   "pos": "adverb",
                   "meaning": "victorious"
+                },
+                {
+                  "word": "einst",
+                  "lemma": "einst",
+                  "pos": "adverb",
+                  "meaning": "once"
                 },
                 {
                   "word": "verlachtest",
@@ -4344,6 +5514,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "exultant courage"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "verhöhnst",
                   "lemma": "verhöhnen",
                   "pos": "verb",
@@ -4370,10 +5546,28 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "beg...beg"
                 },
                 {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "them"
+                },
+                {
                   "word": "um Gnade",
                   "lemma": "Gnade",
                   "pos": "noun",
                   "meaning": "for mercy"
+                },
+                {
+                  "word": "wo",
+                  "lemma": "wo",
+                  "pos": "adverb",
+                  "meaning": "where"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "verachtest",
@@ -4432,6 +5626,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Schande",
                   "pos": "noun",
                   "meaning": "your shame"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
                 }
               ],
               "grammarNote": "Subjunctive of wish 'leuchte' with archaic uninflected 'dein' before feminine noun."
@@ -4441,6 +5641,12 @@ export const tannhaeuserAct1: Act = {
               "original": "der hellen Schmach wird dann ihr Spott!",
               "literal": "their mockery will feed on your glaring disgrace!",
               "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "hellen Schmach",
                   "lemma": "Schmach",
@@ -4452,6 +5658,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "werden",
                   "pos": "verb",
                   "meaning": "is added to"
+                },
+                {
+                  "word": "dann",
+                  "lemma": "dann",
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "ihr Spott",
@@ -4482,6 +5694,12 @@ export const tannhaeuserAct1: Act = {
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
+                  "word": "ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
+                {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
@@ -4508,6 +5726,18 @@ export const tannhaeuserAct1: Act = {
               "literal": "you approaching me, your head bowed low to the ground:",
               "tokens": [
                 {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
                   "word": "nahn",
                   "lemma": "nahen",
                   "pos": "verb",
@@ -4518,6 +5748,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "tief",
                   "pos": "adverb",
                   "meaning": "low"
+                },
+                {
+                  "word": "das",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Haupt",
@@ -4550,6 +5786,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "finden",
                   "pos": "verb",
                   "meaning": "would find (Konjunktiv II expressing wish)"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "sie",
@@ -4622,6 +5864,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "she"
                 },
                 {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
+                },
+                {
                   "word": "wieder",
                   "lemma": "wieder",
                   "pos": "adverb",
@@ -4688,6 +5936,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "lies"
                 },
                 {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
                   "word": "nun",
                   "lemma": "nun",
                   "pos": "adverb",
@@ -4712,6 +5966,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Freude",
                   "pos": "noun",
                   "meaning": "joy"
+                },
+                {
+                  "word": "einst",
+                  "lemma": "einst",
+                  "pos": "adverb",
+                  "meaning": "once"
                 },
                 {
                   "word": "ihm",
@@ -4746,10 +6006,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "pleads"
                 },
                 {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
                   "word": "bettelnd",
                   "lemma": "betteln",
                   "pos": "adjective",
                   "meaning": "begging"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "Liebe",
@@ -4856,6 +6128,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "no"
                 },
                 {
+                  "word": "Mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Stolz",
                   "lemma": "Stolz",
                   "pos": "noun",
@@ -4874,6 +6152,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "you"
                 },
                 {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Jammer",
+                  "lemma": "Jammer",
+                  "pos": "noun",
+                  "meaning": "misery"
+                },
+                {
                   "word": "sparen",
                   "lemma": "sparen",
                   "pos": "verb",
@@ -4887,6 +6177,12 @@ export const tannhaeuserAct1: Act = {
               "original": "mich entehrt je dir nah zu sehn!",
               "literal": "of ever seeing me near you in disgrace!",
               "tokens": [
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
                 {
                   "word": "entehrt",
                   "lemma": "entehren",
@@ -4933,10 +6229,28 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "today (poetic shortening)"
                 },
                 {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
+                },
+                {
                   "word": "scheidet",
                   "lemma": "scheiden",
                   "pos": "verb",
                   "meaning": "parts"
+                },
+                {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
                 },
                 {
                   "word": "Göttin",
@@ -4969,6 +6283,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "nie",
                   "pos": "adverb",
                   "meaning": "never"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 }
               ],
               "grammarNote": "Resumptive pronoun 'der' completing the solemn declaration."
@@ -4986,6 +6312,18 @@ export const tannhaeuserAct1: Act = {
               "original": "Ha! du kehrtest nie zurück!",
               "literal": "Ha! You would never return!",
               "tokens": [
+                {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
                 {
                   "word": "kehrtest",
                   "lemma": "zurückkehren",
@@ -5017,6 +6355,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "sagen",
                   "pos": "verb",
                   "meaning": "said"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 }
               ]
             },
@@ -5025,6 +6369,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Ha! wie sagte er?",
               "literal": "Ha! What did he say?",
               "tokens": [
+                {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha"
+                },
                 {
                   "word": "wie",
                   "lemma": "wie",
@@ -5036,6 +6386,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "sagen",
                   "pos": "verb",
                   "meaning": "said"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
                 }
               ]
             },
@@ -5083,6 +6439,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "can"
                 },
                 {
+                  "word": "ich's",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I it"
+                },
+                {
                   "word": "denken",
                   "lemma": "denken",
                   "pos": "verb",
@@ -5102,6 +6464,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "how"
                 },
                 {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "erfassen",
                   "lemma": "erfassen",
                   "pos": "verb",
@@ -5116,6 +6484,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "My beloved fleeing from me forever?",
               "tokens": [
                 {
+                  "word": "Mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Geliebter",
                   "lemma": "Geliebter",
                   "pos": "noun",
@@ -5126,6 +6500,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ewig",
                   "pos": "adverb",
                   "meaning": "forever"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
                 },
                 {
                   "word": "fliehn",
@@ -5150,10 +6530,28 @@ export const tannhaeuserAct1: Act = {
               "literal": "How could I have deserved this,",
               "tokens": [
                 {
+                  "word": "Wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
+                {
                   "word": "hätt'",
                   "lemma": "haben",
                   "pos": "verb",
                   "meaning": "would have (Konjunktiv II)"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "this"
                 },
                 {
                   "word": "erworben",
@@ -5169,6 +6567,12 @@ export const tannhaeuserAct1: Act = {
               "original": "wie träf' mich solch Verschulden,",
               "literal": "how could such guilt fall on me,",
               "tokens": [
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
                 {
                   "word": "träf'",
                   "lemma": "treffen",
@@ -5206,6 +6610,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "that"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Lust",
@@ -5346,6 +6762,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "As once, smiling through tears,",
               "tokens": [
                 {
+                  "word": "Wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
+                {
                   "word": "einst",
                   "lemma": "einst",
                   "pos": "adverb",
@@ -5372,6 +6794,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "I listened to you with longing,",
               "tokens": [
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "sehnsuchtsvoll",
                   "lemma": "sehnsuchtsvoll",
                   "pos": "adverb",
@@ -5397,6 +6825,12 @@ export const tannhaeuserAct1: Act = {
               "original": "den stolzen Sang zu hören,",
               "literal": "to hear that proud song",
               "tokens": [
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "stolzen",
                   "lemma": "stolz",
@@ -5436,6 +6870,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "all around"
                 },
                 {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "lang",
+                  "lemma": "lang",
+                  "pos": "adverb",
+                  "meaning": "long"
+                },
+                {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -5456,6 +6902,24 @@ export const tannhaeuserAct1: Act = {
               "literal": "oh, tell me, how could you ever imagine",
               "tokens": [
                 {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
+                  "word": "Sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "tell"
+                },
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how"
+                },
+                {
                   "word": "könntest",
                   "lemma": "können",
                   "pos": "verb",
@@ -5466,6 +6930,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "je",
                   "pos": "adverb",
                   "meaning": "ever"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "wohl",
@@ -5498,6 +6968,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ungerührt",
                   "pos": "adjective",
                   "meaning": "unmoved"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "bliebe",
@@ -5590,6 +7066,30 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "comfort"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "deinem",
+                  "lemma": "dein",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
+                  "word": "Arm",
+                  "lemma": "Arm",
+                  "pos": "noun",
+                  "meaning": "arm"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "fand",
                   "lemma": "finden",
                   "pos": "verb",
@@ -5603,6 +7103,12 @@ export const tannhaeuserAct1: Act = {
               "original": "o, lass' des mich nicht entgelten,",
               "literal": "oh, do not make me pay for that—",
               "tokens": [
+                {
+                  "word": "o",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
                 {
                   "word": "lass'",
                   "lemma": "lassen",
@@ -5620,6 +7126,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "entgelten",
@@ -5648,6 +7160,24 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "someday"
                 },
                 {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
                   "word": "meinen Trost",
                   "lemma": "Trost",
                   "pos": "noun",
@@ -5674,6 +7204,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "zurückkehren",
                   "pos": "verb",
                   "meaning": "return"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "mir",
@@ -5728,6 +7264,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "And may it be desolate forever,",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "für ewig",
                   "lemma": "für ewig",
                   "pos": "adverb",
@@ -5764,6 +7306,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "from the"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Göttin",
@@ -5857,6 +7405,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "Goddess"
                 },
                 {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
+                },
+                {
                   "word": "entfliehet",
                   "lemma": "entfliehen",
                   "pos": "verb",
@@ -5947,6 +7501,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "to me"
                 },
                 {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "zieht",
                   "lemma": "ziehen",
                   "pos": "verb",
@@ -5966,6 +7532,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Mein Sehnen drängt zum Kampfe,",
               "literal": "My longing drives me toward struggle,",
               "tokens": [
+                {
+                  "word": "Mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
                 {
                   "word": "Sehnen",
                   "lemma": "Sehnen",
@@ -5993,22 +7565,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "I am not looking for bliss and pleasure!",
               "tokens": [
                 {
-                  "word": "Wonn'",
-                  "lemma": "Wonne",
-                  "pos": "noun",
-                  "meaning": "bliss"
-                },
-                {
-                  "word": "Lust",
-                  "lemma": "Lust",
-                  "pos": "noun",
-                  "meaning": "pleasure"
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "such ich",
                   "lemma": "suchen",
                   "pos": "verb",
                   "meaning": "I seek"
+                },
+                {
+                  "word": "Wonn'",
+                  "lemma": "Wonne",
+                  "pos": "noun",
+                  "meaning": "bliss"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Lust",
+                  "lemma": "Lust",
+                  "pos": "noun",
+                  "meaning": "pleasure"
                 }
               ],
               "grammarNote": "Fronted negative object rejecting the core values of Venus's realm."
@@ -6029,6 +7613,18 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "mögen",
                   "pos": "verb",
                   "meaning": "may"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "fassen",
@@ -6061,6 +7657,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "the"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "suche",
@@ -6109,6 +7711,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "Return"
                 },
                 {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "when"
+                },
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Tod",
                   "lemma": "Tod",
                   "pos": "noun",
@@ -6119,6 +7733,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "selbst",
                   "pos": "particle",
                   "meaning": "itself"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "flieht",
@@ -6135,16 +7755,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "when even the grave closes itself against you.",
               "tokens": [
                 {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "when"
+                },
+                {
                   "word": "vor dir",
                   "lemma": "vor",
                   "pos": "preposition",
                   "meaning": "before you"
                 },
                 {
+                  "word": "das",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Grab",
                   "lemma": "Grab",
                   "pos": "noun",
                   "meaning": "grave"
+                },
+                {
+                  "word": "selbst",
+                  "lemma": "selbst",
+                  "pos": "adverb",
+                  "meaning": "itself"
                 },
                 {
                   "word": "schliesst sich",
@@ -6179,10 +7817,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "the grave"
                 },
                 {
+                  "word": "hier",
+                  "lemma": "hier",
+                  "pos": "adverb",
+                  "meaning": "here"
+                },
+                {
                   "word": "im Herzen",
                   "lemma": "Herz",
                   "pos": "noun",
                   "meaning": "in the heart"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "trag'",
@@ -6205,6 +7855,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "through penance (shortened poetic form)"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Sühne",
                   "lemma": "Sühne",
                   "pos": "noun",
@@ -6217,10 +7873,34 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "surely (modal)"
                 },
                 {
+                  "word": "find",
+                  "lemma": "finden",
+                  "pos": "verb",
+                  "meaning": "find"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "Ruh'",
                   "lemma": "Ruhe",
                   "pos": "noun",
                   "meaning": "peace"
+                },
+                {
+                  "word": "für",
+                  "lemma": "für",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
                 }
               ],
               "grammarNote": "Affirmation of spiritual expiation."
@@ -6243,10 +7923,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "never"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "Ruh'",
                   "lemma": "Ruhe",
                   "pos": "noun",
                   "meaning": "peace"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "beschieden",
@@ -6273,6 +7965,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "finden",
                   "pos": "verb",
                   "meaning": "will find"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "Frieden",
@@ -6319,6 +8017,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "someday"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "dein Heil",
                   "lemma": "Heil",
                   "pos": "noun",
@@ -6351,6 +8055,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "the bliss"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
@@ -6370,16 +8080,46 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "no"
                 },
                 {
+                  "word": "ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "in dir",
                   "lemma": "in",
                   "pos": "preposition",
                   "meaning": "in you"
                 },
                 {
+                  "word": "find",
+                  "lemma": "finden",
+                  "pos": "verb",
+                  "meaning": "find"
+                },
+                {
                   "word": "Frieden",
                   "lemma": "Frieden",
                   "pos": "noun",
                   "meaning": "peace"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Ruh'",
@@ -6457,6 +8197,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "came out"
                 },
                 {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of"
+                },
+                {
+                  "word": "dem",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Berg",
                   "lemma": "Berg",
                   "pos": "noun",
@@ -6489,6 +8241,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "fields"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Auen",
                   "lemma": "Aue",
                   "pos": "noun",
@@ -6519,6 +8277,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "vernehmen",
                   "pos": "verb",
                   "meaning": "heard"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "mein Ohr",
@@ -6569,10 +8333,22 @@ export const tannhaeuserAct1: Act = {
               "literal": "Then I dreamed many a lovely dream,",
               "tokens": [
                 {
+                  "word": "Da",
+                  "lemma": "da",
+                  "pos": "adverb",
+                  "meaning": "then"
+                },
+                {
                   "word": "träumt'",
                   "lemma": "träumen",
                   "pos": "verb",
                   "meaning": "dreamed"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "manchen",
@@ -6601,10 +8377,22 @@ export const tannhaeuserAct1: Act = {
               "literal": "and when my eyes had barely opened,",
               "tokens": [
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "als",
                   "lemma": "als",
                   "pos": "conjunction",
                   "meaning": "when"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Aug'",
@@ -6651,6 +8439,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "warmly"
                 },
                 {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Sonne",
                   "lemma": "Sonne",
                   "pos": "noun",
@@ -6664,6 +8458,12 @@ export const tannhaeuserAct1: Act = {
               "original": "der Mai, der Mai war kommen.",
               "literal": "May, May had arrived.",
               "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "Mai",
                   "lemma": "Mai",
@@ -6717,6 +8517,18 @@ export const tannhaeuserAct1: Act = {
               "literal": "May is here, lovely May!",
               "tokens": [
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Mai",
+                  "lemma": "Mai",
+                  "pos": "noun",
+                  "meaning": "May"
+                },
+                {
                   "word": "ist da",
                   "lemma": "da sein",
                   "pos": "verb",
@@ -6727,12 +8539,6 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "lieb",
                   "pos": "adjective",
                   "meaning": "lovely"
-                },
-                {
-                  "word": "Mai",
-                  "lemma": "Mai",
-                  "pos": "noun",
-                  "meaning": "May"
                 }
               ]
             }
@@ -6766,6 +8572,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wallen",
                   "pos": "verb",
                   "meaning": "I make pilgrimage"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Jesus Christ",
@@ -6832,6 +8644,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "sweet"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "rein",
                   "lemma": "rein",
                   "pos": "adjective",
@@ -6879,6 +8697,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Ach, schwer drückt mich der Sünden Last,",
               "literal": "Ah, the burden of my sins weighs heavily on me,",
               "tokens": [
+                {
+                  "word": "Ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
                 {
                   "word": "schwer",
                   "lemma": "schwer",
@@ -6956,6 +8780,24 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "therefore"
                 },
                 {
+                  "word": "will",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "want"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
+                },
+                {
                   "word": "nicht ... noch",
                   "lemma": "weder noch",
                   "pos": "conjunction",
@@ -6981,6 +8823,12 @@ export const tannhaeuserAct1: Act = {
               "original": "und wähle gern mir Müh' und Plagen.",
               "literal": "and gladly choose hardship and suffering for myself.",
               "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "wähle",
                   "lemma": "wählen",
@@ -7020,6 +8868,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "On the high feast of mercy and grace,",
               "tokens": [
                 {
+                  "word": "Am",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at the"
+                },
+                {
                   "word": "hohen",
                   "lemma": "hoch",
                   "pos": "adjective",
@@ -7032,10 +8886,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "feast"
                 },
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Gnad'",
                   "lemma": "Gnade",
                   "pos": "noun",
                   "meaning": "grace"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Huld",
@@ -7090,6 +8956,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "whoever"
                 },
                 {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "Glauben",
                   "lemma": "Glaube",
                   "pos": "noun",
@@ -7110,16 +8982,34 @@ export const tannhaeuserAct1: Act = {
               "literal": "he will be redeemed through penance and repentance.",
               "tokens": [
                 {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he"
+                },
+                {
                   "word": "wird erlöst",
                   "lemma": "erlösen",
                   "pos": "verb",
                   "meaning": "will be redeemed"
                 },
                 {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "through"
+                },
+                {
                   "word": "Buss'",
                   "lemma": "Busse",
                   "pos": "noun",
                   "meaning": "penance (shortened poetic form)"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Reu'",
@@ -7174,6 +9064,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "für",
                   "pos": "preposition",
                   "meaning": "for"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "arme Seele",
@@ -7235,6 +9131,18 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "great"
                 },
                 {
+                  "word": "sind",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Wunder",
                   "lemma": "Wunder",
                   "pos": "noun",
@@ -7277,6 +9185,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wallen",
                   "pos": "verb",
                   "meaning": "I make pilgrimage"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Jesus Christ",
@@ -7351,6 +9265,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "sweet"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "rein",
                   "lemma": "rein",
                   "pos": "adjective",
@@ -7405,6 +9325,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Ach, schwer drückt mich der Sünden Last,",
               "literal": "Ah, the burden of my sins weighs heavily on me,",
               "tokens": [
+                {
+                  "word": "Ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
                 {
                   "word": "schwer",
                   "lemma": "schwer",
@@ -7482,6 +9408,24 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "therefore"
                 },
                 {
+                  "word": "will",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "want"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also"
+                },
+                {
                   "word": "nicht ... noch",
                   "lemma": "weder noch",
                   "pos": "conjunction",
@@ -7507,6 +9451,12 @@ export const tannhaeuserAct1: Act = {
               "original": "und wähle gern mir Müh' und Plagen.",
               "literal": "and gladly choose hardship and suffering for myself.",
               "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "wähle",
                   "lemma": "wählen",
@@ -7561,6 +9511,12 @@ export const tannhaeuserAct1: Act = {
               "literal": "On the high feast of mercy and grace,",
               "tokens": [
                 {
+                  "word": "Am",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at the"
+                },
+                {
                   "word": "hohen",
                   "lemma": "hoch",
                   "pos": "adjective",
@@ -7573,10 +9529,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "feast"
                 },
                 {
+                  "word": "der",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Gnad'",
                   "lemma": "Gnade",
                   "pos": "noun",
                   "meaning": "grace"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Huld",
@@ -7639,6 +9607,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "whoever"
                 },
                 {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "Glauben",
                   "lemma": "Glaube",
                   "pos": "noun",
@@ -7689,10 +9663,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "who"
                 },
                 {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "der dort",
                   "lemma": "der dort",
                   "pos": "pronoun",
                   "meaning": "that one there"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "brünstigem",
@@ -7757,6 +9743,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Tracht",
                   "pos": "noun",
                   "meaning": "his attire"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "ein",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "Ritter",
@@ -7852,6 +9844,24 @@ export const tannhaeuserAct1: Act = {
               "literal": "Is it really you? Are you returning to the circle",
               "tokens": [
                 {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "wirklich",
                   "lemma": "wirklich",
                   "pos": "adverb",
@@ -7888,6 +9898,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "der",
                   "pos": "pronoun",
                   "meaning": "the"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "in Hochmut",
@@ -7932,6 +9948,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "was",
                   "pos": "pronoun",
                   "meaning": "what"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "us"
                 },
                 {
                   "word": "deine Wiederkehr",
@@ -7992,6 +10014,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "reconciliation"
                 },
                 {
+                  "word": "oder",
+                  "lemma": "oder",
+                  "pos": "conjunction",
+                  "meaning": "or"
+                },
+                {
                   "word": "gilt's",
                   "lemma": "gelten",
                   "pos": "verb",
@@ -8042,6 +10070,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "us"
                 },
                 {
+                  "word": "oder",
+                  "lemma": "oder",
+                  "pos": "conjunction",
+                  "meaning": "or"
+                },
+                {
                   "word": "Feind",
                   "lemma": "Feind",
                   "pos": "noun",
@@ -8088,10 +10122,28 @@ export const tannhaeuserAct1: Act = {
               "literal": "Oh, don't ask! Is this the face of arrogance?",
               "tokens": [
                 {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "oh"
+                },
+                {
                   "word": "fraget nicht",
                   "lemma": "fragen",
                   "pos": "verb",
                   "meaning": "don't ask"
+                },
+                {
+                  "word": "Ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "dies",
+                  "lemma": "dies",
+                  "pos": "pronoun",
+                  "meaning": "this"
                 },
                 {
                   "word": "des Hochmuts",
@@ -8132,6 +10184,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "us"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "kühner",
@@ -8210,6 +10268,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "if"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "friedlich",
                   "lemma": "friedlich",
                   "pos": "adverb",
@@ -8246,6 +10310,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wenn",
                   "pos": "conjunction",
                   "meaning": "if"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "uns",
@@ -8446,6 +10516,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "there where"
                 },
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "nimmer",
                   "lemma": "nimmer",
                   "pos": "adverb",
@@ -8484,16 +10560,22 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "To fight"
                 },
                 {
+                  "word": "kam ... her",
+                  "lemma": "herkommen",
+                  "pos": "verb",
+                  "meaning": "came...here"
+                },
+                {
                   "word": "mit euch",
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "with you"
                 },
                 {
-                  "word": "kam ... her",
-                  "lemma": "herkommen",
-                  "pos": "verb",
-                  "meaning": "came...here"
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 }
               ],
               "grammarNote": "Imperative followed by main clause with topicalized purpose phrase and negated verb."
@@ -8514,6 +10596,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "lasst mich",
@@ -8548,6 +10636,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "not at all!"
                 },
                 {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "certainly not (in 'nicht doch')"
+                },
+                {
                   "word": "Der unsre",
                   "lemma": "unsere",
                   "pos": "pronoun",
@@ -8560,16 +10654,16 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "have become (perfect tense)"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "neu",
                   "lemma": "neu",
                   "pos": "adverb",
                   "meaning": "again"
-                },
-                {
-                  "word": "doch",
-                  "lemma": "doch",
-                  "pos": "particle",
-                  "meaning": "certainly not (in 'nicht doch')"
                 }
               ],
               "grammarNote": "Fronted possessive pronoun 'Der unsre' acting as predicate complement with copula 'werden'."
@@ -8585,6 +10679,12 @@ export const tannhaeuserAct1: Act = {
               "original": "Du darfst nicht ziehn.",
               "literal": "You must not leave.",
               "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
                 {
                   "word": "darfst",
                   "lemma": "dürfen",
@@ -9400,6 +11500,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "when (temporal conjunction)"
                 },
                 {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "in kühnem Sange",
                   "lemma": "Sang",
                   "pos": "noun",
@@ -9546,6 +11652,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "magic"
                 },
                 {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
                   "word": "reine Macht",
                   "lemma": "Macht",
                   "pos": "noun",
@@ -9604,6 +11716,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "joy"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Leid",
                   "lemma": "Leid",
                   "pos": "noun",
@@ -9622,6 +11740,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "bannen",
                   "pos": "verb",
                   "meaning": "captivated"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "tugendreichste",
@@ -9660,6 +11784,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "als",
                   "pos": "conjunction",
                   "meaning": "when"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "uns stolz verlassen",
@@ -9904,6 +12034,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wiederkehren",
                   "pos": "verb",
                   "meaning": "return... again"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "us"
                 }
               ],
               "grammarNote": "Imperative with predicate possessive 'unser' followed by separable verb 'wiederkehren'."
@@ -9918,6 +12054,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Zwietracht",
                   "pos": "noun",
                   "meaning": "discord"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "Streit",
@@ -10160,6 +12302,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "discord"
                 },
                 {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "Streit",
                   "lemma": "Streit",
                   "pos": "noun",
@@ -10235,6 +12383,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "wiedererkennen",
                   "pos": "verb",
                   "meaning": "recognize again"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "sie",
@@ -10625,6 +12779,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "preisen",
                   "pos": "verb",
                   "meaning": "be praised"
+                },
+                {
+                  "word": "die",
+                  "lemma": "der",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "holde",

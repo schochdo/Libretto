@@ -1,3 +1,56 @@
+# ⚑ CURRENT STATE — Quality Sweep Handoff (read this first)
+
+_Written 2026-12-24 at end of session. Supersedes the "Helium handoff" below for the active work; the older plan is still valid background (editorial rules A–D, Section 6 traps)._
+
+## Governing rules (user-confirmed)
+1. **Strict Hybrid Alignment:** every row's `original` and `literal` must translate the *exact same words*. No cross-line borrowing, no swapped lines. Default = 1 sung line per row. **Only when poetic inversion makes line-by-line English swap/confuse**, merge 2–4 contiguous lines into one row (originals joined with `\n`, one clean English translation). UI renders `\n` via `whitespace-pre-line` (already done in `DualColumnReader.tsx` / `LinguisticInspector.tsx`).
+2. **Every word in the verse must be a clickable token** (≥99.5% coverage). No silently omitted "common" words.
+3. No archaic English, no slashes, no hyphenated preps (`to-the`) in token meanings; concise glosses.
+4. Do not push until the user asks. One commit per phase.
+
+## Phase status
+| Phase | Status | Commit |
+| :--- | :--- | :--- |
+| 1. UI `\n` support, 28 speaker-prefix leaks, 13 prose stage directions → cues, 21 `...`-merged tokens, 2,103 hyphenated preps, 113 archaic token glosses | DONE | `c59e216` |
+| 2. Misaligned/swapped splits + drops, all 21 operas (≈332 clauses merged, 47 line rewrites, token/OCR fixes) | DONE | `e86427e` |
+| 3. Token backfill in `dieZauberfloete`, `fidelio`, `tannhaeuser`, `falstaff` (≈7,000 tokens; coverage 60–75% → 99.7–100%) | DONE (committed with this handoff) | see git log |
+| 4. Trim verbose glosses / notes | **NOT STARTED** | — |
+| 5. Validator regression gates | **NOT STARTED** | — |
+
+Verified at handoff: `validate-libretti.py` OK (64 files), `verify_translation_standard.py` 0 violations, `tsc --noEmit` clean, `npm run build` OK. Sweep: real cross-line shifts 164→5 (remaining 5 reviewed as likely false positives — short interjections/lists; spot-check if desired).
+
+## Phase 4 — remaining work (baseline from `python3 scripts/sweep_audit.py`)
+- **`falstaff`: 395 token meanings >35 chars** (e.g. `"let us speak (1st plural hortatory subjunctive, shortened form of parliamo)"`) → reduce to `"let us speak (parliamo)"` style: plain English + short anchor only for contracted/poetic forms (see Section 6.5 below). Also `dieZauberfloete` 53, `tannhaeuser` 15, others ≤10. Total 536.
+- **~310 static idiom parentheticals** `(phrase: meaning)` where the phrase is not in the line (`carmen` 101, `faust` 50, `donPasquale` 46, `dieZauberfloete` 38, `barbiereDiSiviglia` 26). Strip when absent/obvious.
+- **~214 synonym dumps** (`"mild, lenient, clement"`) → pick the one sense that fits the line.
+- **~957 "verbose phrase" hits** (many are legit `(shortened poetic form)` anchors — ~260 repeats; shorten to `(poetic)` or drop when obvious). Triage; don't blindly strip.
+- **288 grammar notes >160 chars** (`falstaff` 229, `dieZauberfloete` 31). `falstaff` also has 118 exact-duplicate notes (same note pasted on consecutive lines, e.g. `aida` `a1_s1_c55..57_l1`) → keep once or shorten.
+- Known stray encyclopedia glosses: `donGiovanni` `monsù` (87c), `nozzeDiFigaro` `miglio` (74c).
+- Residual `Embitters`/`tarry` in `fidelio` token glosses (`a1_s1_c19_l1`, `a1_s5_c9_l2`) — validator only checks `literal`; fix.
+- Backfilled German/Falstaff tokens were applied in bulk (unambiguous words via dictionary in Phase 3A, context-aware by subagents in 3B). **Spot-check a sample** of `der/die/das/sie/ihr/so/da/zu` glosses and Italian `la/lo/si/che/ci/ne` for context errors before declaring done.
+
+## Phase 5 — validator gates to add to `scripts/validate-libretti.py`
+Archaic words in token `meaning` (currently only `literal` is checked); token coverage per line (every word in `original` covered, allow fused elisions/separable verbs); leaked ALL-CAPS speaker prefixes in `original`; punctuation-merged tokens (`...`/`…` inside `word`, non-German); lines >140 chars that read as stage directions; optionally the cross-line-shift heuristic from `sweep_audit.py` as a warning.
+
+## Tooling added (all in `scripts/`, outputs go to `/tmp/libretto_scratch/`)
+- `sweep_audit.py` — catalog-wide diagnostics (shifts, token coverage, verbose glosses, neg drops, qmark mismatches). Run: `python3 scripts/sweep_audit.py`. Heuristic only — many flags (`neg_dropped`, `zero_grounding`) are false positives (idiomatic `mai`, `che mai`, pleonastic `non`).
+- `extract_phase2_candidates.py` — writes per-opera flagged-cue review files.
+- `apply_phase2_patch.py <opera> <act> <patch.json>` — JSON patch with `updates` (literal/tokens per line id) and `merges` (`ids` contiguous in one cue + new `literal`; originals joined with `\n`). Aborts without writing on any error.
+- `apply_phase3_tokens.py <opera> <act> <patch.json>` — inserts tokens in verse order: `{"lines": {id: [{word, lemma, pos, meaning}]}}`.
+- Existing: `opera_review_tool.py` (status/extract/apply).
+
+## Lessons / gotchas
+- Subagents (`self`) parallelised well: one per 2 operas, patch-JSON workflow, each runs `validate-libretti.py`. Keep briefs explicit about the hard invariant and "skip false positives".
+- Heuristic flags need human judgement: Phase 2 found extra unflagged swaps by reading whole cues.
+- Merging changes line ids only by removal (first id kept) and shifts line counts (25,886 lines now vs 26,280 before) — anything keyed on old line ids (bookmarks/localStorage `activeLineId`) may no longer resolve; harmless but note it.
+- iOS: `viewport-fit=cover` removed earlier (commit `f54fe2b`) to kill status-bar blur in home-screen mode.
+- Model quota hit once mid-run (a Zauberflöte worker errored after its patches had already applied; verified 100% coverage). If a worker errors, check patch files in scratch + recompute coverage before redoing.
+
+## Starter prompt for next session
+> Read the top section of `HANDOFF_PLAN.md`. Do Phase 4 (trim verbose glosses/notes, starting with `falstaff` and the static idiom parentheticals, plus a spot-check of Phase 3 backfilled tokens) then Phase 5 (validator gates). Verify with `validate-libretti.py`, `verify_translation_standard.py`, `scripts/sweep_audit.py`, `npx tsc --noEmit`, `npm run build`; one commit per phase; don't push until asked.
+
+---
+
 # Libretto — Context-Aware Opera Refinement Plan (Helium Handoff)
 
 This document is the operating plan for completing a true, context-aware translation and token-gloss refinement pass **one opera at a time**, starting with the **German repertoire**, then Italian and French.

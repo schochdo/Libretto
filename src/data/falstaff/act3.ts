@@ -86,16 +86,34 @@ export const falstaffAct3: Act = {
                   "meaning": "wicked"
                 },
                 {
+                  "word": "mondo",
+                  "lemma": "mondo",
+                  "pos": "noun",
+                  "meaning": "world"
+                },
+                {
                   "word": "Taverniere",
                   "lemma": "taverniere",
                   "pos": "noun",
                   "meaning": "innkeeper"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "bicchier",
                   "lemma": "bicchiere",
                   "pos": "noun",
                   "meaning": "glass (apocopic form of bicchiere)"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "vin caldo",
@@ -125,16 +143,40 @@ export const falstaffAct3: Act = {
               "literal": "Have I, then, lived so many years, a bold and deft",
               "tokens": [
                 {
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
                   "word": "dunque",
                   "lemma": "dunque",
                   "pos": "conjunction",
                   "meaning": "then"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "avrò vissuto",
                   "lemma": "vivere",
                   "pos": "verb",
                   "meaning": "have I lived"
+                },
+                {
+                  "word": "tanti",
+                  "lemma": "tanto",
+                  "pos": "adjective",
+                  "meaning": "so many"
+                },
+                {
+                  "word": "anni",
+                  "lemma": "anno",
+                  "pos": "noun",
+                  "meaning": "years"
                 },
                 {
                   "word": "audace",
@@ -163,10 +205,34 @@ export const falstaffAct3: Act = {
                   "meaning": "knight"
                 },
                 {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "essere",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "to be"
+                },
+                {
                   "word": "portato",
                   "lemma": "portare",
                   "pos": "verb",
                   "meaning": "carried"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "canestro",
@@ -183,10 +249,22 @@ export const falstaffAct3: Act = {
               "literal": "and thrown into the canal with vile dirty linens,",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "gittato",
                   "lemma": "gittare",
                   "pos": "verb",
                   "meaning": "thrown (gettato)"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "canale",
@@ -221,10 +299,34 @@ export const falstaffAct3: Act = {
               "literal": "as one does with cats and blind kittens.",
               "tokens": [
                 {
+                  "word": "come",
+                  "lemma": "come",
+                  "pos": "conjunction",
+                  "meaning": "as"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "si fa",
                   "lemma": "fare",
                   "pos": "verb",
                   "meaning": "one does"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "coi",
+                  "lemma": "col",
+                  "pos": "preposition",
+                  "meaning": "with the"
                 },
                 {
                   "word": "gatti",
@@ -259,10 +361,40 @@ export const falstaffAct3: Act = {
                   "meaning": "for (perché)"
                 },
                 {
+                  "word": "se",
+                  "lemma": "se",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
                   "word": "galleggiava",
                   "lemma": "galleggiare",
                   "pos": "verb",
                   "meaning": "had floated"
+                },
+                {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "me",
+                  "lemma": "me",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "quest'epa",
+                  "lemma": "epa",
+                  "pos": "noun",
+                  "meaning": "this paunch"
                 },
                 {
                   "word": "epa",
@@ -309,6 +441,18 @@ export const falstaffAct3: Act = {
                   "meaning": "death"
                 },
                 {
+                  "word": "L'acqua",
+                  "lemma": "acqua",
+                  "pos": "noun",
+                  "meaning": "water"
+                },
+                {
+                  "word": "mi",
+                  "lemma": "mi",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "gonfia",
                   "lemma": "gonfiare",
                   "pos": "verb",
@@ -323,6 +467,12 @@ export const falstaffAct3: Act = {
               "literal": "Wicked world. There is no more virtue. Everything declines.",
               "tokens": [
                 {
+                  "word": "Mondo",
+                  "lemma": "mondo",
+                  "pos": "noun",
+                  "meaning": "world"
+                },
+                {
                   "word": "reo",
                   "lemma": "reo",
                   "pos": "adjective",
@@ -335,10 +485,22 @@ export const falstaffAct3: Act = {
                   "meaning": "there is no"
                 },
                 {
+                  "word": "più",
+                  "lemma": "più",
+                  "pos": "adverb",
+                  "meaning": "more"
+                },
+                {
                   "word": "virtù",
                   "lemma": "virtù",
                   "pos": "noun",
                   "meaning": "virtue"
+                },
+                {
+                  "word": "Tutto",
+                  "lemma": "tutto",
+                  "pos": "pronoun",
+                  "meaning": "everything"
                 },
                 {
                   "word": "declina",
@@ -367,6 +529,30 @@ export const falstaffAct3: Act = {
                   "meaning": "old"
                 },
                 {
+                  "word": "John",
+                  "lemma": "John",
+                  "pos": "noun",
+                  "meaning": "John"
+                },
+                {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "tua",
+                  "lemma": "tuo",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "via",
                   "lemma": "via",
                   "pos": "noun",
@@ -393,6 +579,12 @@ export const falstaffAct3: Act = {
                   "meaning": "until"
                 },
                 {
+                  "word": "tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "muoia",
                   "lemma": "morire",
                   "pos": "verb",
@@ -409,6 +601,12 @@ export const falstaffAct3: Act = {
                   "lemma": "scomparire",
                   "pos": "verb",
                   "meaning": "will disappear"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vera",
@@ -429,6 +627,24 @@ export const falstaffAct3: Act = {
                   "lemma": "virilità",
                   "pos": "noun",
                   "meaning": "manhood"
+                },
+                {
+                  "word": "del",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "mondo",
+                  "lemma": "mondo",
+                  "pos": "noun",
+                  "meaning": "world"
+                },
+                {
+                  "word": "Che",
+                  "lemma": "che",
+                  "pos": "adjective",
+                  "meaning": "what a"
                 },
                 {
                   "word": "giornataccia",
@@ -457,6 +673,12 @@ export const falstaffAct3: Act = {
                   "meaning": "may (heaven) help me (subjunctive wish present subjunctive with clitic mi)"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "ciel",
                   "lemma": "cielo",
                   "pos": "noun",
@@ -473,6 +695,24 @@ export const falstaffAct3: Act = {
                   "lemma": "troppo",
                   "pos": "adverb",
                   "meaning": "too"
+                },
+                {
+                  "word": "Ho",
+                  "lemma": "avere",
+                  "pos": "verb",
+                  "meaning": "I have"
+                },
+                {
+                  "word": "dei",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "peli",
+                  "lemma": "pelo",
+                  "pos": "noun",
+                  "meaning": "hairs"
                 },
                 {
                   "word": "grigi",
@@ -514,10 +754,28 @@ export const falstaffAct3: Act = {
                   "meaning": "a little (un poco)"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "vino",
                   "lemma": "vino",
                   "pos": "noun",
                   "meaning": "wine"
+                },
+                {
+                  "word": "nell'acqua",
+                  "lemma": "acqua",
+                  "pos": "noun",
+                  "meaning": "into the water"
+                },
+                {
+                  "word": "del",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "Tamigi",
@@ -554,6 +812,24 @@ export const falstaffAct3: Act = {
                   "meaning": "to drink (apocopic infinitive of bere)"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "del",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "vino",
+                  "lemma": "vino",
+                  "pos": "noun",
+                  "meaning": "wine"
+                },
+                {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
@@ -564,6 +840,12 @@ export const falstaffAct3: Act = {
                   "lemma": "sbottonarsi",
                   "pos": "verb",
                   "meaning": "to unbutton oneself (reflexive infinitive)"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "sole",
@@ -586,10 +868,40 @@ export const falstaffAct3: Act = {
                   "meaning": "sweet"
                 },
                 {
+                  "word": "cosa",
+                  "lemma": "cosa",
+                  "pos": "noun",
+                  "meaning": "thing"
+                },
+                {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "buon",
+                  "lemma": "buono",
+                  "pos": "adjective",
+                  "meaning": "good"
+                },
+                {
+                  "word": "vino",
+                  "lemma": "vino",
+                  "pos": "noun",
+                  "meaning": "wine"
+                },
+                {
                   "word": "sperde",
                   "lemma": "sperdere",
                   "pos": "verb",
                   "meaning": "scatters (disperde)"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "tetre",
@@ -612,6 +924,18 @@ export const falstaffAct3: Act = {
               "literal": "of despondency, lights up the eye and thought, from the lip",
               "tokens": [
                 {
+                  "word": "dello",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "sconforto",
                   "lemma": "sconforto",
                   "pos": "noun",
@@ -624,10 +948,28 @@ export const falstaffAct3: Act = {
                   "meaning": "lights up"
                 },
                 {
+                  "word": "l'occhio",
+                  "lemma": "occhio",
+                  "pos": "noun",
+                  "meaning": "the eye"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "pensier",
                   "lemma": "pensiero",
                   "pos": "noun",
                   "meaning": "thought (pensiero)"
+                },
+                {
+                  "word": "dal",
+                  "lemma": "dal",
+                  "pos": "preposition",
+                  "meaning": "from the"
                 },
                 {
                   "word": "labbro",
@@ -650,6 +992,18 @@ export const falstaffAct3: Act = {
                   "meaning": "rises"
                 },
                 {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "cervel",
                   "lemma": "cervello",
                   "pos": "noun",
@@ -668,6 +1022,18 @@ export const falstaffAct3: Act = {
                   "meaning": "awakens"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "picciol",
+                  "lemma": "picciolo",
+                  "pos": "adjective",
+                  "meaning": "little"
+                },
+                {
                   "word": "fabbro",
                   "lemma": "fabbro",
                   "pos": "noun",
@@ -682,10 +1048,22 @@ export const falstaffAct3: Act = {
               "literal": "of trills; a black cricket that vibrates inside the tipsy man.",
               "tokens": [
                 {
+                  "word": "dei",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
                   "word": "trilli",
                   "lemma": "trillo",
                   "pos": "noun",
                   "meaning": "trills"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "negro",
@@ -700,10 +1078,28 @@ export const falstaffAct3: Act = {
                   "meaning": "cricket"
                 },
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
                   "word": "vibra",
                   "lemma": "vibrare",
                   "pos": "verb",
                   "meaning": "vibrates"
+                },
+                {
+                  "word": "entro",
+                  "lemma": "entro",
+                  "pos": "preposition",
+                  "meaning": "inside"
+                },
+                {
+                  "word": "l'uom",
+                  "lemma": "uomo",
+                  "pos": "noun",
+                  "meaning": "the man"
                 },
                 {
                   "word": "brillo",
@@ -726,10 +1122,22 @@ export const falstaffAct3: Act = {
                   "meaning": "trills"
                 },
                 {
+                  "word": "ogni",
+                  "lemma": "ogni",
+                  "pos": "adjective",
+                  "meaning": "every"
+                },
+                {
                   "word": "fibra",
                   "lemma": "fibra",
                   "pos": "noun",
                   "meaning": "fiber"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "cor",
@@ -744,10 +1152,22 @@ export const falstaffAct3: Act = {
                   "meaning": "merry"
                 },
                 {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "etere",
                   "lemma": "etere",
                   "pos": "noun",
                   "meaning": "ether"
+                },
+                {
+                  "word": "trillo",
+                  "lemma": "trillo",
+                  "pos": "noun",
+                  "meaning": "trill"
                 }
               ],
               "grammarNote": "Verdi's orchestra introduces an iconic, shimmering trill that expands from a single instrument to the entire orchestra as Falstaff sings."
@@ -762,6 +1182,18 @@ export const falstaffAct3: Act = {
                   "lemma": "guizzare",
                   "pos": "verb",
                   "meaning": "darts"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "giocondo",
@@ -782,6 +1214,12 @@ export const falstaffAct3: Act = {
                   "meaning": "unbalances"
                 },
                 {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "demenza",
                   "lemma": "demenza",
                   "pos": "noun",
@@ -800,6 +1238,18 @@ export const falstaffAct3: Act = {
                   "lemma": "trillante",
                   "pos": "adjective",
                   "meaning": "trilling"
+                },
+                {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "trillo",
@@ -828,16 +1278,34 @@ export const falstaffAct3: Act = {
               "literal": "Falstaff, Mrs. Quickly. Then in the background Alice,",
               "tokens": [
                 {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
                   "word": "mrs",
                   "lemma": "mrs.",
                   "pos": "noun",
                   "meaning": "Mrs."
                 },
                 {
+                  "word": "Quickly",
+                  "lemma": "Quickly",
+                  "pos": "noun",
+                  "meaning": "Quickly"
+                },
+                {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
                   "meaning": "then"
+                },
+                {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "fondo",
@@ -860,10 +1328,34 @@ export const falstaffAct3: Act = {
               "literal": "Nannetta, Meg, Mr. Ford, Dr. Caius and Fenton.",
               "tokens": [
                 {
+                  "word": "Nannetta",
+                  "lemma": "Nannetta",
+                  "pos": "noun",
+                  "meaning": "Nannetta"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Meg",
+                  "lemma": "Meg",
+                  "pos": "noun",
+                  "meaning": "Meg"
+                },
+                {
                   "word": "mr",
                   "lemma": "mr.",
                   "pos": "noun",
                   "meaning": "Mr."
+                },
+                {
+                  "word": "Ford",
+                  "lemma": "Ford",
+                  "pos": "noun",
+                  "meaning": "Ford"
                 },
                 {
                   "word": "Dr",
@@ -872,16 +1364,16 @@ export const falstaffAct3: Act = {
                   "meaning": "Dr."
                 },
                 {
+                  "word": "Cajus",
+                  "lemma": "Cajus",
+                  "pos": "noun",
+                  "meaning": "Cajus"
+                },
+                {
                   "word": "Fenton",
                   "lemma": "Fenton",
                   "pos": "noun",
                   "meaning": "Fenton"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
                 }
               ],
               "grammarNote": "Libretto character listing indicating the full ensemble of Windsor conspirators watching Falstaff from concealment."
@@ -913,6 +1405,12 @@ export const falstaffAct3: Act = {
               "original": "La bella Alice...",
               "literal": "Fair Alice...",
               "tokens": [
+                {
+                  "word": "La",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "bella",
                   "lemma": "bello",
@@ -960,6 +1458,12 @@ export const falstaffAct3: Act = {
                   "meaning": "and"
                 },
                 {
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
@@ -984,6 +1488,12 @@ export const falstaffAct3: Act = {
                   "lemma": "avere pieno",
                   "pos": "idiom",
                   "meaning": "I have had full"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "bisacce",
@@ -1012,6 +1522,12 @@ export const falstaffAct3: Act = {
               "literal": "You are mistaken...",
               "tokens": [
                 {
+                  "word": "Voi",
+                  "lemma": "voi",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "siete",
                   "lemma": "essere",
                   "pos": "verb",
@@ -1038,6 +1554,12 @@ export const falstaffAct3: Act = {
               "literal": "A pox on it! I still feel the horn-blows",
               "tokens": [
                 {
+                  "word": "Un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "canchero",
                   "lemma": "canchero",
                   "pos": "noun",
@@ -1056,6 +1578,12 @@ export const falstaffAct3: Act = {
                   "meaning": "still (ancora)"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "cornate",
                   "lemma": "cornata",
                   "pos": "noun",
@@ -1070,6 +1598,18 @@ export const falstaffAct3: Act = {
               "literal": "of that jealous billy-goat! My bones are still battered",
               "tokens": [
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
+                  "word": "quell'irco",
+                  "lemma": "irco",
+                  "pos": "noun",
+                  "meaning": "that billy-goat"
+                },
+                {
                   "word": "irco",
                   "lemma": "irco",
                   "pos": "noun",
@@ -1080,6 +1620,18 @@ export const falstaffAct3: Act = {
                   "lemma": "geloso",
                   "pos": "adjective",
                   "meaning": "jealous"
+                },
+                {
+                  "word": "Ho",
+                  "lemma": "avere",
+                  "pos": "verb",
+                  "meaning": "I have"
+                },
+                {
+                  "word": "ancor",
+                  "lemma": "ancora",
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "ossa",
@@ -1102,6 +1654,12 @@ export const falstaffAct3: Act = {
               "literal": "from having remained bent double, like a fine blade",
               "tokens": [
                 {
+                  "word": "d'esser",
+                  "lemma": "di essere",
+                  "pos": "verb",
+                  "meaning": "from having"
+                },
+                {
                   "word": "rimasto",
                   "lemma": "rimanere",
                   "pos": "verb",
@@ -1112,6 +1670,18 @@ export const falstaffAct3: Act = {
                   "lemma": "curvo",
                   "pos": "adjective",
                   "meaning": "bent double"
+                },
+                {
+                  "word": "come",
+                  "lemma": "come",
+                  "pos": "preposition",
+                  "meaning": "like"
+                },
+                {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "buona",
@@ -1134,16 +1704,34 @@ export const falstaffAct3: Act = {
               "literal": "of Bilbao, in the space of a lady's small basket!",
               "tokens": [
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "Bilbao",
                   "lemma": "Bilbao",
                   "pos": "noun",
                   "meaning": "Bilbao (Spanish city famed for steel blades)"
                 },
                 {
+                  "word": "nello",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "spazio",
                   "lemma": "spazio",
                   "pos": "noun",
                   "meaning": "space"
+                },
+                {
+                  "word": "d'un",
+                  "lemma": "di un",
+                  "pos": "preposition",
+                  "meaning": "of a"
                 },
                 {
                   "word": "panierin",
@@ -1166,10 +1754,28 @@ export const falstaffAct3: Act = {
               "literal": "With that stench! And that heat! A man of my temper,",
               "tokens": [
                 {
+                  "word": "Con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "quel",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "that"
+                },
+                {
                   "word": "tufo",
                   "lemma": "tufo",
                   "pos": "noun",
                   "meaning": "stench"
+                },
+                {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "caldo",
@@ -1178,10 +1784,28 @@ export const falstaffAct3: Act = {
                   "meaning": "heat"
                 },
                 {
+                  "word": "Un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "uom",
                   "lemma": "uomo",
                   "pos": "noun",
                   "meaning": "man (apocopic form)"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "tempra",
@@ -1198,6 +1822,24 @@ export const falstaffAct3: Act = {
               "literal": "who in a continuous dripping dissolves!",
               "tokens": [
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "uno",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "stillicidio",
                   "lemma": "stillicidio",
                   "pos": "noun",
@@ -1208,6 +1850,12 @@ export const falstaffAct3: Act = {
                   "lemma": "continuo",
                   "pos": "adjective",
                   "meaning": "continuous"
+                },
+                {
+                  "word": "si",
+                  "lemma": "si",
+                  "pos": "pronoun",
+                  "meaning": "himself"
                 },
                 {
                   "word": "distempra",
@@ -1228,6 +1876,24 @@ export const falstaffAct3: Act = {
                   "lemma": "poi",
                   "pos": "adverb",
                   "meaning": "then"
+                },
+                {
+                  "word": "quando",
+                  "lemma": "quando",
+                  "pos": "conjunction",
+                  "meaning": "when"
+                },
+                {
+                  "word": "fui",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "I was"
+                },
+                {
+                  "word": "ben",
+                  "lemma": "bene",
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "cotto",
@@ -1292,6 +1958,12 @@ export const falstaffAct3: Act = {
                   "lemma": "essa",
                   "pos": "pronoun",
                   "meaning": "she (subject pronoun)"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "innocente",
@@ -1364,10 +2036,28 @@ export const falstaffAct3: Act = {
               "literal": "The blame belongs to those servants",
               "tokens": [
                 {
+                  "word": "La",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "colpa",
                   "lemma": "colpa",
                   "pos": "noun",
                   "meaning": "blame"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "quei",
@@ -1396,6 +2086,12 @@ export const falstaffAct3: Act = {
                   "meaning": "ill-starred"
                 },
                 {
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
                   "word": "piange",
                   "lemma": "piangere",
                   "pos": "verb",
@@ -1412,6 +2108,12 @@ export const falstaffAct3: Act = {
                   "lemma": "invocare",
                   "pos": "verb",
                   "meaning": "invokes"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "santi",
@@ -1523,6 +2225,12 @@ export const falstaffAct3: Act = {
                   "meaning": "you will see (second-person singular future)"
                 },
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
                   "word": "ci ricasca",
                   "lemma": "ricascare",
                   "pos": "verb",
@@ -1547,6 +2255,18 @@ export const falstaffAct3: Act = {
                   "lemma": "uomo",
                   "pos": "noun",
                   "meaning": "man (apocopic form)"
+                },
+                {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "si",
+                  "lemma": "si",
+                  "pos": "pronoun",
+                  "meaning": "himself"
                 },
                 {
                   "word": "corregge",
@@ -1651,6 +2371,18 @@ export const falstaffAct3: Act = {
                   "meaning": "I shall wait for you (clitic ti + future tense)"
                 },
                 {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "at"
+                },
+                {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "parco real",
                   "lemma": "parco reale",
                   "pos": "noun",
@@ -1671,6 +2403,12 @@ export const falstaffAct3: Act = {
               "literal": "You will come disguised as the Black Hunter",
               "tokens": [
                 {
+                  "word": "Tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "verrai",
                   "lemma": "venire",
                   "pos": "verb",
@@ -1681,6 +2419,12 @@ export const falstaffAct3: Act = {
                   "lemma": "travestire",
                   "pos": "adjective",
                   "meaning": "disguised"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
                 },
                 {
                   "word": "cacciatore",
@@ -1703,10 +2447,22 @@ export const falstaffAct3: Act = {
               "literal": "at Herne's Oak.»",
               "tokens": [
                 {
+                  "word": "alla",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "quercia",
                   "lemma": "quercia",
                   "pos": "noun",
                   "meaning": "oak"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "Herne",
@@ -1741,6 +2497,12 @@ export const falstaffAct3: Act = {
                   "meaning": "loves"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "mistero",
                   "lemma": "mistero",
                   "pos": "noun",
@@ -1755,16 +2517,34 @@ export const falstaffAct3: Act = {
               "literal": "To see you again, Alice avails herself of a legend",
               "tokens": [
                 {
+                  "word": "Per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
                   "word": "rivedervi",
                   "lemma": "rivedere",
                   "pos": "verb",
                   "meaning": "to see you again (infinitive + formal plural clitic vi)"
                 },
                 {
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
                   "word": "si val",
                   "lemma": "valersi",
                   "pos": "verb",
                   "meaning": "avails herself (si vale)"
+                },
+                {
+                  "word": "d'una",
+                  "lemma": "di una",
+                  "pos": "preposition",
+                  "meaning": "of a"
                 },
                 {
                   "word": "leggenda",
@@ -1787,16 +2567,40 @@ export const falstaffAct3: Act = {
                   "meaning": "popular (popolare)"
                 },
                 {
+                  "word": "Quella",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "that"
+                },
+                {
                   "word": "quercia",
                   "lemma": "quercia",
                   "pos": "noun",
                   "meaning": "oak tree"
                 },
                 {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "luogo",
                   "lemma": "luogo",
                   "pos": "noun",
                   "meaning": "place"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "tregenda",
@@ -1813,6 +2617,12 @@ export const falstaffAct3: Act = {
               "literal": "The Black Hunter hanged himself from one of its branches.",
               "tokens": [
                 {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "cacciatore nero",
                   "lemma": "cacciatore nero",
                   "pos": "noun",
@@ -1823,6 +2633,24 @@ export const falstaffAct3: Act = {
                   "lemma": "impendersi",
                   "pos": "verb",
                   "meaning": "hanged himself (reflexive past with archaic participle impeso)"
+                },
+                {
+                  "word": "ad",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "from"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "suo",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "ramo",
@@ -1843,6 +2671,12 @@ export const falstaffAct3: Act = {
                   "lemma": "avere",
                   "pos": "verb",
                   "meaning": "there are (vi ha)"
+                },
+                {
+                  "word": "chi",
+                  "lemma": "chi",
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "crede",
@@ -1917,6 +2751,18 @@ export const falstaffAct3: Act = {
                   "meaning": "tell me"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "tua",
+                  "lemma": "tuo",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "frasca",
                   "lemma": "frasca",
                   "pos": "noun",
@@ -1945,10 +2791,22 @@ export const falstaffAct3: Act = {
                   "meaning": "when"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "rintocco",
                   "lemma": "rintocco",
                   "pos": "noun",
                   "meaning": "chime"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "mezzanotte",
@@ -1965,10 +2823,22 @@ export const falstaffAct3: Act = {
               "literal": "Alice, Meg, Nannetta, Mr. Ford, Dr. Caius, Fenton. Then Mrs. Quickly.",
               "tokens": [
                 {
-                  "word": "Poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
+                  "word": "Meg",
+                  "lemma": "Meg",
+                  "pos": "noun",
+                  "meaning": "Meg"
+                },
+                {
+                  "word": "Nannetta",
+                  "lemma": "Nannetta",
+                  "pos": "noun",
+                  "meaning": "Nannetta"
                 },
                 {
                   "word": "mr",
@@ -1977,10 +2847,46 @@ export const falstaffAct3: Act = {
                   "meaning": "Mr."
                 },
                 {
+                  "word": "Ford",
+                  "lemma": "Ford",
+                  "pos": "noun",
+                  "meaning": "Ford"
+                },
+                {
                   "word": "Dr",
                   "lemma": "dottore",
                   "pos": "noun",
                   "meaning": "Dr."
+                },
+                {
+                  "word": "Cajus",
+                  "lemma": "Cajus",
+                  "pos": "noun",
+                  "meaning": "Cajus"
+                },
+                {
+                  "word": "Fenton",
+                  "lemma": "Fenton",
+                  "pos": "noun",
+                  "meaning": "Fenton"
+                },
+                {
+                  "word": "Poi",
+                  "lemma": "poi",
+                  "pos": "adverb",
+                  "meaning": "then"
+                },
+                {
+                  "word": "mrs",
+                  "lemma": "Mrs",
+                  "pos": "noun",
+                  "meaning": "Mrs."
+                },
+                {
+                  "word": "Quickly",
+                  "lemma": "Quickly",
+                  "pos": "noun",
+                  "meaning": "Quickly"
                 }
               ],
               "grammarNote": "Libretto stage heading marking the full ensemble gathering at center stage after Falstaff exits."
@@ -2027,10 +2933,22 @@ export const falstaffAct3: Act = {
                   "meaning": "when"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "rintocco",
                   "lemma": "rintocco",
                   "pos": "noun",
                   "meaning": "chime"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "mezzanotte",
@@ -2059,6 +2977,12 @@ export const falstaffAct3: Act = {
                   "meaning": "spreads"
                 },
                 {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "silente",
                   "lemma": "silente",
                   "pos": "adjective",
@@ -2083,6 +3007,12 @@ export const falstaffAct3: Act = {
                   "lemma": "sorgere",
                   "pos": "verb",
                   "meaning": "they rise (sorgono)"
+                },
+                {
+                  "word": "gli",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "spirti",
@@ -2111,16 +3041,34 @@ export const falstaffAct3: Act = {
               "literal": "and into the park comes the Black Hunter.",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "vien",
                   "lemma": "venire",
                   "pos": "verb",
                   "meaning": "comes (apocopic form of viene)"
                 },
                 {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "parco",
                   "lemma": "parco",
                   "pos": "noun",
                   "meaning": "park (Windsor Great Park)"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "nero",
@@ -2169,6 +3117,12 @@ export const falstaffAct3: Act = {
               "literal": "in the great lethargy of the grave.",
               "tokens": [
                 {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "gran",
                   "lemma": "grande",
                   "pos": "adjective",
@@ -2179,6 +3133,12 @@ export const falstaffAct3: Act = {
                   "lemma": "letargo",
                   "pos": "noun",
                   "meaning": "lethargy"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "sepoltura",
@@ -2265,10 +3225,22 @@ export const falstaffAct3: Act = {
                   "meaning": "I feel"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "brivido",
                   "lemma": "brivido",
                   "pos": "noun",
                   "meaning": "shiver"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "paura",
@@ -2299,6 +3271,18 @@ export const falstaffAct3: Act = {
                   "meaning": "fables"
                 },
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "ai",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "bamboli",
                   "lemma": "bambolo",
                   "pos": "noun",
@@ -2319,6 +3303,12 @@ export const falstaffAct3: Act = {
                   "meaning": "they tell (raccontano)"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "nonne",
                   "lemma": "nonna",
                   "pos": "noun",
@@ -2332,6 +3322,12 @@ export const falstaffAct3: Act = {
               "original": "con lunghi preamboli,",
               "literal": "with long preambles,",
               "tokens": [
+                {
+                  "word": "con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
                 {
                   "word": "lunghi",
                   "lemma": "lungo",
@@ -2352,6 +3348,12 @@ export const falstaffAct3: Act = {
               "original": "per farli dormir.",
               "literal": "to make them sleep.",
               "tokens": [
+                {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
                 {
                   "word": "farli",
                   "lemma": "fare",
@@ -2385,6 +3387,12 @@ export const falstaffAct3: Act = {
                   "meaning": "vengeance"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "donne",
                   "lemma": "donna",
                   "pos": "noun",
@@ -2398,6 +3406,12 @@ export const falstaffAct3: Act = {
               "original": "non deve fallir.",
               "literal": "must not fail.",
               "tokens": [
+                {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
                 {
                   "word": "deve",
                   "lemma": "dovere",
@@ -2427,6 +3441,30 @@ export const falstaffAct3: Act = {
               "literal": "He advances livid and his step converges",
               "tokens": [
                 {
+                  "word": "S'avanza",
+                  "lemma": "avanzarsi",
+                  "pos": "verb",
+                  "meaning": "he advances"
+                },
+                {
+                  "word": "livido",
+                  "lemma": "livido",
+                  "pos": "adjective",
+                  "meaning": "livid"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
@@ -2446,6 +3484,12 @@ export const falstaffAct3: Act = {
               "original": "al tronco ove esalò l'anima prava.",
               "literal": "at the trunk where he breathed his wicked soul.",
               "tokens": [
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
                 {
                   "word": "tronco",
                   "lemma": "tronco",
@@ -2491,16 +3535,34 @@ export const falstaffAct3: Act = {
                   "meaning": "they pop out (sbucano)"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "fate",
                   "lemma": "fata",
                   "pos": "noun",
                   "meaning": "fairies"
                 },
                 {
+                  "word": "Sulla",
+                  "lemma": "sul",
+                  "pos": "preposition",
+                  "meaning": "on the"
+                },
+                {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
                   "meaning": "forehead"
+                },
+                {
+                  "word": "egli",
+                  "lemma": "egli",
+                  "pos": "pronoun",
+                  "meaning": "he"
                 },
                 {
                   "word": "erge",
@@ -2516,6 +3578,12 @@ export const falstaffAct3: Act = {
               "original": "due corna lunghe, lunghe, lunghe...",
               "literal": "two horns long, long, long...",
               "tokens": [
+                {
+                  "word": "due",
+                  "lemma": "due",
+                  "pos": "adjective",
+                  "meaning": "two"
+                },
                 {
                   "word": "corna",
                   "lemma": "corno",
@@ -2575,6 +3643,18 @@ export const falstaffAct3: Act = {
                   "meaning": "will be (third-person plural future)"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "gioia",
                   "lemma": "gioia",
                   "pos": "noun",
@@ -2603,10 +3683,22 @@ export const falstaffAct3: Act = {
                   "meaning": "mind you"
                 },
                 {
+                  "word": "tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "pur",
                   "lemma": "pure",
                   "pos": "adverb",
                   "meaning": "also (pure)"
+                },
+                {
+                  "word": "ti",
+                  "lemma": "ti",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "meriti",
@@ -2661,6 +3753,18 @@ export const falstaffAct3: Act = {
                   "meaning": "I recognize"
                 },
                 {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "miei",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "demeriti",
                   "lemma": "demerito",
                   "pos": "noun",
@@ -2681,6 +3785,12 @@ export const falstaffAct3: Act = {
               "literal": "But watch out if he still catches you",
               "tokens": [
                 {
+                  "word": "Ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
                   "word": "guai",
                   "lemma": "guaio",
                   "pos": "interjection",
@@ -2699,6 +3809,12 @@ export const falstaffAct3: Act = {
                   "meaning": "still (ancora)"
                 },
                 {
+                  "word": "ti",
+                  "lemma": "ti",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "coglie",
                   "lemma": "cogliere",
                   "pos": "verb",
@@ -2712,6 +3828,12 @@ export const falstaffAct3: Act = {
               "original": "quella mania feroce",
               "literal": "that ferocious mania",
               "tokens": [
+                {
+                  "word": "quella",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "that"
+                },
                 {
                   "word": "mania",
                   "lemma": "mania",
@@ -2733,6 +3855,12 @@ export const falstaffAct3: Act = {
               "literal": "of searching inside the shell of a walnut",
               "tokens": [
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "cercar",
                   "lemma": "cercare",
                   "pos": "verb",
@@ -2745,10 +3873,22 @@ export const falstaffAct3: Act = {
                   "meaning": "inside"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "guscio",
                   "lemma": "guscio",
                   "pos": "noun",
                   "meaning": "shell"
+                },
+                {
+                  "word": "d'una",
+                  "lemma": "di una",
+                  "pos": "preposition",
+                  "meaning": "of a"
                 },
                 {
                   "word": "noce",
@@ -2771,6 +3911,18 @@ export const falstaffAct3: Act = {
                   "meaning": "lover"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
+                  "word": "tua",
+                  "lemma": "tuo",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "moglie",
                   "lemma": "moglie",
                   "pos": "noun",
@@ -2785,6 +3937,18 @@ export const falstaffAct3: Act = {
               "literal": "But time presses and requires quick imagination.",
               "tokens": [
                 {
+                  "word": "Ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tempo",
                   "lemma": "tempo",
                   "pos": "noun",
@@ -2795,6 +3959,12 @@ export const falstaffAct3: Act = {
                   "lemma": "stringere",
                   "pos": "verb",
                   "meaning": "presses"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "vuol",
@@ -2853,6 +4023,12 @@ export const falstaffAct3: Act = {
                   "lemma": "concertare",
                   "pos": "verb",
                   "meaning": "let us organize (concertiamo)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mascherata",
@@ -2929,6 +4105,12 @@ export const falstaffAct3: Act = {
                   "meaning": "you will be (second-person singular future)"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "fata",
                   "lemma": "fata",
                   "pos": "noun",
@@ -2949,10 +4131,22 @@ export const falstaffAct3: Act = {
                   "meaning": "queen"
                 },
                 {
+                  "word": "delle",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
                   "word": "fate",
                   "lemma": "fata",
                   "pos": "noun",
                   "meaning": "fairies"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "bianca",
@@ -2981,10 +4175,22 @@ export const falstaffAct3: Act = {
                   "meaning": "enclosed"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "candido",
                   "lemma": "candido",
                   "pos": "adjective",
                   "meaning": "snowy white"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "vel",
@@ -3018,6 +4224,12 @@ export const falstaffAct3: Act = {
               "original": "E canterò parole armoniose.",
               "literal": "And I shall sing harmonious words.",
               "tokens": [
+                {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "canterò",
                   "lemma": "cantare",
@@ -3053,10 +4265,28 @@ export const falstaffAct3: Act = {
               "literal": "You will be the green woodland nymph,",
               "tokens": [
                 {
+                  "word": "Tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "verde",
                   "lemma": "verde",
                   "pos": "adjective",
                   "meaning": "green"
+                },
+                {
+                  "word": "sarai",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you will be"
                 },
                 {
                   "word": "ninfa",
@@ -3079,6 +4309,18 @@ export const falstaffAct3: Act = {
               "literal": "and gossip Quickly an old witch.",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "comare",
                   "lemma": "comare",
                   "pos": "noun",
@@ -3089,6 +4331,12 @@ export const falstaffAct3: Act = {
                   "lemma": "Quickly",
                   "pos": "noun",
                   "meaning": "Quickly"
+                },
+                {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "befana",
@@ -3109,6 +4357,12 @@ export const falstaffAct3: Act = {
                   "lemma": "scendere",
                   "pos": "verb",
                   "meaning": "falls"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "sera",
@@ -3201,6 +4455,12 @@ export const falstaffAct3: Act = {
               "literal": "who will pretend to be goblins,",
               "tokens": [
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
                   "word": "fingeran",
                   "lemma": "fingere",
                   "pos": "verb",
@@ -3221,6 +4481,12 @@ export const falstaffAct3: Act = {
               "literal": "and sprites,",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "spiritelli",
                   "lemma": "spiritello",
                   "pos": "noun",
@@ -3234,6 +4500,12 @@ export const falstaffAct3: Act = {
               "original": "e diavoletti,",
               "literal": "and little devils,",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "diavoletti",
                   "lemma": "diavoletto",
@@ -3249,6 +4521,12 @@ export const falstaffAct3: Act = {
               "literal": "and bats,",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "pipistrelli",
                   "lemma": "pipistrello",
                   "pos": "noun",
@@ -3262,6 +4540,12 @@ export const falstaffAct3: Act = {
               "original": "e farfarelli.",
               "literal": "and mischievous imps.",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "farfarelli",
                   "lemma": "farfarello",
@@ -3277,16 +4561,40 @@ export const falstaffAct3: Act = {
               "literal": "Upon Falstaff disguised in cloak and horns",
               "tokens": [
                 {
+                  "word": "Su",
+                  "lemma": "su",
+                  "pos": "preposition",
+                  "meaning": "upon"
+                },
+                {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
                   "word": "camuffato",
                   "lemma": "camuffare",
                   "pos": "adjective",
                   "meaning": "disguised"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "manto",
                   "lemma": "manto",
                   "pos": "noun",
                   "meaning": "cloak"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "corni",
@@ -3322,6 +4630,12 @@ export const falstaffAct3: Act = {
               "original": "e lo tempesteremo",
               "literal": "and we shall barrage him",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "lo",
                   "lemma": "lo",
@@ -3363,6 +4677,12 @@ export const falstaffAct3: Act = {
               "literal": "his perversity.",
               "tokens": [
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "sua",
                   "lemma": "suo",
                   "pos": "adjective",
@@ -3403,10 +4723,28 @@ export const falstaffAct3: Act = {
               "literal": "and, before the sky dawns again,",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "pria",
                   "lemma": "prima",
                   "pos": "adverb",
                   "meaning": "before (prima)"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "ciel",
@@ -3428,6 +4766,12 @@ export const falstaffAct3: Act = {
               "original": "la giuliva brigata",
               "literal": "the merry band",
               "tokens": [
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "giuliva",
                   "lemma": "giulivo",
@@ -3533,6 +4877,12 @@ export const falstaffAct3: Act = {
                   "meaning": "oak"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "Herne",
                   "lemma": "Herne",
                   "pos": "noun",
@@ -3603,6 +4953,12 @@ export const falstaffAct3: Act = {
                   "lemma": "oh",
                   "pos": "interjection",
                   "meaning": "oh!"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "adjective",
+                  "meaning": "what"
                 },
                 {
                   "word": "allegro",
@@ -3690,6 +5046,12 @@ export const falstaffAct3: Act = {
                   "meaning": "provide"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "lanterne",
                   "lemma": "lanterna",
                   "pos": "noun",
@@ -3745,10 +5107,22 @@ export const falstaffAct3: Act = {
                   "meaning": "do not doubt (dubitare)"
                 },
                 {
+                  "word": "tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "sposerai",
                   "lemma": "sposare",
                   "pos": "verb",
                   "meaning": "you will marry (second-person singular future)"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "figlia",
@@ -3777,6 +5151,18 @@ export const falstaffAct3: Act = {
                   "meaning": "well"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "suo",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "her"
+                },
+                {
                   "word": "travestimento",
                   "lemma": "travestimento",
                   "pos": "noun",
@@ -3803,10 +5189,28 @@ export const falstaffAct3: Act = {
                   "meaning": "girdled"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
                   "word": "rose",
                   "lemma": "rosa",
                   "pos": "noun",
                   "meaning": "roses"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vel",
@@ -3819,6 +5223,12 @@ export const falstaffAct3: Act = {
                   "lemma": "bianco",
                   "pos": "adjective",
                   "meaning": "white"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vesta",
@@ -3847,6 +5257,12 @@ export const falstaffAct3: Act = {
                   "lemma": "scordarsi",
                   "pos": "verb",
                   "meaning": "do not forget! (negative reflexive imperative)"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "maschere",
@@ -3903,6 +5319,12 @@ export const falstaffAct3: Act = {
                   "meaning": "you"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "raganelle",
                   "lemma": "raganella",
                   "pos": "noun",
@@ -3951,16 +5373,34 @@ export const falstaffAct3: Act = {
               "literal": "my net. Near the end of the festival",
               "tokens": [
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "rete",
                   "lemma": "rete",
                   "pos": "noun",
                   "meaning": "net"
                 },
                 {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "Sul finir",
                   "lemma": "finire",
                   "pos": "idiom",
                   "meaning": "near the end (finire)"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "festa",
@@ -3981,6 +5421,24 @@ export const falstaffAct3: Act = {
                   "lemma": "venire",
                   "pos": "verb",
                   "meaning": "you will come (second-person plural future)"
+                },
+                {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
+                  "word": "me",
+                  "lemma": "me",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "col",
+                  "lemma": "col",
+                  "pos": "preposition",
+                  "meaning": "with the"
                 },
                 {
                   "word": "volto",
@@ -4009,10 +5467,34 @@ export const falstaffAct3: Act = {
                   "meaning": "she"
                 },
                 {
+                  "word": "dal",
+                  "lemma": "dal",
+                  "pos": "preposition",
+                  "meaning": "from the"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "by"
+                },
+                {
                   "word": "vel",
                   "lemma": "velo",
                   "pos": "noun",
                   "meaning": "veil (apocopic form)"
+                },
+                {
+                  "word": "tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "mantel",
@@ -4035,10 +5517,34 @@ export const falstaffAct3: Act = {
               "literal": "and I will bless you like two spouses.",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "vi",
+                  "lemma": "vi",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
                   "word": "benedirò",
                   "lemma": "benedire",
                   "pos": "verb",
                   "meaning": "I will bless (first-person singular future)"
+                },
+                {
+                  "word": "come",
+                  "lemma": "come",
+                  "pos": "preposition",
+                  "meaning": "like"
+                },
+                {
+                  "word": "due",
+                  "lemma": "due",
+                  "pos": "adjective",
+                  "meaning": "two"
                 },
                 {
                   "word": "sposi",
@@ -4186,10 +5692,22 @@ export const falstaffAct3: Act = {
                   "meaning": "prepare"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "canzone",
                   "lemma": "canzone",
                   "pos": "noun",
                   "meaning": "song"
+                },
+                {
+                  "word": "della",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "fata",
@@ -4316,10 +5834,22 @@ export const falstaffAct3: Act = {
               "literal": "From the lip the ecstatic song flies",
               "tokens": [
                 {
+                  "word": "Dal",
+                  "lemma": "dal",
+                  "pos": "preposition",
+                  "meaning": "from the"
+                },
+                {
                   "word": "labbro",
                   "lemma": "labbro",
                   "pos": "noun",
                   "meaning": "lip"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "canto",
@@ -4366,6 +5896,12 @@ export const falstaffAct3: Act = {
                   "meaning": "night"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
@@ -4386,6 +5922,12 @@ export const falstaffAct3: Act = {
               "literal": "and at last finds another human lip",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "alfin",
                   "lemma": "al fine",
                   "pos": "adverb",
@@ -4396,6 +5938,18 @@ export const falstaffAct3: Act = {
                   "lemma": "ritrovare",
                   "pos": "verb",
                   "meaning": "finds"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
+                  "word": "altro",
+                  "lemma": "altro",
+                  "pos": "adjective",
+                  "meaning": "another"
                 },
                 {
                   "word": "labbro",
@@ -4418,10 +5972,10 @@ export const falstaffAct3: Act = {
               "literal": "that responds to it with its word.",
               "tokens": [
                 {
-                  "word": "risponde",
-                  "lemma": "rispondere",
-                  "pos": "verb",
-                  "meaning": "responds"
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "gli",
@@ -4430,10 +5984,28 @@ export const falstaffAct3: Act = {
                   "meaning": "to it"
                 },
                 {
+                  "word": "risponde",
+                  "lemma": "rispondere",
+                  "pos": "verb",
+                  "meaning": "responds"
+                },
+                {
                   "word": "co'",
                   "lemma": "con",
                   "pos": "preposition",
                   "meaning": "with (poetic contraction of con)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "sua",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "parola",
@@ -4456,10 +6028,34 @@ export const falstaffAct3: Act = {
                   "meaning": "then (allora)"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "nota",
                   "lemma": "nota",
                   "pos": "noun",
                   "meaning": "note"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "più",
@@ -4488,10 +6084,28 @@ export const falstaffAct3: Act = {
                   "meaning": "vibrates"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
                   "word": "gioia",
                   "lemma": "gioia",
                   "pos": "noun",
                   "meaning": "joy"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "accordo",
@@ -4513,6 +6127,12 @@ export const falstaffAct3: Act = {
               "original": "e innamorando l'aer antelucano",
               "literal": "and making the pre-dawn air fall in love",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "innamorando",
                   "lemma": "innamorare",
@@ -4540,10 +6160,34 @@ export const falstaffAct3: Act = {
               "literal": "with another voice flies back to its source.",
               "tokens": [
                 {
+                  "word": "con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
+                  "word": "altra",
+                  "lemma": "altro",
+                  "pos": "adjective",
+                  "meaning": "another"
+                },
+                {
                   "word": "voce",
                   "lemma": "voce",
                   "pos": "noun",
                   "meaning": "voice"
+                },
+                {
+                  "word": "suo",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "fonte",
@@ -4584,6 +6228,24 @@ export const falstaffAct3: Act = {
                   "meaning": "sound (poetic shortened form of suono)"
                 },
                 {
+                  "word": "ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "sua",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "its"
+                },
+                {
                   "word": "cura",
                   "lemma": "cura",
                   "pos": "noun",
@@ -4610,10 +6272,28 @@ export const falstaffAct3: Act = {
                   "meaning": "always"
                 },
                 {
+                  "word": "ad",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
                   "word": "unir",
                   "lemma": "unire",
                   "pos": "verb",
                   "meaning": "to unite (unire)"
+                },
+                {
+                  "word": "chi",
+                  "lemma": "chi",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "lo",
+                  "lemma": "lo",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "disuna",
@@ -4640,6 +6320,12 @@ export const falstaffAct3: Act = {
                   "lemma": "baciare",
                   "pos": "verb",
                   "meaning": "I kissed (1st sing. passato remoto)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "disiata",
@@ -4732,6 +6418,12 @@ export const falstaffAct3: Act = {
                   "meaning": "does"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "luna",
                   "lemma": "luna",
                   "pos": "noun",
@@ -4754,6 +6446,18 @@ export const falstaffAct3: Act = {
               "literal": "But the song dies in the kiss that touches it.",
               "tokens": [
                 {
+                  "word": "Ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "canto",
                   "lemma": "canto",
                   "pos": "noun",
@@ -4766,10 +6470,28 @@ export const falstaffAct3: Act = {
                   "meaning": "dies (poetic shortened form of muore)"
                 },
                 {
+                  "word": "nel",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "bacio",
                   "lemma": "bacio",
                   "pos": "noun",
                   "meaning": "kiss"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "lo",
+                  "lemma": "lo",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "tocca",
@@ -4937,6 +6659,18 @@ export const falstaffAct3: Act = {
               "literal": "He is a little friar slipped out from the Trappist monastery.",
               "tokens": [
                 {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "fraticel",
                   "lemma": "fraticello",
                   "pos": "noun",
@@ -4977,10 +6711,22 @@ export const falstaffAct3: Act = {
               "literal": "The betrayal that Ford threatens us with",
               "tokens": [
                 {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tradimento",
                   "lemma": "tradimento",
                   "pos": "noun",
                   "meaning": "betrayal"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "Ford",
@@ -5019,6 +6765,24 @@ export const falstaffAct3: Act = {
                   "lemma": "dovere",
                   "pos": "verb",
                   "meaning": "must"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "suo",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "scorno",
@@ -5083,6 +6847,12 @@ export const falstaffAct3: Act = {
                   "lemma": "presto",
                   "pos": "adverb",
                   "meaning": "quickly"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "muto",
@@ -5227,6 +6997,18 @@ export const falstaffAct3: Act = {
                   "meaning": "abhors"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Dottor",
+                  "lemma": "dottore",
+                  "pos": "noun",
+                  "meaning": "Doctor"
+                },
+                {
                   "word": "Cajo",
                   "lemma": "Caio",
                   "pos": "noun",
@@ -5249,10 +7031,22 @@ export const falstaffAct3: Act = {
               "literal": "I have hidden the goblins along the ditch.",
               "tokens": [
                 {
+                  "word": "Ho",
+                  "lemma": "avere",
+                  "pos": "verb",
+                  "meaning": "I have"
+                },
+                {
                   "word": "nascosto",
                   "lemma": "nascondere",
                   "pos": "verb",
                   "meaning": "hidden (past participle)"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "folletti",
@@ -5265,6 +7059,12 @@ export const falstaffAct3: Act = {
                   "lemma": "lungo",
                   "pos": "preposition",
                   "meaning": "along"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fosso",
@@ -5321,6 +7121,12 @@ export const falstaffAct3: Act = {
                   "meaning": "is coming"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "pezzo grosso",
                   "lemma": "pezzo grosso",
                   "pos": "idiom",
@@ -5357,16 +7163,52 @@ export const falstaffAct3: Act = {
               "literal": "Falstaff with two stag horns on his head and wrapped in a wide",
               "tokens": [
                 {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
+                  "word": "con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "due",
+                  "lemma": "due",
+                  "pos": "adjective",
+                  "meaning": "two"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "corna",
                   "lemma": "corno",
                   "pos": "noun",
                   "meaning": "horns"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "cervo",
                   "lemma": "cervo",
                   "pos": "noun",
                   "meaning": "stag"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "testa",
@@ -5379,6 +7221,12 @@ export const falstaffAct3: Act = {
                   "lemma": "avviluppare",
                   "pos": "verb",
                   "meaning": "wrapped"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "ampio",
@@ -5407,10 +7255,40 @@ export const falstaffAct3: Act = {
                   "meaning": "then"
                 },
                 {
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
+                  "word": "Meg",
+                  "lemma": "Meg",
+                  "pos": "noun",
+                  "meaning": "Meg"
+                },
+                {
                   "word": "Mentre",
                   "lemma": "mentre",
                   "pos": "conjunction",
                   "meaning": "as"
+                },
+                {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
+                  "word": "entra",
+                  "lemma": "entrare",
+                  "pos": "verb",
+                  "meaning": "enters"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "scena",
@@ -5423,6 +7301,12 @@ export const falstaffAct3: Act = {
                   "lemma": "suonare",
                   "pos": "verb",
                   "meaning": "strikes"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 }
               ],
               "grammarNote": "Stage direction tracking the sequence of characters entering the moonlit clearing as the distant Windsor chimes strike midnight."
@@ -5459,10 +7343,34 @@ export const falstaffAct3: Act = {
                   "meaning": "one (cardinal numeral)"
                 },
                 {
+                  "word": "due",
+                  "lemma": "due",
+                  "pos": "adjective",
+                  "meaning": "two"
+                },
+                {
+                  "word": "tre",
+                  "lemma": "tre",
+                  "pos": "adjective",
+                  "meaning": "three"
+                },
+                {
                   "word": "quattro",
                   "lemma": "quattro",
                   "pos": "adjective",
                   "meaning": "four (cardinal numeral)"
+                },
+                {
+                  "word": "cinque",
+                  "lemma": "cinque",
+                  "pos": "adjective",
+                  "meaning": "five"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "sette",
@@ -5491,10 +7399,22 @@ export const falstaffAct3: Act = {
                   "meaning": "eight (cardinal numeral)"
                 },
                 {
+                  "word": "nove",
+                  "lemma": "nove",
+                  "pos": "adjective",
+                  "meaning": "nine"
+                },
+                {
                   "word": "dieci",
                   "lemma": "dieci",
                   "pos": "adjective",
                   "meaning": "ten (cardinal numeral)"
+                },
+                {
+                  "word": "undici",
+                  "lemma": "undici",
+                  "pos": "adjective",
+                  "meaning": "eleven"
                 },
                 {
                   "word": "dodici",
@@ -5521,6 +7441,18 @@ export const falstaffAct3: Act = {
                   "lemma": "questo",
                   "pos": "pronoun",
                   "meaning": "this"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "quercia",
@@ -5555,6 +7487,18 @@ export const falstaffAct3: Act = {
               "literal": "You for love of Europa transformed yourself into an ox,",
               "tokens": [
                 {
+                  "word": "Tu",
+                  "lemma": "tu",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
@@ -5567,16 +7511,22 @@ export const falstaffAct3: Act = {
                   "meaning": "Europa (mythological princess)"
                 },
                 {
+                  "word": "ti",
+                  "lemma": "ti",
+                  "pos": "pronoun",
+                  "meaning": "yourself (reflexive pronoun)"
+                },
+                {
                   "word": "trasformasti",
                   "lemma": "trasformare",
                   "pos": "verb",
                   "meaning": "you transformed (2nd sing. passato remoto)"
                 },
                 {
-                  "word": "ti",
-                  "lemma": "ti",
-                  "pos": "pronoun",
-                  "meaning": "yourself (reflexive pronoun)"
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "bove",
@@ -5599,6 +7549,12 @@ export const falstaffAct3: Act = {
                   "meaning": "you wore"
                 },
                 {
+                  "word": "I",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "corna",
                   "lemma": "corno",
                   "pos": "noun",
@@ -5615,6 +7571,12 @@ export const falstaffAct3: Act = {
                   "lemma": "insegnare",
                   "pos": "verb",
                   "meaning": "teach (3rd plur. pres. shortened form)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "modestia",
@@ -5643,10 +7605,28 @@ export const falstaffAct3: Act = {
                   "meaning": "metamorphoses"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "uom",
                   "lemma": "uomo",
                   "pos": "noun",
                   "meaning": "man (poetic shortened form of uomo)"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "bestia",
@@ -5675,6 +7655,12 @@ export const falstaffAct3: Act = {
                   "lemma": "udire",
                   "pos": "verb",
                   "meaning": "I hear"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "soave",
@@ -5756,6 +7742,12 @@ export const falstaffAct3: Act = {
                   "meaning": "come (imperative 2nd sing.)"
                 },
                 {
+                  "word": "l'amor",
+                  "lemma": "amore",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
                   "word": "m'",
                   "lemma": "mi",
                   "pos": "pronoun",
@@ -5814,6 +7806,12 @@ export const falstaffAct3: Act = {
                   "lemma": "essere",
                   "pos": "verb",
                   "meaning": "you are"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mia",
@@ -5876,6 +7874,18 @@ export const falstaffAct3: Act = {
                   "meaning": "you are"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "damma",
                   "lemma": "damma",
                   "pos": "noun",
@@ -5895,6 +7905,12 @@ export const falstaffAct3: Act = {
               "original": "O sfavillante amor!",
               "literal": "O sparkling love!",
               "tokens": [
+                {
+                  "word": "O",
+                  "lemma": "o",
+                  "pos": "interjection",
+                  "meaning": "O"
+                },
                 {
                   "word": "sfavillante",
                   "lemma": "sfavillante",
@@ -5940,6 +7956,12 @@ export const falstaffAct3: Act = {
                   "lemma": "fremere",
                   "pos": "verb",
                   "meaning": "I shudder"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "fervo",
@@ -5996,6 +8018,12 @@ export const falstaffAct3: Act = {
                   "meaning": "I am"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tuo",
                   "lemma": "tuo",
                   "pos": "adjective",
@@ -6016,6 +8044,24 @@ export const falstaffAct3: Act = {
               "literal": "I am your stag, run wild. And now",
               "tokens": [
                 {
+                  "word": "Sono",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "I am"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "tuo",
+                  "lemma": "tuo",
+                  "pos": "adjective",
+                  "meaning": "your"
+                },
+                {
                   "word": "cervo",
                   "lemma": "cervo",
                   "pos": "noun",
@@ -6026,6 +8072,12 @@ export const falstaffAct3: Act = {
                   "lemma": "imbizzarrire",
                   "pos": "adjective",
                   "meaning": "run wild"
+                },
+                {
+                  "word": "Ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "or",
@@ -6060,6 +8112,12 @@ export const falstaffAct3: Act = {
                   "meaning": "radishes"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "finocchi",
                   "lemma": "finocchio",
                   "pos": "noun",
@@ -6074,10 +8132,28 @@ export const falstaffAct3: Act = {
               "literal": "And let them be my pasture!",
               "tokens": [
                 {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "sian",
                   "lemma": "essere",
                   "pos": "verb",
                   "meaning": "let them be (3rd plur. pres. subjunctive shortened form of siano)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "pastura",
@@ -6093,6 +8169,18 @@ export const falstaffAct3: Act = {
               "original": "E amor trabocchi!",
               "literal": "And let love overflow!",
               "tokens": [
+                {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "amor",
+                  "lemma": "amore",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
                 {
                   "word": "trabocchi",
                   "lemma": "traboccare",
@@ -6138,6 +8226,18 @@ export const falstaffAct3: Act = {
                   "lemma": "no",
                   "pos": "interjection",
                   "meaning": "no"
+                },
+                {
+                  "word": "Qua",
+                  "lemma": "qua",
+                  "pos": "adverb",
+                  "meaning": "here"
+                },
+                {
+                  "word": "nella",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "selva",
@@ -6191,6 +8291,12 @@ export const falstaffAct3: Act = {
               "original": "È doppia l'avventura!",
               "literal": "The adventure is doubled!",
               "tokens": [
+                {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
                 {
                   "word": "doppia",
                   "lemma": "doppio",
@@ -6250,10 +8356,22 @@ export const falstaffAct3: Act = {
                   "meaning": "like"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "camoscio",
                   "lemma": "camoscio",
                   "pos": "noun",
                   "meaning": "chamois"
+                },
+                {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "at"
                 },
                 {
                   "word": "mensa",
@@ -6372,6 +8490,12 @@ export const falstaffAct3: Act = {
               "literal": "A scream!",
               "tokens": [
                 {
+                  "word": "Un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "grido",
                   "lemma": "grido",
                   "pos": "noun",
@@ -6412,6 +8536,12 @@ export const falstaffAct3: Act = {
                   "lemma": "venire",
                   "pos": "verb",
                   "meaning": "is coming (viene)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "tregenda",
@@ -6493,6 +8623,12 @@ export const falstaffAct3: Act = {
               "literal": "May heaven forgive my sin!",
               "tokens": [
                 {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
@@ -6503,6 +8639,18 @@ export const falstaffAct3: Act = {
                   "lemma": "perdonare",
                   "pos": "verb",
                   "meaning": "may forgive (3rd sing. pres. subjunctive)"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
+                  "word": "mio",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "peccato",
@@ -6527,6 +8675,12 @@ export const falstaffAct3: Act = {
               "literal": "The devil does not want me to be damned.",
               "tokens": [
                 {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "diavol",
                   "lemma": "diavolo",
                   "pos": "noun",
@@ -6549,6 +8703,12 @@ export const falstaffAct3: Act = {
                   "lemma": "che",
                   "pos": "conjunction",
                   "meaning": "that"
+                },
+                {
+                  "word": "sia",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "be"
                 },
                 {
                   "word": "dannato",
@@ -6617,16 +8777,34 @@ export const falstaffAct3: Act = {
                   "meaning": "star"
                 },
                 {
+                  "word": "degli",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
                   "word": "incantesimi",
                   "lemma": "incantesimo",
                   "pos": "noun",
                   "meaning": "enchantments"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
                   "meaning": "sky"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "sorto",
@@ -6691,6 +8869,12 @@ export const falstaffAct3: Act = {
                   "meaning": "they are (3rd plur. pres.)"
                 },
                 {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "fate",
                   "lemma": "fata",
                   "pos": "noun",
@@ -6709,6 +8893,12 @@ export const falstaffAct3: Act = {
                   "meaning": "looks at"
                 },
                 {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "morto",
                   "lemma": "morire",
                   "pos": "adjective",
@@ -6723,10 +8913,22 @@ export const falstaffAct3: Act = {
               "literal": "Nannetta dressed as queen of the fairies. Meg as green nymph, with her",
               "tokens": [
                 {
+                  "word": "Nannetta",
+                  "lemma": "Nannetta",
+                  "pos": "noun",
+                  "meaning": "Nannetta"
+                },
+                {
                   "word": "vestita",
                   "lemma": "vestire",
                   "pos": "adjective",
                   "meaning": "dressed"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
                 },
                 {
                   "word": "regina",
@@ -6735,10 +8937,22 @@ export const falstaffAct3: Act = {
                   "meaning": "queen"
                 },
                 {
+                  "word": "delle",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
                   "word": "fate",
                   "lemma": "fata",
                   "pos": "noun",
                   "meaning": "fairies"
+                },
+                {
+                  "word": "Meg",
+                  "lemma": "Meg",
+                  "pos": "noun",
+                  "meaning": "Meg"
                 },
                 {
                   "word": "ninfa",
@@ -6751,6 +8965,18 @@ export const falstaffAct3: Act = {
                   "lemma": "verde",
                   "pos": "adjective",
                   "meaning": "green"
+                },
+                {
+                  "word": "co",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 }
               ],
               "grammarNote": "Stage direction detailing the fantastical fairy costumes: Nannetta as Fairy Queen and Meg as a green wood nymph."
@@ -6767,6 +8993,24 @@ export const falstaffAct3: Act = {
                   "meaning": "mask"
                 },
                 {
+                  "word": "Mrs",
+                  "lemma": "Mrs",
+                  "pos": "noun",
+                  "meaning": "Mrs."
+                },
+                {
+                  "word": "Quickly",
+                  "lemma": "Quickly",
+                  "pos": "noun",
+                  "meaning": "Quickly"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
+                },
+                {
                   "word": "befana",
                   "lemma": "befana",
                   "pos": "noun",
@@ -6777,6 +9021,24 @@ export const falstaffAct3: Act = {
                   "lemma": "mascherare",
                   "pos": "adjective",
                   "meaning": "masked (fem. sing.)"
+                },
+                {
+                  "word": "Alice",
+                  "lemma": "Alice",
+                  "pos": "noun",
+                  "meaning": "Alice"
+                },
+                {
+                  "word": "co",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 }
               ],
               "grammarNote": "Stage direction describing Mrs. Quickly disguised as an old folklore witch ('befana') and Alice wearing a mask."
@@ -6786,6 +9048,18 @@ export const falstaffAct3: Act = {
               "original": "Bardolfo in cappa rossa senza maschera, col cappuccio calato. Pistola da",
               "literal": "Bardolfo in a red cloak without mask, with his hood lowered. Pistola as",
               "tokens": [
+                {
+                  "word": "Bardolfo",
+                  "lemma": "Bardolfo",
+                  "pos": "noun",
+                  "meaning": "Bardolfo"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
                 {
                   "word": "cappa",
                   "lemma": "cappa",
@@ -6805,6 +9079,18 @@ export const falstaffAct3: Act = {
                   "meaning": "without"
                 },
                 {
+                  "word": "maschera",
+                  "lemma": "maschera",
+                  "pos": "noun",
+                  "meaning": "mask"
+                },
+                {
+                  "word": "col",
+                  "lemma": "col",
+                  "pos": "preposition",
+                  "meaning": "with the"
+                },
+                {
                   "word": "cappuccio",
                   "lemma": "cappuccio",
                   "pos": "noun",
@@ -6815,6 +9101,18 @@ export const falstaffAct3: Act = {
                   "lemma": "calare",
                   "pos": "adjective",
                   "meaning": "lowered"
+                },
+                {
+                  "word": "Pistola",
+                  "lemma": "Pistola",
+                  "pos": "noun",
+                  "meaning": "Pistola"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
                 }
               ],
               "grammarNote": "Stage direction describing Bardolfo disguised in red robes with his cowl drawn down to conceal his distinctive face and fiery nose."
@@ -6831,6 +9129,36 @@ export const falstaffAct3: Act = {
                   "meaning": "satyr"
                 },
                 {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Dr",
+                  "lemma": "Dr",
+                  "pos": "noun",
+                  "meaning": "Dr."
+                },
+                {
+                  "word": "Cajus",
+                  "lemma": "Cajus",
+                  "pos": "noun",
+                  "meaning": "Cajus"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
+                  "word": "cappa",
+                  "lemma": "cappa",
+                  "pos": "noun",
+                  "meaning": "cloak"
+                },
+                {
                   "word": "grigia",
                   "lemma": "grigio",
                   "pos": "adjective",
@@ -6843,10 +9171,16 @@ export const falstaffAct3: Act = {
                   "meaning": "without"
                 },
                 {
-                  "word": "cappa",
-                  "lemma": "cappa",
+                  "word": "maschera",
+                  "lemma": "maschera",
                   "pos": "noun",
-                  "meaning": "cloak"
+                  "meaning": "mask"
+                },
+                {
+                  "word": "Fenton",
+                  "lemma": "Fenton",
+                  "pos": "noun",
+                  "meaning": "Fenton"
                 }
               ],
               "grammarNote": "Stage direction detailing Pistola disguised as a horned satyr, Dr. Caius in gray, and Fenton in his monk's cowl."
@@ -6867,6 +9201,36 @@ export const falstaffAct3: Act = {
                   "lemma": "mascherare",
                   "pos": "adjective",
                   "meaning": "masked"
+                },
+                {
+                  "word": "maschera",
+                  "lemma": "maschera",
+                  "pos": "noun",
+                  "meaning": "mask"
+                },
+                {
+                  "word": "Mr",
+                  "lemma": "Mr",
+                  "pos": "noun",
+                  "meaning": "Mr."
+                },
+                {
+                  "word": "Ford",
+                  "lemma": "Ford",
+                  "pos": "noun",
+                  "meaning": "Ford"
+                },
+                {
+                  "word": "senza",
+                  "lemma": "senza",
+                  "pos": "preposition",
+                  "meaning": "without"
+                },
+                {
+                  "word": "cappa",
+                  "lemma": "cappa",
+                  "pos": "noun",
+                  "meaning": "cloak"
                 },
                 {
                   "word": "né",
@@ -6895,10 +9259,22 @@ export const falstaffAct3: Act = {
               "literal": "as white Fairies and as blue Fairies. Other Fairies and Nymphs, Little Spirits, Devils.",
               "tokens": [
                 {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
+                },
+                {
                   "word": "Fate",
                   "lemma": "fata",
                   "pos": "noun",
                   "meaning": "fairies"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "bianche",
@@ -6911,6 +9287,18 @@ export const falstaffAct3: Act = {
                   "lemma": "azzurro",
                   "pos": "adjective",
                   "meaning": "blue"
+                },
+                {
+                  "word": "Altre",
+                  "lemma": "altro",
+                  "pos": "adjective",
+                  "meaning": "other"
+                },
+                {
+                  "word": "Ninfe",
+                  "lemma": "ninfa",
+                  "pos": "noun",
+                  "meaning": "nymphs"
                 },
                 {
                   "word": "Spiritelli",
@@ -6933,6 +9321,18 @@ export const falstaffAct3: Act = {
               "literal": "Falstaff still on the ground, with his face turned toward the soil, motionless. The",
               "tokens": [
                 {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "on"
+                },
+                {
                   "word": "sempre",
                   "lemma": "sempre",
                   "pos": "adverb",
@@ -6943,6 +9343,18 @@ export const falstaffAct3: Act = {
                   "lemma": "terra",
                   "pos": "noun",
                   "meaning": "ground"
+                },
+                {
+                  "word": "co",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "faccia",
@@ -6957,10 +9369,34 @@ export const falstaffAct3: Act = {
                   "meaning": "turned"
                 },
                 {
+                  "word": "verso",
+                  "lemma": "verso",
+                  "pos": "preposition",
+                  "meaning": "toward"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "suolo",
+                  "lemma": "suolo",
+                  "pos": "noun",
+                  "meaning": "ground"
+                },
+                {
                   "word": "immobile",
                   "lemma": "immobile",
                   "pos": "adjective",
                   "meaning": "motionless"
+                },
+                {
+                  "word": "Le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 }
               ],
               "grammarNote": "Stage direction emphasizing Falstaff's terror-stricken posture, pressed flat against the earth in fearful superstitious paralysis."
@@ -6977,10 +9413,34 @@ export const falstaffAct3: Act = {
                   "meaning": "small"
                 },
                 {
+                  "word": "Le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Fate",
+                  "lemma": "fata",
+                  "pos": "noun",
+                  "meaning": "fairies"
+                },
+                {
+                  "word": "si",
+                  "lemma": "si",
+                  "pos": "pronoun",
+                  "meaning": "themselves"
+                },
+                {
                   "word": "dispongono",
                   "lemma": "disporre",
                   "pos": "verb",
                   "meaning": "arrange"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "cerchio",
@@ -6993,6 +9453,18 @@ export const falstaffAct3: Act = {
                   "lemma": "intorno",
                   "pos": "preposition",
                   "meaning": "around"
+                },
+                {
+                  "word": "alla",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
+                  "word": "loro",
+                  "lemma": "loro",
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "regina",
@@ -7009,6 +9481,12 @@ export const falstaffAct3: Act = {
               "literal": "Fairies form a second circle. All the Men form a",
               "tokens": [
                 {
+                  "word": "più",
+                  "lemma": "più",
+                  "pos": "adverb",
+                  "meaning": "more"
+                },
+                {
                   "word": "grandi",
                   "lemma": "grande",
                   "pos": "adjective",
@@ -7021,10 +9499,34 @@ export const falstaffAct3: Act = {
                   "meaning": "form"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "secondo",
                   "lemma": "secondo",
                   "pos": "adjective",
                   "meaning": "second"
+                },
+                {
+                  "word": "cerchio",
+                  "lemma": "cerchio",
+                  "pos": "noun",
+                  "meaning": "circle"
+                },
+                {
+                  "word": "Tutti",
+                  "lemma": "tutto",
+                  "pos": "pronoun",
+                  "meaning": "everyone"
+                },
+                {
+                  "word": "gli",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Uomini",
@@ -7047,16 +9549,40 @@ export const falstaffAct3: Act = {
                   "meaning": "cluster"
                 },
                 {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "on"
+                },
+                {
                   "word": "destra",
                   "lemma": "destra",
                   "pos": "noun",
                   "meaning": "right"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Donne",
                   "lemma": "donna",
                   "pos": "noun",
                   "meaning": "women"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "sinistra",
@@ -7189,6 +9715,12 @@ export const falstaffAct3: Act = {
               "literal": "the terror.",
               "tokens": [
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "terror",
                   "lemma": "terrore",
                   "pos": "noun",
@@ -7307,6 +9839,12 @@ export const falstaffAct3: Act = {
                   "meaning": "behind"
                 },
                 {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
@@ -7385,10 +9923,22 @@ export const falstaffAct3: Act = {
               "literal": "Upon the thread of an Etesian breeze",
               "tokens": [
                 {
+                  "word": "Sul",
+                  "lemma": "sul",
+                  "pos": "preposition",
+                  "meaning": "on the"
+                },
+                {
                   "word": "fil",
                   "lemma": "filo",
                   "pos": "noun",
                   "meaning": "thread (filo)"
+                },
+                {
+                  "word": "d'un",
+                  "lemma": "di un",
+                  "pos": "preposition",
+                  "meaning": "of an"
                 },
                 {
                   "word": "soffio",
@@ -7437,10 +9987,28 @@ export const falstaffAct3: Act = {
               "literal": "among the branches a pale bluish glow",
               "tokens": [
                 {
+                  "word": "fra",
+                  "lemma": "fra",
+                  "pos": "preposition",
+                  "meaning": "among"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "rami",
                   "lemma": "ramo",
                   "pos": "noun",
                   "meaning": "branches"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "baglior",
@@ -7495,6 +10063,18 @@ export const falstaffAct3: Act = {
                   "meaning": "dance (imperative 2nd plur.)"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
@@ -7521,6 +10101,12 @@ export const falstaffAct3: Act = {
                   "meaning": "let measure"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "blando",
                   "lemma": "blando",
                   "pos": "adjective",
@@ -7540,6 +10126,12 @@ export const falstaffAct3: Act = {
               "original": "le magiche accoppiando",
               "literal": "coupling the magical",
               "tokens": [
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "magiche",
                   "lemma": "magico",
@@ -7567,6 +10159,12 @@ export const falstaffAct3: Act = {
                   "meaning": "round-dances"
                 },
                 {
+                  "word": "alla",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
                   "word": "canzon",
                   "lemma": "canzone",
                   "pos": "noun",
@@ -7587,10 +10185,22 @@ export const falstaffAct3: Act = {
               "literal": "The forest sleeps and disperses",
               "tokens": [
                 {
+                  "word": "La",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "selva",
                   "lemma": "selva",
                   "pos": "noun",
                   "meaning": "forest"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "dorme",
@@ -7619,10 +10229,22 @@ export const falstaffAct3: Act = {
                   "meaning": "incense"
                 },
                 {
+                  "word": "ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
                   "meaning": "shadow"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "par",
@@ -7657,6 +10279,12 @@ export const falstaffAct3: Act = {
                   "meaning": "dense"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "verde",
                   "lemma": "verde",
                   "pos": "adjective",
@@ -7677,10 +10305,22 @@ export const falstaffAct3: Act = {
                   "meaning": "sanctuary"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
                   "meaning": "bottom"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "mar",
@@ -7713,6 +10353,12 @@ export const falstaffAct3: Act = {
                   "lemma": "sotto",
                   "pos": "preposition",
                   "meaning": "beneath"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "luna",
@@ -7773,6 +10419,12 @@ export const falstaffAct3: Act = {
                   "meaning": "corolla"
                 },
                 {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
+                },
+                {
                   "word": "core",
                   "lemma": "cuore",
                   "pos": "noun",
@@ -7791,6 +10443,12 @@ export const falstaffAct3: Act = {
                   "lemma": "portare",
                   "pos": "verb",
                   "meaning": "carries"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "sua",
@@ -7823,6 +10481,18 @@ export const falstaffAct3: Act = {
                   "lemma": "giglio",
                   "pos": "noun",
                   "meaning": "lilies"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vïole",
@@ -7937,6 +10607,12 @@ export const falstaffAct3: Act = {
               "literal": "of pure silver and gold,",
               "tokens": [
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "puro",
                   "lemma": "puro",
                   "pos": "adjective",
@@ -7947,6 +10623,12 @@ export const falstaffAct3: Act = {
                   "lemma": "argento",
                   "pos": "noun",
                   "meaning": "silver"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "d'or",
@@ -7969,10 +10651,22 @@ export const falstaffAct3: Act = {
                   "meaning": "chants"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "malie",
                   "lemma": "malia",
                   "pos": "noun",
                   "meaning": "spells"
+                },
+                {
+                  "word": "Le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fate",
@@ -7995,10 +10689,22 @@ export const falstaffAct3: Act = {
                   "meaning": "have (3rd plur. present)"
                 },
                 {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
                   "word": "cifre",
                   "lemma": "cifra",
                   "pos": "noun",
                   "meaning": "cyphers"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fior",
@@ -8051,6 +10757,12 @@ export const falstaffAct3: Act = {
                   "meaning": "beneath"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "lunare",
                   "lemma": "lunare",
                   "pos": "adjective",
@@ -8075,6 +10787,12 @@ export const falstaffAct3: Act = {
                   "lemma": "verso",
                   "pos": "preposition",
                   "meaning": "toward"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "quercia",
@@ -8206,6 +10924,12 @@ export const falstaffAct3: Act = {
                   "meaning": "there is (ci + è)"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "uom",
                   "lemma": "uomo",
                   "pos": "noun",
@@ -8232,6 +10956,12 @@ export const falstaffAct3: Act = {
                   "lemma": "esserci",
                   "pos": "verb",
                   "meaning": "there is (ci + è)"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "uom",
@@ -8268,6 +10998,12 @@ export const falstaffAct3: Act = {
                   "meaning": "like"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "bue",
                   "lemma": "bue",
                   "pos": "noun",
@@ -8300,6 +11036,12 @@ export const falstaffAct3: Act = {
                   "meaning": "like"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "pomo",
                   "lemma": "pomo",
                   "pos": "noun",
@@ -8330,6 +11072,12 @@ export const falstaffAct3: Act = {
                   "lemma": "come",
                   "pos": "preposition",
                   "meaning": "as"
+                },
+                {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "nave",
@@ -8388,6 +11136,12 @@ export const falstaffAct3: Act = {
                   "meaning": "bring me (imperative 2nd plur. portate + indirect object clitic mi)"
                 },
                 {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "grue",
                   "lemma": "grue",
                   "pos": "noun",
@@ -8428,6 +11182,12 @@ export const falstaffAct3: Act = {
               "literal": "He is too heavy.",
               "tokens": [
                 {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "troppo",
                   "lemma": "troppo",
                   "pos": "adverb",
@@ -8454,6 +11214,12 @@ export const falstaffAct3: Act = {
               "literal": "He is corrupt!",
               "tokens": [
                 {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "corrotto",
                   "lemma": "corrotto",
                   "pos": "adjective",
@@ -8473,6 +11239,12 @@ export const falstaffAct3: Act = {
               "original": "È corrotto!",
               "literal": "He is corrupt!",
               "tokens": [
+                {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
                 {
                   "word": "corrotto",
                   "lemma": "corrotto",
@@ -8494,6 +11266,12 @@ export const falstaffAct3: Act = {
               "literal": "He is impure!",
               "tokens": [
                 {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
                   "word": "impuro",
                   "lemma": "impuro",
                   "pos": "adjective",
@@ -8513,6 +11291,12 @@ export const falstaffAct3: Act = {
               "original": "È impuro!",
               "literal": "He is impure!",
               "tokens": [
+                {
+                  "word": "È",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
                 {
                   "word": "impuro",
                   "lemma": "impuro",
@@ -8540,6 +11324,12 @@ export const falstaffAct3: Act = {
                   "lemma": "farsi",
                   "pos": "verb",
                   "meaning": "let be performed"
+                },
+                {
+                  "word": "lo",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "scongiuro",
@@ -8577,6 +11367,12 @@ export const falstaffAct3: Act = {
                   "meaning": "avoid"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tuo",
                   "lemma": "tuo",
                   "pos": "pronoun",
@@ -8603,10 +11399,22 @@ export const falstaffAct3: Act = {
                   "meaning": "already"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "Dottor",
                   "lemma": "dottore",
                   "pos": "noun",
                   "meaning": "Doctor (truncated title)"
+                },
+                {
+                  "word": "Cajo",
+                  "lemma": "Cajo",
+                  "pos": "noun",
+                  "meaning": "Caius"
                 },
                 {
                   "word": "ti",
@@ -8648,6 +11456,12 @@ export const falstaffAct3: Act = {
               "original": "un nascondiglio.",
               "literal": "a hiding place.",
               "tokens": [
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
                 {
                   "word": "nascondiglio",
                   "lemma": "nascondiglio",
@@ -8692,6 +11506,18 @@ export const falstaffAct3: Act = {
                   "lemma": "lesto",
                   "pos": "adjective",
                   "meaning": "quickly"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
+                },
+                {
+                  "word": "mio",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "richiamo",
@@ -8767,6 +11593,12 @@ export const falstaffAct3: Act = {
               "original": "del palude infernale! Punzecchiatelo!",
               "literal": "of the infernal swamp! Prick him!",
               "tokens": [
+                {
+                  "word": "del",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
                 {
                   "word": "palude",
                   "lemma": "palude",
@@ -8860,6 +11692,12 @@ export const falstaffAct3: Act = {
                   "meaning": "very swiftly"
                 },
                 {
+                  "word": "alcuni",
+                  "lemma": "alcuno",
+                  "pos": "adjective",
+                  "meaning": "some"
+                },
+                {
                   "word": "ragazzi",
                   "lemma": "ragazzo",
                   "pos": "noun",
@@ -8870,6 +11708,12 @@ export const falstaffAct3: Act = {
                   "lemma": "vestire",
                   "pos": "verb",
                   "meaning": "dressed"
+                },
+                {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as"
                 },
                 {
                   "word": "folletti",
@@ -8885,6 +11729,12 @@ export const falstaffAct3: Act = {
               "original": "e si scagliano su",
               "literal": "and hurl themselves upon",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
                 {
                   "word": "si scagliano",
                   "lemma": "scagliarsi",
@@ -8956,6 +11806,12 @@ export const falstaffAct3: Act = {
                   "lemma": "come",
                   "pos": "preposition",
                   "meaning": "like"
+                },
+                {
+                  "word": "una",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "puzzola",
@@ -9148,6 +12004,12 @@ export const falstaffAct3: Act = {
                   "meaning": "wooden ratchets"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "nacchere",
                   "lemma": "nacchera",
                   "pos": "noun",
@@ -9162,10 +12024,22 @@ export const falstaffAct3: Act = {
               "literal": "With splashes and mud-splatters",
               "tokens": [
                 {
+                  "word": "Di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
                   "word": "schizzi",
                   "lemma": "schizzo",
                   "pos": "noun",
                   "meaning": "splashes"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "zacchere",
@@ -9234,6 +12108,12 @@ export const falstaffAct3: Act = {
                   "meaning": "let us dance"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tresca",
                   "lemma": "tresca",
                   "pos": "noun",
@@ -9252,6 +12132,12 @@ export const falstaffAct3: Act = {
                   "lemma": "trescare",
                   "pos": "verb",
                   "meaning": "let us dance wildly (treschiamo)"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "farandole",
@@ -9298,6 +12184,12 @@ export const falstaffAct3: Act = {
                   "lemma": "zanzara",
                   "pos": "noun",
                   "meaning": "mosquitoes"
+                },
+                {
+                  "word": "ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "assilli",
@@ -9352,6 +12244,18 @@ export const falstaffAct3: Act = {
                   "meaning": "darts"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "gli",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "spilli",
                   "lemma": "spillo",
                   "pos": "noun",
@@ -9382,6 +12286,12 @@ export const falstaffAct3: Act = {
                   "lemma": "crepare",
                   "pos": "verb",
                   "meaning": "burst"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "stizza",
@@ -9554,6 +12464,12 @@ export const falstaffAct3: Act = {
                   "lemma": "piede",
                   "pos": "noun",
                   "meaning": "feet (poetic shortened form of piedi)"
+                },
+                {
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "cocuzzolo",
@@ -10196,6 +13112,12 @@ export const falstaffAct3: Act = {
                   "meaning": "reform"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "tua",
                   "lemma": "tuo",
                   "pos": "pronoun",
@@ -10620,6 +13542,12 @@ export const falstaffAct3: Act = {
                   "meaning": "wineskin"
                 },
                 {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
                   "word": "malvasia",
                   "lemma": "malvasia",
                   "pos": "noun",
@@ -10929,6 +13857,18 @@ export const falstaffAct3: Act = {
                   "meaning": "now (shortened form of ora)"
                 },
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "may"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "diavol",
                   "lemma": "diavolo",
                   "pos": "noun",
@@ -11149,6 +14089,12 @@ export const falstaffAct3: Act = {
                   "meaning": "will-o'-the-wisp (Latin: foolish fire)"
                 },
                 {
+                  "word": "Vecchia",
+                  "lemma": "vecchio",
+                  "pos": "adjective",
+                  "meaning": "old"
+                },
+                {
                   "word": "alabarda",
                   "lemma": "alabarda",
                   "pos": "noun",
@@ -11168,6 +14114,12 @@ export const falstaffAct3: Act = {
               "original": "di sartore! Schidion d'inferno! Aringa secca!",
               "literal": "of a tailor! Hell's spit! Dried herring!",
               "tokens": [
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
                 {
                   "word": "sartore",
                   "lemma": "sartore",
@@ -11285,6 +14237,12 @@ export const falstaffAct3: Act = {
                   "meaning": "I want"
                 },
                 {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
@@ -11295,6 +14253,12 @@ export const falstaffAct3: Act = {
                   "lemma": "spaccarsi",
                   "pos": "verb",
                   "meaning": "split open"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "cinturone",
@@ -11341,6 +14305,12 @@ export const falstaffAct3: Act = {
                   "lemma": "un poco",
                   "pos": "adverb",
                   "meaning": "a little"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "pausa",
@@ -11395,6 +14365,12 @@ export const falstaffAct3: Act = {
                   "meaning": "I will cover"
                 },
                 {
+                  "word": "col",
+                  "lemma": "col",
+                  "pos": "preposition",
+                  "meaning": "with the"
+                },
+                {
                   "word": "velo",
                   "lemma": "velo",
                   "pos": "noun",
@@ -11430,6 +14406,18 @@ export const falstaffAct3: Act = {
               "literal": "And now, while your heat passes off,",
               "tokens": [
                 {
+                  "word": "Ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "or",
+                  "lemma": "ora",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
                   "word": "mentre",
                   "lemma": "mentre",
                   "pos": "conjunction",
@@ -11446,6 +14434,12 @@ export const falstaffAct3: Act = {
                   "lemma": "passare",
                   "pos": "verb",
                   "meaning": "passes off"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "scalmana",
@@ -11468,10 +14462,22 @@ export const falstaffAct3: Act = {
                   "meaning": "sir"
                 },
                 {
+                  "word": "John",
+                  "lemma": "John",
+                  "pos": "noun",
+                  "meaning": "John"
+                },
+                {
                   "word": "dite",
                   "lemma": "dire",
                   "pos": "verb",
                   "meaning": "say"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "cornuto",
@@ -11640,6 +14646,12 @@ export const falstaffAct3: Act = {
                   "meaning": "Ford"
                 },
                 {
+                  "word": "mio",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
                   "word": "marito",
                   "lemma": "marito",
                   "pos": "noun",
@@ -11675,6 +14687,12 @@ export const falstaffAct3: Act = {
               "original": "voi credeste due donne così grulle,",
               "literal": "you believed two women so silly,",
               "tokens": [
+                {
+                  "word": "voi",
+                  "lemma": "voi",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
                 {
                   "word": "credeste",
                   "lemma": "credere",
@@ -11734,6 +14752,12 @@ export const falstaffAct3: Act = {
               "literal": "as to give themselves body and soul to the adversary,",
               "tokens": [
                 {
+                  "word": "da",
+                  "lemma": "da",
+                  "pos": "preposition",
+                  "meaning": "as to"
+                },
+                {
                   "word": "darsi",
                   "lemma": "darsi",
                   "pos": "verb",
@@ -11744,6 +14768,12 @@ export const falstaffAct3: Act = {
                   "lemma": "anima",
                   "pos": "noun",
                   "meaning": "soul"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "corpo",
@@ -11766,6 +14796,18 @@ export const falstaffAct3: Act = {
               "literal": "for a man old, filthy, and obese...",
               "tokens": [
                 {
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "for"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "uom",
                   "lemma": "uomo",
                   "pos": "noun",
@@ -11782,6 +14824,12 @@ export const falstaffAct3: Act = {
                   "lemma": "sudicio",
                   "pos": "adjective",
                   "meaning": "filthy"
+                },
+                {
+                  "word": "ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "obeso",
@@ -11803,6 +14851,18 @@ export const falstaffAct3: Act = {
               "original": "Con quella testa calva...",
               "literal": "With that bald head...",
               "tokens": [
+                {
+                  "word": "Con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "quella",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "that"
+                },
                 {
                   "word": "testa",
                   "lemma": "testa",
@@ -11900,6 +14960,12 @@ export const falstaffAct3: Act = {
                   "meaning": "I begin"
                 },
                 {
+                  "word": "ad",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "to"
+                },
+                {
                   "word": "accorgermi",
                   "lemma": "accorgersi",
                   "pos": "verb",
@@ -11926,6 +14992,12 @@ export const falstaffAct3: Act = {
                   "meaning": "been (past participle)"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "somaro",
                   "lemma": "somaro",
                   "pos": "noun",
@@ -11950,6 +15022,12 @@ export const falstaffAct3: Act = {
                   "lemma": "e",
                   "pos": "conjunction",
                   "meaning": "and"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "cervo",
@@ -12020,6 +15098,18 @@ export const falstaffAct3: Act = {
               "literal": "And a rare monster!",
               "tokens": [
                 {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "mostro",
                   "lemma": "mostro",
                   "pos": "noun",
@@ -12048,10 +15138,22 @@ export const falstaffAct3: Act = {
               "literal": "Every sort of common folk",
               "tokens": [
                 {
+                  "word": "Ogni",
+                  "lemma": "ogni",
+                  "pos": "adjective",
+                  "meaning": "every"
+                },
+                {
                   "word": "sorta",
                   "lemma": "sorta",
                   "pos": "noun",
                   "meaning": "sort"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "gente",
@@ -12074,10 +15176,22 @@ export const falstaffAct3: Act = {
               "literal": "mocks me and boasts of it;",
               "tokens": [
                 {
+                  "word": "mi",
+                  "lemma": "mi",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "beffa",
                   "lemma": "beffare",
                   "pos": "verb",
                   "meaning": "mocks"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "se ne gloria",
@@ -12106,10 +15220,28 @@ export const falstaffAct3: Act = {
                   "meaning": "without"
                 },
                 {
+                  "word": "me",
+                  "lemma": "me",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
                   "word": "costor",
                   "lemma": "costoro",
                   "pos": "pronoun",
                   "meaning": "these people (pejorative demonstrative pronoun, shortened form of costoro)"
+                },
+                {
+                  "word": "con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "tanta",
+                  "lemma": "tanto",
+                  "pos": "adjective",
+                  "meaning": "so much"
                 },
                 {
                   "word": "boria",
@@ -12126,16 +15258,34 @@ export const falstaffAct3: Act = {
               "literal": "would not have a pinch of salt.",
               "tokens": [
                 {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
                   "word": "avrebbero",
                   "lemma": "avere",
                   "pos": "verb",
                   "meaning": "would have (3rd pers. plur. conditional)"
                 },
                 {
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "briciol",
                   "lemma": "briciolo",
                   "pos": "noun",
                   "meaning": "pinch (briciolo)"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "sale",
@@ -12162,6 +15312,12 @@ export const falstaffAct3: Act = {
                   "lemma": "io",
                   "pos": "pronoun",
                   "meaning": "I"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "vi",
@@ -12266,6 +15422,12 @@ export const falstaffAct3: Act = {
                   "meaning": "by"
                 },
                 {
+                  "word": "gli",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "dèi",
                   "lemma": "dio",
                   "pos": "noun",
@@ -12279,6 +15441,18 @@ export const falstaffAct3: Act = {
               "original": "Se non ridessi ti sconquasserei!",
               "literal": "If I weren't laughing I would smash you to pieces!",
               "tokens": [
+                {
+                  "word": "Se",
+                  "lemma": "se",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
                 {
                   "word": "ridessi",
                   "lemma": "ridere",
@@ -12312,16 +15486,40 @@ export const falstaffAct3: Act = {
               "literal": "But enough. And now I want you to listen to me.",
               "tokens": [
                 {
+                  "word": "Ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
                   "word": "basta",
                   "lemma": "bastare",
                   "pos": "verb",
                   "meaning": "it is enough"
                 },
                 {
+                  "word": "Ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "ora",
+                  "lemma": "ora",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
                   "word": "vo'",
                   "lemma": "volere",
                   "pos": "verb",
                   "meaning": "I want (shortened form of voglio with apostrophe)"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "m'",
@@ -12350,6 +15548,12 @@ export const falstaffAct3: Act = {
                   "meaning": "we shall crown (1st pers. plur. future, shortened form of coroneremo)"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "mascherata",
                   "lemma": "mascherata",
                   "pos": "noun",
@@ -12374,6 +15578,12 @@ export const falstaffAct3: Act = {
                   "lemma": "con",
                   "pos": "preposition",
                   "meaning": "with (archaic poetic contraction of con)"
+                },
+                {
+                  "word": "gli",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "sponsali",
@@ -12445,6 +15655,12 @@ export const falstaffAct3: Act = {
                   "lemma": "avanzarsi",
                   "pos": "verb",
                   "meaning": "advances"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "coppia",
@@ -12545,10 +15761,28 @@ export const falstaffAct3: Act = {
               "literal": "with the veil and the garland of roses on her head",
               "tokens": [
                 {
+                  "word": "col",
+                  "lemma": "col",
+                  "pos": "preposition",
+                  "meaning": "with the"
+                },
+                {
                   "word": "velo",
                   "lemma": "velo",
                   "pos": "noun",
                   "meaning": "veil"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "serto",
@@ -12557,10 +15791,22 @@ export const falstaffAct3: Act = {
                   "meaning": "garland"
                 },
                 {
+                  "word": "delle",
+                  "lemma": "del",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
                   "word": "rose",
                   "lemma": "rosa",
                   "pos": "noun",
                   "meaning": "roses"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "testa",
@@ -12577,10 +15823,28 @@ export const falstaffAct3: Act = {
               "literal": "and her betrothed whom I arranged for her.",
               "tokens": [
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "fidanzato",
                   "lemma": "fidanzato",
                   "pos": "noun",
                   "meaning": "betrothed"
+                },
+                {
+                  "word": "suo",
+                  "lemma": "suo",
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "ch'",
@@ -12696,10 +15960,22 @@ export const falstaffAct3: Act = {
                   "meaning": "asks"
                 },
                 {
+                  "word": "d'essere",
+                  "lemma": "di essere",
+                  "pos": "verb",
+                  "meaning": "to be"
+                },
+                {
                   "word": "ammessa",
                   "lemma": "ammettere",
                   "pos": "verb",
                   "meaning": "admitted (past participle feminine singular)"
+                },
+                {
+                  "word": "agli",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "augurosi",
@@ -12748,6 +16024,12 @@ export const falstaffAct3: Act = {
                   "meaning": "we shall make (future 1st pers. plur., shortened form of faremo)"
                 },
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "festa",
                   "lemma": "festa",
                   "pos": "noun",
@@ -12772,6 +16054,12 @@ export const falstaffAct3: Act = {
                   "lemma": "avvicinare",
                   "pos": "verb",
                   "meaning": "bring near"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "lumi",
@@ -12800,6 +16088,12 @@ export const falstaffAct3: Act = {
               "original": "Il ciel v'accoppia.",
               "literal": "Heaven unites you.",
               "tokens": [
+                {
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "ciel",
                   "lemma": "cielo",
@@ -12844,6 +16138,24 @@ export const falstaffAct3: Act = {
                   "lemma": "giù",
                   "pos": "adverb",
                   "meaning": "down"
+                },
+                {
+                  "word": "i",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "maschere",
@@ -12983,6 +16295,12 @@ export const falstaffAct3: Act = {
                   "lemma": "con",
                   "pos": "preposition",
                   "meaning": "with"
+                },
+                {
+                  "word": "mia",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "figlia",
@@ -13163,6 +16481,12 @@ export const falstaffAct3: Act = {
                   "meaning": "often"
                 },
                 {
+                  "word": "nelle",
+                  "lemma": "nel",
+                  "pos": "preposition",
+                  "meaning": "in the"
+                },
+                {
                   "word": "reti",
                   "lemma": "rete",
                   "pos": "noun",
@@ -13235,6 +16559,24 @@ export const falstaffAct3: Act = {
                   "meaning": "Master (messere)"
                 },
                 {
+                  "word": "Ford",
+                  "lemma": "Ford",
+                  "pos": "noun",
+                  "meaning": "Ford"
+                },
+                {
+                  "word": "ed",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "ora",
+                  "lemma": "ora",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
                   "word": "dite",
                   "lemma": "dire",
                   "pos": "verb",
@@ -13248,6 +16590,12 @@ export const falstaffAct3: Act = {
               "original": "lo scornato chi è?",
               "literal": "who is the hoodwinked one?",
               "tokens": [
+                {
+                  "word": "lo",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "scornato",
                   "lemma": "scornato",
@@ -13487,10 +16835,22 @@ export const falstaffAct3: Act = {
                   "meaning": "turn around (2nd sing. imperative + reflexive clitic ti)"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "mira",
                   "lemma": "mirare",
                   "pos": "verb",
                   "meaning": "look at"
+                },
+                {
+                  "word": "quelle",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "those"
                 },
                 {
                   "word": "ansie",
@@ -13547,16 +16907,34 @@ export const falstaffAct3: Act = {
               "literal": "Whoever cannot avoid his own misfortune",
               "tokens": [
                 {
+                  "word": "Chi",
+                  "lemma": "chi",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
                   "word": "schivare",
                   "lemma": "schivare",
                   "pos": "verb",
                   "meaning": "to avoid"
                 },
                 {
+                  "word": "non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
                   "meaning": "can"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "propria",
@@ -13611,6 +16989,12 @@ export const falstaffAct3: Act = {
                   "meaning": "let us make"
                 },
                 {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "parentado",
                   "lemma": "parentado",
                   "pos": "noun",
@@ -13624,6 +17008,24 @@ export const falstaffAct3: Act = {
               "original": "e che il ciel vi dia gioia.",
               "literal": "and may heaven give you joy.",
               "tokens": [
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "may"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "ciel",
                   "lemma": "cielo",
@@ -13685,16 +17087,34 @@ export const falstaffAct3: Act = {
               "literal": "A chorus and let us end the scene.",
               "tokens": [
                 {
+                  "word": "Un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a"
+                },
+                {
                   "word": "coro",
                   "lemma": "coro",
                   "pos": "noun",
                   "meaning": "chorus"
                 },
                 {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "terminiam",
                   "lemma": "terminare",
                   "pos": "verb",
                   "meaning": "let us end (terminiamo)"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "scena",
@@ -13717,10 +17137,40 @@ export const falstaffAct3: Act = {
               "literal": "And then with Sir Falstaff, all of us, let us go to dinner.",
               "tokens": [
                 {
+                  "word": "E",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
                   "word": "poi",
                   "lemma": "poi",
                   "pos": "adverb",
                   "meaning": "then"
+                },
+                {
+                  "word": "con",
+                  "lemma": "con",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "sir",
+                  "lemma": "Sir",
+                  "pos": "noun",
+                  "meaning": "Sir"
+                },
+                {
+                  "word": "Falstaff",
+                  "lemma": "Falstaff",
+                  "pos": "noun",
+                  "meaning": "Falstaff"
+                },
+                {
+                  "word": "a",
+                  "lemma": "a",
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "tutti",
@@ -13820,10 +17270,22 @@ export const falstaffAct3: Act = {
               "literal": "faith wavers in his heart,",
               "tokens": [
                 {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
                   "word": "fede",
                   "lemma": "fede",
                   "pos": "noun",
                   "meaning": "faith"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "cor",
@@ -13862,6 +17324,12 @@ export const falstaffAct3: Act = {
                   "lemma": "ciurlare",
                   "pos": "verb",
                   "meaning": "wavers"
+                },
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "ragione",
@@ -13930,6 +17398,12 @@ export const falstaffAct3: Act = {
               "literal": "But he laughs well who laughs",
               "tokens": [
                 {
+                  "word": "Ma",
+                  "lemma": "ma",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
                   "word": "ride",
                   "lemma": "ridere",
                   "pos": "verb",
@@ -13955,6 +17429,12 @@ export const falstaffAct3: Act = {
               "original": "la risata final.",
               "literal": "the final laugh.",
               "tokens": [
+                {
+                  "word": "la",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
                 {
                   "word": "risata",
                   "lemma": "risata",
