@@ -93,7 +93,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -273,7 +273,7 @@ export const aidaAct1: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Egizie",
@@ -398,7 +398,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nume",
@@ -435,7 +435,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Re",
@@ -862,7 +862,7 @@ export const aidaAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -1015,7 +1015,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "patrio",
@@ -1058,7 +1058,7 @@ export const aidaAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "crin",
@@ -1107,7 +1107,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sol",
@@ -1362,7 +1362,7 @@ export const aidaAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -1687,7 +1687,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "guerrier",
@@ -1705,7 +1705,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "campo",
@@ -1884,7 +1884,7 @@ export const aidaAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "core",
@@ -2069,7 +2069,7 @@ export const aidaAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sua",
@@ -2118,7 +2118,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "pensier",
@@ -2149,7 +2149,7 @@ export const aidaAct1: Act = {
                   "word": "guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "watch out (woe)"
+                  "meaning": "watch out (trouble)"
                 },
                 {
                   "word": "se",
@@ -2204,7 +2204,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "core",
@@ -2223,7 +2223,7 @@ export const aidaAct1: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "watch out (woe)"
+                  "meaning": "watch out (trouble)"
                 },
                 {
                   "word": "se",
@@ -2317,7 +2317,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "pensier",
@@ -2623,7 +2623,7 @@ export const aidaAct1: Act = {
                   "word": "Delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tue",
@@ -2851,7 +2851,7 @@ export const aidaAct1: Act = {
                   "word": "N",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "e",
@@ -2958,7 +2958,7 @@ export const aidaAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "volto",
@@ -3099,7 +3099,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -3136,7 +3136,7 @@ export const aidaAct1: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "watch out (woe)"
+                  "meaning": "watch out (trouble)"
                 },
                 {
                   "word": "se",
@@ -3302,7 +3302,7 @@ export const aidaAct1: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "watch out (woe)"
+                  "meaning": "watch out (trouble)"
                 },
                 {
                   "word": "se",
@@ -3357,7 +3357,7 @@ export const aidaAct1: Act = {
                   "word": "sulla",
                   "lemma": "sulla",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mia",
@@ -3493,7 +3493,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "volto",
@@ -3567,7 +3567,7 @@ export const aidaAct1: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "watch out (woe)"
+                  "meaning": "watch out (trouble)"
                 },
                 {
                   "word": "se",
@@ -3686,7 +3686,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -3858,7 +3858,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostro",
@@ -4054,7 +4054,7 @@ export const aidaAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Egitto",
@@ -4177,7 +4177,7 @@ export const aidaAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "facil",
@@ -4374,7 +4374,7 @@ export const aidaAct1: Act = {
                   "word": "dalle",
                   "lemma": "dalle",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "cento",
@@ -4399,7 +4399,7 @@ export const aidaAct1: Act = {
                   "word": "Sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "barbaro",
@@ -4859,7 +4859,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tempio",
@@ -4939,7 +4939,7 @@ export const aidaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vittoria",
@@ -4970,7 +4970,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -4982,7 +4982,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sacro",
@@ -5099,7 +5099,7 @@ export const aidaAct1: Act = {
                   "word": "allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "stranier",
@@ -5130,7 +5130,7 @@ export const aidaAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Numi",
@@ -5253,7 +5253,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "guerrier",
@@ -5309,7 +5309,7 @@ export const aidaAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Numi",
@@ -5358,7 +5358,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "guerrier",
@@ -5389,7 +5389,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -5401,7 +5401,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sacro",
@@ -5530,7 +5530,7 @@ export const aidaAct1: Act = {
                   "word": "allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "stranier",
@@ -5567,7 +5567,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -5579,7 +5579,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sacro",
@@ -5690,7 +5690,7 @@ export const aidaAct1: Act = {
                   "word": "allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "stranier",
@@ -5955,7 +5955,7 @@ export const aidaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vittoria",
@@ -5992,7 +5992,7 @@ export const aidaAct1: Act = {
                   "word": "allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "stranier",
@@ -6130,7 +6130,7 @@ export const aidaAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "gloria",
@@ -6142,7 +6142,7 @@ export const aidaAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "sentier",
@@ -6173,7 +6173,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -6185,7 +6185,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sacro",
@@ -6450,7 +6450,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nilo",
@@ -6462,7 +6462,7 @@ export const aidaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sacro",
@@ -6604,7 +6604,7 @@ export const aidaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vittoria",
@@ -6672,7 +6672,7 @@ export const aidaAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "gloria",
@@ -6684,7 +6684,7 @@ export const aidaAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "sentier",
@@ -6906,7 +6906,7 @@ export const aidaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "invasor",
@@ -7005,7 +7005,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "mio",
@@ -7068,7 +7068,7 @@ export const aidaAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "padre",
@@ -7313,7 +7313,7 @@ export const aidaAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sangue",
@@ -7337,7 +7337,7 @@ export const aidaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "plauso",
@@ -7356,7 +7356,7 @@ export const aidaAct1: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Egize",
@@ -7504,7 +7504,7 @@ export const aidaAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "seno",
@@ -7591,7 +7591,7 @@ export const aidaAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nostri",
@@ -8315,7 +8315,7 @@ export const aidaAct1: Act = {
                   "word": "nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "ansia",
@@ -8364,7 +8364,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -8615,7 +8615,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -8710,7 +8710,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nulla",
@@ -8833,7 +8833,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -8926,7 +8926,7 @@ export const aidaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tuo",
@@ -9124,7 +9124,7 @@ export const aidaAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "universo",
@@ -9333,7 +9333,7 @@ export const aidaAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Numi",
@@ -9425,7 +9425,7 @@ export const aidaAct1: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "Dio",
@@ -9474,7 +9474,7 @@ export const aidaAct1: Act = {
                   "word": "Ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nemici",
@@ -10276,7 +10276,7 @@ export const aidaAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -10439,7 +10439,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nulla",
@@ -10614,7 +10614,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nulla",
@@ -10676,7 +10676,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nulla",
@@ -10875,7 +10875,7 @@ export const aidaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nulla",

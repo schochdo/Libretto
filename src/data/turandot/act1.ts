@@ -1390,7 +1390,7 @@ export const turandotAct1: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 }
               ]
             }
@@ -1872,10 +1872,16 @@ export const turandotAct1: Act = {
                   "meaning": "wept"
                 },
                 {
-                  "word": "padre…e",
-                  "lemma": "padre…e",
+                  "word": "padre",
+                  "lemma": "padre",
                   "pos": "noun",
-                  "meaning": "father…and"
+                  "meaning": "father"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
                 },
                 {
                   "word": "bacio",
@@ -3125,7 +3131,7 @@ export const turandotAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "boia",
@@ -3327,7 +3333,7 @@ export const turandotAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "boia",
@@ -6967,10 +6973,16 @@ export const turandotAct1: Act = {
                   "meaning": "quick"
                 },
                 {
-                  "word": "precipite…Va",
-                  "lemma": "precipite…va",
+                  "word": "precipite",
+                  "lemma": "precipite",
                   "pos": "adjective",
-                  "meaning": "headlong... go"
+                  "meaning": "headlong"
+                },
+                {
+                  "word": "Va'",
+                  "lemma": "andare",
+                  "pos": "verb",
+                  "meaning": "go"
                 },
                 {
                   "word": "via",
@@ -8687,7 +8699,7 @@ export const turandotAct1: Act = {
                   "word": "ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 }
               ]
             }
@@ -9961,7 +9973,7 @@ export const turandotAct1: Act = {
                   "word": "ecco",
                   "lemma": "ecco",
                   "pos": "particle",
-                  "meaning": "behold"
+                  "meaning": "here is"
                 },
                 {
                   "word": "l",
@@ -10333,7 +10345,7 @@ export const turandotAct1: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "quanto",
@@ -13340,7 +13352,7 @@ export const turandotAct1: Act = {
                   "word": "ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "il",

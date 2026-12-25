@@ -273,7 +273,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                       <div className="flex items-start justify-between gap-3">
                         <div className="flex-1">
                           <p 
-                            className="font-libretto font-normal leading-relaxed tracking-normal"
+                            className="font-libretto font-normal leading-relaxed tracking-normal whitespace-pre-line"
                             style={{ 
                               fontSize: `${1.2 * fontSizeMultiplier}rem`,
                               lineHeight: 1.6
@@ -299,7 +299,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                       {/* Bottom: Literal Machine Translation Stacked Below */}
                       <div className="pt-1">
                         <p 
-                          className="font-serif italic font-normal leading-relaxed opacity-90"
+                          className="font-serif italic font-normal leading-relaxed opacity-90 whitespace-pre-line"
                           style={{ 
                             fontSize: `${1.05 * fontSizeMultiplier}rem`,
                             lineHeight: 1.5,
@@ -341,7 +341,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                     <div className="relative pr-2 flex items-start justify-between gap-2">
                       <div className="flex-1">
                         <p 
-                          className="font-libretto font-normal leading-relaxed tracking-normal"
+                          className="font-libretto font-normal leading-relaxed tracking-normal whitespace-pre-line"
                           style={{ 
                             fontSize: `${1.2 * fontSizeMultiplier}rem`,
                             lineHeight: 1.6
@@ -367,7 +367,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                     {/* Right: Literal Translation */}
                     <div className="pl-2">
                       <p 
-                        className="font-serif italic font-normal leading-relaxed opacity-90"
+                        className="font-serif italic font-normal leading-relaxed opacity-90 whitespace-pre-line"
                         style={{ 
                           fontSize: `${1.1 * fontSizeMultiplier}rem`,
                           lineHeight: 1.6,

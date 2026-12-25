@@ -367,7 +367,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -471,7 +471,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "dalle",
                   "lemma": "dalle",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "sue",
@@ -582,7 +582,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "vacillante",
@@ -712,7 +712,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Vergin",
                   "lemma": "vergine",
                   "pos": "noun",
-                  "meaning": "young woman (maiden)"
+                  "meaning": "young woman"
                 },
                 {
                   "word": "che",
@@ -730,7 +730,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "urna",
@@ -773,7 +773,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "talamo",
@@ -859,7 +859,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "duol",
@@ -1056,7 +1056,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "parco",
@@ -1075,7 +1075,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "solingo",
@@ -1149,7 +1149,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ecco",
                   "lemma": "ecco",
                   "pos": "adverb",
-                  "meaning": "suddenly (behold)"
+                  "meaning": "suddenly (here)"
                 },
                 {
                   "word": "su",
@@ -1253,7 +1253,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suoi",
@@ -1662,7 +1662,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "ho",
@@ -2306,7 +2306,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -2655,7 +2655,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "torre",
@@ -2674,7 +2674,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "vestibolo",
@@ -2699,7 +2699,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ecco",
                   "lemma": "ecco",
                   "pos": "adverb",
-                  "meaning": "suddenly (behold)"
+                  "meaning": "suddenly (here)"
                 },
                 {
                   "word": "tosto",
@@ -2785,7 +2785,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -2884,7 +2884,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "nostro",
@@ -3410,7 +3410,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "sangue",
@@ -3523,7 +3523,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nuovo",
@@ -3854,7 +3854,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "onda",
@@ -3984,7 +3984,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "silenzio",
@@ -4183,7 +4183,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ecco",
                   "lemma": "ecco",
                   "pos": "adverb",
-                  "meaning": "there (behold)"
+                  "meaning": "there (here)"
                 },
                 {
                   "word": "su",
@@ -4566,7 +4566,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -4732,7 +4732,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -4788,7 +4788,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "più",
@@ -4819,7 +4819,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "favellar",
@@ -4831,7 +4831,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "core",
@@ -5284,7 +5284,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "dalle",
                   "lemma": "dalle",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "patrie",
@@ -5457,7 +5457,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Scozia",
@@ -5494,7 +5494,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "pianto",
@@ -5747,7 +5747,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "silenzio",
@@ -6354,7 +6354,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -6403,7 +6403,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mio",
@@ -7005,7 +7005,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cielo",
@@ -7122,7 +7122,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -7331,7 +7331,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nostro",
@@ -7595,7 +7595,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tuo",
@@ -7805,7 +7805,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "aure",
@@ -7861,7 +7861,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mar",

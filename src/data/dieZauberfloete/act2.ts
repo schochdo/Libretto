@@ -1690,7 +1690,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "O weh",
                   "lemma": "o weh",
                   "pos": "interjection",
-                  "meaning": "o woe"
+                  "meaning": "oh no"
                 }
               ]
             }
@@ -3904,7 +3904,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zur",
                   "lemma": "zu",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Höll",
@@ -4717,7 +4717,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe!"
+                  "meaning": "oh no!"
                 }
               ]
             }
@@ -4737,7 +4737,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe!"
+                  "meaning": "oh no!"
                 }
               ]
             }
@@ -6086,7 +6086,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Ihr Götter",
                   "lemma": "Gott",
                   "pos": "interjection",
-                  "meaning": "ye gods! (exclamation of fright)"
+                  "meaning": "good gods!"
                 }
               ]
             }
@@ -7347,7 +7347,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schöne Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "beautiful maiden [Pamina]"
+                  "meaning": "beautiful young woman"
                 },
                 {
                   "word": "morden",
@@ -15853,7 +15853,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "des",
                   "lemma": "der",
                   "pos": "verb",
-                  "meaning": "of-the (gen.)"
+                  "meaning": "of the (gen.)"
                 },
                 {
                   "word": "Lebens",
@@ -18817,7 +18817,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "des",
                   "lemma": "der",
                   "pos": "verb",
-                  "meaning": "of-the (gen.)"
+                  "meaning": "of the (gen.)"
                 },
                 {
                   "word": "Todes",
@@ -20310,7 +20310,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "des",
                   "lemma": "der",
                   "pos": "verb",
-                  "meaning": "of-the (gen.)"
+                  "meaning": "of the (gen.)"
                 },
                 {
                   "word": "Tones",
@@ -20450,7 +20450,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "im",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Feuer",
@@ -21903,7 +21903,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "im",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Herzen",
@@ -22211,7 +22211,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "her",
                   "lemma": "her",
                   "pos": "adverb",
-                  "meaning": "hither"
+                  "meaning": "here (toward speaker)"
                 }
               ]
             },
@@ -22261,7 +22261,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "her",
                   "lemma": "her",
                   "pos": "adverb",
-                  "meaning": "hither"
+                  "meaning": "here (toward speaker)"
                 }
               ]
             },
@@ -22286,7 +22286,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "her",
                   "lemma": "her",
                   "pos": "adverb",
-                  "meaning": "hither"
+                  "meaning": "here (toward speaker)"
                 }
               ]
             },
@@ -22311,7 +22311,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "her",
                   "lemma": "her",
                   "pos": "adverb",
-                  "meaning": "hither"
+                  "meaning": "here (toward speaker)"
                 },
                 {
                   "word": "Weibchen",
@@ -22958,7 +22958,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "im",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Tempel",

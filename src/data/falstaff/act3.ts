@@ -1716,18 +1716,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff reads the rendezvous location: the legendary blasted oak tree associated with Herne's ghost."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s1_c23_p1",
+          "speaker": "Mistress Quickly",
+          "lines": [
             {
               "id": "a3_s1_c23_l4",
-              "original": "QUICKLY Amor ama il mistero.",
-              "literal": "QUICKLY Love loves mystery.",
+              "original": "Amor ama il mistero.",
+              "literal": "Love loves mystery.",
               "tokens": [
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character heading)"
-                },
                 {
                   "word": "Amor",
                   "lemma": "amore",
@@ -2684,7 +2684,7 @@ export const falstaffAct3: Act = {
                   "word": "guai",
                   "lemma": "guaio",
                   "pos": "interjection",
-                  "meaning": "woe"
+                  "meaning": "trouble (watch out)"
                 },
                 {
                   "word": "se",
@@ -3456,18 +3456,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Pronominal reflexive 'ritornarsene' emphasizing a cheerful, satisfying journey back home before dawn."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s1_c45_p1",
+          "speaker": "Meg Page",
+          "lines": [
             {
               "id": "a3_s1_c45_l16",
-              "original": "MEG Vien sera. Rincasiam.",
-              "literal": "MEG Evening comes. Let us go home.",
+              "original": "Vien sera. Rincasiam.",
+              "literal": "Evening comes. Let us go home.",
               "tokens": [
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (character heading)"
-                },
                 {
                   "word": "Vien",
                   "lemma": "venire",
@@ -3488,18 +3488,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Meg notes twilight falling and urges the group to hurry home to prepare their costumes."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s1_c45_p2",
+          "speaker": "Alice Ford",
+          "lines": [
             {
               "id": "a3_s1_c45_l17",
-              "original": "ALICE L'appuntamento",
-              "literal": "ALICE The rendezvous",
+              "original": "L'appuntamento",
+              "literal": "The rendezvous",
               "tokens": [
-                {
-                  "word": "ALICE",
-                  "lemma": "Alice",
-                  "pos": "noun",
-                  "meaning": "Alice (character heading)"
-                },
                 {
                   "word": "appuntamento",
                   "lemma": "appuntamento",
@@ -6179,18 +6179,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Alice informs Falstaff that Meg Page has followed her, springing the first part of their psychological trap."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c31_p1",
+          "speaker": "Sir John Falstaff",
+          "lines": [
             {
               "id": "a3_s2_c31_l3",
-              "original": "FALSTAFF È doppia l'avventura!",
-              "literal": "FALSTAFF The adventure is doubled!",
+              "original": "È doppia l'avventura!",
+              "literal": "The adventure is doubled!",
               "tokens": [
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (speaker heading)"
-                },
                 {
                   "word": "doppia",
                   "lemma": "doppio",
@@ -6389,7 +6389,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 }
               ],
               "grammarNote": "Traditional dramatic exclamation of grief or fright uttered by Alice to disorient Falstaff."
@@ -6446,7 +6446,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "Fuggiamo",
@@ -7375,9 +7375,9 @@ export const falstaffAct3: Act = {
         {
           "id": "a3_s2_c51",
           "speaker": "Nannetta",
-          "pieceTitle": "Sul fil d'un soffio etesio (Canzone delle fate)",
           "stageDirection": "la regina delle fate",
           "stageDirectionTranslation": "the Fairy Queen",
+          "pieceTitle": "Sul fil d'un soffio etesio (Canzone delle fate)",
           "lines": [
             {
               "id": "a3_s2_c51_l1",
@@ -7574,18 +7574,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "'Carola' denotes an archaic medieval circle-dance, evoking an idyllic, ancient fairy ritual in the forest glade."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c51_p1",
+          "speaker": "Fairies",
+          "lines": [
             {
               "id": "a3_s2_c51_l9",
-              "original": "FATE La selva dorme e sperde",
-              "literal": "FAIRIES The forest sleeps and disperses",
+              "original": "La selva dorme e sperde",
+              "literal": "The forest sleeps and disperses",
               "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus designation)"
-                },
                 {
                   "word": "selva",
                   "lemma": "selva",
@@ -12247,18 +12247,18 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "The crowd and conspirators are forced to admire Falstaff's irrepressible wit and audacity."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c141_p1",
+          "speaker": "Ford",
+          "lines": [
             {
               "id": "a3_s2_c141_l2",
-              "original": "FORD Per gli dèi!",
-              "literal": "FORD: By the gods!",
+              "original": "Per gli dèi!",
+              "literal": "By the gods!",
               "tokens": [
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford"
-                },
                 {
                   "word": "Per",
                   "lemma": "per",

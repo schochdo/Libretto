@@ -777,7 +777,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "hai",
@@ -890,7 +890,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "bel",
@@ -1001,7 +1001,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "guerra",
@@ -1044,7 +1044,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "militare",
@@ -1191,7 +1191,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -1648,7 +1648,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "belle",
@@ -1716,7 +1716,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "oziosi",
@@ -1735,7 +1735,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nostri",
@@ -2446,7 +2446,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "baci",
@@ -2570,7 +2570,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tossico",
@@ -3330,7 +3330,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "pupille",
@@ -3537,7 +3537,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "alto",
@@ -3562,7 +3562,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "posso",
@@ -3786,7 +3786,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dallo",
                   "lemma": "dallo",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "spirto",
@@ -4798,7 +4798,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "malinconia",
@@ -5353,7 +5353,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "biondino",
@@ -5427,7 +5427,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dolci",
@@ -5520,7 +5520,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "altro",
@@ -5734,7 +5734,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "giardino",
@@ -6062,7 +6062,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Dea",
@@ -6148,7 +6148,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mie",
@@ -6179,7 +6179,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "caro",
@@ -6374,7 +6374,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "barca",
@@ -6500,7 +6500,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "favella",
@@ -6558,7 +6558,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "testa",
@@ -6570,7 +6570,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piante",
@@ -6889,7 +6889,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "diavolo",
@@ -6933,7 +6933,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "secolo",
@@ -7729,7 +7729,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "passato",
@@ -7954,7 +7954,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "diavolo",
@@ -8375,7 +8375,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "gran",
@@ -8768,7 +8768,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "velen",
@@ -9295,7 +9295,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vostra",
@@ -9932,7 +9932,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 }
               ]
             }
@@ -10883,7 +10883,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "petto",
@@ -11930,7 +11930,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -12016,7 +12016,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "affetti",
@@ -12120,7 +12120,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -12206,7 +12206,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "più",
@@ -12475,7 +12475,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sguardi",
@@ -12518,7 +12518,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mia",
@@ -13088,8 +13088,8 @@ export const cosiFanTutteAct2: Act = {
                 {
                   "word": "ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
-                  "meaning": "alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 },
                 {
                   "word": "tu",
@@ -13300,7 +13300,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "error",
@@ -13682,7 +13682,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -14172,7 +14172,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amor",
@@ -14284,7 +14284,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suo",
@@ -14595,7 +14595,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suo",
@@ -15348,7 +15348,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lusinghe",
@@ -15508,7 +15508,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "favella",
@@ -15912,7 +15912,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "scellerato",
@@ -16891,7 +16891,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sesso",
@@ -17212,7 +17212,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "bocca",
@@ -17236,7 +17236,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "cor",
@@ -17446,7 +17446,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "testa",
@@ -17464,7 +17464,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piè",
@@ -17912,7 +17912,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mia",
@@ -17961,7 +17961,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "seno",
@@ -18095,7 +18095,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "perfido",
@@ -18588,7 +18588,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "differenza",
@@ -19272,7 +19272,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "sulla",
                   "lemma": "sulla",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "frasca",
@@ -20347,7 +20347,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "galante",
@@ -20579,7 +20579,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "infelici",
@@ -20616,7 +20616,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "loro",
@@ -20641,7 +20641,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lor",
@@ -20918,7 +20918,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "man",
@@ -21662,7 +21662,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cor",
@@ -21699,7 +21699,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "seno",
@@ -21959,7 +21959,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -22246,7 +22246,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suora",
@@ -22289,7 +22289,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "serva",
@@ -22399,7 +22399,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "occhi",
@@ -22980,7 +22980,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "guardaroba",
@@ -23302,7 +23302,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "campo",
@@ -23314,7 +23314,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "campo",
@@ -23848,7 +23848,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "loro",
@@ -24086,7 +24086,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mia",
@@ -24141,7 +24141,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mio",
@@ -24380,7 +24380,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "fido",
@@ -24522,7 +24522,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "ravvisarmi",
@@ -24871,8 +24871,8 @@ export const cosiFanTutteAct2: Act = {
                 {
                   "word": "ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
-                  "meaning": "alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 },
                 {
                   "word": "Son",
@@ -25925,7 +25925,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "corna",
@@ -26011,7 +26011,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "secolo",
@@ -26312,7 +26312,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "differenze",
@@ -26673,7 +26673,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "inferno",
@@ -27543,7 +27543,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dì",
@@ -27665,7 +27665,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "core",
@@ -28184,7 +28184,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lor",
@@ -28420,7 +28420,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "faci",
@@ -28519,7 +28519,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nostre",
@@ -28599,7 +28599,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostri",
@@ -28707,7 +28707,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "faci",
@@ -29003,7 +29003,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "loro",
@@ -29678,7 +29678,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -30001,7 +30001,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuo",
@@ -30013,7 +30013,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mio",
@@ -30106,7 +30106,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "passato",
@@ -30118,7 +30118,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nostri",
@@ -30163,7 +30163,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tossico",
@@ -30267,7 +30267,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "contratto",
@@ -30310,7 +30310,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "sulle",
                   "lemma": "sulle",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "scale",
@@ -30467,7 +30467,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Coll",
                   "lemma": "coll",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "usata",
@@ -30560,7 +30560,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "regole",
@@ -30585,7 +30585,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "forme",
@@ -31084,7 +31084,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mar",
@@ -31173,7 +31173,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cielo",
@@ -31362,7 +31362,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "riva",
@@ -31598,7 +31598,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "periglio",
@@ -31869,7 +31869,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amplessi",
@@ -31894,7 +31894,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nostre",
@@ -31974,7 +31974,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lor",
@@ -32183,7 +32183,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "spose",
@@ -32214,7 +32214,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostra",
@@ -32353,7 +32353,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "diletto",
@@ -32445,7 +32445,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "labbro",
@@ -32769,7 +32769,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "ballo",
@@ -33827,7 +33827,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "timor",
@@ -33978,7 +33978,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Albania",
@@ -34107,7 +34107,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "magnetico",
@@ -34253,7 +34253,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "duol",
@@ -34434,7 +34434,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostri",
@@ -34726,7 +34726,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "fede",
@@ -34744,7 +34744,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "coll",
                   "lemma": "coll",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "amore",
@@ -35360,7 +35360,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -35384,7 +35384,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "turbini",

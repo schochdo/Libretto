@@ -7966,7 +7966,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "mir",

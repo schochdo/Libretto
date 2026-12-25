@@ -28,7 +28,7 @@ export const trovatoreAct1: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "erta",
@@ -40,7 +40,7 @@ export const trovatoreAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "erta",
@@ -72,7 +72,7 @@ export const trovatoreAct1: Act = {
                   "word": "N",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -158,7 +158,7 @@ export const trovatoreAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sua",
@@ -288,7 +288,7 @@ export const trovatoreAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Trovator",
@@ -411,7 +411,7 @@ export const trovatoreAct1: Act = {
                   "word": "Dalle",
                   "lemma": "dalle",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "gravi",
@@ -522,7 +522,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nostro",
@@ -751,7 +751,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "secondo",
@@ -807,7 +807,7 @@ export const trovatoreAct1: Act = {
                   "word": "Sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "romper",
@@ -819,7 +819,7 @@ export const trovatoreAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "aurora",
@@ -1065,7 +1065,7 @@ export const trovatoreAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "fanciullo",
@@ -1200,7 +1200,7 @@ export const trovatoreAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "aura",
@@ -1231,7 +1231,7 @@ export const trovatoreAct1: Act = {
                   "word": "ecco",
                   "lemma": "ecco",
                   "pos": "interjection",
-                  "meaning": "look (behold)"
+                  "meaning": "look"
                 },
                 {
                   "word": "in",
@@ -1521,7 +1521,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "fanciullino",
@@ -1583,7 +1583,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "meschino",
@@ -1806,7 +1806,7 @@ export const trovatoreAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "rogo",
@@ -2003,7 +2003,7 @@ export const trovatoreAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "sito",
@@ -2094,8 +2094,8 @@ export const trovatoreAct1: Act = {
                 {
                   "word": "ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
-                  "meaning": "alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 },
                 {
                   "word": "l",
@@ -2200,7 +2200,7 @@ export const trovatoreAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "par",
@@ -2335,7 +2335,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cor",
@@ -2828,7 +2828,7 @@ export const trovatoreAct1: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "inferno",
@@ -2859,7 +2859,7 @@ export const trovatoreAct1: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "inferno",
@@ -2908,7 +2908,7 @@ export const trovatoreAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mondo",
@@ -2945,7 +2945,7 @@ export const trovatoreAct1: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "empia",
@@ -3100,7 +3100,7 @@ export const trovatoreAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tetti",
@@ -3253,7 +3253,7 @@ export const trovatoreAct1: Act = {
                   "word": "Sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "alba",
@@ -3271,7 +3271,7 @@ export const trovatoreAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "par",
@@ -3340,7 +3340,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "conte",
@@ -3371,7 +3371,7 @@ export const trovatoreAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "zingara",
@@ -3463,7 +3463,7 @@ export const trovatoreAct1: Act = {
                   "word": "Nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "alta",
@@ -4139,7 +4139,7 @@ export const trovatoreAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "agone",
@@ -4176,7 +4176,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vincitor",
@@ -4188,7 +4188,7 @@ export const trovatoreAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "crine",
@@ -4900,7 +4900,7 @@ export const trovatoreAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "veron",
@@ -4980,7 +4980,7 @@ export const trovatoreAct1: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "angeli",
@@ -5030,7 +5030,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "core",
@@ -5042,7 +5042,7 @@ export const trovatoreAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "guardo",
@@ -5357,7 +5357,7 @@ export const trovatoreAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "consiglio",
@@ -5369,7 +5369,7 @@ export const trovatoreAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "amistà",
@@ -5537,7 +5537,7 @@ export const trovatoreAct1: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "parola",
@@ -5895,7 +5895,7 @@ export const trovatoreAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "sonno",
@@ -6080,7 +6080,7 @@ export const trovatoreAct1: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "notturna",
@@ -6348,7 +6348,7 @@ export const trovatoreAct1: Act = {
                   "word": "sulla",
                   "lemma": "sulla",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "terra",
@@ -6368,7 +6368,7 @@ export const trovatoreAct1: Act = {
                   "word": "Col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "rio",
@@ -6442,7 +6442,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Trovator",
@@ -6749,7 +6749,7 @@ export const trovatoreAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "usato",
@@ -6835,7 +6835,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "core",
@@ -6928,7 +6928,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Trovatore",
@@ -6995,7 +6995,7 @@ export const trovatoreAct1: Act = {
                   "word": "dalle",
                   "lemma": "dalle",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "tenebre",
@@ -7762,7 +7762,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ferro",
@@ -7774,7 +7774,7 @@ export const trovatoreAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "carnefice",
@@ -7918,7 +7918,7 @@ export const trovatoreAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -8545,7 +8545,7 @@ export const trovatoreAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ragione",
@@ -8687,7 +8687,7 @@ export const trovatoreAct1: Act = {
                   "word": "Sulla",
                   "lemma": "sulla",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "rea",
@@ -8824,7 +8824,7 @@ export const trovatoreAct1: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "superbo",
@@ -8947,7 +8947,7 @@ export const trovatoreAct1: Act = {
                   "word": "Dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "amor",

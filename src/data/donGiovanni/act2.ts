@@ -529,7 +529,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "denaro",
@@ -1017,7 +1017,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pan",
@@ -1054,7 +1054,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "aria",
@@ -1898,7 +1898,7 @@ export const donGiovanniAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "tuo",
@@ -1966,7 +1966,7 @@ export const donGiovanniAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "vostro",
@@ -3382,7 +3382,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -4308,7 +4308,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suo",
@@ -4339,7 +4339,7 @@ export const donGiovanniAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amor",
@@ -5332,7 +5332,7 @@ export const donGiovanniAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "finestra",
@@ -5480,7 +5480,7 @@ export const donGiovanniAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "occhi",
@@ -5559,7 +5559,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miele",
@@ -5601,8 +5601,8 @@ export const donGiovanniAct2: Act = {
                 {
                   "word": "porti",
                   "lemma": "porti",
-                  "pos": "noun",
-                  "meaning": "bringest"
+                  "pos": "verb",
+                  "meaning": "bring"
                 },
                 {
                   "word": "in",
@@ -5620,7 +5620,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "core",
@@ -5760,7 +5760,7 @@ export const donGiovanniAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "finestra",
@@ -6108,7 +6108,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "muso",
@@ -7070,7 +7070,7 @@ export const donGiovanniAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amor",
@@ -7262,7 +7262,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "fianco",
@@ -10400,7 +10400,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "genitore",
@@ -10474,7 +10474,7 @@ export const donGiovanniAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mia",
@@ -11083,7 +11083,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Leporello",
@@ -12650,7 +12650,7 @@ export const donGiovanniAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piedi",
@@ -12853,7 +12853,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "padre",
@@ -13130,7 +13130,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "bel",
@@ -13676,7 +13676,7 @@ export const donGiovanniAct2: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "ha",
@@ -13739,7 +13739,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "da",
@@ -14197,7 +14197,7 @@ export const donGiovanniAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cani",
@@ -14403,7 +14403,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 }
               ]
             }
@@ -14972,7 +14972,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 }
               ]
             },
@@ -15072,7 +15072,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tuo",
@@ -15313,7 +15313,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "che",
@@ -15769,7 +15769,7 @@ export const donGiovanniAct2: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "denti",
@@ -15909,7 +15909,7 @@ export const donGiovanniAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "morte",
@@ -16063,7 +16063,7 @@ export const donGiovanniAct2: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "calcagna",
@@ -16710,7 +16710,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cielo",
@@ -16815,7 +16815,7 @@ export const donGiovanniAct2: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "capo",
@@ -17411,7 +17411,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "giorno",
@@ -17553,7 +17553,7 @@ export const donGiovanniAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "notte",
@@ -18484,7 +18484,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "certo",
@@ -19143,7 +19143,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "inganno",
@@ -19532,7 +19532,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "aurora",
@@ -19619,7 +19619,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "altro",
@@ -19914,7 +19914,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Commendatore",
@@ -20065,7 +20065,7 @@ export const donGiovanniAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "raggi",
@@ -20077,7 +20077,7 @@ export const donGiovanniAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "luna",
@@ -20127,7 +20127,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "empio",
@@ -20157,7 +20157,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "passo",
@@ -20374,7 +20374,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mirate",
@@ -20657,7 +20657,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "gran",
@@ -20762,7 +20762,7 @@ export const donGiovanniAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "petto",
@@ -21420,7 +21420,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "marmorea",
@@ -21750,7 +21750,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "la",
@@ -22038,7 +22038,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "volere",
@@ -22050,7 +22050,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "ciel",
@@ -22241,7 +22241,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "che",
@@ -22593,7 +22593,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sensibil",
@@ -23434,7 +23434,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "bel",
@@ -23477,7 +23477,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostro",
@@ -23654,7 +23654,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "veder",
@@ -24493,7 +24493,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "amor",
@@ -24714,7 +24714,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sua",
@@ -25280,7 +25280,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "lezzo",
@@ -25382,7 +25382,7 @@ export const donGiovanniAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suo",
@@ -26629,8 +26629,8 @@ export const donGiovanniAct2: Act = {
                 {
                   "word": "porti",
                   "lemma": "porti",
-                  "pos": "noun",
-                  "meaning": "bringest"
+                  "pos": "verb",
+                  "meaning": "bring"
                 }
               ]
             }
@@ -27656,8 +27656,8 @@ export const donGiovanniAct2: Act = {
                 {
                   "word": "Ohimé",
                   "lemma": "Ohimé",
-                  "pos": "noun",
-                  "meaning": "Alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 }
               ]
             }
@@ -28382,8 +28382,8 @@ export const donGiovanniAct2: Act = {
                 {
                   "word": "ohimé",
                   "lemma": "ohimé",
-                  "pos": "noun",
-                  "meaning": "alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 },
                 {
                   "word": "che",
@@ -28624,7 +28624,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mie",
@@ -29301,7 +29301,7 @@ export const donGiovanniAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "cielo",
@@ -29449,7 +29449,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sfogo",
@@ -29461,7 +29461,7 @@ export const donGiovanniAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -29492,7 +29492,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "desio",
@@ -29578,7 +29578,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "desio",
@@ -29916,7 +29916,7 @@ export const donGiovanniAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "osteria",

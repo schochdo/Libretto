@@ -2884,7 +2884,7 @@ export const normaAct1: Act = {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "noun",
-                  "meaning": "young woman (maiden)"
+                  "meaning": "young woman"
                 }
               ]
             },
@@ -3915,7 +3915,7 @@ export const normaAct1: Act = {
                   "word": "virgine",
                   "lemma": "virgine",
                   "pos": "noun",
-                  "meaning": "young woman (maiden)"
+                  "meaning": "young woman"
                 },
                 {
                   "word": "celeste",
@@ -14125,7 +14125,7 @@ export const normaAct1: Act = {
                   "word": "mirar",
                   "lemma": "mirar",
                   "pos": "verb",
-                  "meaning": "to behold"
+                  "meaning": "to look at"
                 },
                 {
                   "word": "credetti",
@@ -17267,7 +17267,7 @@ export const normaAct1: Act = {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "noun",
-                  "meaning": "young woman (maiden)"
+                  "meaning": "young woman"
                 }
               ]
             },

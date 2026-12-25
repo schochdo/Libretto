@@ -542,7 +542,7 @@ export const falstaffAct2: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "Povera",
@@ -3620,7 +3620,7 @@ export const falstaffAct2: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "tutto",
@@ -3766,18 +3766,18 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Falstaff introduces the well-known Renaissance emblem comparing love to a shadow, which Boito borrows directly from Shakespeare's Merry Wives of Windsor (Act II, Scene 2)."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s1_c67_p1",
+          "speaker": "Ford",
+          "lines": [
             {
               "id": "a2_s1_c67_l4",
-              "original": "FORD ...che chi fugge...",
-              "literal": "FORD: ...which whoever flees...",
+              "original": "...che chi fugge...",
+              "literal": "...which whoever flees...",
               "tokens": [
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford (character name)"
-                },
                 {
                   "word": "chi",
                   "lemma": "chi",
@@ -4012,18 +4012,18 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Ford stubbornly denies his own foolishness."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s1_c74_p1",
+          "speaker": "Sir John Falstaff",
+          "lines": [
             {
               "id": "a2_s1_c74_l2",
-              "original": "FALSTAFF Ma infin, perché v'aprite a me?",
-              "literal": "FALSTAFF: But in the end, why do you open your heart to me?",
+              "original": "Ma infin, perché v'aprite a me?",
+              "literal": "But in the end, why do you open your heart to me?",
               "tokens": [
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (character name)"
-                },
                 {
                   "word": "infin",
                   "lemma": "infine",
@@ -11921,11 +11921,17 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Alice whispers an aside to Meg telling her to speak louder so Falstaff behind the screen doesn't miss a single word."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s2_c117_p1",
+          "speaker": "Meg Page",
+          "lines": [
             {
               "id": "a2_s2_c117_l2",
-              "original": "MEG Che vuol scannare un uomo!",
-              "literal": "MEG That he wants to slaughter a man!",
+              "original": "Che vuol scannare un uomo!",
+              "literal": "That he wants to slaughter a man!",
               "tokens": [
                 {
                   "word": "scannare",
@@ -15931,7 +15937,7 @@ export const falstaffAct2: Act = {
                   "word": "Guai",
                   "lemma": "guaio",
                   "pos": "noun",
-                  "meaning": "woe"
+                  "meaning": "trouble (watch out)"
                 },
                 {
                   "word": "a te",
@@ -15995,7 +16001,7 @@ export const falstaffAct2: Act = {
                   "word": "Guai",
                   "lemma": "guaio",
                   "pos": "noun",
-                  "meaning": "woe"
+                  "meaning": "trouble (watch out)"
                 },
                 {
                   "word": "alfin",
@@ -21392,18 +21398,18 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Bardolfo creates a diversion by shouting that he spotted the fugitive heading towards the stairs."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s2_c296_p1",
+          "speaker": "Ford",
+          "lines": [
             {
               "id": "a2_s2_c296_l2",
-              "original": "FORD Dove?",
-              "literal": "FORD Where?",
+              "original": "Dove?",
+              "literal": "Where?",
               "tokens": [
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford (character name)"
-                },
                 {
                   "word": "Dove",
                   "lemma": "dove",
@@ -21440,6 +21446,8 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c298",
           "speaker": "Bardolfo",
+          "stageDirection": "correndo",
+          "stageDirectionTranslation": "running",
           "lines": [
             {
               "id": "a2_s2_c298_l1",
@@ -21466,18 +21474,18 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Bardolfo directs the entire mob up the stairs, clearing the room for Alice to carry out her plan."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s2_c298_p1",
+          "speaker": "Ford",
+          "lines": [
             {
               "id": "a2_s2_c298_l2",
-              "original": "FORD Squartatelo!",
-              "literal": "FORD Quarter him!",
+              "original": "Squartatelo!",
+              "literal": "Quarter him!",
               "tokens": [
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford (character name)"
-                },
                 {
                   "word": "Squartatelo",
                   "lemma": "squartare",
@@ -21487,9 +21495,7 @@ export const falstaffAct2: Act = {
               ],
               "grammarNote": "Ford's bloodthirsty command ('squartate' + clitic 'lo') demonstrates the extreme pitch of his manic jealousy."
             }
-          ],
-          "stageDirection": "correndo",
-          "stageDirectionTranslation": "running"
+          ]
         },
         {
           "id": "a2_s2_c298_split1",

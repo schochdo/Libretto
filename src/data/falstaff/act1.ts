@@ -807,7 +807,7 @@ export const falstaffAct1: Act = {
                   "word": "Pur troppo",
                   "lemma": "purtroppo",
                   "pos": "adverb",
-                  "meaning": "alas (all too true)"
+                  "meaning": "unfortunately (all too true)"
                 },
                 {
                   "word": "che",
@@ -14747,11 +14747,17 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Pistola names Falstaff's headquarters: The Garter Inn ('L'Osteria della Giarrettiera'). Articulated preposition 'a' + 'la' = 'alla'."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s2_c172_p1",
+          "speaker": "Ford",
+          "lines": [
             {
               "id": "a1_s2_c172_l2",
-              "original": "FORD A lui mi annuncerete,",
-              "literal": "FORD You shall announce me to him,",
+              "original": "A lui mi annuncerete,",
+              "literal": "You shall announce me to him,",
               "tokens": [
                 {
                   "word": "lui",

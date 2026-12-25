@@ -1349,7 +1349,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "herrlichem",
@@ -2403,7 +2403,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "lässest",
@@ -2639,7 +2639,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Weh dir",
                   "lemma": "weh",
                   "pos": "idiom",
-                  "meaning": "woe to you"
+                  "meaning": "curse you (watch out)"
                 },
                 {
                   "word": "Verräter",
@@ -8163,7 +8163,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "so lang'",
@@ -9633,7 +9633,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Maid",
                   "lemma": "Maid",
                   "pos": "noun",
-                  "meaning": "maiden (poetic)"
+                  "meaning": "young woman"
                 }
               ],
               "grammarNote": "Predicate participle concluding the rhetorical question, governing direct object 'die tugendreichste Maid'."
@@ -10572,7 +10572,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "hat ... hergebracht",
                   "lemma": "herbringen",
                   "pos": "verb",
-                  "meaning": "has brought hither (perfect tense)"
+                  "meaning": "has brought here"
                 },
                 {
                   "word": "ihn",

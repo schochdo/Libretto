@@ -10225,7 +10225,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Schön Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "fair maiden (uninflected poetic adjective)"
+                  "meaning": "fair young woman"
                 }
               ]
             },
@@ -10399,7 +10399,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Schön Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "fair maiden (uninflected poetic adjective)",
+                  "meaning": "fair young woman",
                   "notes": "Poetic uninflected adjective 'Schön' preceding noun."
                 },
                 {
@@ -15579,7 +15579,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "hieher",
                   "lemma": "hierher",
                   "pos": "adverb",
-                  "meaning": "this way (hither)"
+                  "meaning": "this way"
                 },
                 {
                   "word": "Flötenton",

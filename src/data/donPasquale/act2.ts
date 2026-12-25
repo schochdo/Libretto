@@ -48,7 +48,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Dallo",
                   "lemma": "dallo",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "zio",
@@ -482,7 +482,7 @@ export const donPasqualeAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "cuore",
@@ -655,7 +655,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "mio",
@@ -925,7 +925,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ciel",
@@ -1170,7 +1170,7 @@ export const donPasqualeAct2: Act = {
                   "word": "guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "woe (heaven help you)"
+                  "meaning": "watch out (heaven help you)"
                 },
                 {
                   "word": "se",
@@ -1243,7 +1243,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sui",
                   "lemma": "sui",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "settanta",
@@ -2647,7 +2647,7 @@ export const donPasqualeAct2: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "sua",
@@ -2815,7 +2815,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "galantuomini",
@@ -2848,7 +2848,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "saluto",
@@ -3241,7 +3241,7 @@ export const donPasqualeAct2: Act = {
                   "word": "nei",
                   "lemma": "nei",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "gusti",
@@ -3395,10 +3395,16 @@ export const donPasqualeAct2: Act = {
                   "meaning": "doctor"
                 },
                 {
-                  "word": "Malatesta...cioè",
-                  "lemma": "Malatesta...cioè",
+                  "word": "Malatesta",
+                  "lemma": "Malatesta",
                   "pos": "noun",
-                  "meaning": "Malatesta... that is"
+                  "meaning": "Malatesta"
+                },
+                {
+                  "word": "cioè",
+                  "lemma": "cioè",
+                  "pos": "conjunction",
+                  "meaning": "that is"
                 },
                 {
                   "word": "voleva",
@@ -3534,7 +3540,7 @@ export const donPasqualeAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sera",
@@ -3608,7 +3614,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "convento",
@@ -3676,7 +3682,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "teatro",
@@ -3903,7 +3909,7 @@ export const donPasqualeAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cucina",
@@ -3998,7 +4004,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "caso",
@@ -4117,10 +4123,16 @@ export const donPasqualeAct2: Act = {
                   "meaning": "not"
                 },
                 {
-                  "word": "oso...in",
-                  "lemma": "oso...in",
-                  "pos": "noun",
-                  "meaning": "I dare...in"
+                  "word": "oso",
+                  "lemma": "osare",
+                  "pos": "verb",
+                  "meaning": "I dare"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "faccia",
@@ -4299,7 +4311,7 @@ export const donPasqualeAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "core",
@@ -4779,7 +4791,7 @@ export const donPasqualeAct2: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "avvedrai",
@@ -5302,7 +5314,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "titoli",
@@ -5735,7 +5747,7 @@ export const donPasqualeAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suddetta",
@@ -8568,7 +8580,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "ridere",
@@ -9587,7 +9599,7 @@ export const donPasqualeAct2: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "buone",
@@ -10043,7 +10055,7 @@ export const donPasqualeAct2: Act = {
                   "word": "nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "vene",
@@ -10348,7 +10360,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "mia",
@@ -10674,7 +10686,7 @@ export const donPasqualeAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ordini",
@@ -10994,7 +11006,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cavalli",
@@ -11485,10 +11497,16 @@ export const donPasqualeAct2: Act = {
                   "meaning": "you see"
                 },
                 {
-                  "word": "senti?...Meglio",
-                  "lemma": "senti?...meglio",
-                  "pos": "noun",
-                  "meaning": "do you hear?...Better"
+                  "word": "senti",
+                  "lemma": "sentire",
+                  "pos": "verb",
+                  "meaning": "do you hear"
+                },
+                {
+                  "word": "Meglio",
+                  "lemma": "meglio",
+                  "pos": "adverb",
+                  "meaning": "better"
                 }
               ]
             },
@@ -12389,7 +12407,7 @@ export const donPasqualeAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ragione",
@@ -13445,7 +13463,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "rabbia",
@@ -13457,7 +13475,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "dispetto",

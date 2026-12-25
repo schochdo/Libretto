@@ -204,7 +204,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suo",
@@ -273,7 +273,7 @@ export const butterflyAct3: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mio",
@@ -334,7 +334,7 @@ export const butterflyAct3: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mio",
@@ -377,7 +377,7 @@ export const butterflyAct3: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "astri",
@@ -492,7 +492,7 @@ export const butterflyAct3: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mio",
@@ -553,7 +553,7 @@ export const butterflyAct3: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mio",
@@ -840,7 +840,7 @@ export const butterflyAct3: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "bimbo",
@@ -932,7 +932,7 @@ export const butterflyAct3: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "porto",
@@ -1296,7 +1296,7 @@ export const butterflyAct3: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "giardino",
@@ -1599,7 +1599,7 @@ export const butterflyAct3: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "avi",
@@ -1618,7 +1618,7 @@ export const butterflyAct3: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piccina",
@@ -1780,7 +1780,7 @@ export const butterflyAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "gran",
@@ -1919,7 +1919,7 @@ export const butterflyAct3: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sue",
@@ -1981,7 +1981,7 @@ export const butterflyAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "bimbo",
@@ -2093,7 +2093,7 @@ export const butterflyAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "bimbo",
@@ -2179,7 +2179,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cor",
@@ -2241,7 +2241,7 @@ export const butterflyAct3: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nostri",
@@ -2512,7 +2512,7 @@ export const butterflyAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vero",
@@ -2543,7 +2543,7 @@ export const butterflyAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sua",
@@ -2767,7 +2767,7 @@ export const butterflyAct3: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "avi",
@@ -2786,7 +2786,7 @@ export const butterflyAct3: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piccina",
@@ -2872,7 +2872,7 @@ export const butterflyAct3: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "avi",
@@ -2891,7 +2891,7 @@ export const butterflyAct3: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piccina",
@@ -3441,7 +3441,7 @@ export const butterflyAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "rimorso",
@@ -3472,7 +3472,7 @@ export const butterflyAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "rimorso",
@@ -3633,7 +3633,7 @@ export const butterflyAct3: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "consigli",
@@ -3658,7 +3658,7 @@ export const butterflyAct3: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dubbi",
@@ -3683,7 +3683,7 @@ export const butterflyAct3: Act = {
                   "word": "nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "ostinata",
@@ -4261,7 +4261,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -4304,7 +4304,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -4378,7 +4378,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -4513,7 +4513,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Console",
@@ -4537,7 +4537,7 @@ export const butterflyAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "fondo",
@@ -4800,7 +4800,7 @@ export const butterflyAct3: Act = {
                   "word": "Nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "grande",
@@ -5410,7 +5410,7 @@ export const butterflyAct3: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "attimo",
@@ -6328,7 +6328,7 @@ export const butterflyAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cielo",
@@ -7439,7 +7439,7 @@ export const butterflyAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "mare",
@@ -7489,7 +7489,7 @@ export const butterflyAct3: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dì",
@@ -7556,7 +7556,7 @@ export const butterflyAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "trono",
@@ -7575,7 +7575,7 @@ export const butterflyAct3: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "alto",
@@ -7762,314 +7762,20 @@ export const butterflyAct3: Act = {
                   "meaning": "play"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c1_l17",
-              "original": "Butterfly prende il bambino, lo posa su di una stuoia col viso voltato verso sinistra, gli dà nelle mani la banderuola americana ed una pupattola e lo invita a trastullarsene, mentre delicatamente gli benda gli occhi. Poi afferra il coltello e, collo sguardo sempre fisso sul bambino, va dietro il paravento.",
-              "literal": "Butterfly takes the child, sets him on a mat with his face turned to the left, puts the little American flag and a doll in his hands, and invites him to play with them while gently blindfolding his eyes. Then she seizes the dagger and, her gaze still fixed on the child, goes behind the screen.",
-              "tokens": [
-                {
-                  "word": "Butterfly",
-                  "lemma": "Butterfly",
-                  "pos": "noun",
-                  "meaning": "Butterfly"
-                },
-                {
-                  "word": "prende",
-                  "lemma": "prende",
-                  "pos": "noun",
-                  "meaning": "takes"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "bambino",
-                  "lemma": "bambino",
-                  "pos": "noun",
-                  "meaning": "child"
-                },
-                {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "posa",
-                  "lemma": "posa",
-                  "pos": "verb",
-                  "meaning": "sets"
-                },
-                {
-                  "word": "su",
-                  "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "on"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "stuoia",
-                  "lemma": "stuoia",
-                  "pos": "noun",
-                  "meaning": "mat"
-                },
-                {
-                  "word": "col",
-                  "lemma": "col",
-                  "pos": "noun",
-                  "meaning": "with-the"
-                },
-                {
-                  "word": "viso",
-                  "lemma": "viso",
-                  "pos": "noun",
-                  "meaning": "face"
-                },
-                {
-                  "word": "voltato",
-                  "lemma": "voltare",
-                  "pos": "verb",
-                  "meaning": "turned"
-                },
-                {
-                  "word": "verso",
-                  "lemma": "verso",
-                  "pos": "preposition",
-                  "meaning": "to (toward)"
-                },
-                {
-                  "word": "sinistra",
-                  "lemma": "sinistra",
-                  "pos": "noun",
-                  "meaning": "left"
-                },
-                {
-                  "word": "gli",
-                  "lemma": "gli",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "dà",
-                  "lemma": "dà",
-                  "pos": "noun",
-                  "meaning": "gives"
-                },
-                {
-                  "word": "nelle",
-                  "lemma": "nelle",
-                  "pos": "noun",
-                  "meaning": "in-the"
-                },
-                {
-                  "word": "mani",
-                  "lemma": "mano",
-                  "pos": "noun",
-                  "meaning": "hands"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "banderuola",
-                  "lemma": "banderuola",
-                  "pos": "noun",
-                  "meaning": "little flag"
-                },
-                {
-                  "word": "americana",
-                  "lemma": "americano",
-                  "pos": "adjective",
-                  "meaning": "American"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "invita",
-                  "lemma": "invitare",
-                  "pos": "verb",
-                  "meaning": "invite"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "trastullarsene",
-                  "lemma": "trastullare",
-                  "pos": "verb",
-                  "meaning": "to kill time"
-                },
-                {
-                  "word": "mentre",
-                  "lemma": "mentre",
-                  "pos": "noun",
-                  "meaning": "while"
-                },
-                {
-                  "word": "delicatamente",
-                  "lemma": "delicatamente",
-                  "pos": "adverb",
-                  "meaning": "gently"
-                },
-                {
-                  "word": "gli",
-                  "lemma": "gli",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "benda",
-                  "lemma": "benda",
-                  "pos": "verb",
-                  "meaning": "blindfolds"
-                },
-                {
-                  "word": "gli",
-                  "lemma": "gli",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "occhi",
-                  "lemma": "occhio",
-                  "pos": "noun",
-                  "meaning": "eyes"
-                },
-                {
-                  "word": "Poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "afferra",
-                  "lemma": "afferrare",
-                  "pos": "verb",
-                  "meaning": "grab"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "coltello",
-                  "lemma": "coltello",
-                  "pos": "noun",
-                  "meaning": "knife"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "collo",
-                  "lemma": "collo",
-                  "pos": "preposition",
-                  "meaning": "with her (con lo)"
-                },
-                {
-                  "word": "sguardo",
-                  "lemma": "sguardo",
-                  "pos": "noun",
-                  "meaning": "gaze"
-                },
-                {
-                  "word": "sempre",
-                  "lemma": "sempre",
-                  "pos": "noun",
-                  "meaning": "always"
-                },
-                {
-                  "word": "fisso",
-                  "lemma": "fisso",
-                  "pos": "adjective",
-                  "meaning": "fixed"
-                },
-                {
-                  "word": "sul",
-                  "lemma": "sul",
-                  "pos": "noun",
-                  "meaning": "on-the"
-                },
-                {
-                  "word": "bambino",
-                  "lemma": "bambino",
-                  "pos": "noun",
-                  "meaning": "child"
-                },
-                {
-                  "word": "va",
-                  "lemma": "andare",
-                  "pos": "verb",
-                  "meaning": "goes"
-                },
-                {
-                  "word": "dietro",
-                  "lemma": "dietro",
-                  "pos": "noun",
-                  "meaning": "behind"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "paravento",
-                  "lemma": "paravento",
-                  "pos": "noun",
-                  "meaning": "screen"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c1_l17_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Butterfly prende il bambino, lo posa su di una stuoia col viso voltato verso sinistra, gli dà nelle mani la banderuola americana ed una pupattola e lo invita a trastullarsene, mentre delicatamente gli benda gli occhi. Poi afferra il coltello e, collo sguardo sempre fisso sul bambino, va dietro il paravento.",
+          "stageDirectionTranslation": "Butterfly takes the child, sets him on a mat with his face turned to the left, puts the little American flag and a doll in his hands, and invites him to play with them while gently blindfolding his eyes. Then she seizes the dagger and, her gaze still fixed on the child, goes behind the screen.",
+          "lines": []
+        },
+        {
+          "id": "a3_s5_c1_p1",
+          "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "lines": [
             {
               "id": "a3_s5_c1_l18",
               "original": "Qui si ode cadere a terra il coltello, e il gran velo bianco scompare dietro al paravento.",
@@ -8169,7 +7875,7 @@ export const butterflyAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "paravento",
@@ -8211,75 +7917,15 @@ export const butterflyAct3: Act = {
                   "meaning": "Butterfly"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c2_l2",
-              "original": "La porta di destra è violentemente aperta. Pinkerton e Sharpless si precipitano nella stanza, accorrendo presso Butterfly che con debole gesto indica il bambino e muore. Pinkerton si inginocchia, mentre Sharpless prende il bimbo e lo bacia singhiozzando.",
-              "literal": "The door on the right is violently thrown open. Pinkerton and Sharpless rush into the room, hurrying to Butterfly, who with a weak gesture points to the child and dies. Pinkerton kneels, while Sharpless takes the child and kisses him, sobbing.",
-              "tokens": [
-                {
-                  "word": "La",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "porta",
-                  "lemma": "porta",
-                  "pos": "noun",
-                  "meaning": "door"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "destra",
-                  "lemma": "destra",
-                  "pos": "noun",
-                  "meaning": "right"
-                },
-                {
-                  "word": "è",
-                  "lemma": "essere",
-                  "pos": "verb",
-                  "meaning": "is"
-                },
-                {
-                  "word": "aperta",
-                  "lemma": "aprire",
-                  "pos": "verb",
-                  "meaning": "opened"
-                },
-                {
-                  "word": "Pinkerton",
-                  "lemma": "Pinkerton",
-                  "pos": "noun",
-                  "meaning": "Pinkerton"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "Sharpless",
-                  "lemma": "Sharpless",
-                  "pos": "noun",
-                  "meaning": "Sharpless"
-                },
-                {
-                  "word": "muore",
-                  "lemma": "morire",
-                  "pos": "verb",
-                  "meaning": "dies"
-                }
-              ]
             }
           ]
+        },
+        {
+          "id": "a3_s5_c2_l2_sd",
+          "speaker": "Narrator",
+          "stageDirection": "La porta di destra è violentemente aperta. Pinkerton e Sharpless si precipitano nella stanza, accorrendo presso Butterfly che con debole gesto indica il bambino e muore. Pinkerton si inginocchia, mentre Sharpless prende il bimbo e lo bacia singhiozzando.",
+          "stageDirectionTranslation": "The door on the right is violently thrown open. Pinkerton and Sharpless rush into the room, hurrying to Butterfly, who with a weak gesture points to the child and dies. Pinkerton kneels, while Sharpless takes the child and kisses him, sobbing.",
+          "lines": []
         }
       ]
     }

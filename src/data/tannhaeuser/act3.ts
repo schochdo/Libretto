@@ -1145,7 +1145,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "schauen",
                   "lemma": "schauen",
                   "pos": "verb",
-                  "meaning": "to behold"
+                  "meaning": "to look at"
                 }
               ],
               "grammarNote": "Reprise of the pilgrims' hymn echoing into the distance."
@@ -2473,7 +2473,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "herzulenken",
                   "lemma": "herlenken",
                   "pos": "verb",
-                  "meaning": "to turn hither"
+                  "meaning": "to turn this way"
                 }
               ],
               "grammarNote": "Separable infinitive with 'zu': 'herzulenken'."
@@ -5373,7 +5373,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "böser",
@@ -6388,7 +6388,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "mir verloren",
@@ -6544,7 +6544,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "die Reine",
                   "lemma": "rein",
                   "pos": "noun",
-                  "meaning": "the pure maiden (Elisabeth)"
+                  "meaning": "the pure young woman"
                 },
                 {
                   "word": "vereint",

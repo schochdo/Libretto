@@ -710,7 +710,7 @@ export const rigolettoAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vino",
@@ -1101,7 +1101,7 @@ export const rigolettoAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "to-her"
+                  "meaning": "to her"
                 },
                 {
                   "word": "confida",
@@ -2179,7 +2179,7 @@ export const rigolettoAct3: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "gaudio",
@@ -2197,7 +2197,7 @@ export const rigolettoAct3: Act = {
                   "word": "nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "amore",
@@ -2667,7 +2667,7 @@ export const rigolettoAct3: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "amore",
@@ -2699,7 +2699,7 @@ export const rigolettoAct3: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vezzi",
@@ -2816,7 +2816,7 @@ export const rigolettoAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -3856,7 +3856,7 @@ export const rigolettoAct3: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mezzanotte",
@@ -3925,7 +3925,7 @@ export const rigolettoAct3: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "fiume",
@@ -4422,7 +4422,7 @@ export const rigolettoAct3: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ínferno",
@@ -4845,7 +4845,7 @@ export const rigolettoAct3: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "aria",
@@ -5516,7 +5516,7 @@ export const rigolettoAct3: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "diavol",
@@ -5809,7 +5809,7 @@ export const rigolettoAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "fiume",
@@ -6049,7 +6049,7 @@ export const rigolettoAct3: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "gobbo",
@@ -7201,7 +7201,7 @@ export const rigolettoAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -7801,7 +7801,7 @@ export const rigolettoAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "morte",
@@ -8123,7 +8123,7 @@ export const rigolettoAct3: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vendetta",
@@ -8264,7 +8264,7 @@ export const rigolettoAct3: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "buffon",
@@ -8723,7 +8723,7 @@ export const rigolettoAct3: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "onda",
@@ -9217,7 +9217,7 @@ export const rigolettoAct3: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "miei",
@@ -9401,7 +9401,7 @@ export const rigolettoAct3: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "onda",
@@ -9413,7 +9413,7 @@ export const rigolettoAct3: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "onda",
@@ -10695,7 +10695,7 @@ export const rigolettoAct3: Act = {
                   "word": "Dallo",
                   "lemma": "dallo",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "stral",
@@ -10885,7 +10885,7 @@ export const rigolettoAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "figlia",
@@ -10946,7 +10946,7 @@ export const rigolettoAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "madre",
@@ -11331,7 +11331,7 @@ export const rigolettoAct3: Act = {
                   "word": "sul",
                   "lemma": "su",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "cadavere",
@@ -11343,7 +11343,7 @@ export const rigolettoAct3: Act = {
                   "word": "della",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "figlia",

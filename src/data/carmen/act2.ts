@@ -24254,7 +24254,7 @@ export const carmenAct2: Act = {
                   "word": "fi",
                   "lemma": "fi",
                   "pos": "interjection",
-                  "meaning": "fie! (fi donc: fie upon it!)"
+                  "meaning": "shame! (fi donc: for shame!)"
                 },
                 {
                   "word": "la",

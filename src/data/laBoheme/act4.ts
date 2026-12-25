@@ -207,7 +207,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "velluto",
@@ -931,7 +931,7 @@ export const laBohemeAct4: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mio",
@@ -956,7 +956,7 @@ export const laBohemeAct4: Act = {
                   "word": "Sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mio",
@@ -1310,7 +1310,7 @@ export const laBohemeAct4: Act = {
                   "word": "n",
                   "lemma": "n'",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "esce",
@@ -1378,7 +1378,7 @@ export const laBohemeAct4: Act = {
                   "word": "n",
                   "lemma": "n'",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "esce",
@@ -1657,7 +1657,7 @@ export const laBohemeAct4: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pranzo",
@@ -1756,7 +1756,7 @@ export const laBohemeAct4: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pan",
@@ -2425,7 +2425,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Minister",
@@ -2603,7 +2603,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nobile",
@@ -2802,7 +2802,7 @@ export const laBohemeAct4: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "romanza",
@@ -3119,7 +3119,7 @@ export const laBohemeAct4: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dame",
@@ -3999,7 +3999,7 @@ export const laBohemeAct4: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "far",
@@ -4383,7 +4383,7 @@ export const laBohemeAct4: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "Viscontino",
@@ -5256,7 +5256,7 @@ export const laBohemeAct4: Act = {
                   "word": "nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mie",
@@ -6071,7 +6071,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "pian",
@@ -6213,7 +6213,7 @@ export const laBohemeAct4: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ricchi",
@@ -6231,7 +6231,7 @@ export const laBohemeAct4: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "potenti",
@@ -6257,7 +6257,7 @@ export const laBohemeAct4: Act = {
                   "word": "nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tue",
@@ -7230,7 +7230,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nido",
@@ -8658,7 +8658,7 @@ export const laBohemeAct4: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "caldo",
@@ -9072,7 +9072,7 @@ export const laBohemeAct4: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cielo",

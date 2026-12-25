@@ -506,7 +506,7 @@ export const normaAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cui",
@@ -543,7 +543,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "ciel",
@@ -1548,7 +1548,7 @@ export const normaAct2: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "mia",
@@ -1727,7 +1727,7 @@ export const normaAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "romano",
@@ -2343,7 +2343,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -2676,7 +2676,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "campo",
@@ -2694,7 +2694,7 @@ export const normaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ingrato",
@@ -2892,7 +2892,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "suo",
@@ -4217,7 +4217,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cielo",
@@ -4229,7 +4229,7 @@ export const normaAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "uomini",
@@ -4361,7 +4361,7 @@ export const normaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ore",
@@ -4486,7 +4486,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "fato",
@@ -4498,7 +4498,7 @@ export const normaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "onte",
@@ -4603,7 +4603,7 @@ export const normaAct2: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mio",
@@ -4680,7 +4680,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "campo",
@@ -4754,7 +4754,7 @@ export const normaAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "armi",
@@ -4797,7 +4797,7 @@ export const normaAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "armi",
@@ -4816,7 +4816,7 @@ export const normaAct2: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "insegne",
@@ -5389,7 +5389,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Tebro",
@@ -5661,7 +5661,7 @@ export const normaAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "fato",
@@ -5735,7 +5735,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "fallito",
@@ -5836,7 +5836,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Tebro",
@@ -5848,7 +5848,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "giogo",
@@ -5898,7 +5898,7 @@ export const normaAct2: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "armi",
@@ -6273,7 +6273,7 @@ export const normaAct2: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "woe (doom)"
+                  "meaning": "doom (watch out)"
                 },
                 {
                   "word": "per",
@@ -6328,7 +6328,7 @@ export const normaAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "armi",
@@ -6463,7 +6463,7 @@ export const normaAct2: Act = {
                   "word": "Guai",
                   "lemma": "guai",
                   "pos": "interjection",
-                  "meaning": "woe (doom)"
+                  "meaning": "doom (watch out)"
                 },
                 {
                   "word": "per",
@@ -6518,7 +6518,7 @@ export const normaAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "armi",
@@ -7030,7 +7030,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "primo",
@@ -7048,7 +7048,7 @@ export const normaAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dì",
@@ -7067,7 +7067,7 @@ export const normaAct2: Act = {
                   "word": "Ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dì",
@@ -7352,7 +7352,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "suo",
@@ -7383,7 +7383,7 @@ export const normaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "empio",
@@ -7432,7 +7432,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tempio",
@@ -7575,7 +7575,7 @@ export const normaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "altar",
@@ -7587,7 +7587,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nume",
@@ -7773,7 +7773,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Dio",
@@ -7860,7 +7860,7 @@ export const normaAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "terra",
@@ -8263,7 +8263,7 @@ export const normaAct2: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "gregge",
@@ -8294,7 +8294,7 @@ export const normaAct2: Act = {
                   "word": "Sui",
                   "lemma": "sui",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "Romani",
@@ -8380,7 +8380,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tronco",
@@ -8435,7 +8435,7 @@ export const normaAct2: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Ligeri",
@@ -8718,7 +8718,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "suol",
@@ -8743,7 +8743,7 @@ export const normaAct2: Act = {
                   "word": "mirare",
                   "lemma": "mirare",
                   "pos": "verb",
-                  "meaning": "to behold (see)"
+                  "meaning": "to gaze at"
                 },
                 {
                   "word": "il",
@@ -9044,7 +9044,7 @@ export const normaAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nostro",
@@ -9100,7 +9100,7 @@ export const normaAct2: Act = {
                   "word": "Nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "sacra",
@@ -9125,7 +9125,7 @@ export const normaAct2: Act = {
                   "word": "Delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vergini",
@@ -10451,7 +10451,7 @@ export const normaAct2: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "altar",
@@ -10827,7 +10827,7 @@ export const normaAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "figli",
@@ -11166,7 +11166,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "padre",
@@ -11444,8 +11444,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
-                  "meaning": "alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 }
               ]
             }
@@ -11551,7 +11551,7 @@ export const normaAct2: Act = {
                   "word": "Nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "fiamme",
@@ -11730,7 +11730,7 @@ export const normaAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "suo",
@@ -11779,7 +11779,7 @@ export const normaAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "suo",
@@ -11865,7 +11865,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tuo",
@@ -11883,7 +11883,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "suo",
@@ -11951,7 +11951,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "par",
@@ -12031,7 +12031,7 @@ export const normaAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -12234,7 +12234,7 @@ export const normaAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "suo",
@@ -12338,7 +12338,7 @@ export const normaAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "suo",
@@ -12920,7 +12920,7 @@ export const normaAct2: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ira",
@@ -13075,7 +13075,7 @@ export const normaAct2: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "avi",
@@ -13336,7 +13336,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "fallo",
@@ -14027,7 +14027,7 @@ export const normaAct2: Act = {
                   "word": "Sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "rogo",
@@ -14199,7 +14199,7 @@ export const normaAct2: Act = {
                   "word": "Col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mio",
@@ -15496,7 +15496,7 @@ export const normaAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "barbari",
@@ -15749,7 +15749,7 @@ export const normaAct2: Act = {
                   "word": "Del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -15798,7 +15798,7 @@ export const normaAct2: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "fiore",
@@ -16589,7 +16589,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "serto",
@@ -17247,7 +17247,7 @@ export const normaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "rogo",

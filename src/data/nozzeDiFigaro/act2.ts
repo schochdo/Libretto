@@ -58,7 +58,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -370,7 +370,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "donne",
@@ -945,7 +945,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "signor",
@@ -1829,7 +1829,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "ballo",
@@ -2385,7 +2385,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nozze",
@@ -2470,7 +2470,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "voti",
@@ -2589,7 +2589,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Conte",
@@ -3035,7 +3035,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "nostro",
@@ -3151,7 +3151,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "caccia",
@@ -3515,7 +3515,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Conte",
@@ -4153,7 +4153,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -4239,7 +4239,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "sulla",
                   "lemma": "sulla",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "faccia",
@@ -4543,7 +4543,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cor",
@@ -5285,7 +5285,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cor",
@@ -5895,7 +5895,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "gabinetto",
@@ -5939,7 +5939,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "gabinetto",
@@ -6000,7 +6000,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Contessa",
@@ -6294,7 +6294,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "fretta",
@@ -6384,7 +6384,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "patente",
@@ -6625,7 +6625,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "Contessa",
@@ -8065,7 +8065,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "nastro",
@@ -8175,7 +8175,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -8261,7 +8261,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "mio",
@@ -8340,7 +8340,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "sullo",
                   "lemma": "sullo",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "scrigno",
@@ -8371,7 +8371,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nastro",
@@ -8548,7 +8548,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mio",
@@ -9194,7 +9194,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ultimo",
@@ -9299,7 +9299,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mia",
@@ -10028,10 +10028,16 @@ export const nozzeDiFigaroAct2: Act = {
                   "meaning": "certain"
                 },
                 {
-                  "word": "robe...era",
-                  "lemma": "robe...era",
+                  "word": "robe",
+                  "lemma": "roba",
                   "pos": "noun",
-                  "meaning": "stuff...was"
+                  "meaning": "things"
+                },
+                {
+                  "word": "era",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "was"
                 },
                 {
                   "word": "meco",
@@ -10681,7 +10687,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sua",
@@ -10712,7 +10718,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sua",
@@ -12853,7 +12859,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Oimè",
                   "lemma": "oimè",
                   "pos": "interjection",
-                  "meaning": "Alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "che",
@@ -13182,7 +13188,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "giardino",
@@ -13438,7 +13444,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "fuoco",
@@ -13730,7 +13736,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "gabinetto",
@@ -13912,8 +13918,8 @@ export const nozzeDiFigaroAct2: Act = {
                 {
                   "word": "Ahimé",
                   "lemma": "Ahimé",
-                  "pos": "noun",
-                  "meaning": "Alas"
+                  "pos": "interjection",
+                  "meaning": "oh no"
                 },
                 {
                   "word": "fermate",
@@ -14000,7 +14006,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dover",
@@ -15143,7 +15149,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ciel",
@@ -15911,7 +15917,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mio",
@@ -17403,7 +17409,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vostro",
@@ -18037,7 +18043,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "altri",
@@ -18260,7 +18266,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "furore",
@@ -19341,7 +19347,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "damerino",
@@ -19378,7 +19384,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "giardino",
@@ -19959,7 +19965,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "usanza",
@@ -20184,10 +20190,16 @@ export const nozzeDiFigaroAct2: Act = {
                   "meaning": "Oh"
                 },
                 {
-                  "word": "signor...signor",
-                  "lemma": "signor...signor",
+                  "word": "signor",
+                  "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Mr...Mr"
+                  "meaning": "my lord"
+                },
+                {
+                  "word": "signor",
+                  "lemma": "signore",
+                  "pos": "noun",
+                  "meaning": "my lord"
                 }
               ]
             }
@@ -20391,7 +20403,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "balcone",
@@ -20575,7 +20587,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "balcone",
@@ -20685,7 +20697,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "erta",
@@ -21137,7 +21149,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "sorger",
@@ -21149,7 +21161,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "dì",
@@ -21200,7 +21212,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "balcone",
@@ -21227,7 +21239,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "balcone",
@@ -22662,10 +22674,16 @@ export const nozzeDiFigaroAct2: Act = {
                   "meaning": "you"
                 },
                 {
-                  "word": "gridaste...lo",
-                  "lemma": "gridaste...lo",
-                  "pos": "noun",
-                  "meaning": "you shouted...it"
+                  "word": "gridaste",
+                  "lemma": "gridare",
+                  "pos": "verb",
+                  "meaning": "you shouted"
+                },
+                {
+                  "word": "lo",
+                  "lemma": "lo",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "scritto",
@@ -22702,7 +22720,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "terrore",
@@ -22763,7 +22781,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pie",
@@ -22932,7 +22950,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "erta",
@@ -23383,7 +23401,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "paggio",
@@ -23416,7 +23434,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "la",
@@ -24898,7 +24916,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mondo",
@@ -24954,7 +24972,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "promesso",
@@ -25214,7 +25232,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "inferno",

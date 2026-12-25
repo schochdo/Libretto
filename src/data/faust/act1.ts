@@ -2452,7 +2452,7 @@ export const faustAct1: Act = {
                   "word": "Fi",
                   "lemma": "fi",
                   "pos": "interjection",
-                  "meaning": "fie! (fi donc: fie upon it!)"
+                  "meaning": "shame! (fi donc: for shame!)"
                 },
                 {
                   "word": "c",

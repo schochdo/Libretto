@@ -1731,7 +1731,7 @@ export const carmenAct3: Act = {
                   "word": "hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "c",

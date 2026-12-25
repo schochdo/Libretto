@@ -310,7 +310,7 @@ export const toscaAct3: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "chiese",
@@ -331,705 +331,15 @@ export const toscaAct3: Act = {
                   "meaning": "morning"
                 }
               ]
-            },
-            {
-              "id": "a3_s1_c1_l10",
-              "original": "Un Carceriere con una lanterna sale dalla scala, va alla casamatta e vi accende la lampada sospesa davanti al crocifisso, poi quella sulla tavola. Poi va in fondo alla piattaforma e guarda giù nel cortile sottostante per vedere se giunge il picchetto dei soldati, col condannato. Si incontra con una sentinella che percorre tutt'all'intorno la piattaforma e scambiate colla stessa alcune parole, ritorna alla casamatta, siede ed aspetta mezzo assonnato. Più tardi un picchetto, comandato da un Sergente di guardia, sale sulla piattaforma accompagnando Cavaradossi: il picchetto si arresta e il Sergente conduce Cavaradossi nella casamatta, consegnando un foglio al Carceriere. - Il Carceriere esamina il foglio, apre il registro e vi scrive mentre interroga:",
-              "literal": "A Jailer with a lantern climbs the stairs, goes to the casemate, and lights the lamp hanging before the crucifix, then the one on the table. Then he goes to the back of the platform and looks down into the courtyard below to see if the firing squad is arriving with the condemned man. He meets a sentry patrolling all around the platform and, after exchanging a few words with him, returns to the casemate, sits down, and waits half-asleep. Later, a squad commanded by a Sergeant of the Guard climbs onto the platform escorting Cavaradossi: the squad halts and the Sergeant leads Cavaradossi into the casemate, handing a paper to the Jailer. — The Jailer examines the paper, opens the register, and writes in it while questioning:",
-              "tokens": [
-                {
-                  "word": "Un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "Carceriere",
-                  "lemma": "carceriere",
-                  "pos": "noun",
-                  "meaning": "jailer, prison warder"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "lanterna",
-                  "lemma": "lanterna",
-                  "pos": "noun",
-                  "meaning": "lantern"
-                },
-                {
-                  "word": "sale",
-                  "lemma": "sale",
-                  "pos": "verb",
-                  "meaning": "climbs"
-                },
-                {
-                  "word": "dalla",
-                  "lemma": "dalla",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "scala",
-                  "lemma": "scala",
-                  "pos": "verb",
-                  "meaning": "scale"
-                },
-                {
-                  "word": "va",
-                  "lemma": "andare",
-                  "pos": "verb",
-                  "meaning": "goes"
-                },
-                {
-                  "word": "alla",
-                  "lemma": "alla",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "casamatta",
-                  "lemma": "casamatta",
-                  "pos": "noun",
-                  "meaning": "casemate"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "vi",
-                  "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "there"
-                },
-                {
-                  "word": "accende",
-                  "lemma": "accende",
-                  "pos": "verb",
-                  "meaning": "lights"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "lampada",
-                  "lemma": "lampada",
-                  "pos": "noun",
-                  "meaning": "lamp, light"
-                },
-                {
-                  "word": "sospesa",
-                  "lemma": "sospeso",
-                  "pos": "adjective",
-                  "meaning": "suspended"
-                },
-                {
-                  "word": "davanti",
-                  "lemma": "davanti",
-                  "pos": "preposition",
-                  "meaning": "before"
-                },
-                {
-                  "word": "al",
-                  "lemma": "al",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "crocifisso",
-                  "lemma": "crocifisso",
-                  "pos": "adjective",
-                  "meaning": "crucified"
-                },
-                {
-                  "word": "poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "quella",
-                  "lemma": "quella",
-                  "pos": "noun",
-                  "meaning": "that"
-                },
-                {
-                  "word": "sulla",
-                  "lemma": "sulla",
-                  "pos": "noun",
-                  "meaning": "on-the"
-                },
-                {
-                  "word": "tavola",
-                  "lemma": "tavola",
-                  "pos": "noun",
-                  "meaning": "table"
-                },
-                {
-                  "word": "Poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "va",
-                  "lemma": "andare",
-                  "pos": "verb",
-                  "meaning": "goes"
-                },
-                {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "fondo",
-                  "lemma": "fondo",
-                  "pos": "noun",
-                  "meaning": "back"
-                },
-                {
-                  "word": "alla",
-                  "lemma": "alla",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "piattaforma",
-                  "lemma": "piattaforma",
-                  "pos": "noun",
-                  "meaning": "platform"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "guarda",
-                  "lemma": "guardare",
-                  "pos": "verb",
-                  "meaning": "looks"
-                },
-                {
-                  "word": "giù",
-                  "lemma": "giù",
-                  "pos": "adverb",
-                  "meaning": "down"
-                },
-                {
-                  "word": "nel",
-                  "lemma": "nel",
-                  "pos": "preposition",
-                  "meaning": "in-the"
-                },
-                {
-                  "word": "cortile",
-                  "lemma": "cortile",
-                  "pos": "verb",
-                  "meaning": "courtyard"
-                },
-                {
-                  "word": "sottostante",
-                  "lemma": "sottostare",
-                  "pos": "verb",
-                  "meaning": "below"
-                },
-                {
-                  "word": "per",
-                  "lemma": "per",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "vedere",
-                  "lemma": "vedere",
-                  "pos": "noun",
-                  "meaning": "to see"
-                },
-                {
-                  "word": "se",
-                  "lemma": "se",
-                  "pos": "pronoun",
-                  "meaning": "if"
-                },
-                {
-                  "word": "giunge",
-                  "lemma": "giunge",
-                  "pos": "verb",
-                  "meaning": "comes"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "picchetto",
-                  "lemma": "picchetto",
-                  "pos": "noun",
-                  "meaning": "squad (firing squad)"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "soldati",
-                  "lemma": "soldare",
-                  "pos": "verb",
-                  "meaning": "soldiers"
-                },
-                {
-                  "word": "col",
-                  "lemma": "col",
-                  "pos": "noun",
-                  "meaning": "with-the"
-                },
-                {
-                  "word": "condannato",
-                  "lemma": "condannare",
-                  "pos": "verb",
-                  "meaning": "convicted"
-                },
-                {
-                  "word": "Si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "incontra",
-                  "lemma": "incontra",
-                  "pos": "adverb",
-                  "meaning": "meet"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "sentinella",
-                  "lemma": "sentinella",
-                  "pos": "noun",
-                  "meaning": "sentry, guard"
-                },
-                {
-                  "word": "che",
-                  "lemma": "che",
-                  "pos": "pronoun",
-                  "meaning": "who"
-                },
-                {
-                  "word": "percorre",
-                  "lemma": "percorrere",
-                  "pos": "verb",
-                  "meaning": "travels"
-                },
-                {
-                  "word": "tutt'all",
-                  "lemma": "tutt'all",
-                  "pos": "noun",
-                  "meaning": "all the way"
-                },
-                {
-                  "word": "intorno",
-                  "lemma": "intorno",
-                  "pos": "adverb",
-                  "meaning": "around"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "piattaforma",
-                  "lemma": "piattaforma",
-                  "pos": "noun",
-                  "meaning": "platform"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "scambiate",
-                  "lemma": "scambiare",
-                  "pos": "verb",
-                  "meaning": "exchanged"
-                },
-                {
-                  "word": "colla",
-                  "lemma": "colla",
-                  "pos": "noun",
-                  "meaning": "with-the"
-                },
-                {
-                  "word": "stessa",
-                  "lemma": "stessa",
-                  "pos": "pronoun",
-                  "meaning": "him (same)"
-                },
-                {
-                  "word": "alcune",
-                  "lemma": "alcune",
-                  "pos": "verb",
-                  "meaning": "some"
-                },
-                {
-                  "word": "parole",
-                  "lemma": "parole",
-                  "pos": "noun",
-                  "meaning": "words"
-                },
-                {
-                  "word": "ritorna",
-                  "lemma": "ritorna",
-                  "pos": "noun",
-                  "meaning": "returns"
-                },
-                {
-                  "word": "alla",
-                  "lemma": "alla",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "casamatta",
-                  "lemma": "casamatta",
-                  "pos": "noun",
-                  "meaning": "casemate"
-                },
-                {
-                  "word": "siede",
-                  "lemma": "siede",
-                  "pos": "verb",
-                  "meaning": "sits"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "aspetta",
-                  "lemma": "aspetta",
-                  "pos": "noun",
-                  "meaning": "waits"
-                },
-                {
-                  "word": "mezzo",
-                  "lemma": "mezzo",
-                  "pos": "adverb",
-                  "meaning": "half"
-                },
-                {
-                  "word": "assonnato",
-                  "lemma": "assonnato",
-                  "pos": "adjective",
-                  "meaning": "sleepy, drowsy"
-                },
-                {
-                  "word": "Più",
-                  "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
-                },
-                {
-                  "word": "tardi",
-                  "lemma": "tardi",
-                  "pos": "noun",
-                  "meaning": "late"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "picchetto",
-                  "lemma": "picchetto",
-                  "pos": "noun",
-                  "meaning": "squad (firing squad)"
-                },
-                {
-                  "word": "comandato",
-                  "lemma": "comandare",
-                  "pos": "verb",
-                  "meaning": "commanded"
-                },
-                {
-                  "word": "da",
-                  "lemma": "da",
-                  "pos": "preposition",
-                  "meaning": "by"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "guardia",
-                  "lemma": "guardia",
-                  "pos": "noun",
-                  "meaning": "guard"
-                },
-                {
-                  "word": "sale",
-                  "lemma": "sale",
-                  "pos": "verb",
-                  "meaning": "climbs"
-                },
-                {
-                  "word": "sulla",
-                  "lemma": "sulla",
-                  "pos": "noun",
-                  "meaning": "on-the"
-                },
-                {
-                  "word": "piattaforma",
-                  "lemma": "piattaforma",
-                  "pos": "noun",
-                  "meaning": "platform"
-                },
-                {
-                  "word": "accompagnando",
-                  "lemma": "accompagnare",
-                  "pos": "verb",
-                  "meaning": "accompanying"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "picchetto",
-                  "lemma": "picchetto",
-                  "pos": "noun",
-                  "meaning": "squad (firing squad)"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "itself"
-                },
-                {
-                  "word": "arresta",
-                  "lemma": "arrestare",
-                  "pos": "verb",
-                  "meaning": "arrest"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "conduce",
-                  "lemma": "condurre",
-                  "pos": "verb",
-                  "meaning": "leads"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "nella",
-                  "lemma": "nella",
-                  "pos": "preposition",
-                  "meaning": "in-the"
-                },
-                {
-                  "word": "casamatta",
-                  "lemma": "casamatta",
-                  "pos": "noun",
-                  "meaning": "casemate"
-                },
-                {
-                  "word": "consegnando",
-                  "lemma": "consegnare",
-                  "pos": "verb",
-                  "meaning": "delivering"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "foglio",
-                  "lemma": "foglio",
-                  "pos": "noun",
-                  "meaning": "paper"
-                },
-                {
-                  "word": "al",
-                  "lemma": "al",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "Carceriere",
-                  "lemma": "carceriere",
-                  "pos": "noun",
-                  "meaning": "jailer, prison warder"
-                },
-                {
-                  "word": "Il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Carceriere",
-                  "lemma": "carceriere",
-                  "pos": "noun",
-                  "meaning": "jailer, prison warder"
-                },
-                {
-                  "word": "esamina",
-                  "lemma": "esaminare",
-                  "pos": "verb",
-                  "meaning": "examine"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "foglio",
-                  "lemma": "foglio",
-                  "pos": "noun",
-                  "meaning": "paper"
-                },
-                {
-                  "word": "apre",
-                  "lemma": "aprire",
-                  "pos": "verb",
-                  "meaning": "opens"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "registro",
-                  "lemma": "registro",
-                  "pos": "noun",
-                  "meaning": "register"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "vi",
-                  "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "there"
-                },
-                {
-                  "word": "scrive",
-                  "lemma": "scrivere",
-                  "pos": "verb",
-                  "meaning": "writes"
-                },
-                {
-                  "word": "mentre",
-                  "lemma": "mentre",
-                  "pos": "noun",
-                  "meaning": "while"
-                },
-                {
-                  "word": "interroga",
-                  "lemma": "interrogare",
-                  "pos": "verb",
-                  "meaning": "question"
-                }
-              ]
             }
           ]
+        },
+        {
+          "id": "a3_s1_c1_l10_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Un Carceriere con una lanterna sale dalla scala, va alla casamatta e vi accende la lampada sospesa davanti al crocifisso, poi quella sulla tavola. Poi va in fondo alla piattaforma e guarda giù nel cortile sottostante per vedere se giunge il picchetto dei soldati, col condannato. Si incontra con una sentinella che percorre tutt'all'intorno la piattaforma e scambiate colla stessa alcune parole, ritorna alla casamatta, siede ed aspetta mezzo assonnato. Più tardi un picchetto, comandato da un Sergente di guardia, sale sulla piattaforma accompagnando Cavaradossi: il picchetto si arresta e il Sergente conduce Cavaradossi nella casamatta, consegnando un foglio al Carceriere. - Il Carceriere esamina il foglio, apre il registro e vi scrive mentre interroga:",
+          "stageDirectionTranslation": "A Jailer with a lantern climbs the stairs, goes to the casemate, and lights the lamp hanging before the crucifix, then the one on the table. Then he goes to the back of the platform and looks down into the courtyard below to see if the firing squad is arriving with the condemned man. He meets a sentry patrolling all around the platform and, after exchanging a few words with him, returns to the casemate, sits down, and waits half-asleep. Later, a squad commanded by a Sergeant of the Guard climbs onto the platform escorting Cavaradossi: the squad halts and the Sergeant leads Cavaradossi into the casemate, handing a paper to the Jailer. — The Jailer examines the paper, opens the register, and writes in it while questioning:",
+          "lines": []
         }
       ]
     },
@@ -1280,7 +590,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mondo",
@@ -1637,7 +947,7 @@ export const toscaAct3: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "orto",
@@ -2068,7 +1378,7 @@ export const toscaAct3: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mani",
@@ -2077,333 +1387,15 @@ export const toscaAct3: Act = {
                   "meaning": "hands"
                 }
               ]
-            },
-            {
-              "id": "a3_s2_c6_l15",
-              "original": "Dalla scala viene Spoletta, accompagnato dal Sergente e seguito da Tosca: il Sergente porta una lanterna - Spoletta accenna a Tosca ove trovasi Cavaradossi, poi chiama a sé il Carceriere: con questi e col Sergente ridiscende, non senza aver prima dato ad una sentinella, che sta in fondo, l'ordine di sorvegliare il prigioniero.",
-              "literal": "Up the stairs comes Spoletta, accompanied by the Sergeant and followed by Tosca: the Sergeant carries a lantern — Spoletta points out to Tosca where Cavaradossi is, then calls the Jailer over; with him and the Sergeant he goes back down, not without first giving a sentry standing in the background the order to watch the prisoner.",
-              "tokens": [
-                {
-                  "word": "Dalla",
-                  "lemma": "dalla",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "scala",
-                  "lemma": "scala",
-                  "pos": "verb",
-                  "meaning": "scale"
-                },
-                {
-                  "word": "viene",
-                  "lemma": "venire",
-                  "pos": "verb",
-                  "meaning": "comes"
-                },
-                {
-                  "word": "Spoletta",
-                  "lemma": "Spoletta",
-                  "pos": "noun",
-                  "meaning": "Spoletta"
-                },
-                {
-                  "word": "accompagnato",
-                  "lemma": "accompagnare",
-                  "pos": "verb",
-                  "meaning": "accompanied"
-                },
-                {
-                  "word": "dal",
-                  "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "seguito",
-                  "lemma": "seguire",
-                  "pos": "verb",
-                  "meaning": "followed"
-                },
-                {
-                  "word": "da",
-                  "lemma": "da",
-                  "pos": "preposition",
-                  "meaning": "by"
-                },
-                {
-                  "word": "Tosca",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "porta",
-                  "lemma": "porta",
-                  "pos": "verb",
-                  "meaning": "carries"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "lanterna",
-                  "lemma": "lanterna",
-                  "pos": "noun",
-                  "meaning": "lantern"
-                },
-                {
-                  "word": "Spoletta",
-                  "lemma": "Spoletta",
-                  "pos": "noun",
-                  "meaning": "Spoletta"
-                },
-                {
-                  "word": "accenna",
-                  "lemma": "accennare",
-                  "pos": "verb",
-                  "meaning": "he mentions"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "Tosca",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca"
-                },
-                {
-                  "word": "ove",
-                  "lemma": "ove",
-                  "pos": "noun",
-                  "meaning": "where"
-                },
-                {
-                  "word": "trovasi",
-                  "lemma": "trovasi",
-                  "pos": "verb",
-                  "meaning": "found"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "chiama",
-                  "lemma": "chiamare",
-                  "pos": "verb",
-                  "meaning": "calls"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "sé",
-                  "lemma": "sé",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Carceriere",
-                  "lemma": "carceriere",
-                  "pos": "noun",
-                  "meaning": "jailer, prison warder"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "questi",
-                  "lemma": "questi",
-                  "pos": "noun",
-                  "meaning": "these"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "col",
-                  "lemma": "col",
-                  "pos": "noun",
-                  "meaning": "with-the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "ridiscende",
-                  "lemma": "ridiscendere",
-                  "pos": "verb",
-                  "meaning": "descends again"
-                },
-                {
-                  "word": "non",
-                  "lemma": "non",
-                  "pos": "adverb",
-                  "meaning": "not"
-                },
-                {
-                  "word": "senza",
-                  "lemma": "senza",
-                  "pos": "noun",
-                  "meaning": "without"
-                },
-                {
-                  "word": "aver",
-                  "lemma": "aver",
-                  "pos": "noun",
-                  "meaning": "to have"
-                },
-                {
-                  "word": "prima",
-                  "lemma": "prima",
-                  "pos": "adverb",
-                  "meaning": "first"
-                },
-                {
-                  "word": "dato",
-                  "lemma": "dato",
-                  "pos": "noun",
-                  "meaning": "given"
-                },
-                {
-                  "word": "ad",
-                  "lemma": "ad",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "sentinella",
-                  "lemma": "sentinella",
-                  "pos": "noun",
-                  "meaning": "sentry, guard"
-                },
-                {
-                  "word": "che",
-                  "lemma": "che",
-                  "pos": "pronoun",
-                  "meaning": "who"
-                },
-                {
-                  "word": "sta",
-                  "lemma": "sta",
-                  "pos": "verb",
-                  "meaning": "stands"
-                },
-                {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
-                },
-                {
-                  "word": "fondo",
-                  "lemma": "fondo",
-                  "pos": "noun",
-                  "meaning": "back"
-                },
-                {
-                  "word": "l",
-                  "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
-                },
-                {
-                  "word": "ordine",
-                  "lemma": "ordine",
-                  "pos": "noun",
-                  "meaning": "order"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "by"
-                },
-                {
-                  "word": "sorvegliare",
-                  "lemma": "sorvegliare",
-                  "pos": "verb",
-                  "meaning": "to watch, keep an eye on, watch over"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "prigioniero",
-                  "lemma": "prigioniero",
-                  "pos": "adjective",
-                  "meaning": "imprisoned, captive"
-                }
-              ]
             }
           ]
+        },
+        {
+          "id": "a3_s2_c6_l15_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Dalla scala viene Spoletta, accompagnato dal Sergente e seguito da Tosca: il Sergente porta una lanterna - Spoletta accenna a Tosca ove trovasi Cavaradossi, poi chiama a sé il Carceriere: con questi e col Sergente ridiscende, non senza aver prima dato ad una sentinella, che sta in fondo, l'ordine di sorvegliare il prigioniero.",
+          "stageDirectionTranslation": "Up the stairs comes Spoletta, accompanied by the Sergeant and followed by Tosca: the Sergeant carries a lantern — Spoletta points out to Tosca where Cavaradossi is, then calls the Jailer over; with him and the Sergeant he goes back down, not without first giving a sentry standing in the background the order to watch the prisoner.",
+          "lines": []
         }
       ]
     },
@@ -2466,7 +1458,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cavaliere",
@@ -2517,7 +1509,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cavaliere",
@@ -2851,7 +1843,7 @@ export const toscaAct3: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Madonna",
@@ -2881,7 +1873,7 @@ export const toscaAct3: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Santi",
@@ -2930,7 +1922,7 @@ export const toscaAct3: Act = {
                   "word": "nei",
                   "lemma": "nei",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 }
               ]
             },
@@ -3115,7 +2107,7 @@ export const toscaAct3: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sua",
@@ -3239,7 +2231,7 @@ export const toscaAct3: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "orrendo",
@@ -3294,7 +2286,7 @@ export const toscaAct3: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cor",
@@ -3417,7 +2409,7 @@ export const toscaAct3: Act = {
                   "word": "N",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "ebbi",
@@ -3689,7 +2681,7 @@ export const toscaAct3: Act = {
                   "word": "dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "amor",
@@ -4053,7 +3045,7 @@ export const toscaAct3: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "colpo",
@@ -4486,7 +3478,7 @@ export const toscaAct3: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "esser",
@@ -4639,7 +3631,7 @@ export const toscaAct3: Act = {
                   "word": "nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "occhio",
@@ -4688,7 +3680,7 @@ export const toscaAct3: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cose",
@@ -4948,7 +3940,7 @@ export const toscaAct3: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "celesti",
@@ -4991,7 +3983,7 @@ export const toscaAct3: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mare",
@@ -5085,7 +4077,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "colpo",
@@ -5192,7 +4184,7 @@ export const toscaAct3: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "momento",
@@ -5210,7 +4202,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "naturale",
@@ -5417,7 +4409,7 @@ export const toscaAct3: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tua",
@@ -5737,7 +4729,7 @@ export const toscaAct3: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "estasi",
@@ -5959,7 +4951,7 @@ export const toscaAct3: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "primo",
@@ -6510,7 +5502,7 @@ export const toscaAct3: Act = {
                   "word": "Ecco",
                   "lemma": "ecco",
                   "pos": "interjection",
-                  "meaning": "what a (behold)"
+                  "meaning": "here is (what a)"
                 },
                 {
                   "word": "un",
@@ -6525,452 +5517,20 @@ export const toscaAct3: Act = {
                   "meaning": "artist"
                 }
               ]
-            },
-            {
-              "id": "a3_s4_c12_l9",
-              "original": "Il Sergente si avvicina al caduto e lo osserva attentamente: Spoletta pure si è avvicinato; allontana il Sergente impedendogli di dare il colpo di grazia, quindi copre Cavaradossi con un mantello. L'Ufficiale allinea i soldati: il Sergente ritira la sentinella che sta in fondo, poi tutti, preceduti da Spoletta, scendono la scala. Tosca è agitatissima: essa sorveglia questi movimenti temendo che Cavaradossi, per impazienza, si muova o parli prima del momento opportuno.",
-              "literal": "The Sergeant approaches the fallen man and examines him closely: Spoletta has also approached; he waves the Sergeant away, preventing him from giving the coup de grâce, then covers Cavaradossi with a cloak. The Officer lines up the soldiers: the Sergeant withdraws the sentry standing in the back, then all of them, preceded by Spoletta, go down the stairs. Tosca is deeply agitated: she watches these movements, fearing that Cavaradossi, out of impatience, might move or speak before the right moment.",
-              "tokens": [
-                {
-                  "word": "Il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "avvicina",
-                  "lemma": "avvicina",
-                  "pos": "verb",
-                  "meaning": "come closer"
-                },
-                {
-                  "word": "al",
-                  "lemma": "al",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "caduto",
-                  "lemma": "caduto",
-                  "pos": "noun",
-                  "meaning": "fallen"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "pronoun",
-                  "meaning": "him"
-                },
-                {
-                  "word": "osserva",
-                  "lemma": "osservare",
-                  "pos": "verb",
-                  "meaning": "observe"
-                },
-                {
-                  "word": "attentamente",
-                  "lemma": "attentamente",
-                  "pos": "adverb",
-                  "meaning": "carefully, closely"
-                },
-                {
-                  "word": "Spoletta",
-                  "lemma": "Spoletta",
-                  "pos": "noun",
-                  "meaning": "Spoletta"
-                },
-                {
-                  "word": "pure",
-                  "lemma": "pure",
-                  "pos": "adverb",
-                  "meaning": "also"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "è",
-                  "lemma": "è",
-                  "pos": "verb",
-                  "meaning": "is"
-                },
-                {
-                  "word": "avvicinato",
-                  "lemma": "avvicinare",
-                  "pos": "verb",
-                  "meaning": "approached"
-                },
-                {
-                  "word": "allontana",
-                  "lemma": "allontana",
-                  "pos": "verb",
-                  "meaning": "move away"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "impedendogli",
-                  "lemma": "impedendogli",
-                  "pos": "verb",
-                  "meaning": "preventing him"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "dare",
-                  "lemma": "dare",
-                  "pos": "noun",
-                  "meaning": "to give"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "colpo",
-                  "lemma": "colpo",
-                  "pos": "noun",
-                  "meaning": "blow (coup)"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "grazia",
-                  "lemma": "grazia",
-                  "pos": "noun",
-                  "meaning": "mercy (grace)"
-                },
-                {
-                  "word": "quindi",
-                  "lemma": "quindi",
-                  "pos": "verb",
-                  "meaning": "so"
-                },
-                {
-                  "word": "copre",
-                  "lemma": "copre",
-                  "pos": "noun",
-                  "meaning": "covers"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "mantello",
-                  "lemma": "mantello",
-                  "pos": "noun",
-                  "meaning": "cloak"
-                },
-                {
-                  "word": "L",
-                  "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Ufficiale",
-                  "lemma": "ufficiale",
-                  "pos": "adjective",
-                  "meaning": "official"
-                },
-                {
-                  "word": "allinea",
-                  "lemma": "allineare",
-                  "pos": "verb",
-                  "meaning": "align"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "soldati",
-                  "lemma": "soldare",
-                  "pos": "verb",
-                  "meaning": "soldiers"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sergente",
-                  "lemma": "sergente",
-                  "pos": "noun",
-                  "meaning": "sergeant"
-                },
-                {
-                  "word": "ritira",
-                  "lemma": "ritira",
-                  "pos": "verb",
-                  "meaning": "withdraw"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "sentinella",
-                  "lemma": "sentinella",
-                  "pos": "noun",
-                  "meaning": "sentry, guard"
-                },
-                {
-                  "word": "che",
-                  "lemma": "che",
-                  "pos": "conjunction",
-                  "meaning": "that"
-                },
-                {
-                  "word": "sta",
-                  "lemma": "sta",
-                  "pos": "verb",
-                  "meaning": "stands"
-                },
-                {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
-                },
-                {
-                  "word": "fondo",
-                  "lemma": "fondo",
-                  "pos": "noun",
-                  "meaning": "back"
-                },
-                {
-                  "word": "poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "tutti",
-                  "lemma": "tutti",
-                  "pos": "noun",
-                  "meaning": "all"
-                },
-                {
-                  "word": "preceduti",
-                  "lemma": "preceduto",
-                  "pos": "verb",
-                  "meaning": "preceded"
-                },
-                {
-                  "word": "da",
-                  "lemma": "da",
-                  "pos": "preposition",
-                  "meaning": "by"
-                },
-                {
-                  "word": "Spoletta",
-                  "lemma": "Spoletta",
-                  "pos": "noun",
-                  "meaning": "Spoletta"
-                },
-                {
-                  "word": "scendono",
-                  "lemma": "scendere",
-                  "pos": "verb",
-                  "meaning": "go down"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "scala",
-                  "lemma": "scala",
-                  "pos": "verb",
-                  "meaning": "scale"
-                },
-                {
-                  "word": "Tosca",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca"
-                },
-                {
-                  "word": "è",
-                  "lemma": "è",
-                  "pos": "verb",
-                  "meaning": "is"
-                },
-                {
-                  "word": "agitatissima",
-                  "lemma": "agitatissima",
-                  "pos": "noun",
-                  "meaning": "most agitated"
-                },
-                {
-                  "word": "essa",
-                  "lemma": "essa",
-                  "pos": "pronoun",
-                  "meaning": "she"
-                },
-                {
-                  "word": "sorveglia",
-                  "lemma": "sorvegliare",
-                  "pos": "verb",
-                  "meaning": "supervise"
-                },
-                {
-                  "word": "questi",
-                  "lemma": "questi",
-                  "pos": "noun",
-                  "meaning": "these"
-                },
-                {
-                  "word": "movimenti",
-                  "lemma": "movimento",
-                  "pos": "noun",
-                  "meaning": "movements"
-                },
-                {
-                  "word": "temendo",
-                  "lemma": "temere",
-                  "pos": "verb",
-                  "meaning": "fearing"
-                },
-                {
-                  "word": "che",
-                  "lemma": "che",
-                  "pos": "conjunction",
-                  "meaning": "that"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "per",
-                  "lemma": "per",
-                  "pos": "preposition",
-                  "meaning": "out of"
-                },
-                {
-                  "word": "impazienza",
-                  "lemma": "impazienza",
-                  "pos": "noun",
-                  "meaning": "impatience, eagerness, anxiety"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "muova",
-                  "lemma": "muovere",
-                  "pos": "verb",
-                  "meaning": "move"
-                },
-                {
-                  "word": "o",
-                  "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
-                },
-                {
-                  "word": "parli",
-                  "lemma": "parli",
-                  "pos": "verb",
-                  "meaning": "speak"
-                },
-                {
-                  "word": "prima",
-                  "lemma": "prima",
-                  "pos": "adverb",
-                  "meaning": "before"
-                },
-                {
-                  "word": "del",
-                  "lemma": "del",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "momento",
-                  "lemma": "momento",
-                  "pos": "noun",
-                  "meaning": "moment"
-                },
-                {
-                  "word": "opportuno",
-                  "lemma": "opportuno",
-                  "pos": "adjective",
-                  "meaning": "opportune"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s4_c12_l9_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Il Sergente si avvicina al caduto e lo osserva attentamente: Spoletta pure si è avvicinato; allontana il Sergente impedendogli di dare il colpo di grazia, quindi copre Cavaradossi con un mantello. L'Ufficiale allinea i soldati: il Sergente ritira la sentinella che sta in fondo, poi tutti, preceduti da Spoletta, scendono la scala. Tosca è agitatissima: essa sorveglia questi movimenti temendo che Cavaradossi, per impazienza, si muova o parli prima del momento opportuno.",
+          "stageDirectionTranslation": "The Sergeant approaches the fallen man and examines him closely: Spoletta has also approached; he waves the Sergeant away, preventing him from giving the coup de grâce, then covers Cavaradossi with a cloak. The Officer lines up the soldiers: the Sergeant withdraws the sentry standing in the back, then all of them, preceded by Spoletta, go down the stairs. Tosca is deeply agitated: she watches these movements, fearing that Cavaradossi, out of impatience, might move or speak before the right moment.",
+          "lines": []
+        },
+        {
+          "id": "a3_s4_c12_p1",
+          "speaker": "Floria Tosca",
+          "lines": [
             {
               "id": "a3_s4_c12_l10",
               "original": "a voce repressa verso Cavaradossi",
@@ -7455,7 +6015,7 @@ export const toscaAct3: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sbocchi",
@@ -7467,7 +6027,7 @@ export const toscaAct3: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "scale",
@@ -7589,7 +6149,7 @@ export const toscaAct3: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "mia",

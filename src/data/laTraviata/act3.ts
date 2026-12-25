@@ -6989,7 +6989,7 @@ export const laTraviataAct3: Act = {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "noun",
-                  "meaning": "young woman (maiden)"
+                  "meaning": "young woman"
                 }
               ]
             },

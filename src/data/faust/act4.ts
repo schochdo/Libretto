@@ -632,7 +632,7 @@ export const faustAct4: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 }
               ]
             },
@@ -782,7 +782,7 @@ export const faustAct4: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "vous",
@@ -7414,7 +7414,7 @@ export const faustAct4: Act = {
                   "word": "hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "à",

@@ -47,7 +47,7 @@ export const toscaAct1: Act = {
                   "word": "Nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "terror",
@@ -172,7 +172,7 @@ export const toscaAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Madonna",
@@ -597,7 +597,7 @@ export const toscaAct1: Act = {
                   "word": "Ecce",
                   "lemma": "ecce",
                   "pos": "interjection",
-                  "meaning": "behold"
+                  "meaning": "look"
                 },
                 {
                   "word": "ancilla",
@@ -786,200 +786,20 @@ export const toscaAct1: Act = {
                   "meaning": "Angelus"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c2_l2",
-              "original": "Cavaradossi sale sull' impalcato e scopre il quadro. È una Maria Maddalena a grandi occhi azzurri con una gran pioggia di capelli dorati. Il pittore vi sta dinanzi muto attentamente osservando.",
-              "literal": "Cavaradossi climbs onto the scaffolding and uncovers the painting. It is a Mary Magdalene with large blue eyes and a great cascade of golden hair. The painter stands before it, silently observing it intently.",
-              "tokens": [
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "sale",
-                  "lemma": "sale",
-                  "pos": "verb",
-                  "meaning": "climbs"
-                },
-                {
-                  "word": "sull",
-                  "lemma": "sull",
-                  "pos": "noun",
-                  "meaning": "on-the"
-                },
-                {
-                  "word": "impalcato",
-                  "lemma": "impalcare",
-                  "pos": "verb",
-                  "meaning": "scaffolded"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "scopre",
-                  "lemma": "scopre",
-                  "pos": "verb",
-                  "meaning": "uncovers"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "quadro",
-                  "lemma": "quadro",
-                  "pos": "noun",
-                  "meaning": "painting"
-                },
-                {
-                  "word": "È",
-                  "lemma": "è",
-                  "pos": "verb",
-                  "meaning": "is"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "Maria",
-                  "lemma": "maria",
-                  "pos": "verb",
-                  "meaning": "Mary"
-                },
-                {
-                  "word": "Maddalena",
-                  "lemma": "Maddalena",
-                  "pos": "noun",
-                  "meaning": "Magdalene"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "grandi",
-                  "lemma": "grandi",
-                  "pos": "adjective",
-                  "meaning": "large"
-                },
-                {
-                  "word": "occhi",
-                  "lemma": "occhio",
-                  "pos": "noun",
-                  "meaning": "eyes"
-                },
-                {
-                  "word": "azzurri",
-                  "lemma": "azzurri",
-                  "pos": "verb",
-                  "meaning": "blue"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "gran",
-                  "lemma": "gran",
-                  "pos": "adjective",
-                  "meaning": "great"
-                },
-                {
-                  "word": "pioggia",
-                  "lemma": "pioggia",
-                  "pos": "noun",
-                  "meaning": "cascade (shower)"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "capelli",
-                  "lemma": "capelli",
-                  "pos": "noun",
-                  "meaning": "hair"
-                },
-                {
-                  "word": "dorati",
-                  "lemma": "dorato",
-                  "pos": "verb",
-                  "meaning": "golden"
-                },
-                {
-                  "word": "Il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "pittore",
-                  "lemma": "pittore",
-                  "pos": "verb",
-                  "meaning": "painter"
-                },
-                {
-                  "word": "vi",
-                  "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "there"
-                },
-                {
-                  "word": "sta",
-                  "lemma": "sta",
-                  "pos": "verb",
-                  "meaning": "stands"
-                },
-                {
-                  "word": "dinanzi",
-                  "lemma": "dinanzi",
-                  "pos": "preposition",
-                  "meaning": "before"
-                },
-                {
-                  "word": "muto",
-                  "lemma": "muto",
-                  "pos": "adjective",
-                  "meaning": "silent"
-                },
-                {
-                  "word": "attentamente",
-                  "lemma": "attentamente",
-                  "pos": "adverb",
-                  "meaning": "carefully, closely"
-                },
-                {
-                  "word": "osservando",
-                  "lemma": "osservare",
-                  "pos": "verb",
-                  "meaning": "observing"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s3_c2_l2_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Cavaradossi sale sull' impalcato e scopre il quadro. È una Maria Maddalena a grandi occhi azzurri con una gran pioggia di capelli dorati. Il pittore vi sta dinanzi muto attentamente osservando.",
+          "stageDirectionTranslation": "Cavaradossi climbs onto the scaffolding and uncovers the painting. It is a Mary Magdalene with large blue eyes and a great cascade of golden hair. The painter stands before it, silently observing it intently.",
+          "lines": []
+        },
+        {
+          "id": "a1_s3_c2_p1",
+          "speaker": "Il Sagrestano",
+          "lines": [
             {
               "id": "a1_s3_c2_l3",
               "original": "Il Sagrestano, volgendosi verso Cavaradossi e per dirigergli la parola, vede il quadro scoperto e dà un grido di meraviglia.",
@@ -1350,7 +1170,7 @@ export const toscaAct1: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "sua",
@@ -1492,363 +1312,27 @@ export const toscaAct1: Act = {
                   "meaning": "colors"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c7_l2",
-              "original": "Il Sagrestano eseguisce. Cavaradossi dipinge con rapidità e si sofferma spesso a riguardare il proprio lavoro: il Sagrestano va e viene, portando una catinella entro la quale continua a lavare i pennelli.",
-              "literal": "The Sacristan obeys. Cavaradossi paints rapidly and pauses often to look over his work; the Sacristan comes and goes, carrying a basin in which he continues to wash the brushes.",
-              "tokens": [
-                {
-                  "word": "Il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sagrestano",
-                  "lemma": "sagrestano",
-                  "pos": "noun",
-                  "meaning": "sacristan"
-                },
-                {
-                  "word": "eseguisce",
-                  "lemma": "eseguire",
-                  "pos": "verb",
-                  "meaning": "executes"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "dipinge",
-                  "lemma": "dipingere",
-                  "pos": "verb",
-                  "meaning": "paints"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "rapidità",
-                  "lemma": "rapidità",
-                  "pos": "noun",
-                  "meaning": "speed"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "sofferma",
-                  "lemma": "soffermare",
-                  "pos": "verb",
-                  "meaning": "pause"
-                },
-                {
-                  "word": "spesso",
-                  "lemma": "spesso",
-                  "pos": "adverb",
-                  "meaning": "often"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "riguardare",
-                  "lemma": "riguardare",
-                  "pos": "verb",
-                  "meaning": "to look over"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "proprio",
-                  "lemma": "proprio",
-                  "pos": "verb",
-                  "meaning": "own"
-                },
-                {
-                  "word": "lavoro",
-                  "lemma": "lavoro",
-                  "pos": "noun",
-                  "meaning": "work"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Sagrestano",
-                  "lemma": "sagrestano",
-                  "pos": "noun",
-                  "meaning": "sacristan"
-                },
-                {
-                  "word": "va",
-                  "lemma": "andare",
-                  "pos": "verb",
-                  "meaning": "goes"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "viene",
-                  "lemma": "venire",
-                  "pos": "verb",
-                  "meaning": "comes"
-                },
-                {
-                  "word": "portando",
-                  "lemma": "portare",
-                  "pos": "verb",
-                  "meaning": "bringing"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "catinella",
-                  "lemma": "catinella",
-                  "pos": "noun",
-                  "meaning": "basin"
-                },
-                {
-                  "word": "entro",
-                  "lemma": "entro",
-                  "pos": "preposition",
-                  "meaning": "in (within)"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "quale",
-                  "lemma": "quale",
-                  "pos": "pronoun",
-                  "meaning": "which"
-                },
-                {
-                  "word": "continua",
-                  "lemma": "continua",
-                  "pos": "verb",
-                  "meaning": "continues"
-                },
-                {
-                  "word": "a",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "lavare",
-                  "lemma": "lavare",
-                  "pos": "verb",
-                  "meaning": "to wash"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "pennelli",
-                  "lemma": "pennello",
-                  "pos": "noun",
-                  "meaning": "brushes"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c7_l3",
-              "original": "A un tratto Cavaradossi si ristà di dipingere; leva di tasca un medaglione contenente una miniatura e gli occhi suoi vanno dal medaglione al quadro.",
-              "literal": "Suddenly Cavaradossi stops painting; he takes a locket containing a miniature from his pocket, and his eyes move from the locket to the painting.",
-              "tokens": [
-                {
-                  "word": "A",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "tratto",
-                  "lemma": "tratto",
-                  "pos": "noun",
-                  "meaning": "suddenly (a un tratto)"
-                },
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "himself"
-                },
-                {
-                  "word": "ristà",
-                  "lemma": "ristare",
-                  "pos": "verb",
-                  "meaning": "stops"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "from"
-                },
-                {
-                  "word": "dipingere",
-                  "lemma": "dipingere",
-                  "pos": "verb",
-                  "meaning": "painting"
-                },
-                {
-                  "word": "leva",
-                  "lemma": "leva",
-                  "pos": "verb",
-                  "meaning": "takes out"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "from"
-                },
-                {
-                  "word": "tasca",
-                  "lemma": "tasca",
-                  "pos": "noun",
-                  "meaning": "pocket"
-                },
-                {
-                  "word": "un",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "medaglione",
-                  "lemma": "medaglione",
-                  "pos": "noun",
-                  "meaning": "locket"
-                },
-                {
-                  "word": "contenente",
-                  "lemma": "contenere",
-                  "pos": "verb",
-                  "meaning": "containing"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "miniatura",
-                  "lemma": "miniatura",
-                  "pos": "noun",
-                  "meaning": "miniature"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "gli",
-                  "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "occhi",
-                  "lemma": "occhio",
-                  "pos": "noun",
-                  "meaning": "eyes"
-                },
-                {
-                  "word": "suoi",
-                  "lemma": "suoi",
-                  "pos": "adjective",
-                  "meaning": "his"
-                },
-                {
-                  "word": "vanno",
-                  "lemma": "vanno",
-                  "pos": "noun",
-                  "meaning": "go"
-                },
-                {
-                  "word": "dal",
-                  "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "medaglione",
-                  "lemma": "medaglione",
-                  "pos": "noun",
-                  "meaning": "locket"
-                },
-                {
-                  "word": "al",
-                  "lemma": "al",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "quadro",
-                  "lemma": "quadro",
-                  "pos": "noun",
-                  "meaning": "painting"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s3_c7_l2_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Il Sagrestano eseguisce. Cavaradossi dipinge con rapidità e si sofferma spesso a riguardare il proprio lavoro: il Sagrestano va e viene, portando una catinella entro la quale continua a lavare i pennelli.",
+          "stageDirectionTranslation": "The Sacristan obeys. Cavaradossi paints rapidly and pauses often to look over his work; the Sacristan comes and goes, carrying a basin in which he continues to wash the brushes.",
+          "lines": []
+        },
+        {
+          "id": "a1_s3_c7_l3_sd",
+          "speaker": "Narrator",
+          "stageDirection": "A un tratto Cavaradossi si ristà di dipingere; leva di tasca un medaglione contenente una miniatura e gli occhi suoi vanno dal medaglione al quadro.",
+          "stageDirectionTranslation": "Suddenly Cavaradossi stops painting; he takes a locket containing a miniature from his pocket, and his eyes move from the locket to the painting.",
+          "lines": []
+        },
+        {
+          "id": "a1_s3_c7_p1",
+          "speaker": "Mario Cavaradossi",
+          "lines": [
             {
               "id": "a1_s3_c7_l4",
               "original": "Recondita armonia",
@@ -1973,7 +1457,7 @@ export const toscaAct1: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "fanti",
@@ -2178,7 +1662,7 @@ export const toscaAct1: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "fanti",
@@ -2247,7 +1731,7 @@ export const toscaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "suo",
@@ -2315,7 +1799,7 @@ export const toscaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "ritrar",
@@ -2440,7 +1924,7 @@ export const toscaAct1: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Madonne",
@@ -2496,7 +1980,7 @@ export const toscaAct1: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "fanti",
@@ -2594,7 +2078,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "santissimo",
@@ -2668,7 +2152,7 @@ export const toscaAct1: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "fanti",
@@ -2778,7 +2262,7 @@ export const toscaAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "croce",
@@ -3283,147 +2767,15 @@ export const toscaAct1: Act = {
                   "meaning": "back"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c18_l3",
-              "original": "Cavaradossi, volgendo le spalle alla Cappella, lavora. Angelotti, credendo deserta la chiesa, appare dietro la cancellata e introduce la chiave per aprire.",
-              "literal": "Cavaradossi, with his back turned to the Chapel, works. Angelotti, believing the church deserted, appears behind the iron gate and inserts the key to open it.",
-              "tokens": [
-                {
-                  "word": "Cavaradossi",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi"
-                },
-                {
-                  "word": "volgendo",
-                  "lemma": "volgere",
-                  "pos": "verb",
-                  "meaning": "turning"
-                },
-                {
-                  "word": "le",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "spalle",
-                  "lemma": "spalle",
-                  "pos": "noun",
-                  "meaning": "shoulders"
-                },
-                {
-                  "word": "alla",
-                  "lemma": "alla",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "Cappella",
-                  "lemma": "cappella",
-                  "pos": "noun",
-                  "meaning": "chapel"
-                },
-                {
-                  "word": "lavora",
-                  "lemma": "lavora",
-                  "pos": "verb",
-                  "meaning": "work"
-                },
-                {
-                  "word": "Angelotti",
-                  "lemma": "Angelotti",
-                  "pos": "noun",
-                  "meaning": "Cesare Angelotti"
-                },
-                {
-                  "word": "credendo",
-                  "lemma": "credere",
-                  "pos": "verb",
-                  "meaning": "believing"
-                },
-                {
-                  "word": "deserta",
-                  "lemma": "deserto",
-                  "pos": "adjective",
-                  "meaning": "deserted"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "chiesa",
-                  "lemma": "chiesa",
-                  "pos": "noun",
-                  "meaning": "church"
-                },
-                {
-                  "word": "appare",
-                  "lemma": "appare",
-                  "pos": "verb",
-                  "meaning": "appears"
-                },
-                {
-                  "word": "dietro",
-                  "lemma": "dietro",
-                  "pos": "noun",
-                  "meaning": "behind"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "cancellata",
-                  "lemma": "cancellata",
-                  "pos": "noun",
-                  "meaning": "iron gate"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "introduce",
-                  "lemma": "introdurre",
-                  "pos": "verb",
-                  "meaning": "introduces"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "chiave",
-                  "lemma": "chiave",
-                  "pos": "noun",
-                  "meaning": "key"
-                },
-                {
-                  "word": "per",
-                  "lemma": "per",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "aprire",
-                  "lemma": "aprire",
-                  "pos": "verb",
-                  "meaning": "open"
-                }
-              ]
             }
           ]
+        },
+        {
+          "id": "a1_s3_c18_l3_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Cavaradossi, volgendo le spalle alla Cappella, lavora. Angelotti, credendo deserta la chiesa, appare dietro la cancellata e introduce la chiave per aprire.",
+          "stageDirectionTranslation": "Cavaradossi, with his back turned to the Chapel, works. Angelotti, believing the church deserted, appears behind the iron gate and inserts the key to open it.",
+          "lines": []
         }
       ]
     },
@@ -3568,7 +2920,7 @@ export const toscaAct1: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "impalcato",
@@ -3749,7 +3101,7 @@ export const toscaAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "spenta",
@@ -4634,7 +3986,7 @@ export const toscaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Madonna",
@@ -4723,188 +4075,20 @@ export const toscaAct1: Act = {
                   "meaning": "deck with flowers"
                 }
               ]
-            },
-            {
-              "id": "a1_s5_c13_l4",
-              "original": "si avvicina lentamente alla Madonna, dispone con arte, intorno ad essa, i fiori che ha portato con sé, si inginocchia e prega con molta devozione, segnandosi, poi s'alza",
-              "literal": "she slowly approaches the Madonna, artfully arranges around it the flowers she brought with her, kneels and prays with great devotion, crosses herself, then rises",
-              "tokens": [
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself"
-                },
-                {
-                  "word": "avvicina",
-                  "lemma": "avvicina",
-                  "pos": "verb",
-                  "meaning": "come closer"
-                },
-                {
-                  "word": "lentamente",
-                  "lemma": "lentamente",
-                  "pos": "adverb",
-                  "meaning": "slowly"
-                },
-                {
-                  "word": "alla",
-                  "lemma": "alla",
-                  "pos": "preposition",
-                  "meaning": "to-the"
-                },
-                {
-                  "word": "Madonna",
-                  "lemma": "madonna",
-                  "pos": "noun",
-                  "meaning": "Madonna"
-                },
-                {
-                  "word": "dispone",
-                  "lemma": "disporre",
-                  "pos": "verb",
-                  "meaning": "arranges"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "arte",
-                  "lemma": "arte",
-                  "pos": "noun",
-                  "meaning": "art"
-                },
-                {
-                  "word": "intorno",
-                  "lemma": "intorno",
-                  "pos": "adverb",
-                  "meaning": "around"
-                },
-                {
-                  "word": "ad",
-                  "lemma": "ad",
-                  "pos": "preposition",
-                  "meaning": "to"
-                },
-                {
-                  "word": "essa",
-                  "lemma": "essa",
-                  "pos": "pronoun",
-                  "meaning": "her (it)"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "fiori",
-                  "lemma": "fiore",
-                  "pos": "noun",
-                  "meaning": "flowers"
-                },
-                {
-                  "word": "che",
-                  "lemma": "che",
-                  "pos": "pronoun",
-                  "meaning": "that"
-                },
-                {
-                  "word": "ha",
-                  "lemma": "ha",
-                  "pos": "verb",
-                  "meaning": "has"
-                },
-                {
-                  "word": "portato",
-                  "lemma": "portato",
-                  "pos": "verb",
-                  "meaning": "brought"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "sé",
-                  "lemma": "sé",
-                  "pos": "pronoun",
-                  "meaning": "herself"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "herself"
-                },
-                {
-                  "word": "inginocchia",
-                  "lemma": "inginocchiarsi",
-                  "pos": "verb",
-                  "meaning": "kneel"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "prega",
-                  "lemma": "prega",
-                  "pos": "verb",
-                  "meaning": "prays"
-                },
-                {
-                  "word": "con",
-                  "lemma": "con",
-                  "pos": "preposition",
-                  "meaning": "with"
-                },
-                {
-                  "word": "molta",
-                  "lemma": "molto",
-                  "pos": "particle",
-                  "meaning": "a lot"
-                },
-                {
-                  "word": "devozione",
-                  "lemma": "devozione",
-                  "pos": "noun",
-                  "meaning": "devotion"
-                },
-                {
-                  "word": "segnandosi",
-                  "lemma": "segnandosi",
-                  "pos": "verb",
-                  "meaning": "crossing herself"
-                },
-                {
-                  "word": "poi",
-                  "lemma": "poi",
-                  "pos": "adverb",
-                  "meaning": "then"
-                },
-                {
-                  "word": "s",
-                  "lemma": "s",
-                  "pos": "noun",
-                  "meaning": "oneself"
-                },
-                {
-                  "word": "alza",
-                  "lemma": "alza",
-                  "pos": "verb",
-                  "meaning": "raise"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s5_c13_l4_sd",
+          "speaker": "Narrator",
+          "stageDirection": "si avvicina lentamente alla Madonna, dispone con arte, intorno ad essa, i fiori che ha portato con sé, si inginocchia e prega con molta devozione, segnandosi, poi s'alza",
+          "stageDirectionTranslation": "she slowly approaches the Madonna, artfully arranges around it the flowers she brought with her, kneels and prays with great devotion, crosses herself, then rises",
+          "lines": []
+        },
+        {
+          "id": "a1_s5_c13_p1",
+          "speaker": "Floria Tosca",
+          "lines": [
             {
               "id": "a1_s5_c13_l5",
               "original": "a Cavaradossi, che intanto si è avviato per riprendere il lavoro",
@@ -5079,7 +4263,7 @@ export const toscaAct1: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "uscio",
@@ -5091,7 +4275,7 @@ export const toscaAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "scena",
@@ -5116,7 +4300,7 @@ export const toscaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tua",
@@ -5461,7 +4645,7 @@ export const toscaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "verde",
@@ -5522,7 +4706,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mondo",
@@ -5590,7 +4774,7 @@ export const toscaAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
@@ -5683,7 +4867,7 @@ export const toscaAct1: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cose",
@@ -5739,7 +4923,7 @@ export const toscaAct1: Act = {
                   "word": "dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "arse",
@@ -5757,7 +4941,7 @@ export const toscaAct1: Act = {
                   "word": "dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "imo",
@@ -5776,7 +4960,7 @@ export const toscaAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "franti",
@@ -5987,7 +5171,7 @@ export const toscaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "lunare",
@@ -6100,7 +5284,7 @@ export const toscaAct1: Act = {
                   "word": "nei",
                   "lemma": "nei",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuoi",
@@ -6174,7 +5358,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lavoro",
@@ -6522,7 +5706,7 @@ export const toscaAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -6592,7 +5776,7 @@ export const toscaAct1: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "impalcato",
@@ -7272,7 +6456,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mondo",
@@ -7323,7 +6507,7 @@ export const toscaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ardente",
@@ -7427,7 +6611,7 @@ export const toscaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amor",
@@ -7445,7 +6629,7 @@ export const toscaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ira",
@@ -7482,7 +6666,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mondo",
@@ -7525,7 +6709,7 @@ export const toscaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "occhio",
@@ -7807,7 +6991,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "perdono",
@@ -7844,7 +7028,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -8366,7 +7550,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lavoro",
@@ -8644,7 +7828,7 @@ export const toscaAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Madonna",
@@ -8855,7 +8039,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "confessor",
@@ -9033,7 +8217,7 @@ export const toscaAct1: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "eventi",
@@ -9644,7 +8828,7 @@ export const toscaAct1: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "devote",
@@ -9706,7 +8890,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "lascivo",
@@ -9884,7 +9068,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sole",
@@ -10372,7 +9556,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "pozzo",
@@ -10384,7 +9568,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "giardin",
@@ -10414,7 +9598,7 @@ export const toscaAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "fondo",
@@ -10451,7 +9635,7 @@ export const toscaAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "canna",
@@ -10574,7 +9758,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "castello",
@@ -10724,7 +9908,7 @@ export const toscaAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "erta",
@@ -11579,7 +10763,7 @@ export const toscaAct1: Act = {
                   "word": "nelle",
                   "lemma": "nelle",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "chiese",
@@ -11604,7 +10788,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Signore",
@@ -12123,7 +11307,7 @@ export const toscaAct1: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "porte",
@@ -12395,7 +11579,7 @@ export const toscaAct1: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Attavanti",
@@ -13091,7 +12275,7 @@ export const toscaAct1: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Cappella",
@@ -13199,7 +12383,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pittor",
@@ -13343,7 +12527,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pittor",
@@ -13397,7 +12581,7 @@ export const toscaAct1: Act = {
                   "word": "Nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "Cappella",
@@ -13533,7 +12717,7 @@ export const toscaAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "riparo",
@@ -13625,7 +12809,7 @@ export const toscaAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "severo",
@@ -13750,7 +12934,7 @@ export const toscaAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "sacrista",
@@ -13867,7 +13051,7 @@ export const toscaAct1: Act = {
                   "word": "allo",
                   "lemma": "allo",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sbaraglio",

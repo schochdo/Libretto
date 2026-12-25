@@ -753,7 +753,7 @@ export const turandotAct3: Act = {
                   "word": "ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "morir",

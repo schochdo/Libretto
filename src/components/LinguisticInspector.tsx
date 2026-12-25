@@ -106,7 +106,7 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
                 </button>
               </div>
             </div>
-            <p className="font-libretto text-base sm:text-lg font-normal leading-relaxed">
+            <p className="font-libretto text-base sm:text-lg font-normal leading-relaxed whitespace-pre-line">
               {line.original}
             </p>
             {line.transliteration && (
@@ -124,7 +124,7 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
             <span className="text-xs uppercase font-bold tracking-wider opacity-85 block mb-1.5" style={{ color: 'var(--accent)' }}>
               Literal Translation & Syntax
             </span>
-            <p className="font-sans text-base sm:text-lg leading-relaxed opacity-95">
+            <p className="font-sans text-base sm:text-lg leading-relaxed opacity-95 whitespace-pre-line">
               {line.literal}
             </p>
           </div>

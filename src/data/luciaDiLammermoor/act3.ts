@@ -1768,7 +1768,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "sorge",

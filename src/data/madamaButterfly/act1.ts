@@ -95,7 +95,7 @@ export const butterflyAct1: Act = {
                   "word": "nello",
                   "lemma": "nello",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "stesso",
@@ -138,7 +138,7 @@ export const butterflyAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "consueti",
@@ -313,7 +313,7 @@ export const butterflyAct1: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "aperto",
@@ -524,7 +524,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "tetto",
@@ -633,7 +633,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vostra",
@@ -732,7 +732,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "grande",
@@ -974,7 +974,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "crucci",
@@ -1036,7 +1036,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "perla",
@@ -1073,7 +1073,7 @@ export const butterflyAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "uomo",
@@ -1104,7 +1104,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Paradiso",
@@ -1129,7 +1129,7 @@ export const butterflyAct1: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Dei",
@@ -1154,7 +1154,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vita",
@@ -1204,7 +1204,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "crucci",
@@ -1511,7 +1511,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "registro",
@@ -1906,7 +1906,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "discendenza",
@@ -2577,7 +2577,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "par",
@@ -2995,7 +2995,7 @@ export const butterflyAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "uso",
@@ -3394,7 +3394,7 @@ export const butterflyAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "ho",
@@ -3653,7 +3653,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "grado",
@@ -3758,7 +3758,7 @@ export const butterflyAct1: Act = {
                   "word": "coll",
                   "lemma": "coll",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "ingenue",
@@ -3832,7 +3832,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "statura",
@@ -3844,7 +3844,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "portamento",
@@ -3900,7 +3900,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "suo",
@@ -4655,7 +4655,7 @@ export const butterflyAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "dolci",
@@ -4673,7 +4673,7 @@ export const butterflyAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "amor",
@@ -4865,7 +4865,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "vostra",
@@ -4910,7 +4910,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "giorno",
@@ -5034,7 +5034,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sommo",
@@ -5046,7 +5046,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pendio",
@@ -5071,7 +5071,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "femmineo",
@@ -5326,24 +5326,18 @@ export const butterflyAct1: Act = {
                   "meaning": "away"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s2_c23_p1",
+          "speaker": "Amiche",
+          "lines": [
             {
               "id": "a1_s2_c23_l2",
-              "original": "LE AMICHE Come sei tarda!",
-              "literal": "THE FRIENDS: How slow you are!",
+              "original": "Come sei tarda!",
+              "literal": "How slow you are!",
               "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                },
                 {
                   "word": "Come",
                   "lemma": "come",
@@ -5585,7 +5579,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Giappone",
@@ -5603,7 +5597,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -5646,7 +5640,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "richiamo",
@@ -5695,7 +5689,7 @@ export const butterflyAct1: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "soglie",
@@ -5817,7 +5811,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "richiamo",
@@ -5848,7 +5842,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "richiamo",
@@ -5891,7 +5885,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "richiamo",
@@ -6663,7 +6657,7 @@ export const butterflyAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "più",
@@ -6714,7 +6708,7 @@ export const butterflyAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "gioielli",
@@ -6765,7 +6759,7 @@ export const butterflyAct1: Act = {
                   "word": "sul",
                   "lemma": "sul",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "momento",
@@ -7266,7 +7260,7 @@ export const butterflyAct1: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "amiche",
@@ -7388,7 +7382,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -7904,7 +7898,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "giuochi",
@@ -7935,7 +7929,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "confetti",
@@ -7992,7 +7986,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "registro",
@@ -8087,7 +8081,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nuova",
@@ -8160,38 +8154,13 @@ export const butterflyAct1: Act = {
                   "meaning": "where is"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c33_l6",
-              "original": "BUTTERFLY, e dei AMICHE",
-              "literal": "BUTTERFLY and her FRIENDS",
-              "tokens": [
-                {
-                  "word": "BUTTERFLY",
-                  "lemma": "Butterfly",
-                  "pos": "noun",
-                  "meaning": "Butterfly"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c33_split1_p1",
+          "speaker": "Butterfly e Amiche",
+          "lines": [
             {
               "id": "a1_s4_c33_l7",
               "original": "Eccolo là",
@@ -8995,7 +8964,7 @@ export const butterflyAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -10696,7 +10665,7 @@ export const butterflyAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -10836,7 +10805,7 @@ export const butterflyAct1: Act = {
                   "word": "n",
                   "lemma": "n",
                   "pos": "noun",
-                  "meaning": "of-it"
+                  "meaning": "of it"
                 },
                 {
                   "word": "è",
@@ -10966,50 +10935,13 @@ export const butterflyAct1: Act = {
                   "meaning": "lucky, fortunate"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c45_l2",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c45_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c45_l3",
               "original": "Ei l'offrì pur anco a me!",
@@ -11058,50 +10990,13 @@ export const butterflyAct1: Act = {
                   "meaning": "me"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c45_l4",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c45_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c45_l5",
               "original": "Egli è bel, mi pare un re!",
@@ -11242,50 +11137,13 @@ export const butterflyAct1: Act = {
                   "meaning": "Pinkerton"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c47_l2",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c47_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c47_l3",
               "original": "... Ei l'offrì pur anco a me! ...",
@@ -11334,50 +11192,13 @@ export const butterflyAct1: Act = {
                   "meaning": "me"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c47_l4",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c47_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c47_l5",
               "original": "... Egli è bel, mi pare un re! ...",
@@ -11512,50 +11333,13 @@ export const butterflyAct1: Act = {
                   "meaning": "touched"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c49_l2",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c49_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c49_l3",
               "original": "... Ma risposi non lo vo' ...",
@@ -11592,50 +11376,13 @@ export const butterflyAct1: Act = {
                   "meaning": "I want (voglio)"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c49_l4",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c49_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c49_l5",
               "original": "... Non avrei risposto no! ...",
@@ -11752,50 +11499,13 @@ export const butterflyAct1: Act = {
                   "meaning": "blossomed"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c51_l2",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c51_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c51_l3",
               "original": "... e risposi: no!",
@@ -11820,50 +11530,13 @@ export const butterflyAct1: Act = {
                   "meaning": "no"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c51_l4",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c51_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c51_l5",
               "original": "... non direi mai no!",
@@ -11943,50 +11616,13 @@ export const butterflyAct1: Act = {
                   "meaning": "far"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c52_l2",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c52_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c52_l3",
               "original": "Senza tanto ricercar.",
@@ -12011,50 +11647,13 @@ export const butterflyAct1: Act = {
                   "meaning": "searching"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c52_l4",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c52_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c52_l5",
               "original": "No, mie care, non mi par,",
@@ -12394,50 +11993,13 @@ export const butterflyAct1: Act = {
                   "meaning": "plucked"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c55_l3",
-              "original": "CUGINA, e dei PARENTI ed AMICHE",
-              "literal": "COUSIN, and some RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "COUSIN"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "dei",
-                  "lemma": "dei",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c55_p1",
+          "speaker": "Cugina, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c55_l4",
               "original": "Io ne trovo dei miglior,",
@@ -12465,7 +12027,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miglior",
@@ -12566,50 +12128,13 @@ export const butterflyAct1: Act = {
                   "meaning": "no"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c55_l7",
-              "original": "MADRE, ed altre PARENTI ed AMICHE",
-              "literal": "MOTHER, and other RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "altre",
-                  "lemma": "altre",
-                  "pos": "noun",
-                  "meaning": "others"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c55_p2",
+          "speaker": "Madre, Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c55_l8",
               "original": "è davvero un gran signor,",
@@ -13703,7 +13228,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Mikado",
@@ -13740,7 +13265,7 @@ export const butterflyAct1: Act = {
                   "word": "coll",
                   "lemma": "coll",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "invito",
@@ -13841,7 +13366,7 @@ export const butterflyAct1: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "casa",
@@ -13957,7 +13482,7 @@ export const butterflyAct1: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "avi",
@@ -14067,7 +13592,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "nominato",
@@ -14117,7 +13642,7 @@ export const butterflyAct1: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cannoniera",
@@ -14148,7 +13673,7 @@ export const butterflyAct1: Act = {
                   "word": "degli",
                   "lemma": "degli",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Stati",
@@ -14172,7 +13697,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Nord",
@@ -14197,7 +13722,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "damigella",
@@ -14222,7 +13747,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "quartiere",
@@ -14314,7 +13839,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "propria",
@@ -14363,7 +13888,7 @@ export const butterflyAct1: Act = {
                   "word": "dei",
                   "lemma": "dei",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "parenti",
@@ -14394,7 +13919,7 @@ export const butterflyAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "atto",
@@ -14850,7 +14375,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "più",
@@ -14910,26 +14435,13 @@ export const butterflyAct1: Act = {
                   "meaning": "hip"
                 }
               ]
-            },
-            {
-              "id": "a1_s5_c15_l2",
-              "original": "CORO degl'INVITATI",
-              "literal": "CHORUS of GUESTS",
-              "tokens": [
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "CHORUS"
-                },
-                {
-                  "word": "degl'INVITATI",
-                  "lemma": "degl'invitati",
-                  "pos": "noun",
-                  "meaning": "of the GUESTS"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s5_c15_p1",
+          "speaker": "Coro degl'Invitati",
+          "lines": [
             {
               "id": "a1_s5_c15_l3",
               "original": "O Kami! O Kami!",
@@ -14982,7 +14494,7 @@ export const butterflyAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "novissimi",
@@ -15056,7 +14568,7 @@ export const butterflyAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "novissimi",
@@ -15151,7 +14663,7 @@ export const butterflyAct1: Act = {
                   "word": "ai",
                   "lemma": "ai",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "novissimi",
@@ -15294,7 +14806,7 @@ export const butterflyAct1: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "guastafeste",
@@ -15444,7 +14956,7 @@ export const butterflyAct1: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Missione",
@@ -15888,7 +15400,7 @@ export const butterflyAct1: Act = {
                   "word": "All",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "anima",
@@ -16121,7 +15633,7 @@ export const butterflyAct1: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "istante",
@@ -16607,7 +16119,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Giappon",
@@ -16751,7 +16263,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "ripudio",
@@ -16849,7 +16361,7 @@ export const butterflyAct1: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cuor",
@@ -17005,7 +16517,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "maggior",
@@ -18164,7 +17676,7 @@ export const butterflyAct1: Act = {
                   "word": "dagli",
                   "lemma": "dagli",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "occhi",
@@ -18369,7 +17881,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "luna",
@@ -18406,7 +17918,7 @@ export const butterflyAct1: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "luna",
@@ -18449,7 +17961,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "ponte",
@@ -18461,7 +17973,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "ciel",
@@ -18634,7 +18146,7 @@ export const butterflyAct1: Act = {
                   "word": "negli",
                   "lemma": "negli",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "alti",
@@ -19101,7 +18613,7 @@ export const butterflyAct1: Act = {
                   "word": "nei",
                   "lemma": "nei",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuoi",
@@ -19202,7 +18714,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "firmamento",
@@ -19239,7 +18751,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "primo",
@@ -19613,7 +19125,7 @@ export const butterflyAct1: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piccole",
@@ -19755,7 +19267,7 @@ export const butterflyAct1: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mare",
@@ -19959,7 +19471,7 @@ export const butterflyAct1: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "uom",
@@ -20324,7 +19836,7 @@ export const butterflyAct1: Act = {
                   "word": "dall",
                   "lemma": "dall",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "anima",
@@ -20884,7 +20396,7 @@ export const butterflyAct1: Act = {
                   "word": "col",
                   "lemma": "col",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "baglior",
@@ -21082,7 +20594,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "tuo",
@@ -21538,7 +21050,7 @@ export const butterflyAct1: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "giardino",
@@ -21550,7 +21062,7 @@ export const butterflyAct1: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "casetta",

@@ -5173,7 +5173,7 @@ export const faustAct3: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "on",
@@ -6607,7 +6607,7 @@ export const faustAct3: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "cruelle",
@@ -7776,7 +7776,7 @@ export const faustAct3: Act = {
                   "word": "hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "que",
@@ -8647,7 +8647,7 @@ export const faustAct3: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "d",
@@ -8950,7 +8950,7 @@ export const faustAct3: Act = {
                   "word": "hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 }
               ]
             },
@@ -11797,7 +11797,7 @@ export const faustAct3: Act = {
                   "word": "hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "J",
@@ -11933,7 +11933,7 @@ export const faustAct3: Act = {
                   "word": "Hélas",
                   "lemma": "hélas",
                   "pos": "interjection",
-                  "meaning": "alas!"
+                  "meaning": "oh no!"
                 },
                 {
                   "word": "vois",

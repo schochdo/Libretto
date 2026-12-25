@@ -219,7 +219,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "conte",
@@ -299,7 +299,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Rosina",
@@ -2157,7 +2157,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "conte",
@@ -2319,7 +2319,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "nella",
                   "lemma": "nella",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "stessa",
@@ -2436,7 +2436,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "vostra",
@@ -2636,7 +2636,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ragazza",
@@ -2822,7 +2822,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "ragazza",
@@ -2896,7 +2896,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Conte",
@@ -3345,7 +3345,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "biglietto",
@@ -3364,7 +3364,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dalla",
                   "lemma": "dalla",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "bocca",
@@ -3842,7 +3842,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "piede",
@@ -4168,7 +4168,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Inutil",
@@ -4242,7 +4242,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "pianoforte",
@@ -4278,7 +4278,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "dal",
                   "lemma": "dal",
                   "pos": "noun",
-                  "meaning": "from-the"
+                  "meaning": "from the"
                 },
                 {
                   "word": "Conte",
@@ -6104,7 +6104,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nuovo",
@@ -6147,7 +6147,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "marchesa",
@@ -6190,7 +6190,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "coi",
                   "lemma": "coi",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "maroné",
@@ -6271,7 +6271,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "all",
                   "lemma": "all",
                   "pos": "noun",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "avvocato",
@@ -6973,7 +6973,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "delle",
                   "lemma": "delle",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "chiavi",
@@ -7497,7 +7497,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Conte",
@@ -7889,7 +7889,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mio",
@@ -8307,7 +8307,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "muro",
@@ -8344,7 +8344,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "buio",
@@ -9466,7 +9466,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "della",
                   "lemma": "della",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "lettera",
@@ -9808,7 +9808,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "febbre",
@@ -9884,7 +9884,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Colla",
                   "lemma": "colla",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "febbre",
@@ -11320,7 +11320,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "nell",
                   "lemma": "nell",
                   "pos": "noun",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "occhio",
@@ -12785,7 +12785,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "porta",
@@ -13859,7 +13859,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "sull",
                   "lemma": "sull",
                   "pos": "noun",
-                  "meaning": "on-the"
+                  "meaning": "on the"
                 },
                 {
                   "word": "istante",
@@ -13896,7 +13896,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "portone",
@@ -14075,7 +14075,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "vostro",
@@ -14418,315 +14418,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "storm"
                 }
               ]
-            },
-            {
-              "id": "a2_s8_c5_l2",
-              "original": "Dalla finestra di prospetto si vedono frequenti lampi, e si sente il rumore del tuono. Sulla fine del temporale si vede dal di fuori aprirsi la gelosia, ed entrano uno dopo l'altro Figaro ed il Conte avvolti in mantelli e bagnati dalla pioggia. Figaro avrà in mano una lanterna.",
-              "literal": "From the window at the back, frequent flashes of lightning are seen, and the rumble of thunder is heard. Toward the end of the storm, the shuttered balcony is seen opening from the outside, and one after another Figaro and the Count enter, wrapped in cloaks and soaked by the rain. Figaro holds a lantern in his hand.",
-              "tokens": [
-                {
-                  "word": "Dalla",
-                  "lemma": "dalla",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "finestra",
-                  "lemma": "finestra",
-                  "pos": "noun",
-                  "meaning": "window"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "prospetto",
-                  "lemma": "prospetto",
-                  "pos": "noun",
-                  "meaning": "back (background)"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "are (impersonal)"
-                },
-                {
-                  "word": "vedono",
-                  "lemma": "vedono",
-                  "pos": "noun",
-                  "meaning": "see"
-                },
-                {
-                  "word": "frequenti",
-                  "lemma": "frequente",
-                  "pos": "adjective",
-                  "meaning": "frequent"
-                },
-                {
-                  "word": "lampi",
-                  "lemma": "lampo",
-                  "pos": "noun",
-                  "meaning": "flashes"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "are (impersonal)"
-                },
-                {
-                  "word": "sente",
-                  "lemma": "sentire",
-                  "pos": "verb",
-                  "meaning": "is heard"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "rumore",
-                  "lemma": "rumore",
-                  "pos": "verb",
-                  "meaning": "noise"
-                },
-                {
-                  "word": "del",
-                  "lemma": "del",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "tuono",
-                  "lemma": "tuono",
-                  "pos": "noun",
-                  "meaning": "thunder"
-                },
-                {
-                  "word": "Sulla",
-                  "lemma": "sulla",
-                  "pos": "noun",
-                  "meaning": "on-the"
-                },
-                {
-                  "word": "fine",
-                  "lemma": "fine",
-                  "pos": "noun",
-                  "meaning": "end"
-                },
-                {
-                  "word": "del",
-                  "lemma": "del",
-                  "pos": "preposition",
-                  "meaning": "of-the"
-                },
-                {
-                  "word": "temporale",
-                  "lemma": "temporale",
-                  "pos": "noun",
-                  "meaning": "storm"
-                },
-                {
-                  "word": "si",
-                  "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "are (impersonal)"
-                },
-                {
-                  "word": "vede",
-                  "lemma": "vede",
-                  "pos": "noun",
-                  "meaning": "sees"
-                },
-                {
-                  "word": "dal",
-                  "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of"
-                },
-                {
-                  "word": "fuori",
-                  "lemma": "fuori",
-                  "pos": "noun",
-                  "meaning": "outside"
-                },
-                {
-                  "word": "aprirsi",
-                  "lemma": "aprire",
-                  "pos": "verb",
-                  "meaning": "opening"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "gelosia",
-                  "lemma": "gelosia",
-                  "pos": "noun",
-                  "meaning": "shuttered balcony"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "entrano",
-                  "lemma": "entrano",
-                  "pos": "noun",
-                  "meaning": "they enter"
-                },
-                {
-                  "word": "uno",
-                  "lemma": "uno",
-                  "pos": "pronoun",
-                  "meaning": "one"
-                },
-                {
-                  "word": "dopo",
-                  "lemma": "dopo",
-                  "pos": "noun",
-                  "meaning": "after"
-                },
-                {
-                  "word": "l",
-                  "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
-                },
-                {
-                  "word": "altro",
-                  "lemma": "altro",
-                  "pos": "noun",
-                  "meaning": "other"
-                },
-                {
-                  "word": "Figaro",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "Conte",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count"
-                },
-                {
-                  "word": "avvolti",
-                  "lemma": "avvolto",
-                  "pos": "verb",
-                  "meaning": "wrapped"
-                },
-                {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
-                },
-                {
-                  "word": "mantelli",
-                  "lemma": "mantello",
-                  "pos": "noun",
-                  "meaning": "cloaks"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "bagnati",
-                  "lemma": "bagnati",
-                  "pos": "verb",
-                  "meaning": "wet"
-                },
-                {
-                  "word": "dalla",
-                  "lemma": "dalla",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "pioggia",
-                  "lemma": "pioggia",
-                  "pos": "noun",
-                  "meaning": "rain"
-                },
-                {
-                  "word": "Figaro",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro"
-                },
-                {
-                  "word": "avrà",
-                  "lemma": "avrà",
-                  "pos": "noun",
-                  "meaning": "will have"
-                },
-                {
-                  "word": "in",
-                  "lemma": "in",
-                  "pos": "preposition",
-                  "meaning": "in"
-                },
-                {
-                  "word": "mano",
-                  "lemma": "mano",
-                  "pos": "noun",
-                  "meaning": "hand"
-                },
-                {
-                  "word": "una",
-                  "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a"
-                },
-                {
-                  "word": "lanterna",
-                  "lemma": "lanterna",
-                  "pos": "noun",
-                  "meaning": "lantern"
-                }
-              ]
             }
           ]
+        },
+        {
+          "id": "a2_s8_c5_l2_sd",
+          "speaker": "Narrator",
+          "stageDirection": "Dalla finestra di prospetto si vedono frequenti lampi, e si sente il rumore del tuono. Sulla fine del temporale si vede dal di fuori aprirsi la gelosia, ed entrano uno dopo l'altro Figaro ed il Conte avvolti in mantelli e bagnati dalla pioggia. Figaro avrà in mano una lanterna.",
+          "stageDirectionTranslation": "From the window at the back, frequent flashes of lightning are seen, and the rumble of thunder is heard. Toward the end of the storm, the shuttered balcony is seen opening from the outside, and one after another Figaro and the Count enter, wrapped in cloaks and soaked by the rain. Figaro holds a lantern in his hand.",
+          "lines": []
         }
       ]
     },
@@ -14805,7 +14505,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mondo",
@@ -15381,7 +15081,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "alle",
                   "lemma": "alle",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "voglie",
@@ -15451,7 +15151,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "Conte",
@@ -16263,7 +15963,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "al",
                   "lemma": "al",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "cor",
@@ -16424,7 +16124,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "fin",
@@ -16673,7 +16373,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alla",
                   "lemma": "alla",
                   "pos": "preposition",
-                  "meaning": "to-the"
+                  "meaning": "to the"
                 },
                 {
                   "word": "porta",
@@ -16923,7 +16623,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "balcone",
@@ -18040,7 +17740,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "nel",
                   "lemma": "nel",
                   "pos": "preposition",
-                  "meaning": "in-the"
+                  "meaning": "in the"
                 },
                 {
                   "word": "cervello",
@@ -18394,7 +18094,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "buone",
@@ -19055,7 +18755,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "balcone",
@@ -19392,7 +19092,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Dell",
                   "lemma": "dell",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "umile",
