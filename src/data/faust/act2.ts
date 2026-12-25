@@ -926,7 +926,7 @@ export const faustAct2: Act = {
                   "word": "asseoir",
                   "lemma": "asseoir",
                   "pos": "verb",
-                  "meaning": "to sit  down, to seat, make sit"
+                  "meaning": "to sit down"
                 },
                 {
                   "word": "sur",
@@ -2809,8 +2809,7 @@ export const faustAct2: Act = {
                   "pos": "noun",
                   "meaning": "places"
                 }
-              ],
-              "grammarNote": "'Before leaving this place, my native land, to you, o king of the heavens, I entrust my sister.' Valentin's famous cavatina before marching off to war."
+              ]
             },
             {
               "id": "a2_s1_c17_l16",
@@ -3511,7 +3510,7 @@ export const faustAct2: Act = {
                   "word": "Hein",
                   "lemma": "hein",
                   "pos": "interjection",
-                  "meaning": "huh, hey, eh"
+                  "meaning": "what"
                 }
               ]
             }
@@ -4961,7 +4960,7 @@ export const faustAct2: Act = {
                   "word": "présage",
                   "lemma": "présage",
                   "pos": "noun",
-                  "meaning": "omen, ominous sign, presage"
+                  "meaning": "omen"
                 }
               ]
             },
@@ -5059,7 +5058,7 @@ export const faustAct2: Act = {
                   "word": "sorcier",
                   "lemma": "sorcier",
                   "pos": "noun",
-                  "meaning": "sorcerer, magician, warlock"
+                  "meaning": "sorcerer"
                 }
               ]
             }
@@ -6550,7 +6549,7 @@ export const faustAct2: Act = {
                   "word": "sortilège",
                   "lemma": "sortilège",
                   "pos": "noun",
-                  "meaning": "magic spell, sorcery, witchcraft"
+                  "meaning": "spell"
                 }
               ]
             }
@@ -8071,7 +8070,7 @@ export const faustAct2: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "qu",

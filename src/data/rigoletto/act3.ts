@@ -1134,7 +1134,7 @@ export const rigolettoAct3: Act = {
                   "meaning": "heart"
                 }
               ],
-              "grammarNote": "'Mal cauto il core' (his incautious heart) is the direct object of 'confida' (entrusts) from the preceding line: 'Ever wretched is he who confides in her, who incautiously entrusts his heart to her.' The Duke claims that trusting a woman guarantees heartbreak, yet immediately adds in the next lines that life without women's love is meaningless."
+              "grammarNote": "'Mal cauto il core' (his incautious heart) is the object of 'confida' (entrusts), meaning whoever unwisely trusts a woman invites heartbreak."
             },
             {
               "id": "a3_s1_c20_l13",
@@ -5334,7 +5334,7 @@ export const rigolettoAct3: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mi",

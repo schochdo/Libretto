@@ -727,7 +727,7 @@ export const rigolettoAct1: Act = {
                   "meaning": "are"
                 }
               ],
-              "grammarNote": "'Questa o quella' literally means 'this one or that one'. The Duke declares his libertine philosophy that all women are equal to him, treating fidelity as a tyrannical disease of the heart."
+              "grammarNote": "'Questa o quella' (this one or that one) launches the Duke's libertine credo that all women are equal and fidelity is a tyranny."
             },
             {
               "id": "a1_s1_c13_l3",
@@ -1193,7 +1193,7 @@ export const rigolettoAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "se",
@@ -4708,8 +4708,7 @@ export const rigolettoAct1: Act = {
                   "pos": "verb",
                   "meaning": "speak"
                 }
-              ],
-              "grammarNote": "'Let me speak to him.' Count Monterone demands an audience to avenge his daughter's stolen honor."
+              ]
             },
             {
               "id": "a1_s1_c69_l2",
@@ -6080,8 +6079,7 @@ export const rigolettoAct1: Act = {
                   "pos": "noun",
                   "meaning": "serpent"
                 }
-              ],
-              "grammarNote": "'Be cursed!' Monterone pronounces the terrifying curse that seals the fate of both the Duke and Rigoletto."
+              ]
             },
             {
               "id": "a1_s1_c80_l2",
@@ -8260,8 +8258,7 @@ export const rigolettoAct1: Act = {
                   "pos": "noun",
                   "meaning": "thought"
                 }
-              ],
-              "grammarNote": "'That old man was cursing me!' 'Maledivami' is an poetic form with attached pronoun of 'mi malediva'. This phrase haunts Rigoletto throughout the opera."
+              ]
             },
             {
               "id": "a1_s3_c1_l20",
@@ -11621,8 +11618,7 @@ export const rigolettoAct1: Act = {
                   "pos": "noun",
                   "meaning": "flower"
                 }
-              ],
-              "grammarNote": "Rigoletto commands Giovanna to protect Gilda, whom he tenderly addresses as 'questo fiore' (this flower)."
+              ]
             },
             {
               "id": "a1_s3_c32_l2",
@@ -13852,7 +13848,7 @@ export const rigolettoAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -15157,7 +15153,7 @@ export const rigolettoAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "Mi",
@@ -15391,7 +15387,7 @@ export const rigolettoAct1: Act = {
                   "word": "festi",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you made (2nd sg. past hist. poetic)"
+                  "meaning": "you made (poetic facesti)"
                 },
                 {
                   "word": "primo",
@@ -17162,7 +17158,7 @@ export const rigolettoAct1: Act = {
                   "word": "rubiamgli",
                   "lemma": "rubare",
                   "pos": "verb",
-                  "meaning": "let us steal from him (1st pl. imper. + gli)"
+                  "meaning": "let's steal from him"
                 },
                 {
                   "word": "l",

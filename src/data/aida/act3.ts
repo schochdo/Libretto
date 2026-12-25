@@ -225,7 +225,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -635,7 +635,7 @@ export const aidaAct3: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "all",
@@ -733,7 +733,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -1204,8 +1204,7 @@ export const aidaAct3: Act = {
                   "pos": "verb",
                   "meaning": "I will see again"
                 }
-              ],
-              "grammarNote": "'O my homeland, nevermore shall I see you again!' Aida's poignant romanza on the banks of the Nile."
+              ]
             },
             {
               "id": "a3_s1_c6_l11",
@@ -1295,7 +1294,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mi",
@@ -1419,8 +1418,7 @@ export const aidaAct3: Act = {
                   "pos": "noun",
                   "meaning": "more"
                 }
-              ],
-              "grammarNote": "'O my homeland, nevermore shall I see you again!' Aida's poignant romanza on the banks of the Nile."
+              ]
             },
             {
               "id": "a3_s1_c6_l15",
@@ -1554,7 +1552,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ti",
@@ -1940,7 +1938,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "tutto",
@@ -3332,7 +3330,7 @@ export const aidaAct3: Act = {
                   "word": "terrore",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror, fright, dread"
+                  "meaning": "terror"
                 }
               ]
             },
@@ -4743,7 +4741,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mi",
@@ -4816,7 +4814,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5087,7 +5085,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -6148,7 +6146,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "si",
@@ -6619,7 +6617,7 @@ export const aidaAct3: Act = {
                   "word": "oblierem",
                   "lemma": "obliare",
                   "pos": "verb",
-                  "meaning": "we shall forget (1st pl. fut. poetic)"
+                  "meaning": "we shall forget (poetic)"
                 }
               ]
             }
@@ -6817,7 +6815,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ne",
@@ -7222,7 +7220,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "al",
@@ -7617,7 +7615,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -8199,7 +8197,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -8387,7 +8385,7 @@ export const aidaAct3: Act = {
                   "word": "Fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "a",
@@ -8857,7 +8855,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "d",
@@ -8894,7 +8892,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -9438,7 +9436,7 @@ export const aidaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },

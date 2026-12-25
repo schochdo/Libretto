@@ -928,8 +928,7 @@ export const trovatoreAct2: Act = {
                   "pos": "noun",
                   "meaning": "victim"
                 }
-              ],
-              "grammarNote": "'The fire crackles! The untamed mob roars toward the pyre.' Azucena's horrifying canzone recounting her mother being burned alive for witchcraft."
+              ]
             },
             {
               "id": "a2_s1_c4_l8",
@@ -4986,7 +4985,7 @@ export const trovatoreAct2: Act = {
                   "word": "ferir",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to strike"
                 }
               ]
             }
@@ -6566,7 +6565,7 @@ export const trovatoreAct2: Act = {
                   "word": "infermo",
                   "lemma": "infermo",
                   "pos": "adjective",
-                  "meaning": "invalid, ill, infirm"
+                  "meaning": "weakened"
                 }
               ]
             },
@@ -6875,7 +6874,7 @@ export const trovatoreAct2: Act = {
                   "word": "possanza",
                   "lemma": "possanza",
                   "pos": "noun",
-                  "meaning": "power, strength, vigour"
+                  "meaning": "power"
                 }
               ]
             },
@@ -7705,7 +7704,7 @@ export const trovatoreAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "l",

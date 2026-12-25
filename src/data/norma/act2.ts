@@ -195,7 +195,7 @@ export const normaAct2: Act = {
                   "word": "avrian",
                   "lemma": "avrian",
                   "pos": "verb",
-                  "meaning": "they would have (poetic 'avrebbero')"
+                  "meaning": "they would have (avrebbero)"
                 }
               ]
             },
@@ -2835,7 +2835,7 @@ export const normaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "natura",
@@ -3195,7 +3195,7 @@ export const normaAct2: Act = {
                   "meaning": "knees"
                 }
               ],
-              "grammarNote": "'Look, o Norma, at your knees these dear little ones crying.' The sublime bel canto duet where Adalgisa pleads for Norma's children and refuses to marry Pollione."
+              "grammarNote": "Opening of the duet where Adalgisa pleads for Norma's weeping children and refuses to marry Pollione."
             },
             {
               "id": "a2_s3_c19_l3",
@@ -4286,7 +4286,7 @@ export const normaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -4313,7 +4313,7 @@ export const normaAct2: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "all",
@@ -5087,7 +5087,7 @@ export const normaAct2: Act = {
                   "word": "foriero",
                   "lemma": "foriero",
                   "pos": "adjective",
-                  "meaning": "heralding, announcing, harbingering"
+                  "meaning": "herald"
                 },
                 {
                   "word": "d",
@@ -5691,7 +5691,7 @@ export const normaAct2: Act = {
                   "word": "intento",
                   "lemma": "intento",
                   "pos": "adjective",
-                  "meaning": "intent on, concentrating on, busy at"
+                  "meaning": "attempt"
                 }
               ]
             }
@@ -7537,7 +7537,7 @@ export const normaAct2: Act = {
                   "word": "Nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "god"
                 }
               ]
             }
@@ -8311,7 +8311,7 @@ export const normaAct2: Act = {
                   "word": "Fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "up to"
                 },
                 {
                   "word": "al",
@@ -9473,7 +9473,7 @@ export const normaAct2: Act = {
                   "word": "ferir",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to strike"
                 },
                 {
                   "word": "deggio",
@@ -11690,7 +11690,7 @@ export const normaAct2: Act = {
                   "word": "ferire",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to wound"
                 }
               ]
             },
@@ -11739,7 +11739,7 @@ export const normaAct2: Act = {
                   "word": "ferire",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to wound"
                 }
               ]
             },
@@ -11948,7 +11948,7 @@ export const normaAct2: Act = {
                   "word": "terrore",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror, fright, dread"
+                  "meaning": "terror"
                 }
               ]
             },
@@ -12194,7 +12194,7 @@ export const normaAct2: Act = {
                   "word": "ferire",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to wound"
                 }
               ]
             }
@@ -12243,7 +12243,7 @@ export const normaAct2: Act = {
                   "word": "terrore",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror, fright, dread"
+                  "meaning": "terror"
                 }
               ]
             }
@@ -12336,7 +12336,7 @@ export const normaAct2: Act = {
                   "word": "ferire",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "to wound, to injure, to hurt"
+                  "meaning": "to wound"
                 }
               ]
             }
@@ -13853,7 +13853,7 @@ export const normaAct2: Act = {
                   "word": "nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "god"
                 },
                 {
                   "word": "un",
@@ -14153,7 +14153,7 @@ export const normaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "rinato",
@@ -14178,7 +14178,7 @@ export const normaAct2: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "desperate"
                 },
                 {
                   "word": "furente",
@@ -16297,7 +16297,7 @@ export const normaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "oh",
@@ -17392,7 +17392,7 @@ export const normaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

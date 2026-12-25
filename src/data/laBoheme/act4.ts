@@ -152,7 +152,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "Non",
@@ -943,7 +943,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             },
@@ -968,7 +968,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "morto",
@@ -992,7 +992,7 @@ export const laBohemeAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -1069,7 +1069,7 @@ export const laBohemeAct4: Act = {
                   "word": "pennel",
                   "lemma": "pennello",
                   "pos": "noun",
-                  "meaning": "paintbrush (shortened poetic form)"
+                  "meaning": "paintbrush (poetic)"
                 },
                 {
                   "word": "lavori",
@@ -1501,7 +1501,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "vil",
@@ -1562,7 +1562,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             }
@@ -5382,7 +5382,7 @@ export const laBohemeAct4: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -5419,7 +5419,7 @@ export const laBohemeAct4: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -8615,7 +8615,7 @@ export const laBohemeAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sempre",

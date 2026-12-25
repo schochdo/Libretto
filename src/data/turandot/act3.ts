@@ -121,7 +121,7 @@ export const turandotAct3: Act = {
                   "meaning": "sleep"
                 }
               ],
-              "grammarNote": "'None shall sleep! None shall sleep! You too, o Princess, in your cold room watch the stars that tremble with love and hope!' Calaf's glorious aria anticipating his dawn victory."
+              "grammarNote": "Calaf echoes Turandot's edict ('Let no one sleep!') in his aria anticipating his victory at dawn."
             }
           ]
         },
@@ -299,8 +299,7 @@ export const turandotAct3: Act = {
                   "pos": "verb",
                   "meaning": "sleep"
                 }
-              ],
-              "grammarNote": "'None shall sleep! None shall sleep! You too, o Princess, in your cold room watch the stars that tremble with love and hope!' Calaf's glorious aria anticipating his dawn victory."
+              ]
             },
             {
               "id": "a3_s1_c5_l2",
@@ -4520,7 +4519,7 @@ export const turandotAct3: Act = {
                   "meaning": "so"
                 }
               ],
-              "grammarNote": "'So much secret and unconfessed love, so great that these tortures are sweetness to me, because I make a gift of them to my Lord.' Liù explains why she will never reveal Calaf's name."
+              "grammarNote": "Liù declares that her secret love turns torture into a gift for Calaf, explaining why she will never reveal his name."
             },
             {
               "id": "a3_s2_c31_l2",
@@ -6462,7 +6461,7 @@ export const turandotAct3: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "come",
@@ -7244,7 +7243,7 @@ export const turandotAct3: Act = {
                   "word": "profanarmi",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "to profane, violate, desecrate (mi: me)"
+                  "meaning": "to profane me"
                 }
               ]
             }
@@ -7294,7 +7293,7 @@ export const turandotAct3: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 }
               ]
             }
@@ -7337,7 +7336,7 @@ export const turandotAct3: Act = {
                   "word": "menzogna",
                   "lemma": "menzogna",
                   "pos": "noun",
-                  "meaning": "lie, falsehood, fib"
+                  "meaning": "a lie"
                 }
               ]
             }
@@ -10153,7 +10152,7 @@ export const turandotAct3: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -10172,7 +10171,7 @@ export const turandotAct3: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "O",

@@ -82,7 +82,7 @@ export const donGiovanniAct1: Act = {
                   "word": "gradir",
                   "lemma": "gradire",
                   "pos": "verb",
-                  "meaning": "to accept  with pleasure, to welcome, to appreciate"
+                  "meaning": "to appreciate"
                 }
               ]
             },
@@ -4122,7 +4122,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -4553,7 +4553,7 @@ export const donGiovanniAct1: Act = {
                   "word": "purché",
                   "lemma": "purché",
                   "pos": "conjunction",
-                  "meaning": "provided , as long as, on condition that"
+                  "meaning": "as long as"
                 },
                 {
                   "word": "non",
@@ -5239,7 +5239,7 @@ export const donGiovanniAct1: Act = {
                   "word": "conquista",
                   "lemma": "conquista",
                   "pos": "noun",
-                  "meaning": "conquest, seizure, capture"
+                  "meaning": "conquest"
                 }
               ]
             },
@@ -9435,7 +9435,7 @@ export const donGiovanniAct1: Act = {
                   "word": "conquista",
                   "lemma": "conquista",
                   "pos": "noun",
-                  "meaning": "conquest, seizure, capture"
+                  "meaning": "conquest"
                 }
               ]
             },
@@ -9633,7 +9633,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Purché",
                   "lemma": "purché",
                   "pos": "conjunction",
-                  "meaning": "provided , as long as, on condition that"
+                  "meaning": "as long as"
                 },
                 {
                   "word": "porti",
@@ -9834,7 +9834,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -11082,7 +11082,7 @@ export const donGiovanniAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -12966,7 +12966,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Chino",
                   "lemma": "chino",
                   "pos": "adjective",
-                  "meaning": "lowered, bent, bowed"
+                  "meaning": "I bow"
                 },
                 {
                   "word": "il",
@@ -14509,7 +14509,7 @@ export const donGiovanniAct1: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry"
+                  "meaning": "to marry"
                 }
               ]
             }
@@ -15221,7 +15221,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -15457,7 +15457,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "consiglio",
@@ -15860,7 +15860,7 @@ export const donGiovanniAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "cuore",
@@ -16979,7 +16979,7 @@ export const donGiovanniAct1: Act = {
                   "word": "turbar",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "to disturb, to trouble, to haunt"
+                  "meaning": "to disturb"
                 },
                 {
                   "word": "del",
@@ -18503,7 +18503,7 @@ export const donGiovanniAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "caution"
                 }
               ]
             },
@@ -18583,7 +18583,7 @@ export const donGiovanniAct1: Act = {
                   "word": "palesar",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "to manifest, to express, tò make something public"
+                  "meaning": "to expose"
                 }
               ]
             }
@@ -20387,7 +20387,7 @@ export const donGiovanniAct1: Act = {
                   "word": "rinforzo",
                   "lemma": "rinforzo",
                   "pos": "noun",
-                  "meaning": "strengthening, stiffening, reinforcement"
+                  "meaning": "I redouble"
                 },
                 {
                   "word": "i",
@@ -20448,7 +20448,7 @@ export const donGiovanniAct1: Act = {
                   "word": "arditamente",
                   "lemma": "arditamente",
                   "pos": "adverb",
-                  "meaning": "boldly, courageously, daringly"
+                  "meaning": "boldly"
                 },
                 {
                   "word": "il",
@@ -25522,7 +25522,7 @@ export const donGiovanniAct1: Act = {
                   "word": "monsù",
                   "lemma": "monsù",
                   "pos": "noun",
-                  "meaning": "A title given to foreign  artists or high-ranking men during the 17th and 18th century."
+                  "meaning": "gentleman (French 'monsieur')"
                 },
                 {
                   "word": "cavaliero",
@@ -28816,7 +28816,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -28960,7 +28960,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

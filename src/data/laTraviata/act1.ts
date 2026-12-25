@@ -2408,7 +2408,7 @@ export const laTraviataAct1: Act = {
                   "meaning": "chalices"
                 }
               ],
-              "grammarNote": "The celebrated Brindisi (Drinking Song). 'Libiam' is the apocopated hortative subjunctive ('let us drink/sip'), and 'ne'' is the poetic contraction of 'nei' (in the / from the)."
+              "grammarNote": "In this Brindisi, 'Libiam' is a shortened 'let us drink' (libiamo) and 'ne'' is the poetic contraction of 'nei' (from the)."
             },
             {
               "id": "a1_s2_c35_l2",
@@ -2502,7 +2502,7 @@ export const laTraviataAct1: Act = {
                   "meaning": "pleasure"
                 }
               ],
-              "grammarNote": "Enjambment from the previous line: 'E la fuggevol ora s'inebri a voluttà' forms a complete optative clause: 'and may the fleeting hour intoxicate itself with pleasure!'"
+              "grammarNote": "Continues the previous line's wish clause: 'E la fuggevol ora s'inebri a voluttà' (may the fleeting hour grow drunk with pleasure)."
             },
             {
               "id": "a1_s2_c35_l5",
@@ -2621,7 +2621,7 @@ export const laTraviataAct1: Act = {
                   "meaning": "goes"
                 }
               ],
-              "grammarNote": "Syntactic enjambment: 'Poiché quell'occhio al core onnipotente va' ('For that eye strikes all-powerfully to the heart'). Alfredo looks directly into Violetta's eyes, declaring the irresistible power of her gaze."
+              "grammarNote": "Enjambment from the previous line: 'Poiché quell'occhio al core onnipotente va' (for that gaze strikes all-powerfully to the heart)."
             },
             {
               "id": "a1_s2_c35_l9",
@@ -2638,7 +2638,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "fra",
@@ -2713,7 +2713,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "fra",
@@ -2935,7 +2935,7 @@ export const laTraviataAct1: Act = {
                   "word": "rapido",
                   "lemma": "rapido",
                   "pos": "adjective",
-                  "meaning": "quick, fast, rapid"
+                  "meaning": "swift"
                 }
               ]
             },
@@ -3095,7 +3095,7 @@ export const laTraviataAct1: Act = {
                   "word": "fervido",
                   "lemma": "fervido",
                   "pos": "adjective",
-                  "meaning": "fervid, fervent, ardent"
+                  "meaning": "fervent"
                 }
               ]
             },
@@ -4652,7 +4652,7 @@ export const laTraviataAct1: Act = {
                   "word": "Tranne",
                   "lemma": "tranne",
                   "pos": "preposition",
-                  "meaning": "except, but, apart from"
+                  "meaning": "except"
                 },
                 {
                   "word": "sol",
@@ -4720,7 +4720,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "dimenticato",
@@ -5209,7 +5209,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5234,7 +5234,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ch",
@@ -5487,7 +5487,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5715,7 +5715,7 @@ export const laTraviataAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "dunque",
@@ -6955,7 +6955,7 @@ export const laTraviataAct1: Act = {
               "id": "a1_s5_c1_l10",
               "original": "Solinga ne' tumulti",
               "literal": "lonely in the tumults,",
-              "grammarNote": "A famous 4-verse enjambment: 'Ah, fors'è lui che l'anima solinga ne' tumulti godea sovente pingere de' suoi colori occulti' ('Ah, perhaps he is the one whom my soul, lonely in the bustle of worldly life, often took pleasure in painting in its secret colors').",
+              "grammarNote": "Part of a four-line enjambment describing Violetta's soul, lonely amid the bustle, delighting in painting him in its secret colors.",
               "tokens": [
                 {
                   "word": "Solinga",
@@ -7066,7 +7066,7 @@ export const laTraviataAct1: Act = {
                   "word": "vigile",
                   "lemma": "vigile",
                   "pos": "adjective",
-                  "meaning": "vigilant, watchful, alert"
+                  "meaning": "watchful"
                 }
               ]
             },
@@ -7074,7 +7074,7 @@ export const laTraviataAct1: Act = {
               "id": "a1_s5_c1_l14",
               "original": "All'egre soglie ascese,",
               "literal": "ascended to my sick threshold,",
-              "grammarNote": "'All'egre soglie' is poetic Italian from Latin 'aeger' (sick/ailing) and 'soglia' (threshold) — referring to Alfredo discreetly coming daily to inquire about Violetta when she was bedridden with tuberculosis.",
+              "grammarNote": "'Egre soglie' (sick threshold, from Latin 'aeger') recalls Alfredo's daily visits when Violetta was bedridden with illness.",
               "tokens": [
                 {
                   "word": "All",
@@ -7154,7 +7154,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -7179,7 +7179,7 @@ export const laTraviataAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ch",
@@ -7249,7 +7249,7 @@ export const laTraviataAct1: Act = {
               "id": "a1_s5_c1_l20",
               "original": "Croce e delizia al cor.",
               "literal": "cross and delight to the heart.",
-              "grammarNote": "'Croce e delizia al cor' (cross and delight to the heart) is Piave's defining oxymoron for love throughout La traviata: an ecstatic source of divine bliss that brings inescapable suffering and sacrifice.",
+              "grammarNote": "'Croce e delizia al cor' (cross and delight to the heart) is Piave's central oxymoron for love as both bliss and suffering.",
               "tokens": [
                 {
                   "word": "Croce",

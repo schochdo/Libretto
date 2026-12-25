@@ -2073,7 +2073,7 @@ export const donPasqualeAct2: Act = {
                   "word": "portamento",
                   "lemma": "portamento",
                   "pos": "noun",
-                  "meaning": "bearing, carriage, deportment"
+                  "meaning": "bearing"
                 }
               ]
             },
@@ -2209,7 +2209,7 @@ export const donPasqualeAct2: Act = {
                   "word": "portamento",
                   "lemma": "portamento",
                   "pos": "noun",
-                  "meaning": "bearing, carriage, deportment"
+                  "meaning": "bearing"
                 }
               ]
             },
@@ -5432,7 +5432,7 @@ export const donPasqualeAct2: Act = {
                   "word": "enti",
                   "lemma": "ente",
                   "pos": "particle",
-                  "meaning": "...senting (trailing legal syllable)"
+                  "meaning": "...senting (legal fragment)"
                 }
               ]
             }
@@ -6014,7 +6014,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ori",
                   "lemma": "oro",
                   "pos": "particle",
-                  "meaning": "...and out (trailing legal syllable)"
+                  "meaning": "...and out (legal fragment)"
                 }
               ]
             }
@@ -6416,7 +6416,7 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "it (si tratta di: it is a matter of)"
+                  "meaning": "it (si tratta di: it's about)"
                 },
                 {
                   "word": "tratta",
@@ -6675,7 +6675,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "mascalzoni",
@@ -6694,7 +6694,7 @@ export const donPasqualeAct2: Act = {
                   "word": "indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "io",
@@ -6952,7 +6952,7 @@ export const donPasqualeAct2: Act = {
                   "word": "malfattore",
                   "lemma": "malfattore",
                   "pos": "noun",
-                  "meaning": "wrongdoer, evildoer, malefactor"
+                  "meaning": "criminal"
                 }
               ]
             },
@@ -7503,7 +7503,7 @@ export const donPasqualeAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "conjunction",
-                  "meaning": "only (non hai che a: all you have to do)"
+                  "meaning": "only (non hai che a: just)"
                 },
                 {
                   "word": "a",
@@ -9727,7 +9727,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "per",
@@ -12627,7 +12627,7 @@ export const donPasqualeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "t",
@@ -12645,7 +12645,7 @@ export const donPasqualeAct2: Act = {
                   "word": "consigliato",
                   "lemma": "consigliato",
                   "pos": "adjective",
-                  "meaning": "recommended, suggested, advised"
+                  "meaning": "prompted"
                 }
               ]
             },
@@ -12821,7 +12821,7 @@ export const donPasqualeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "t",
@@ -12839,7 +12839,7 @@ export const donPasqualeAct2: Act = {
                   "word": "consigliato",
                   "lemma": "consigliato",
                   "pos": "adjective",
-                  "meaning": "recommended, suggested, advised"
+                  "meaning": "prompted"
                 }
               ]
             },

@@ -288,7 +288,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ex",
                   "lemma": "ex",
                   "pos": "preposition",
-                  "meaning": "from (Latin: ex cathedra)"
+                  "meaning": "from"
                 },
                 {
                   "word": "cathedra",
@@ -3861,7 +3861,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -4462,7 +4462,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "volentieri",
                   "lemma": "volentieri",
                   "pos": "adverb",
-                  "meaning": "willingly, gladly, with pleasure"
+                  "meaning": "gladly"
                 }
               ]
             },
@@ -8282,7 +8282,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "li",
@@ -8369,7 +8369,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "turbar",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "to disturb, to trouble, to haunt"
+                  "meaning": "to disturb"
                 }
               ]
             },
@@ -9108,7 +9108,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trionfar",
                   "lemma": "trionfare",
                   "pos": "verb",
-                  "meaning": "to triumph, to prevail, to win"
+                  "meaning": "to triumph"
                 }
               ]
             },
@@ -10278,7 +10278,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "viaggio",
@@ -10317,7 +10317,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "viaggio",
@@ -12315,7 +12315,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "desperate"
                 },
                 {
                   "word": "affetto",
@@ -12711,7 +12711,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "funesto",
@@ -13738,7 +13738,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sia",
@@ -14430,7 +14430,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "come",
@@ -16002,7 +16002,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Eccellente",
                   "lemma": "eccellente",
                   "pos": "adjective",
-                  "meaning": "excellent, superb, first-class"
+                  "meaning": "excellent"
                 },
                 {
                   "word": "è",
@@ -17527,7 +17527,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             },
@@ -18308,7 +18308,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -20464,7 +20464,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -20514,7 +20514,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "il",
@@ -20824,7 +20824,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "implorar",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "to implore, beg, plead"
+                  "meaning": "to implore"
                 },
                 {
                   "word": "pietade",
@@ -21490,7 +21490,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -23093,7 +23093,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -24222,7 +24222,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "a",
@@ -25303,7 +25303,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -25544,7 +25544,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "prudence"
                 }
               ]
             },
@@ -25627,7 +25627,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "prudence"
                 },
                 {
                   "word": "sola",
@@ -25639,7 +25639,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "cos'è",
@@ -25918,7 +25918,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "che",
@@ -26766,7 +26766,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Purché",
                   "lemma": "purché",
                   "pos": "conjunction",
-                  "meaning": "provided , as long as, on condition that"
+                  "meaning": "provided that"
                 },
                 {
                   "word": "tutto",
@@ -28011,7 +28011,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "desperate"
                 },
                 {
                   "word": "affetto",
@@ -28754,7 +28754,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "purtroppo",
                   "lemma": "purtroppo",
                   "pos": "adverb",
-                  "meaning": "unfortunately, regretfully, regrettably"
+                  "meaning": "unfortunately"
                 },
                 {
                   "word": "è",
@@ -30749,7 +30749,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "indole",
                   "lemma": "indole",
                   "pos": "noun",
-                  "meaning": "nature, disposition, character"
+                  "meaning": "nature"
                 }
               ]
             },
@@ -31404,7 +31404,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "celebre",
                   "lemma": "celebre",
                   "pos": "adjective",
-                  "meaning": "celebrated, famous, renowned"
+                  "meaning": "famous"
                 }
               ]
             },
@@ -33273,7 +33273,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

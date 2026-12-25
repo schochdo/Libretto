@@ -485,7 +485,7 @@ export const toscaAct1: Act = {
                   "word": "sbaglio",
                   "lemma": "sbaglio",
                   "pos": "noun",
-                  "meaning": "mistake, failure, goof"
+                  "meaning": "I'm wrong"
                 },
                 {
                   "word": "Il",
@@ -509,7 +509,7 @@ export const toscaAct1: Act = {
                   "word": "intatto",
                   "lemma": "intatto",
                   "pos": "adjective",
-                  "meaning": "intact, unbroken, whole"
+                  "meaning": "untouched"
                 }
               ]
             },
@@ -1344,7 +1344,7 @@ export const toscaAct1: Act = {
                   "meaning": "harmony"
                 }
               ],
-              "grammarNote": "'Concealed harmony of contrasting beauties!' Cavaradossi's celebrated opening aria comparing the blonde, blue-eyed Marchesa Attavanti in his painting with the dark-eyed beauty of his beloved Tosca."
+              "grammarNote": "Opening of Cavaradossi's aria comparing the blonde Marchesa Attavanti in his painting with the dark-eyed beauty of his beloved Tosca."
             },
             {
               "id": "a1_s3_c7_l5",
@@ -3447,7 +3447,7 @@ export const toscaAct1: Act = {
                   "word": "panier",
                   "lemma": "paniere",
                   "pos": "noun",
-                  "meaning": "basket (shortened poetic form)"
+                  "meaning": "basket (poetic)"
                 },
                 {
                   "word": "v",
@@ -5244,7 +5244,7 @@ export const toscaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -5976,7 +5976,7 @@ export const toscaAct1: Act = {
                   "word": "bisbiglio",
                   "lemma": "bisbiglio",
                   "pos": "noun",
-                  "meaning": "whisper, murmur, susurration"
+                  "meaning": "whispering"
                 }
               ]
             },
@@ -6610,7 +6610,7 @@ export const toscaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "soave",
@@ -7169,7 +7169,7 @@ export const toscaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -7506,7 +7506,7 @@ export const toscaAct1: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "a",
@@ -8503,7 +8503,7 @@ export const toscaAct1: Act = {
                   "word": "circospetto",
                   "lemma": "circospetto",
                   "pos": "adjective",
-                  "meaning": "circumspect, cautious, wary"
+                  "meaning": "cautious"
                 }
               ]
             },
@@ -8639,7 +8639,7 @@ export const toscaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -8677,7 +8677,7 @@ export const toscaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "di",
@@ -9006,7 +9006,7 @@ export const toscaAct1: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "a",
@@ -11670,7 +11670,7 @@ export const toscaAct1: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "indizio",
@@ -11707,7 +11707,7 @@ export const toscaAct1: Act = {
                   "word": "sbaglio",
                   "lemma": "sbaglio",
                   "pos": "noun",
-                  "meaning": "mistake, failure, goof"
+                  "meaning": "blunder"
                 }
               ]
             },
@@ -12293,7 +12293,7 @@ export const toscaAct1: Act = {
                   "word": "panier",
                   "lemma": "paniere",
                   "pos": "noun",
-                  "meaning": "basket (shortened poetic form)"
+                  "meaning": "basket (poetic)"
                 }
               ]
             }

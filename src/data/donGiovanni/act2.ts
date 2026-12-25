@@ -1405,7 +1405,7 @@ export const donGiovanniAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "natural",
@@ -4046,7 +4046,7 @@ export const donGiovanniAct2: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -4317,7 +4317,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -6162,7 +6162,7 @@ export const donGiovanniAct2: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "caution"
                 }
               ]
             },
@@ -7048,7 +7048,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sentite",
@@ -8076,7 +8076,7 @@ export const donGiovanniAct2: Act = {
                   "word": "mascalzon",
                   "lemma": "mascalzone",
                   "pos": "noun",
-                  "meaning": "rascal, scoundrel, rapscallion"
+                  "meaning": "rascal"
                 },
                 {
                   "word": "Ceffo",
@@ -9019,7 +9019,7 @@ export const donGiovanniAct2: Act = {
                   "word": "purché",
                   "lemma": "purché",
                   "pos": "conjunction",
-                  "meaning": "provided , as long as, on condition that"
+                  "meaning": "as long as"
                 },
                 {
                   "word": "tu",
@@ -15396,7 +15396,7 @@ export const donGiovanniAct2: Act = {
                   "word": "brillarmi",
                   "lemma": "brillare",
                   "pos": "verb",
-                  "meaning": "to shine, to glisten, to sparkle or twinkle"
+                  "meaning": "to glow in me"
                 },
                 {
                   "word": "il",
@@ -17602,7 +17602,7 @@ export const donGiovanniAct2: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -21503,7 +21503,7 @@ export const donGiovanniAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "vecchio",
@@ -22111,7 +22111,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -23359,7 +23359,7 @@ export const donGiovanniAct2: Act = {
                   "word": "conforme",
                   "lemma": "conforme",
                   "pos": "adjective",
-                  "meaning": "consistent, in keeping with, conformable"
+                  "meaning": "fitting"
                 },
                 {
                   "word": "al",
@@ -23706,7 +23706,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Eccellente",
                   "lemma": "eccellente",
                   "pos": "adjective",
-                  "meaning": "excellent, superb, first-class"
+                  "meaning": "excellent"
                 },
                 {
                   "word": "marzimino",
@@ -24181,7 +24181,7 @@ export const donGiovanniAct2: Act = {
                   "word": "eccellente",
                   "lemma": "eccellente",
                   "pos": "adjective",
-                  "meaning": "excellent, superb, first-class"
+                  "meaning": "excellent"
                 },
                 {
                   "word": "è",
@@ -24267,7 +24267,7 @@ export const donGiovanniAct2: Act = {
                   "word": "eccellente",
                   "lemma": "eccellente",
                   "pos": "adjective",
-                  "meaning": "excellent, superb, first-class"
+                  "meaning": "excellent"
                 },
                 {
                   "word": "è",
@@ -24387,7 +24387,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -24769,7 +24769,7 @@ export const donGiovanniAct2: Act = {
                   "word": "deridere",
                   "lemma": "deridere",
                   "pos": "verb",
-                  "meaning": "to mock, deride, scoff"
+                  "meaning": "to mock"
                 }
               ]
             },
@@ -24874,7 +24874,7 @@ export const donGiovanniAct2: Act = {
                   "word": "deridere",
                   "lemma": "deridere",
                   "pos": "verb",
-                  "meaning": "to mock, deride, scoff"
+                  "meaning": "to mock"
                 }
               ]
             },
@@ -25378,7 +25378,7 @@ export const donGiovanniAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "vino",
@@ -26636,7 +26636,7 @@ export const donGiovanniAct2: Act = {
                   "word": "mortale",
                   "lemma": "mortale",
                   "pos": "adjective",
-                  "meaning": "mortal, transitory, transient"
+                  "meaning": "mortal"
                 },
                 {
                   "word": "chi",
@@ -28303,7 +28303,7 @@ export const donGiovanniAct2: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "desperate"
                 }
               ]
             },
@@ -29391,7 +29391,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -29470,7 +29470,7 @@ export const donGiovanniAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

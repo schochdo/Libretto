@@ -1274,7 +1274,7 @@ export const toscaAct3: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "in despair"
                 }
               ]
             },
@@ -2076,7 +2076,7 @@ export const toscaAct3: Act = {
                   "word": "ghermir",
                   "lemma": "ghermire",
                   "pos": "verb",
-                  "meaning": "to grasp, to clasp, to clutch"
+                  "meaning": "to seize"
                 }
               ]
             },
@@ -2687,7 +2687,7 @@ export const toscaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "secure",
@@ -2965,7 +2965,7 @@ export const toscaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "prima",
@@ -3768,7 +3768,7 @@ export const toscaAct3: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -4747,7 +4747,7 @@ export const toscaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -4851,7 +4851,7 @@ export const toscaAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

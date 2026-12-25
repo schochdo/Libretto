@@ -1806,7 +1806,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -2451,7 +2451,7 @@ export const normaAct1: Act = {
                   "word": "fumar",
                   "lemma": "fumare",
                   "pos": "verb",
-                  "meaning": "to smoke (shortened poetic form)"
+                  "meaning": "to smoke (poetic)"
                 },
                 {
                   "word": "gl'incensi",
@@ -3752,7 +3752,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -4823,7 +4823,7 @@ export const normaAct1: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "until"
                 },
                 {
                   "word": "a",
@@ -5806,7 +5806,7 @@ export const normaAct1: Act = {
                   "meaning": "silver"
                 }
               ],
-              "grammarNote": "'Chaste goddess, who silvers these sacred ancient plants, turn to us your beautiful unclouded countenance.' Norma's immortal prayer to the moon goddess of the Druids."
+              "grammarNote": "Opening of Norma's prayer to the Druid moon goddess, asking her to turn her unclouded face down upon them."
             },
             {
               "id": "a1_s4_c6_l13",
@@ -5954,8 +5954,7 @@ export const normaAct1: Act = {
                   "pos": "verb",
                   "meaning": "silver"
                 }
-              ],
-              "grammarNote": "'Chaste goddess, who silvers these sacred ancient plants, turn to us your beautiful unclouded countenance.' Norma's immortal prayer to the moon goddess of the Druids."
+              ]
             },
             {
               "id": "a1_s4_c7_l2",
@@ -6882,7 +6881,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "primiero",
@@ -6995,8 +6994,7 @@ export const normaAct1: Act = {
                   "pos": "verb",
                   "meaning": "return"
                 }
-              ],
-              "grammarNote": "'Ah, return to me beautiful in the radiance of your first love.' Norma's cabaletta expressing her secret undying devotion to Pollione."
+              ]
             },
             {
               "id": "a1_s4_c12_l9",
@@ -8508,7 +8506,7 @@ export const normaAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "Deh",
@@ -8793,7 +8791,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -9804,7 +9802,7 @@ export const normaAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "più",
@@ -10621,7 +10619,7 @@ export const normaAct1: Act = {
                   "word": "ovunque",
                   "lemma": "ovunque",
                   "pos": "adverb",
-                  "meaning": "wherever, anywhere, everywhere"
+                  "meaning": "everywhere"
                 },
                 {
                   "word": "al",
@@ -10725,7 +10723,7 @@ export const normaAct1: Act = {
                   "word": "impresso",
                   "lemma": "impresso",
                   "pos": "adjective",
-                  "meaning": "impressed, stamped, imprinted"
+                  "meaning": "imprinted"
                 }
               ]
             },
@@ -11656,7 +11654,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "tuo",
@@ -15895,7 +15893,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -16517,7 +16515,7 @@ export const normaAct1: Act = {
                   "word": "malfattor",
                   "lemma": "malfattore",
                   "pos": "noun",
-                  "meaning": "wrongdoer, evildoer, malefactor"
+                  "meaning": "wrongdoer"
                 },
                 {
                   "word": "tu",
@@ -18541,7 +18539,7 @@ export const normaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",

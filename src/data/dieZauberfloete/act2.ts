@@ -53,7 +53,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Weisheitstempel",
                   "lemma": "Weisheitstempel",
                   "pos": "noun",
-                  "meaning": "temple of wisdom (compound: Weisheit + Tempel)"
+                  "meaning": "temple of wisdom"
                 },
                 {
                   "word": "eingeweihten",
@@ -89,7 +89,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Osiris und Isis",
                   "lemma": "Osiris und Isis",
                   "pos": "noun",
-                  "meaning": "Osiris and Isis (Egyptian deities revered in Masonic-Enlightenment lore)"
+                  "meaning": "Osiris and Isis (Egyptian deities)"
                 }
               ],
               "grammarNote": "Schikaneder writes 'der großen Göttin Osiris und Isis', coupling Isis with consort Osiris in an elevated Masonic-Egyptian invocation."
@@ -465,7 +465,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Tugendhaften",
                   "lemma": "Tugendhafte",
                   "pos": "noun",
-                  "meaning": "virtuous one [Tamino] (adjective used as a noun)"
+                  "meaning": "virtuous one (Tamino)"
                 },
                 {
                   "word": "bewachen",
@@ -1019,7 +1019,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "schweren Kunst",
                   "lemma": "Kunst",
                   "pos": "noun",
-                  "meaning": "arduous art (the Royal Craft of Freemasonry)"
+                  "meaning": "difficult art (Freemasonry)"
                 },
                 {
                   "word": "besitzen",
@@ -2687,7 +2687,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dirs",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "to you it (contraction: dir + es)"
+                  "meaning": "to you it"
                 },
                 {
                   "word": "schon",
@@ -2750,7 +2750,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ists",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "is it (contraction: ist + es)"
+                  "meaning": "is it"
                 }
               ]
             }
@@ -2790,7 +2790,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "well"
                 }
               ],
-              "grammarNote": "'Mir wird nicht wohl bei der Sache' is an idiom meaning 'I don't feel good about this' or 'I have an uneasy feeling about this' (literally: 'To me it becomes not well at the matter')."
+              "grammarNote": "'Mir wird nicht wohl bei der Sache' is an idiom meaning 'I have a bad feeling about this' (literally 'to me it becomes unwell')."
             }
           ]
         },
@@ -2870,7 +2870,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "läufts mir",
                   "lemma": "laufen",
                   "pos": "verb",
-                  "meaning": "it runs down my (contraction: läuft + es)"
+                  "meaning": "it runs down my"
                 },
                 {
                   "word": "über",
@@ -3721,7 +3721,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "no wisdom at all"
                 }
               ],
-              "grammarNote": "'Etwas ist meine Sache nicht' means 'Something is not my thing / not for me'. 'Im Grunde' is an idiom meaning 'deep down' or 'at bottom' (literally: 'in the ground/foundation')."
+              "grammarNote": "'Meine Sache nicht' means 'not my thing,' and 'im Grunde' (literally 'in the ground') means 'deep down' or 'honestly'."
             },
             {
               "id": "a2_s2_c28_l2",
@@ -3780,7 +3780,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schlaf, Speise und Trank",
                   "lemma": "Speise",
                   "pos": "noun",
-                  "meaning": "sleep, food and drink (elemental bodily needs)"
+                  "meaning": "sleep, food and drink"
                 },
                 {
                   "word": "begnügt",
@@ -4196,7 +4196,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ganz gleich wäre",
                   "lemma": "gleich",
                   "pos": "adjective",
-                  "meaning": "were completely alike (feathered appearance)"
+                  "meaning": "were completely alike"
                 }
               ],
               "grammarNote": "The Second Priest reveals that Sarastro has already prepared a feather-clad mate (Papagena) matching Papageno."
@@ -4954,7 +4954,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "manch weiser Mann",
                   "lemma": "Mann",
                   "pos": "noun",
-                  "meaning": "many a wise man (uninflected 'manch' + weak adjective)"
+                  "meaning": "many a wise man"
                 },
                 {
                   "word": "ließ",
@@ -6699,7 +6699,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Weibersinn",
                   "lemma": "Weibersinn",
                   "pos": "noun",
-                  "meaning": "woman's fickle disposition (Weib + Sinn)"
+                  "meaning": "woman's mind"
                 }
               ]
             },
@@ -8645,7 +8645,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "was transplanted"
                 }
               ],
-              "grammarNote": "Historical dialect note: 'sich in etwas vergasen' is archaic 18th-century Viennese German meaning 'to delight in / find amusement in something' (cognate with modern dialect 'Vergnügen / Gspusi'), with no modern chemical connotations."
+              "grammarNote": "'Sich in etwas vergasen' is archaic Viennese German meaning 'to delight in' (unrelated to modern 'gas')."
             },
             {
               "id": "a2_s4_c3_l2",
@@ -8802,7 +8802,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "um meinen Verstand",
                   "lemma": "Verstand",
                   "pos": "idiom",
-                  "meaning": "out of my mind (with bringen: drive mad)"
+                  "meaning": "out of my mind"
                 },
                 {
                   "word": "mich",
@@ -9015,7 +9015,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "um die Liebe",
                   "lemma": "Liebe",
                   "pos": "idiom",
-                  "meaning": "with regard to love (es ist eine Sache um = it's a funny business with)"
+                  "meaning": "with love (es ist eine Sache um)"
                 },
                 {
                   "word": "Ein",
@@ -9039,7 +9039,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ließe sich entschuldigen",
                   "lemma": "entschuldigen",
                   "pos": "verb",
-                  "meaning": "could be excused (passive modal reflexive)"
+                  "meaning": "could be excused"
                 }
               ],
               "grammarNote": "Monostatos rationalizes stealing a kiss from the sleeping Pamina right before his aria 'Alles fühlt der Liebe Freuden'."
@@ -9165,7 +9165,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ein Schwarzer",
                   "lemma": "schwarz",
                   "pos": "noun",
-                  "meaning": "a black man (adjective used as a noun)"
+                  "meaning": "a Black man"
                 },
                 {
                   "word": "häßlich",
@@ -10248,7 +10248,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "gieng",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "went (archaic spelling: ging)"
+                  "meaning": "went"
                 },
                 {
                   "word": "meine",
@@ -10356,7 +10356,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "upon his breast"
                 }
               ],
-              "grammarNote": "Crucial dramaturgical exposition: Pamina's father voluntarily bequeathed the sovereign talisman (the sevenfold sun-circle) to Sarastro's brotherhood, stripping the Queen of political dominion."
+              "grammarNote": "Key plot exposition: Pamina's father freely gave the sevenfold sun-disk to Sarastro's brotherhood, stripping the Queen of power."
             }
           ]
         },
@@ -10469,7 +10469,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "so ich allein besaß",
                   "lemma": "besitzen",
                   "pos": "verb",
-                  "meaning": "that I alone possessed (relative particle 'so')"
+                  "meaning": "that I alone possessed"
                 },
                 {
                   "word": "sind",
@@ -10560,7 +10560,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "ihm in die Rede",
                   "lemma": "Rede",
                   "pos": "idiom",
-                  "meaning": "interrupted him (with fiel: fell into his speech)"
+                  "meaning": "interrupted him"
                 },
                 {
                   "word": "ist",
@@ -11524,7 +11524,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wirst ihn todten",
                   "lemma": "töten",
                   "pos": "verb",
-                  "meaning": "will kill him [Sarastro] (archaic spelling: todten)"
+                  "meaning": "will kill him [Sarastro]"
                 },
                 {
                   "word": "und",
@@ -12103,7 +12103,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "just what I needed"
                 }
               ],
-              "grammarNote": "'Das ist Salz in meine Suppe' is a colorful German culinary idiom meaning 'That's just what I needed' or 'just what the doctor ordered' (literally: 'That is salt in my soup'). Monostatos is gleeful because overhearing the Queen's plot gives him the upper hand."
+              "grammarNote": "'Das ist Salz in meine Suppe' (salt in my soup) is an idiom meaning 'just what I needed,' showing Monostatos's glee."
             }
           ]
         },
@@ -12299,7 +12299,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "murder plot"
                 }
               ],
-              "grammarNote": "Historical context: Monostatos's lines reflect 18th-century theatrical tropes of the Moorish villain; Schikaneder plays upon the symbolic dichotomy of exterior color versus interior darkness."
+              "grammarNote": "Monostatos's lines reflect 18th-century theatrical tropes pairing exterior darkness with villainy."
             }
           ]
         },
@@ -12506,7 +12506,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wasser",
                   "lemma": "Wasser",
                   "pos": "noun",
-                  "meaning": "water (the water trial of initiation)"
+                  "meaning": "water (trial of initiation)"
                 },
                 {
                   "word": "das",
@@ -13272,7 +13272,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "weis",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "know (18th-century spelling: weis)"
+                  "meaning": "know"
                 },
                 {
                   "word": "nur",
@@ -13353,7 +13353,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "is"
                 }
               ],
-              "grammarNote": "Historical context: Sarastro employs the traditional 18th-century moral-allegorical trope equating moral darkness with external color, a commonplace of Enlightenment theater that is unbowdlerized here."
+              "grammarNote": "Sarastro invokes an 18th-century theatrical trope equating external appearance with moral darkness, left unedited here."
             }
           ]
         },
@@ -13971,7 +13971,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "denn",
                   "lemma": "dann",
                   "pos": "adverb",
-                  "meaning": "then (archaic 18th-century spelling: denn for dann)"
+                  "meaning": "then"
                 },
                 {
                   "word": "bist",
@@ -14096,7 +14096,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "kennt man",
                   "lemma": "kennen",
                   "pos": "verb",
-                  "meaning": "one knows (with nicht: is unknown)"
+                  "meaning": "one knows"
                 },
                 {
                   "word": "die",
@@ -16525,7 +16525,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Mal",
                   "lemma": "Mal",
                   "pos": "noun",
-                  "meaning": "time (ein Mal: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "uns",
@@ -16750,7 +16750,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "blow on (comic pun)"
                 }
               ],
-              "grammarNote": "Viennese theatrical comic pun: Papageno humorously contrasts Tamino's flute playing ('auf der Flöte blasen') with his own ravenous stuffing of food ('Brocken blasen')."
+              "grammarNote": "Viennese comic pun contrasting Tamino's flute playing ('auf der Flöte blasen') with Papageno's blowing on hot bites ('Brocken blasen')."
             },
             {
               "id": "a2_s8_c2_l2",
@@ -17816,7 +17816,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "zurück",
                   "lemma": "zurückkommen",
                   "pos": "particle",
-                  "meaning": "back (separable prefix of zurückkommen: return)"
+                  "meaning": "back"
                 }
               ]
             },
@@ -18206,7 +18206,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Der Stärkere",
                   "lemma": "stark",
                   "pos": "noun",
-                  "meaning": "the stronger one (nominalized comparative adjective)"
+                  "meaning": "the stronger one"
                 },
                 {
                   "word": "bleibt",
@@ -18473,7 +18473,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "die Herrn Löwen",
                   "lemma": "Löwe",
                   "pos": "noun",
-                  "meaning": "the gentlemen lions (humorous polite address)"
+                  "meaning": "the gentleman lions"
                 },
                 {
                   "word": "machen",
@@ -19788,7 +19788,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "warten",
                   "lemma": "warten",
                   "pos": "verb",
-                  "meaning": "await (archaic syntax: jemandes warten = to await someone)"
+                  "meaning": "await"
                 },
                 {
                   "word": "tödliche Gefahren",
@@ -19865,7 +19865,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "warten",
                   "lemma": "warten",
                   "pos": "verb",
-                  "meaning": "await (archaic syntax: jemandes warten = to await someone)"
+                  "meaning": "await"
                 },
                 {
                   "word": "tödliche",
@@ -19991,7 +19991,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "wirst",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "you will (with gehen: will go)"
+                  "meaning": "you will"
                 },
                 {
                   "word": "dem",
@@ -21610,7 +21610,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Schon",
                   "lemma": "schon",
                   "pos": "adverb",
-                  "meaning": "right enough (in 'schon recht': serves me right)"
+                  "meaning": "serves me right (schon recht)"
                 }
               ],
               "grammarNote": "Colloquial topic-drop: elision of subject pronoun 'ich' before 'Muß'. Idiomatic self-blame: 'Schon recht!'."
@@ -21746,7 +21746,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "experience"
                 }
               ],
-              "grammarNote": "Masonic distinction: the worldly man (Papageno) is spared suffering, but permanently excluded from the supreme illumination ('das himmlische Vergnügen der Eingeweihten')."
+              "grammarNote": "Masonic contrast: worldly Papageno avoids suffering but is excluded from the initiates' supreme joy."
             }
           ]
         },
@@ -22175,7 +22175,7 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "then (in questions)"
                 }
               ],
-              "grammarNote": "'Ganz toll ums Herz werden' is an idiom meaning 'to feel all dizzy / lightheaded / fluttery around the heart' (literally: 'it becomes quite mad around the heart')."
+              "grammarNote": "'Mir wird ganz wunderlich ums Herz' is an idiom meaning 'I'm getting the strangest fluttery feeling in my heart.'"
             }
           ]
         },
@@ -22324,7 +22324,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Trinken und Essen",
                   "lemma": "Trinken",
                   "pos": "noun",
-                  "meaning": "eating and drinking (substantivized infinitives)"
+                  "meaning": "food and drink"
                 }
               ],
               "grammarNote": "Impersonal/dative construction: 'etwas schmeckt mir' = I enjoy the taste of something."
@@ -23834,7 +23834,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Pa – Pa – Papagena",
                   "lemma": "Papagena",
                   "pos": "noun",
-                  "meaning": "Papagena (stuttering exclamation of joy)"
+                  "meaning": "Papagena (stuttering with joy)"
                 }
               ],
               "grammarNote": "The iconic staccato stutter 'Pa-Pa-Papagena', anticipating their climactic reunion duet in the Finale."
@@ -24887,7 +24887,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "vermählet sein",
                   "lemma": "vermählen",
                   "pos": "verb",
-                  "meaning": "be united in marriage (stative passive)"
+                  "meaning": "be married"
                 }
               ]
             }
@@ -25137,7 +25137,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dies gab",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "this gave (fronted object triggering inversion)"
+                  "meaning": "this gave"
                 },
                 {
                   "word": "meine",
@@ -26160,7 +26160,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "brennen",
                   "lemma": "brennen",
                   "pos": "verb",
-                  "meaning": "burn (with von: burn with)"
+                  "meaning": "burn"
                 }
               ]
             },
@@ -26346,7 +26346,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Wasser",
                   "lemma": "Wasser",
                   "pos": "noun",
-                  "meaning": "water (the water trial of initiation)"
+                  "meaning": "water (trial of initiation)"
                 },
                 {
                   "word": "Luft",
@@ -27778,7 +27778,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "dräu'n",
                   "lemma": "drohen",
                   "pos": "verb",
-                  "meaning": "threaten (archaic poetic variant of drohen)"
+                  "meaning": "threaten (archaic drohen)"
                 }
               ]
             }
@@ -29186,7 +29186,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Herzenskämmerlein",
                   "lemma": "Kämmerlein",
                   "pos": "noun",
-                  "meaning": "little chamber of the heart (diminutive)"
+                  "meaning": "little chamber of the heart"
                 }
               ]
             },
@@ -30510,7 +30510,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "lasse",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let (imperative, with klingen: let ring)"
+                  "meaning": "let"
                 },
                 {
                   "word": "deine",

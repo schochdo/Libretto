@@ -708,7 +708,7 @@ export const trovatoreAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "Conte",
@@ -1046,7 +1046,7 @@ export const trovatoreAct1: Act = {
                   "word": "maliarda",
                   "lemma": "maliarda",
                   "pos": "noun",
-                  "meaning": "sorceress, witch, enchantress"
+                  "meaning": "sorceress"
                 }
               ]
             },
@@ -1988,7 +1988,7 @@ export const trovatoreAct1: Act = {
                   "word": "sito",
                   "lemma": "sito",
                   "pos": "adjective",
-                  "meaning": "situated, located, lying"
+                  "meaning": "spot"
                 },
                 {
                   "word": "istesso",
@@ -3081,7 +3081,7 @@ export const trovatoreAct1: Act = {
                   "word": "veduta",
                   "lemma": "veduta",
                   "pos": "noun",
-                  "meaning": "view, vista, panorama"
+                  "meaning": "seen"
                 }
               ]
             }
@@ -3161,7 +3161,7 @@ export const trovatoreAct1: Act = {
                   "word": "corvo",
                   "lemma": "corvo",
                   "pos": "noun",
-                  "meaning": "raven, crow, rook"
+                  "meaning": "raven"
                 },
                 {
                   "word": "tal'altra",
@@ -3475,7 +3475,7 @@ export const trovatoreAct1: Act = {
                   "word": "lucente",
                   "lemma": "lucente",
                   "pos": "adjective",
-                  "meaning": "shining, bright, brilliant"
+                  "meaning": "gleaming"
                 },
                 {
                   "word": "guardava",
@@ -5415,7 +5415,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -5471,7 +5471,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -6752,7 +6752,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "tra",
@@ -7139,7 +7139,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -8051,7 +8051,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sprezzato",
@@ -8754,7 +8754,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "t",
@@ -8785,7 +8785,7 @@ export const trovatoreAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "fu",

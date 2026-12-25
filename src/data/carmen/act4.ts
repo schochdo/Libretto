@@ -3339,7 +3339,7 @@ export const carmenAct4: Act = {
                   "word": "plaît",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "pleases (s'il vous plaît: please)"
+                  "meaning": "pleases"
                 }
               ]
             }
@@ -5428,7 +5428,7 @@ export const carmenAct4: Act = {
                   "word": "plaire",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "to please (s'il vous plaît: please)"
+                  "meaning": "to please"
                 }
               ]
             },
@@ -7117,7 +7117,7 @@ export const carmenAct4: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "démon",

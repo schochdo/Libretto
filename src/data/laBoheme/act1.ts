@@ -221,7 +221,7 @@ export const laBohemeAct1: Act = {
                   "word": "fumar",
                   "lemma": "fumare",
                   "pos": "verb",
-                  "meaning": "to smoke (shortened poetic form)"
+                  "meaning": "to smoke (poetic)"
                 },
                 {
                   "word": "dai",
@@ -2555,7 +2555,7 @@ export const laBohemeAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -6865,7 +6865,7 @@ export const laBohemeAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "gusto",
@@ -12245,7 +12245,7 @@ export const laBohemeAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "di",
@@ -13985,7 +13985,7 @@ export const laBohemeAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -14031,7 +14031,7 @@ export const laBohemeAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -14700,7 +14700,7 @@ export const laBohemeAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

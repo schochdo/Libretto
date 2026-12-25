@@ -326,7 +326,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -426,7 +426,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -591,7 +591,7 @@ export const laBohemeAct3: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -1105,7 +1105,7 @@ export const laBohemeAct3: Act = {
                   "word": "panier",
                   "lemma": "paniere",
                   "pos": "noun",
-                  "meaning": "basket (shortened poetic form)"
+                  "meaning": "basket (poetic)"
                 }
               ]
             }
@@ -1565,7 +1565,7 @@ export const laBohemeAct3: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "Marcello",
@@ -2366,7 +2366,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -3539,7 +3539,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "tetro",
@@ -3904,7 +3904,7 @@ export const laBohemeAct3: Act = {
                   "word": "triglia",
                   "lemma": "triglia",
                   "pos": "noun",
-                  "meaning": "mullet (occhio di triglia: sheep's eyes)"
+                  "meaning": "mullet (in idiom: sheep's eyes)"
                 }
               ]
             },
@@ -6207,7 +6207,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -6364,7 +6364,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -7383,7 +7383,7 @@ export const laBohemeAct3: Act = {
                   "word": "feste",
                   "lemma": "feste",
                   "pos": "noun",
-                  "meaning": "feasts (acconciare per le feste: punish)"
+                  "meaning": "feasts"
                 }
               ]
             },
@@ -7934,7 +7934,7 @@ export const laBohemeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "con",

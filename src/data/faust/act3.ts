@@ -376,7 +376,7 @@ export const faustAct3: Act = {
                   "word": "sorcier",
                   "lemma": "sorcier",
                   "pos": "noun",
-                  "meaning": "sorcerer, magician, warlock"
+                  "meaning": "sorcerer"
                 },
                 {
                   "word": "que",
@@ -2190,7 +2190,7 @@ export const faustAct3: Act = {
                   "word": "scrupule",
                   "lemma": "scrupule",
                   "pos": "noun",
-                  "meaning": "scruple, compunction, qualm"
+                  "meaning": "scruple"
                 },
                 {
                   "word": "vous",
@@ -8441,7 +8441,7 @@ export const faustAct3: Act = {
                   "word": "tort",
                   "lemma": "tort",
                   "pos": "noun",
-                  "meaning": "wrong (avoir tort: to be wrong)"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "de",
@@ -9983,7 +9983,7 @@ export const faustAct3: Act = {
                   "word": "promptement",
                   "lemma": "promptement",
                   "pos": "adverb",
-                  "meaning": "promptly, shortly, quickly"
+                  "meaning": "promptly"
                 },
                 {
                   "word": "les",
@@ -11808,7 +11808,7 @@ export const faustAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             },
@@ -12542,7 +12542,7 @@ export const faustAct3: Act = {
                   "word": "Félicité",
                   "lemma": "félicité",
                   "pos": "noun",
-                  "meaning": "bliss, happiness, felicity"
+                  "meaning": "bliss"
                 },
                 {
                   "word": "du",
@@ -12678,7 +12678,7 @@ export const faustAct3: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "docteur",
@@ -13420,13 +13420,13 @@ export const faustAct3: Act = {
                   "word": "Hein",
                   "lemma": "hein",
                   "pos": "interjection",
-                  "meaning": "huh, hey, eh"
+                  "meaning": "well"
                 },
                 {
                   "word": "hein",
                   "lemma": "hein",
                   "pos": "interjection",
-                  "meaning": "huh, hey, eh"
+                  "meaning": "well"
                 }
               ]
             }

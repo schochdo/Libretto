@@ -2310,7 +2310,7 @@ export const carmenAct3: Act = {
                   "word": "plaît",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "pleases (s'il vous plaît: please)"
+                  "meaning": "pleases"
                 }
               ]
             }
@@ -3479,7 +3479,7 @@ export const carmenAct3: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "dans",
@@ -5380,7 +5380,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             },
@@ -5589,7 +5589,7 @@ export const carmenAct3: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "la",
@@ -6493,7 +6493,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "Dancaïre",
@@ -7265,7 +7265,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "Dancaïre",
@@ -7381,7 +7381,7 @@ export const carmenAct3: Act = {
                   "word": "plaire",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "to please (s'il vous plaît: please)"
+                  "meaning": "to please"
                 }
               ]
             },
@@ -7774,7 +7774,7 @@ export const carmenAct3: Act = {
                   "word": "plaire",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "to please (s'il vous plaît: please)"
+                  "meaning": "to please"
                 }
               ]
             },
@@ -7958,7 +7958,7 @@ export const carmenAct3: Act = {
                   "word": "plaire",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "to please (s'il vous plaît: please)"
+                  "meaning": "to please"
                 }
               ]
             },
@@ -9848,7 +9848,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "je",
@@ -11689,7 +11689,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "j",
@@ -11707,7 +11707,7 @@ export const carmenAct3: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             }
@@ -13077,7 +13077,7 @@ export const carmenAct3: Act = {
                   "word": "navaja",
                   "lemma": "navaja",
                   "pos": "noun",
-                  "meaning": "navaja (Spanish folding clasp knife)"
+                  "meaning": "navaja (Spanish folding knife)"
                 }
               ]
             },
@@ -13852,7 +13852,7 @@ export const carmenAct3: Act = {
                   "word": "vaut",
                   "lemma": "valoir",
                   "pos": "verb",
-                  "meaning": "is worth (vaut mieux: is better)"
+                  "meaning": "is worth"
                 },
                 {
                   "word": "rien",
@@ -16192,7 +16192,7 @@ export const carmenAct3: Act = {
                   "word": "Va-t",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes (va-t-en: go away)"
+                  "meaning": "goes"
                 },
                 {
                   "word": "en",
@@ -16259,7 +16259,7 @@ export const carmenAct3: Act = {
                   "word": "vaut",
                   "lemma": "valoir",
                   "pos": "verb",
-                  "meaning": "is worth (vaut mieux: is better)"
+                  "meaning": "is worth"
                 },
                 {
                   "word": "rien",

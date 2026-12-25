@@ -3254,7 +3254,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "vorbei",
                   "lemma": "vorbeiziehen",
                   "pos": "verb",
-                  "meaning": "passes by (separable: vorbei ... zieht)"
+                  "meaning": "passes by"
                 },
                 {
                   "word": "dir",
@@ -4318,7 +4318,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "hör",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "hear (inversion: when I hear)"
+                  "meaning": "hear"
                 },
                 {
                   "word": "ich",
@@ -5302,7 +5302,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "ihn",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "her (gramm. 'der Engel' = Elisabeth)"
+                  "meaning": "her (masc. for der Engel)"
                 },
                 {
                   "word": "wollt'ich",
@@ -5384,7 +5384,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "ihm",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "her (gramm. 'dem Engel' = Elisabeth)"
+                  "meaning": "her (masc. for dem Engel)"
                 },
                 {
                   "word": "die",
@@ -5428,7 +5428,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "she (grammatically matching 'der Engel')"
+                  "meaning": "she (masc. for der Engel)"
                 },
                 {
                   "word": "mir",
@@ -9967,8 +9967,7 @@ export const tannhaeuserAct3: Act = {
                   "pos": "noun",
                   "meaning": "Elizabeth"
                 }
-              ],
-              "grammarNote": "The climactic invocation of Elisabeth's name that instantly dispels the Venusberg."
+              ]
             }
           ]
         },
@@ -10841,7 +10840,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "der",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "who (relative pronoun referring to 'ihm')"
+                  "meaning": "who"
                 },
                 {
                   "word": "durch dies Wunder",

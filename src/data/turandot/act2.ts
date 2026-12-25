@@ -3762,7 +3762,7 @@ export const turandotAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -3891,7 +3891,7 @@ export const turandotAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -6077,7 +6077,7 @@ export const turandotAct2: Act = {
                   "meaning": "this"
                 }
               ],
-              "grammarNote": "'People of Peking! The law is this: Turandot the Pure shall be the bride of him of royal blood who solves the three riddles she proposes.' The Mandarin proclaims the deadly royal decree."
+              "grammarNote": "The Mandarin repeats the royal decree that Turandot will wed only a prince who solves her three deadly riddles."
             },
             {
               "id": "a2_s1_c28_l2",
@@ -6485,7 +6485,7 @@ export const turandotAct2: Act = {
                   "meaning": "a thousand"
                 }
               ],
-              "grammarNote": "'In this palace, thousands of years ago, a desperate cry rang out!' Turandot recounts the rape and murder of her ancestor Princess Lo-u-Ling, vowing that no man shall ever possess her."
+              "grammarNote": "Turandot's aria recounting the ancient violation and murder of her ancestor Lo-u-Ling, vowing that no man will ever possess her."
             },
             {
               "id": "a2_s2_c1_l2",
@@ -7555,7 +7555,7 @@ export const turandotAct2: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "mi",
@@ -9796,7 +9796,7 @@ export const turandotAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -10865,7 +10865,7 @@ export const turandotAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -11471,7 +11471,7 @@ export const turandotAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },

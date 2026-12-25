@@ -1693,7 +1693,7 @@ export const faustAct4: Act = {
                   "word": "tort",
                   "lemma": "tort",
                   "pos": "noun",
-                  "meaning": "wrong (avoir tort: to be wrong)"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "Siebel",
@@ -2630,7 +2630,7 @@ export const faustAct4: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             }
@@ -3998,7 +3998,7 @@ export const faustAct4: Act = {
                   "word": "feras",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "will do (faire raison: drink a toast)"
+                  "meaning": "will do"
                 },
                 {
                   "word": "raison",
@@ -4444,7 +4444,7 @@ export const faustAct4: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             },
@@ -4836,7 +4836,7 @@ export const faustAct4: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "du",
@@ -6090,7 +6090,7 @@ export const faustAct4: Act = {
                   "word": "grâce",
                   "lemma": "grâce",
                   "pos": "noun",
-                  "meaning": "mercy (faire grâce: spare)"
+                  "meaning": "mercy"
                 }
               ]
             },

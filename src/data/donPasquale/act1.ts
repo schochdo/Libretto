@@ -3165,7 +3165,7 @@ export const donPasqualeAct1: Act = {
                   "word": "son",
                   "lemma": "son",
                   "pos": "verb",
-                  "meaning": "ago (or son due mesi: two months ago)"
+                  "meaning": "ago (or son due mesi)"
                 },
                 {
                   "word": "due",
@@ -6409,7 +6409,7 @@ export const donPasqualeAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "conquiso",
@@ -7084,7 +7084,7 @@ export const donPasqualeAct1: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "mark (stare al segno: keep in bounds)"
+                  "meaning": "mark"
                 }
               ]
             },
@@ -7973,7 +7973,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "m",
@@ -8072,7 +8072,7 @@ export const donPasqualeAct1: Act = {
                   "word": "prima",
                   "lemma": "prima",
                   "pos": "adverb",
-                  "meaning": "soon (quanto prima: as soon as possible)"
+                  "meaning": "soon (as soon as possible)"
                 },
                 {
                   "word": "l",
@@ -8368,7 +8368,7 @@ export const donPasqualeAct1: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "on (mettere a parte: let in on)"
+                  "meaning": "on"
                 },
                 {
                   "word": "ed",

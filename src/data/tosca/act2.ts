@@ -46,7 +46,7 @@ export const toscaAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "falco",
@@ -729,7 +729,7 @@ export const toscaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "del",
@@ -766,7 +766,7 @@ export const toscaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "del",
@@ -919,7 +919,7 @@ export const toscaAct2: Act = {
                   "word": "conquista",
                   "lemma": "conquista",
                   "pos": "noun",
-                  "meaning": "conquest, seizure, capture"
+                  "meaning": "conquest"
                 },
                 {
                   "word": "violenta",
@@ -1470,7 +1470,7 @@ export const toscaAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "punto",
@@ -2606,7 +2606,7 @@ export const toscaAct2: Act = {
                   "word": "inno",
                   "lemma": "inno",
                   "pos": "noun",
-                  "meaning": "hymn, song, anthem"
+                  "meaning": "hymn"
                 },
                 {
                   "word": "voli",
@@ -2736,7 +2736,7 @@ export const toscaAct2: Act = {
                   "word": "inno",
                   "lemma": "inno",
                   "pos": "noun",
-                  "meaning": "hymn, song, anthem"
+                  "meaning": "hymn"
                 },
                 {
                   "word": "di",
@@ -3538,7 +3538,7 @@ export const toscaAct2: Act = {
                   "word": "Menzogna",
                   "lemma": "menzogna",
                   "pos": "noun",
-                  "meaning": "lie, falsehood, fib"
+                  "meaning": "a lie"
                 }
               ]
             }
@@ -5577,7 +5577,7 @@ export const toscaAct2: Act = {
                   "word": "abbreviargli",
                   "lemma": "abbreviare",
                   "pos": "verb",
-                  "meaning": "to abbreviate, to shorten (gli: to him)"
+                  "meaning": "to shorten for him"
                 }
               ]
             },
@@ -6542,7 +6542,7 @@ export const toscaAct2: Act = {
                   "word": "Sprezzo",
                   "lemma": "sprezzo",
                   "pos": "noun",
-                  "meaning": "contempt, scorn, disdain"
+                  "meaning": "I scorn"
                 },
                 {
                   "word": "il",
@@ -8315,7 +8315,7 @@ export const toscaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -9932,7 +9932,7 @@ export const toscaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "della",
@@ -12631,7 +12631,7 @@ export const toscaAct2: Act = {
                   "word": "ribrezzo",
                   "lemma": "ribrezzo",
                   "pos": "noun",
-                  "meaning": "disgust, repugnance, horror"
+                  "meaning": "disgust"
                 }
               ]
             }
@@ -14239,7 +14239,7 @@ export const toscaAct2: Act = {
                   "word": "voluttuoso",
                   "lemma": "voluttuoso",
                   "pos": "adjective",
-                  "meaning": "voluptuous, luxurious, sensuous"
+                  "meaning": "voluptuous"
                 },
                 {
                   "word": "si",

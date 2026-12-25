@@ -510,7 +510,7 @@ export const trovatoreAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sull",
@@ -721,7 +721,7 @@ export const trovatoreAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -847,7 +847,7 @@ export const trovatoreAct4: Act = {
                   "meaning": "neighbor"
                 }
               ],
-              "grammarNote": "'Have mercy upon a soul already approaching the hour that knows no return.' The funeral choir within the tower contrasting with Leonora's grief and Manrico's farewell."
+              "grammarNote": "The offstage funeral choir chants 'Miserere' (Have mercy), contrasting with Leonora's grief and Manrico's farewell."
             },
             {
               "id": "a4_s1_c3_l2",
@@ -1380,8 +1380,7 @@ export const trovatoreAct4: Act = {
                   "pos": "noun",
                   "meaning": "neighbor"
                 }
-              ],
-              "grammarNote": "'Have mercy upon a soul already approaching the hour that knows no return.' The funeral choir within the tower contrasting with Leonora's grief and Manrico's farewell."
+              ]
             },
             {
               "id": "a4_s1_c7_l2",
@@ -1762,7 +1761,7 @@ export const trovatoreAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -2982,13 +2981,13 @@ export const trovatoreAct4: Act = {
                   "word": "Clemente",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "mild, lenient, clement"
+                  "meaning": "merciful"
                 },
                 {
                   "word": "Nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "God"
                 },
                 {
                   "word": "a",
@@ -3055,7 +3054,7 @@ export const trovatoreAct4: Act = {
                   "word": "Nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "God"
                 },
                 {
                   "word": "Va",
@@ -6288,7 +6287,7 @@ export const trovatoreAct4: Act = {
                   "word": "stanchezza",
                   "lemma": "stanchezza",
                   "pos": "noun",
-                  "meaning": "tiredness, weariness, fatigue"
+                  "meaning": "exhaustion"
                 },
                 {
                   "word": "m",
@@ -6927,7 +6926,7 @@ export const trovatoreAct4: Act = {
                   "word": "Nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "God"
                 }
               ]
             },
@@ -7592,7 +7591,7 @@ export const trovatoreAct4: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "venduto",

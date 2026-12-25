@@ -65,7 +65,7 @@ export const turandotAct1: Act = {
                   "meaning": "this"
                 }
               ],
-              "grammarNote": "'People of Peking! The law is this: Turandot the Pure shall be the bride of him of royal blood who solves the three riddles she proposes.' The Mandarin proclaims the deadly royal decree."
+              "grammarNote": "The Mandarin's opening decree proclaiming that Turandot will wed only a royal suitor who solves her three deadly riddles."
             },
             {
               "id": "a1_s1_c1_l2",
@@ -692,7 +692,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "cani",
@@ -704,7 +704,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "cani",
@@ -797,7 +797,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "cani",
@@ -964,7 +964,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "cani",
@@ -1112,7 +1112,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "cani",
@@ -1254,7 +1254,7 @@ export const turandotAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 }
               ]
             }
@@ -3654,8 +3654,7 @@ export const turandotAct1: Act = {
                   "pos": "adjective",
                   "meaning": "one"
                 }
-              ],
-              "grammarNote": "'The riddles are three, death is one!' Turandot challenges Calaf; he retorts: 'No, no! The riddles are three, life is one!'"
+              ]
             },
             {
               "id": "a1_s1_c51_l2",
@@ -5754,7 +5753,7 @@ export const turandotAct1: Act = {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "up to"
                 },
                 {
                   "word": "a",
@@ -10332,7 +10331,7 @@ export const turandotAct1: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             },
@@ -13309,7 +13308,7 @@ export const turandotAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },

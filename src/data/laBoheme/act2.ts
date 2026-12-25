@@ -277,7 +277,7 @@ export const laBohemeAct2: Act = {
                   "word": "Camerier",
                   "lemma": "cameriere",
                   "pos": "noun",
-                  "meaning": "waiter (shortened poetic form)"
+                  "meaning": "waiter (poetic)"
                 },
                 {
                   "word": "Un",
@@ -552,7 +552,7 @@ export const laBohemeAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "mercato",
@@ -829,7 +829,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -980,7 +980,7 @@ export const laBohemeAct2: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             }
@@ -1579,7 +1579,7 @@ export const laBohemeAct2: Act = {
                   "word": "Camerier",
                   "lemma": "cameriere",
                   "pos": "noun",
-                  "meaning": "waiter (shortened poetic form)"
+                  "meaning": "waiter (poetic)"
                 }
               ]
             },
@@ -1793,7 +1793,7 @@ export const laBohemeAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "Dio",
@@ -3052,7 +3052,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -3475,7 +3475,7 @@ export const laBohemeAct2: Act = {
                   "word": "tambur",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum (shortened poetic form)"
+                  "meaning": "drum (poetic)"
                 },
                 {
                   "word": "tamburel",
@@ -4178,7 +4178,7 @@ export const laBohemeAct2: Act = {
                   "word": "tambur",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum (shortened poetic form)"
+                  "meaning": "drum (poetic)"
                 },
                 {
                   "word": "Tamburel",
@@ -6889,7 +6889,7 @@ export const laBohemeAct2: Act = {
                   "word": "Camerier",
                   "lemma": "cameriere",
                   "pos": "noun",
-                  "meaning": "waiter (shortened poetic form)"
+                  "meaning": "waiter (poetic)"
                 }
               ]
             },
@@ -10301,7 +10301,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ingeneroso",
@@ -10325,7 +10325,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -10414,7 +10414,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "quel",
@@ -10494,7 +10494,7 @@ export const laBohemeAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -13529,7 +13529,7 @@ export const laBohemeAct2: Act = {
                   "word": "Tambur",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum (shortened poetic form)"
+                  "meaning": "drum (poetic)"
                 },
                 {
                   "word": "Maggior",
@@ -13689,7 +13689,7 @@ export const laBohemeAct2: Act = {
                   "word": "Tambur",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum (shortened poetic form)"
+                  "meaning": "drum (poetic)"
                 },
                 {
                   "word": "Maggior",
@@ -13808,7 +13808,7 @@ export const laBohemeAct2: Act = {
                   "word": "Cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "birichin",
@@ -13984,7 +13984,7 @@ export const laBohemeAct2: Act = {
                   "word": "Tambur",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum (shortened poetic form)"
+                  "meaning": "drum (poetic)"
                 },
                 {
                   "word": "Maggior",

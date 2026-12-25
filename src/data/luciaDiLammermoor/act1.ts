@@ -920,7 +920,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "Lucia",
@@ -1087,7 +1087,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vial",
                   "lemma": "viale",
                   "pos": "noun",
-                  "meaning": "boulevard, avenue, parkway"
+                  "meaning": "path"
                 },
                 {
                   "word": "dove",
@@ -1562,7 +1562,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "viale",
                   "lemma": "viale",
                   "pos": "noun",
-                  "meaning": "boulevard, avenue, parkway"
+                  "meaning": "path"
                 }
               ]
             }
@@ -2170,7 +2170,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "si",
@@ -2311,7 +2311,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "decoro",
                   "lemma": "decoro",
                   "pos": "adjective",
-                  "meaning": "dignified, fair, elegant"
+                  "meaning": "honor"
                 }
               ]
             },
@@ -2586,7 +2586,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "stanchezza",
                   "lemma": "stanchezza",
                   "pos": "noun",
-                  "meaning": "tiredness, weariness, fatigue"
+                  "meaning": "weariness"
                 }
               ]
             },
@@ -3458,7 +3458,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "terrore",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror, fright, dread"
+                  "meaning": "terror"
                 }
               ]
             },
@@ -3609,7 +3609,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "terrore",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror, fright, dread"
+                  "meaning": "terror"
                 }
               ]
             },
@@ -4618,7 +4618,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "cosi",
@@ -5379,7 +5379,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trattar",
                   "lemma": "trattare",
                   "pos": "verb",
-                  "meaning": "to treat, to handle, to deal with"
+                  "meaning": "to negotiate"
                 },
                 {
                   "word": "m",
@@ -6760,7 +6760,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "t",
@@ -6882,7 +6882,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

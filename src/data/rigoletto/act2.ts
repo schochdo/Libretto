@@ -502,8 +502,7 @@ export const rigolettoAct2: Act = {
                   "pos": "adjective",
                   "meaning": "kidnapped"
                 }
-              ],
-              "grammarNote": "'She was stolen from me!' The Duke expresses personal outrage at finding Gilda's residence empty."
+              ]
             },
             {
               "id": "a2_s1_c1_l12",
@@ -761,7 +760,7 @@ export const rigolettoAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "nostro",
@@ -2035,7 +2034,7 @@ export const rigolettoAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mi",
@@ -2289,7 +2288,7 @@ export const rigolettoAct2: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -2510,7 +2509,7 @@ export const rigolettoAct2: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -6253,7 +6252,7 @@ export const rigolettoAct2: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mi",

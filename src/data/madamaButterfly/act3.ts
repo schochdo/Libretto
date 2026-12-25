@@ -255,7 +255,7 @@ export const butterflyAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -474,7 +474,7 @@ export const butterflyAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -816,7 +816,7 @@ export const butterflyAct3: Act = {
                   "word": "aspettare",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "to wait for, await, wait"
+                  "meaning": "to wait for"
                 },
                 {
                   "word": "tutta",
@@ -2246,7 +2246,7 @@ export const butterflyAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -4023,7 +4023,7 @@ export const butterflyAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -6735,7 +6735,7 @@ export const butterflyAct3: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             }
@@ -7727,7 +7727,7 @@ export const butterflyAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },

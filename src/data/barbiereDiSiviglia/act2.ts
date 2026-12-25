@@ -4516,7 +4516,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "trionferà",
@@ -6178,13 +6178,13 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "biondo",
                   "lemma": "biondo",
                   "pos": "adjective",
-                  "meaning": "blond , blonde , fair-haired"
+                  "meaning": "blond"
                 },
                 {
                   "word": "parrucchin",
                   "lemma": "parrucchino",
                   "pos": "noun",
-                  "meaning": "small wig that only covers a bald patch"
+                  "meaning": "little wig"
                 },
                 {
                   "word": "coi",
@@ -7583,7 +7583,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "imbroglion",
                   "lemma": "imbroglione",
                   "pos": "noun",
-                  "meaning": "cheat, swindler, confidence trickster"
+                  "meaning": "schemer"
                 },
                 {
                   "word": "di",
@@ -8438,7 +8438,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -10048,7 +10048,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "tremarella",
                   "lemma": "tremarella",
                   "pos": "noun",
-                  "meaning": "tremor, shakes, jitters"
+                  "meaning": "the shakes"
                 }
               ]
             },
@@ -12910,7 +12910,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "sospettoso",
                   "lemma": "sospettoso",
                   "pos": "adjective",
-                  "meaning": "suspicious, mistrustful, distrustful"
+                  "meaning": "suspicious"
                 }
               ]
             },
@@ -14704,7 +14704,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 }
               ]
             },
@@ -14783,7 +14783,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "riparar",
                   "lemma": "riparare",
                   "pos": "verb",
-                  "meaning": "to repair, to fix, to mend"
+                  "meaning": "to mend"
                 },
                 {
                   "word": "lo",
@@ -16138,7 +16138,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "pietà",
@@ -18360,7 +18360,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "purtroppo",
                   "lemma": "purtroppo",
                   "pos": "adverb",
-                  "meaning": "unfortunately, regretfully, regrettably"
+                  "meaning": "unfortunately"
                 },
                 {
                   "word": "è",

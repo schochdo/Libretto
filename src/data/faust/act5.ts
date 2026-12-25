@@ -543,7 +543,7 @@ export const faustAct5: Act = {
                   "word": "abri",
                   "lemma": "abri",
                   "pos": "noun",
-                  "meaning": "a shelter or refuge against the elements or physical danger"
+                  "meaning": "shelter"
                 },
                 {
                   "word": "des",
@@ -2381,7 +2381,7 @@ export const faustAct5: Act = {
                   "word": "abri",
                   "lemma": "abri",
                   "pos": "noun",
-                  "meaning": "a shelter or refuge against the elements or physical danger"
+                  "meaning": "shelter"
                 },
                 {
                   "word": "des",
@@ -4366,7 +4366,7 @@ export const faustAct5: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             },
@@ -4786,7 +4786,7 @@ export const faustAct5: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 }
               ]
             },
@@ -5050,7 +5050,7 @@ export const faustAct5: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "qu",
@@ -6316,8 +6316,7 @@ export const faustAct5: Act = {
                   "pos": "adjective",
                   "meaning": "radiant"
                 }
-              ],
-              "grammarNote": "'Pure angels, radiant angels, carry my soul to the bosom of heaven!' Marguerite's impassioned prayer commending her soul to God."
+              ]
             },
             {
               "id": "a5_s3_c36_l2",
@@ -6956,8 +6955,7 @@ export const faustAct5: Act = {
                   "pos": "adjective",
                   "meaning": "radiant"
                 }
-              ],
-              "grammarNote": "'Pure angels, radiant angels, carry my soul to the bosom of heaven!' Marguerite's impassioned prayer commending her soul to God."
+              ]
             },
             {
               "id": "a5_s3_c42_l2",
@@ -7307,7 +7305,7 @@ export const faustAct5: Act = {
                   "word": "félicité",
                   "lemma": "félicité",
                   "pos": "noun",
-                  "meaning": "bliss, happiness, felicity"
+                  "meaning": "bliss"
                 }
               ]
             },

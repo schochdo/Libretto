@@ -240,7 +240,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "turbar",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "to disturb, to trouble, to haunt"
+                  "meaning": "to disturb"
                 }
               ]
             }
@@ -2802,7 +2802,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "non",
@@ -3566,8 +3566,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "pos": "noun",
                   "meaning": "to live"
                 }
-              ],
-              "grammarNote": "'Ah, what a fine life, what fine pleasure, for a barber of quality!' Figaro praises the social perks of his trade."
+              ]
             },
             {
               "id": "a1_s2_c1_l30",
@@ -4111,7 +4110,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "factotum",
                   "lemma": "factotum",
                   "pos": "noun",
-                  "meaning": "an individual employed to do all sorts of duties"
+                  "meaning": "factotum (jack-of-all-trades)"
                 }
               ]
             },
@@ -4286,7 +4285,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "divertirsi",
                   "lemma": "divertirsi",
                   "pos": "verb",
-                  "meaning": "to enjoy oneself, to have fun, to have a good time"
+                  "meaning": "to have fun"
                 },
                 {
                   "word": "assai",
@@ -4780,8 +4779,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "pos": "verb",
                   "meaning": "shop"
                 }
-              ],
-              "grammarNote": "'Hurry to the shop, for dawn is already here.' Figaro describes his tireless daily routine serving the town."
+              ]
             },
             {
               "id": "a1_s2_c2_l15",
@@ -4914,7 +4912,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "senz'altro",
                   "lemma": "senz'altro",
                   "pos": "adverb",
-                  "meaning": "certainly, definitely, of course"
+                  "meaning": "without a doubt"
                 }
               ]
             },
@@ -5016,7 +5014,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "prudence"
                 }
               ]
             },
@@ -5567,7 +5565,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -8913,7 +8911,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "imbroglion",
                   "lemma": "imbroglione",
                   "pos": "noun",
-                  "meaning": "cheat, swindler, confidence trickster"
+                  "meaning": "meddler"
                 },
                 {
                   "word": "di",
@@ -8968,7 +8966,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "scoundrel"
                 }
               ]
             },
@@ -11745,7 +11743,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorprendente",
                   "lemma": "sorprendente",
                   "pos": "adjective",
-                  "meaning": "surprising, astonishing, amazing"
+                  "meaning": "surprising"
                 }
               ]
             },
@@ -13207,7 +13205,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vetrina",
                   "lemma": "vetrina",
                   "pos": "noun",
-                  "meaning": "display window, shop window, window"
+                  "meaning": "display window"
                 }
               ]
             },
@@ -14988,7 +14986,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "debole",
                   "lemma": "debole",
                   "pos": "adjective",
-                  "meaning": "weak, dim, faint"
+                  "meaning": "weak spot"
                 }
               ]
             },
@@ -15407,7 +15405,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "core",
@@ -15508,7 +15506,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "dì",
@@ -15539,7 +15537,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "giorno",
@@ -17289,7 +17287,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "dentro",
@@ -19865,7 +19863,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "dottore",
@@ -20781,7 +20779,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 },
                 {
                   "word": "qui",
@@ -22335,7 +22333,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "caution"
                 }
               ]
             },
@@ -22372,7 +22370,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "impazienza",
                   "lemma": "impazienza",
                   "pos": "noun",
-                  "meaning": "impatience, eagerness, anxiety"
+                  "meaning": "impatience"
                 }
               ]
             },
@@ -23231,7 +23229,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "tu",
@@ -26584,7 +26582,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "impazienza",
                   "lemma": "impazienza",
                   "pos": "noun",
-                  "meaning": "impatience, eagerness, anxiety"
+                  "meaning": "impatience"
                 }
               ]
             },
@@ -26679,7 +26677,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "prudence"
                 },
                 {
                   "word": "ci",
@@ -26840,7 +26838,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 }
               ]
             }
@@ -27259,7 +27257,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "t",
@@ -27543,7 +27541,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 },
                 {
                   "word": "per",
@@ -28329,7 +28327,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Prudenza",
                   "lemma": "prudenza",
                   "pos": "noun",
-                  "meaning": "prudence, caution, carefulness"
+                  "meaning": "caution"
                 }
               ]
             }
@@ -28961,7 +28959,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buon",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (shortened poetic form)"
+                  "meaning": "good (poetic)"
                 },
                 {
                   "word": "bastone",
@@ -30538,7 +30536,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "subissar",
                   "lemma": "subissare",
                   "pos": "verb",
-                  "meaning": "to sink, to destroy, to ruin"
+                  "meaning": "to crush"
                 }
               ]
             }
@@ -30869,7 +30867,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             },
@@ -31177,7 +31175,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             },
@@ -32472,7 +32470,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "indietro",
                   "lemma": "indietro",
                   "pos": "adverb",
-                  "meaning": "back, behind, backwards"
+                  "meaning": "back"
                 },
                 {
                   "word": "e",

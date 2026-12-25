@@ -176,8 +176,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "the beach"
                 }
-              ],
-              "grammarNote": "Reflexive imperative 'naht euch' governing dative object 'dem Strande'."
+              ]
             },
             {
               "id": "a1_s1_c4_l2",
@@ -324,7 +323,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "dass",
                   "lemma": "dass",
                   "pos": "conjunction",
-                  "meaning": "that (wish: if only)"
+                  "meaning": "that"
                 },
                 {
                   "word": "ich",
@@ -3043,8 +3042,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "verb",
                   "meaning": "go"
                 }
-              ],
-              "grammarNote": "Refrain formula appealing for release."
+              ]
             }
           ]
         },
@@ -3333,8 +3331,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "verb",
                   "meaning": "thrived"
                 }
-              ],
-              "grammarNote": "Idiomatic phrase 'zu etwas gedeihen' (to develop/grow into something) with dative of interest."
+              ]
             }
           ]
         },
@@ -3698,7 +3695,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "böt'",
                   "lemma": "bieten",
                   "pos": "verb",
-                  "meaning": "would offer (Konjunktiv II of bieten)"
+                  "meaning": "would offer (from bieten)"
                 },
                 {
                   "word": "selbst",
@@ -3941,8 +3938,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "the beach"
                 }
-              ],
-              "grammarNote": "Reflexive imperative 'naht euch' governing dative object 'dem Strande'."
+              ]
             }
           ]
         },
@@ -5011,8 +5007,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "queen"
                 }
-              ],
-              "grammarNote": "Direct vocative address to Venus."
+              ]
             },
             {
               "id": "a1_s2_c27_l17",
@@ -5043,8 +5038,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "verb",
                   "meaning": "go"
                 }
-              ],
-              "grammarNote": "Refrain formula appealing for release."
+              ]
             }
           ]
         },
@@ -5785,7 +5779,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "fändest",
                   "lemma": "finden",
                   "pos": "verb",
-                  "meaning": "would find (Konjunktiv II expressing wish)"
+                  "meaning": "would find (if only you found)"
                 },
                 {
                   "word": "du",
@@ -7852,7 +7846,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "durch Buss'",
                   "lemma": "Busse",
                   "pos": "noun",
-                  "meaning": "through penance (shortened poetic form)"
+                  "meaning": "through penance (poetic)"
                 },
                 {
                   "word": "und",
@@ -8188,7 +8182,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Frau Holda",
                   "lemma": "Frau Holda",
                   "pos": "noun",
-                  "meaning": "Dame Holda (Germanic spring goddess)"
+                  "meaning": "Lady Holda (spring goddess)"
                 },
                 {
                   "word": "kam ... hervor",
@@ -8398,7 +8392,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Aug'",
                   "lemma": "Auge",
                   "pos": "noun",
-                  "meaning": "eye (shortened poetic form)"
+                  "meaning": "eye (poetic)"
                 },
                 {
                   "word": "erschlossen",
@@ -8597,7 +8591,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "der du",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "who (relative pronoun with 2nd person pronoun)"
+                  "meaning": "you who"
                 },
                 {
                   "word": "des Pilgers",
@@ -8807,7 +8801,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Ruh'",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "rest (shortened poetic form)"
+                  "meaning": "rest (poetic)"
                 },
                 {
                   "word": "Rast",
@@ -9003,7 +8997,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Buss'",
                   "lemma": "Busse",
                   "pos": "noun",
-                  "meaning": "penance (shortened poetic form)"
+                  "meaning": "penance (poetic)"
                 },
                 {
                   "word": "und",
@@ -9198,8 +9192,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "Jesus Christ"
                 }
-              ],
-              "grammarNote": "Archaic verb 'wallen' meaning to make a religious pilgrimage (Wallfahrt)."
+              ]
             },
             {
               "id": "a1_s3_c11_l2",
@@ -9210,7 +9203,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "der du",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "who (relative pronoun with 2nd person pronoun)"
+                  "meaning": "you who"
                 },
                 {
                   "word": "des Pilgers",
@@ -9230,8 +9223,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "verb",
                   "meaning": "are"
                 }
-              ],
-              "grammarNote": "Traditional relative clause construction 'der du' agreeing with 2nd-person address."
+              ]
             }
           ]
         },
@@ -9276,8 +9268,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "adjective",
                   "meaning": "pure"
                 }
-              ],
-              "grammarNote": "Subjunctive wish: 'Gelobt sei' expresses a prayer or gentle hope. greeting the Virgin Mary."
+              ]
             },
             {
               "id": "a1_s3_c12_l2",
@@ -9302,8 +9293,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "adjective",
                   "meaning": "favorable"
                 }
-              ],
-              "grammarNote": "Construction 'günstig sein' governing dative 'der Wallfahrt'."
+              ]
             }
           ]
         },
@@ -9361,8 +9351,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "load"
                 }
-              ],
-              "grammarNote": "Preposed genitive attribute 'der Sünden' modifying 'Last'."
+              ]
             },
             {
               "id": "a1_s3_c14_l2",
@@ -9487,8 +9476,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "suffering"
                 }
-              ],
-              "grammarNote": "Dative reflexive of interest 'mir'."
+              ]
             }
           ]
         },
@@ -9552,8 +9540,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "grace"
                 }
-              ],
-              "grammarNote": "Prepositional temporal phrase 'Am hohen Fest' with coordinated genitives 'der Gnad' und Huld'."
+              ]
             },
             {
               "id": "a1_s3_c16_l2",
@@ -9788,7 +9775,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
-                  "meaning": "it (impersonal predicate complement)"
+                  "meaning": "it (him)"
                 }
               ],
               "grammarNote": "German idiom 'Er ist es' corresponding to English 'It is he' with fronted subject pronoun."
@@ -10393,8 +10380,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "pronoun",
                   "meaning": "us"
                 }
-              ],
-              "grammarNote": "Tricolon of the participle in an subjunctive passive construction."
+              ]
             }
           ]
         },
@@ -11841,7 +11827,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "ihre Wang'",
                   "lemma": "Wange",
                   "pos": "noun",
-                  "meaning": "her cheek (shortened poetic form)"
+                  "meaning": "her cheek (poetic)"
                 },
                 {
                   "word": "erblassen",
@@ -12217,8 +12203,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "our songs"
                 }
-              ],
-              "grammarNote": "Fronted predicate participle 'Vereint' modifying the subject 'unsre Lieder'."
+              ]
             },
             {
               "id": "a1_s4_c35_l4",
@@ -12255,8 +12240,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "adverb",
                   "meaning": "from now on"
                 }
-              ],
-              "grammarNote": "Imperative governing double accusative ('uns Brüder') with temporal adverb 'fortan'."
+              ]
             }
           ]
         },
@@ -12287,8 +12271,7 @@ export const tannhaeuserAct1: Act = {
                   "pos": "noun",
                   "meaning": "you bold singer"
                 }
-              ],
-              "grammarNote": "Passionate imperative refrain urging Tannhäuser's return."
+              ]
             },
             {
               "id": "a1_s4_c36_l2",
@@ -12843,7 +12826,7 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "ear"
                 }
               ],
-              "grammarNote": "Subjunctive verb governing dative complement 'unsern Hochgesängen' with fronted adverb 'Nun'. Subject noun 'Ohr' preceded by preposed genitive attribute 'der Gepriesnen' (referring to Elisabeth)."
+              "grammarNote": "Subjunctive 'lausche' takes dative 'unsern Hochgesängen'; the subject 'Ohr' is preceded by the genitive 'der Gepriesnen' (Elisabeth)."
             },
             {
               "id": "a1_s4_c40_l7",
@@ -12884,10 +12867,10 @@ export const tannhaeuserAct1: Act = {
                   "word": "hervor",
                   "lemma": "hervor",
                   "pos": "adverb",
-                  "meaning": "forth (separable prefix completing hervortönen)"
+                  "meaning": "out (prefix of hervortönen)"
                 }
               ],
-              "grammarNote": "Subjunctive expression with placeholder pronoun 'Es' and separable prefix deferred to the next line. True subject 'das Lied' and separable particle 'hervor' completing the subjunctive wish predicate."
+              "grammarNote": "Placeholder 'Es' introduces the subjunctive wish 'tön ... hervor' (from hervortönen), with its true subject 'das Lied' deferred."
             }
           ]
         },

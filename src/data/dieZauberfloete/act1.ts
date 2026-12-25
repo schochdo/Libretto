@@ -56,7 +56,7 @@ export const dieZauberfloeteAct1: Act = {
                   "notes": "Past participle describing state (e.g. 'lost', 'ruined')."
                 }
               ],
-              "grammarNote": "In German, the verb always takes the second spot. Starting with 'Otherwise' (Sonst) pushes the verb 'am' (bin) ahead of the subject 'I' (ich): 'sonst bin ich' = 'otherwise I am'."
+              "grammarNote": "Starting with 'sonst' (otherwise) puts the verb 'bin' before the subject 'ich' to preserve German's verb-second rule."
             },
             {
               "id": "a1_s1_c1_l2",
@@ -124,7 +124,7 @@ export const dieZauberfloeteAct1: Act = {
                   "notes": "Reflexive verb 'sich nahen'."
                 }
               ],
-              "grammarNote": "Starting with 'Already' (Schon) pulls the verb ahead of the subject ('nahet sie sich' = 'it is drawing near'). In German, 'sich nahen' (to near oneself) is reflexive, meaning 'to approach' or 'to draw near'."
+              "grammarNote": "Fronting 'Schon' (already) inverts verb and subject ('nahet sie sich'), using the reflexive verb 'sich nahen' (to approach)."
             },
             {
               "id": "a1_s1_c1_l4",
@@ -497,7 +497,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "to devote"
                 }
               ],
-              "grammarNote": "Just like saying 'Were I to...' in English, German can express an 'if' condition without using 'wenn' simply by putting the verb first: 'Würd' ich...' (Were I to... / If I were to...)."
+              "grammarNote": "Placing the verb first ('Würd' ich...') expresses an 'if' condition without 'wenn', just like English 'Were I to...'."
             },
             {
               "id": "a1_s1_c7_l2",
@@ -1593,7 +1593,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "wiederseh'",
                   "lemma": "wiedersehen",
                   "pos": "verb",
-                  "meaning": "see again (separable prefix verb in subordinate clause)"
+                  "meaning": "see again"
                 }
               ],
               "grammarNote": "Separable verb prefix 'wieder-' stays attached to verb stem at end of subordinate clause."
@@ -1698,7 +1698,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "saved"
                 }
               ],
-              "grammarNote": "In direct questions, the verb immediately follows the question word ('Wo bin ich' = 'Where am I'). In clauses starting with 'daß' (that), the verb 'lebe' (live) moves to the very end of the clause."
+              "grammarNote": "In direct questions the verb follows the question word ('Wo bin ich'), while 'daß' sends the verb 'lebe' to the end of its clause."
             }
           ]
         },
@@ -1824,7 +1824,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "place"
                 }
               ],
-              "grammarNote": "In questions, the verb naturally comes before the subject ('What do I hear?', 'Where am I?'). 'Welch'' is a shortened, poetic form of 'Welcher' ('What an unknown place!')."
+              "grammarNote": "Questions invert verb and subject ('Was hör' ich?', 'Wo bin ich?'), and 'Welch'' is a poetic shortening of 'Welcher'."
             },
             {
               "id": "a1_s1_c23_l2",
@@ -1925,7 +1925,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "indeed (modal)"
                 }
               ],
-              "grammarNote": "Putting 'The birdcatcher' (Der Vogelfänger) at the very front puts dramatic spotlight on his job. In German, this pushes the verb 'am' (bin) ahead of 'I' (ich): literally 'The birdcatcher am I!'."
+              "grammarNote": "Fronting 'Der Vogelfänger' spotlights Papageno's trade and triggers verb-subject inversion ('bin ich')."
             },
             {
               "id": "a1_s2_c1_l2",
@@ -2218,8 +2218,7 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "particle",
                   "meaning": "indeed (modal)"
                 }
-              ],
-              "grammarNote": "Putting 'The birdcatcher' (Der Vogelfänger) at the very front puts dramatic spotlight on his job. In German, this pushes the verb 'am' (bin) ahead of 'I' (ich): literally 'The birdcatcher am I!'."
+              ]
             },
             {
               "id": "a1_s2_c1_l10",
@@ -2356,7 +2355,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "I"
                 }
               ],
-              "grammarNote": "Papageno puts 'A net...' at the front to emphasize what he wants, which pushes the verb 'would like' (möchte) ahead of 'I' (ich): literally 'A net would I like'."
+              "grammarNote": "Fronting 'Ein Netz für Mädchen' emphasizes what Papageno wants and pulls the verb 'möchte' ahead of 'ich'."
             },
             {
               "id": "a1_s2_c1_l14",
@@ -3159,7 +3158,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "am"
                 }
               ],
-              "grammarNote": "Starting with 'So' (Then) puts the verb before the subject ('würde ich' = 'would I'), and the clause starting with 'daß' (that) places the verb 'bin' (am) at the very end."
+              "grammarNote": "Fronting 'So' inverts verb and subject ('würde ich'), while the subordinate clause 'daß...' sends 'bin' to the end."
             }
           ]
         },
@@ -3246,7 +3245,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "am to"
                 }
               ],
-              "grammarNote": "'Das ist mir zu hoch' is an idiom literally meaning 'That is too high for me' (it's over my head / beyond me). In casual spoken German, Papageno drops the pronoun 'Du' (You) before 'Mußt' (You must)."
+              "grammarNote": "'Das ist mir zu hoch' means 'that's over my head,' and Papageno colloquially drops 'Du' before 'Mußt'."
             }
           ]
         },
@@ -3357,7 +3356,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "prince (king's son)"
                 }
               ],
-              "grammarNote": "In 18th-century German, 'Fürst' denotes a reigning sovereign, whereas 'Prinz' is the son of a ruler. Starting with 'darum' (therefore) pulls the verb before the subject ('darum nennt man mich')."
+              "grammarNote": "In 18th-century German 'Fürst' means a reigning sovereign while 'Prinz' is a ruler's son; 'darum' triggers verb-subject inversion."
             }
           ]
         },
@@ -3428,7 +3427,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "you"
                 }
               ],
-              "grammarNote": "Starting with 'Daher' (That's why) pulls the verb before the subject ('Daher frag' ich dich' = 'That's why I'm asking you'). The final 'e' in 'frage' is dropped for natural spoken rhythm."
+              "grammarNote": "Fronting 'Daher' (that's why) inverts verb and subject ('frag' ich'), with the final 'e' of 'frage' dropped for spoken rhythm."
             }
           ]
         },
@@ -4254,7 +4253,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Hattest",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "had (with gekannt: had known)"
+                  "meaning": "had"
                 },
                 {
                   "word": "du",
@@ -4429,7 +4428,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "had served (reported)"
                 }
               ],
-              "grammarNote": "Papageno puts 'Known' (Gekannt) first for emphasis: 'Known her I have not' (I never knew her). He uses the reported speech form 'hätte gedient' (reportedly served) because he is relating what others told him."
+              "grammarNote": "Fronting 'Gekannt' adds emphasis ('Known her I have not'), and 'hätte gedient' marks indirect speech for what others told him."
             },
             {
               "id": "a1_s2_c25_l2",
@@ -8243,7 +8242,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "well (wohl bekommen: agree with you)"
+                  "meaning": "well (wohl bekommen: agree)"
                 },
                 {
                   "word": "möge",
@@ -8252,7 +8251,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "may"
                 }
               ],
-              "grammarNote": "'wohl bekommen' is an idiom wishing someone good health or digestion from food (literally: 'may it agree with you well'). Here the Lady uses it sarcastically as she hands Papageno a stone instead of food."
+              "grammarNote": "'Wohl bekommen' wishes someone good digestion, used sarcastically here as the Lady hands Papageno a stone."
             }
           ]
         },
@@ -9374,7 +9373,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "fühl' ich's",
                   "lemma": "fühlen",
                   "pos": "verb",
-                  "meaning": "feel I it (contraction: fühle ich es)"
+                  "meaning": "feel I it"
                 },
                 {
                   "word": "hier",
@@ -9834,7 +9833,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "to say"
                 }
               ],
-              "grammarNote": "The subject 'Sie' (She [the Queen]) is understood from context. 'Auftragen' (to assign/instruct) takes a dative: 'auftragen lassen' = 'has ordered to be delivered to you'."
+              "grammarNote": "The subject 'Sie' (the Queen) is omitted from context, and 'auftragen' (to instruct) takes a dative object ('mir')."
             }
           ]
         },
@@ -11108,7 +11107,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Weder",
                   "lemma": "weder ... noch",
                   "pos": "conjunction",
-                  "meaning": "neither (paired with noch: nor)"
+                  "meaning": "neither"
                 },
                 {
                   "word": "Zwang",
@@ -12251,7 +12250,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "wirst",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "you will (with gehen: will go)"
+                  "meaning": "you will"
                 },
                 {
                   "word": "sie",
@@ -12701,7 +12700,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Der Arme",
                   "lemma": "arm",
                   "pos": "noun",
-                  "meaning": "the poor fellow (adjective used as a noun)"
+                  "meaning": "the poor fellow"
                 },
                 {
                   "word": "kann",
@@ -13981,7 +13980,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "dafür bedank' ich mich",
                   "lemma": "sich bedanken",
                   "pos": "idiom",
-                  "meaning": "I politely decline (ironic: no thank you!)"
+                  "meaning": "I politely decline"
                 }
               ]
             },
@@ -14006,7 +14005,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "selbster",
                   "lemma": "selbst",
                   "pos": "pronoun",
-                  "meaning": "yourselves (archaic emphatic suffix '-er')"
+                  "meaning": "yourselves (archaic)"
                 },
                 {
                   "word": "hörte",
@@ -15243,8 +15242,7 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "adverb",
                   "meaning": "alone"
                 }
-              ],
-              "grammarNote": "'Folgen' governs the dative object ('ihrem Rate')."
+              ]
             }
           ]
         },
@@ -15573,7 +15571,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "impaled"
                 }
               ],
-              "grammarNote": "Future passive construction with omitted auxiliary: 'wird morgen sicherlich gehangen oder gespießt [werden]'. 'Peiniger' and 'der alles belauschende Mohr' refer to Monostatos."
+              "grammarNote": "Future passive with the final auxiliary omitted ('wird ... gehangen oder gespießt [werden]'), referring to Monostatos."
             },
             {
               "id": "a1_s6_c4_l2",
@@ -16012,7 +16010,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "will be punished (future passive)"
                 }
               ],
-              "grammarNote": "Historical strong past participle 'gerochen' (modern: 'gerächt'). The passive auxiliary 'werden' is elliptically omitted in the first coordinate clause ('wo wir gerochen [werden]')."
+              "grammarNote": "'Gerochen' is an archaic strong participle of 'rächen' (modern 'gerächt'), with passive 'werden' omitted in the first clause."
             }
           ]
         },
@@ -16895,7 +16893,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Doch nicht",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "surely not (modal particle cluster of apprehensive disbelief)"
+                  "meaning": "surely not"
                 },
                 {
                   "word": "Doch",
@@ -17225,7 +17223,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "nur herein",
                   "lemma": "herein",
                   "pos": "adverb",
-                  "meaning": "just come in (directional adverb as command)"
+                  "meaning": "just come in"
                 },
                 {
                   "word": "nur",
@@ -18039,7 +18037,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "find'",
                   "lemma": "finden",
                   "pos": "verb",
-                  "meaning": "find (raw text has early printing variant 'sind')"
+                  "meaning": "find"
                 },
                 {
                   "word": "ich",
@@ -18483,7 +18481,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Es giebt",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "there are (archaic spelling of es gibt)"
+                  "meaning": "there are (es gibt)"
                 },
                 {
                   "word": "ja",
@@ -19265,7 +19263,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "weder",
                   "lemma": "weder ... noch",
                   "pos": "conjunction",
-                  "meaning": "neither (paired with noch: nor)"
+                  "meaning": "neither"
                 },
                 {
                   "word": "Hände",
@@ -19322,7 +19320,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "displayed"
                 }
               ],
-              "grammarNote": "Comic literalism: because the miniature is a bust portrait without limbs, Papageno remarks that she should have neither hands nor feet. Archaic spellings 'Gemählde', 'schlüßen'."
+              "grammarNote": "Comic literalism: since the miniature is a bust portrait, Papageno jokes she has no limbs (archaic spellings 'Gemählde', 'schlüßen')."
             }
           ]
         },
@@ -20184,7 +20182,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "noch ein Mahl",
                   "lemma": "einmal",
                   "pos": "adverb",
-                  "meaning": "once more (archaic spelling of noch einmal)"
+                  "meaning": "once more (noch einmal)"
                 },
                 {
                   "word": "ich",
@@ -21068,7 +21066,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "should"
                 }
               ],
-              "grammarNote": "Reported indirect speech using subjunctive II 'würden ... seyn' and 'würden ... belehren'. Antecedents resolved: 'Jungfrauen' = Three Ladies, 'Knaben' = Three Boys."
+              "grammarNote": "Indirect speech uses subjunctive 'würden ... seyn' and 'würden ... belehren'; 'Jungfrauen' and 'Knaben' are the Three Ladies and Boys."
             }
           ]
         },
@@ -22032,7 +22030,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "in the world"
                 }
               ],
-              "grammarNote": "'Wo denkt ihr hin?' is an idiom expressing humorous shock or indignation: 'What on earth are you thinking?' or 'Whatever gave you that idea?' (literally: 'Where do you think to?')."
+              "grammarNote": "'Wo denkt ihr hin?' is an idiom of playful shock meaning 'What on earth are you thinking?' (literally 'Where do you think to?')."
             }
           ]
         },
@@ -22755,7 +22753,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "wife (historical standard German for spouse)"
+                  "meaning": "wife"
                 }
               ],
               "grammarNote": "Historical German usage: 'Weib' in 1791 was the neutral and respectful word for 'wife / woman'."
@@ -23061,7 +23059,7 @@ export const dieZauberfloeteAct1: Act = {
                   "meaning": "expect (know)"
                 }
               ],
-              "grammarNote": "Archaic spelling 'Freundinn' (feminine suffix '-inn') and 2nd-person singular verbal inflection 'vermuthest' (modern: 'vermutest'). Dative reflexive 'sich etwas vermuten'. Antecedents resolved: 'er' = der Himmel, 'Freundinn' = future mate [Papagena]."
+              "grammarNote": "Archaic spellings 'Freundinn' and 'vermuthest' (modern 'vermutest') with reflexive 'sich etwas vermuten'; 'er' refers to heaven."
             }
           ]
         },
@@ -23149,7 +23147,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "fehlt",
                   "lemma": "fehlen",
                   "pos": "verb",
-                  "meaning": "is lacking (with nicht: is not lacking)"
+                  "meaning": "is lacking"
                 },
                 {
                   "word": "auch",
@@ -24014,7 +24012,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "wirst du",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "you will (with siegen: triumph)"
+                  "meaning": "you will"
                 },
                 {
                   "word": "männlich",
@@ -24060,7 +24058,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Weisheitslehre",
                   "lemma": "Weisheitslehre",
                   "pos": "noun",
-                  "meaning": "teaching of wisdom (Weisheit + Lehre)"
+                  "meaning": "teaching of wisdom"
                 },
                 {
                   "word": "dieser Knaben",
@@ -24103,7 +24101,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "gegraben",
                   "lemma": "graben",
                   "pos": "verb",
-                  "meaning": "engraved (with sei: be engraved)"
+                  "meaning": "engraved"
                 }
               ],
               "grammarNote": "Tamino vows: 'May these words be engraved in my heart forever'."
@@ -24390,7 +24388,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "hinein",
                   "lemma": "hinein",
                   "pos": "adverb",
-                  "meaning": "inside (directional away from speaker)"
+                  "meaning": "inside"
                 }
               ]
             },
@@ -25885,7 +25883,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "unglücklich Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "unfortunate woman (uninflected poetic adjective)"
+                  "meaning": "unhappy woman"
                 },
                 {
                   "word": "bewiesen",
@@ -27531,7 +27529,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "führt mich der Ton",
                   "lemma": "führen",
                   "pos": "verb",
-                  "meaning": "leads me the tone (V2 inversion: verb - object - subject)"
+                  "meaning": "leads me the tone"
                 },
                 {
                   "word": "zu",
@@ -27996,7 +27994,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "erwischt",
                   "lemma": "erwischen",
                   "pos": "verb",
-                  "meaning": "caught (with hab': have caught)"
+                  "meaning": "caught"
                 }
               ]
             },
@@ -28497,7 +28495,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "gehört und geseh'n",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "heard and seen (perfect participles)"
+                  "meaning": "heard and seen"
                 }
               ],
               "grammarNote": "Starting with 'Never' (Nie) pulls the verb ahead of the subject: 'Never have I heard such a tone!'"
@@ -29536,7 +29534,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "böse Mohr",
                   "lemma": "Mohr",
                   "pos": "noun",
-                  "meaning": "wicked Moor (historical 18th-century term for Monostatos)"
+                  "meaning": "wicked Moor"
                 },
                 {
                   "word": "verlangte",
@@ -30026,7 +30024,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "süße",
                   "lemma": "süß",
                   "pos": "adverb",
-                  "meaning": "sweetly (archaic adverbial ending -e)"
+                  "meaning": "sweetly (poetic)"
                 }
               ]
             },
@@ -31006,7 +31004,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sohlenstreich'",
                   "lemma": "Sohlenstreich",
                   "pos": "noun",
-                  "meaning": "strokes on the soles of the feet (bastinado punishment)"
+                  "meaning": "lashes on the soles"
                 },
                 {
                   "word": "nur",

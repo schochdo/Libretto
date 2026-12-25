@@ -456,7 +456,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "rigenerato",
@@ -3832,7 +3832,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5784,7 +5784,7 @@ export const laTraviataAct2: Act = {
                   "word": "implacabile",
                   "lemma": "implacabile",
                   "pos": "adjective",
-                  "meaning": "implacable, unrelenting, relentless"
+                  "meaning": "implacable"
                 },
                 {
                   "word": "per",
@@ -7013,7 +7013,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -7149,7 +7149,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -8662,7 +8662,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -10686,7 +10686,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "che",
@@ -11947,7 +11947,7 @@ export const laTraviataAct2: Act = {
                   "word": "falsità",
                   "lemma": "falsità",
                   "pos": "noun",
-                  "meaning": "falsity, falsehood, lie"
+                  "meaning": "falsehood"
                 }
               ]
             }
@@ -12048,7 +12048,7 @@ export const laTraviataAct2: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "judgment"
                 }
               ]
             },
@@ -13429,7 +13429,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -17385,7 +17385,7 @@ export const laTraviataAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -17813,7 +17813,7 @@ export const laTraviataAct2: Act = {
                   "word": "sprezzo",
                   "lemma": "sprezzo",
                   "pos": "noun",
-                  "meaning": "contempt, scorn, disdain"
+                  "meaning": "scorn"
                 },
                 {
                   "word": "degno",

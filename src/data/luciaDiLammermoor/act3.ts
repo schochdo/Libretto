@@ -1923,7 +1923,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "inno",
                   "lemma": "inno",
                   "pos": "noun",
-                  "meaning": "hymn, song, anthem"
+                  "meaning": "hymn"
                 }
               ]
             },

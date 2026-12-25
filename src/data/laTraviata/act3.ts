@@ -5204,7 +5204,7 @@ export const laTraviataAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -5724,7 +5724,7 @@ export const laTraviataAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -6681,7 +6681,7 @@ export const laTraviataAct3: Act = {
                   "word": "malcauto",
                   "lemma": "malcauto",
                   "pos": "adjective",
-                  "meaning": "rash, unwary, unwise"
+                  "meaning": "rash"
                 },
                 {
                   "word": "vegliardo",
@@ -7311,7 +7311,7 @@ export const laTraviataAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -7582,7 +7582,7 @@ export const laTraviataAct3: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "desperate"
                 },
                 {
                   "word": "amore",

@@ -569,7 +569,7 @@ export const donPasqualeAct3: Act = {
                   "word": "poco",
                   "lemma": "poco",
                   "pos": "adverb",
-                  "meaning": "little (per poco che: if this lasts)"
+                  "meaning": "little (per poco che: if)"
                 },
                 {
                   "word": "che",
@@ -2037,7 +2037,7 @@ export const donPasqualeAct3: Act = {
                   "word": "bel",
                   "lemma": "bel",
                   "pos": "adjective",
-                  "meaning": "good (hai bel: you can all you want)"
+                  "meaning": "good (hai bel: try as you may)"
                 },
                 {
                   "word": "romperti",
@@ -9534,7 +9534,7 @@ export const donPasqualeAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -13945,7 +13945,7 @@ export const donPasqualeAct3: Act = {
                   "word": "scemo",
                   "lemma": "scemo",
                   "pos": "adjective",
-                  "meaning": "stupid, silly, daft"
+                  "meaning": "foolish"
                 },
                 {
                   "word": "di",
@@ -14334,7 +14334,7 @@ export const donPasqualeAct3: Act = {
                   "word": "lunga",
                   "lemma": "lungo",
                   "pos": "adjective",
-                  "meaning": "far (la sa lunga: knows a trick or two)"
+                  "meaning": "far (la sa lunga: knows tricks)"
                 },
                 {
                   "word": "più",

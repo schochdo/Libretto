@@ -2734,7 +2734,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -3135,8 +3135,7 @@ export const butterflyAct1: Act = {
                   "pos": "noun",
                   "meaning": "forever"
                 }
-              ],
-              "grammarNote": "Pinkerton and Sharpless raise their glasses in a toast to the United States."
+              ]
             }
           ]
         },
@@ -4339,7 +4338,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "parla",
@@ -4443,7 +4442,7 @@ export const butterflyAct1: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             }
@@ -4651,7 +4650,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -5630,7 +5629,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5649,7 +5648,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "venni",
@@ -5801,7 +5800,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5832,7 +5831,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -5875,7 +5874,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "d",
@@ -5887,7 +5886,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -12522,7 +12521,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -14282,7 +14281,7 @@ export const butterflyAct1: Act = {
                   "word": "Giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             }
@@ -16332,7 +16331,7 @@ export const butterflyAct1: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             }
@@ -18473,7 +18472,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "non",
@@ -19047,8 +19046,7 @@ export const butterflyAct1: Act = {
                   "pos": "noun",
                   "meaning": "love (voler bene)"
                 }
-              ],
-              "grammarNote": "'Love me with a little love, a gentle child-like love.' Butterfly's tender plea for affection and fidelity."
+              ]
             },
             {
               "id": "a1_s7_c20_l15",
@@ -20861,7 +20859,7 @@ export const butterflyAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "ride",

@@ -2014,13 +2014,13 @@ export const fidelioAct2: Act = {
                   "word": "Acht",
                   "lemma": "acht",
                   "pos": "noun",
-                  "meaning": "heed (idiom: 'Hab Acht' = watch out)"
+                  "meaning": "heed"
                 },
                 {
                   "word": "Acht",
                   "lemma": "acht",
                   "pos": "noun",
-                  "meaning": "heed (idiom: 'Hab Acht' = watch out)"
+                  "meaning": "heed"
                 },
                 {
                   "word": "Er",
@@ -4089,7 +4089,7 @@ export const fidelioAct2: Act = {
                   "word": "nach",
                   "lemma": "nach",
                   "pos": "preposition",
-                  "meaning": "to (place); for (with 'fragt')"
+                  "meaning": "for (with 'fragt')"
                 },
                 {
                   "word": "Sevilla",
@@ -7092,8 +7092,7 @@ export const fidelioAct2: Act = {
                   "pos": "noun",
                   "meaning": "this man (referring to Rocco)"
                 }
-              ],
-              "grammarNote": "OVS word order: direct object 'Rührung' fronted."
+              ]
             },
             {
               "id": "a2_s3_c17_l3",
@@ -14837,8 +14836,7 @@ export const fidelioAct2: Act = {
                   "pos": "verb",
                   "meaning": "achieved"
                 }
-              ],
-              "grammarNote": "Famous quotation echoing Schiller's Ode to Joy ('Wer ein holdes Weib errungen...')."
+              ]
             },
             {
               "id": "a2_s6_c41_l2",
@@ -14918,8 +14916,7 @@ export const fidelioAct2: Act = {
                   "pos": "verb",
                   "meaning": "praised in song"
                 }
-              ],
-              "grammarNote": "Passive construction: 'wird besungen'."
+              ]
             },
             {
               "id": "a2_s6_c41_l4",
@@ -15068,8 +15065,7 @@ export const fidelioAct2: Act = {
                   "pos": "verb",
                   "meaning": "praised in song"
                 }
-              ],
-              "grammarNote": "Passive construction: 'wird besungen'."
+              ]
             },
             {
               "id": "a2_s6_c42_l4",
@@ -15468,8 +15464,7 @@ export const fidelioAct2: Act = {
                   "pos": "verb",
                   "meaning": "praised in song"
                 }
-              ],
-              "grammarNote": "Passive construction: 'wird besungen'."
+              ]
             },
             {
               "id": "a2_s6_c47_l2",

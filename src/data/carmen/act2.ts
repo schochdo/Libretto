@@ -44,7 +44,7 @@ export const carmenAct2: Act = {
                   "word": "sistres",
                   "lemma": "sistre",
                   "pos": "noun",
-                  "meaning": "sistrums (percussion instruments with jingling rods)"
+                  "meaning": "sistrums (percussion)"
                 },
                 {
                   "word": "tintaient",
@@ -174,7 +174,7 @@ export const carmenAct2: Act = {
                   "word": "basque",
                   "lemma": "basque",
                   "pos": "adjective",
-                  "meaning": "Basque (tambour de basque: tambourine)"
+                  "meaning": "Basque (tambourine)"
                 },
                 {
                   "word": "allaient",
@@ -2896,7 +2896,7 @@ export const carmenAct2: Act = {
                   "word": "Parce",
                   "lemma": "parce",
                   "pos": "conjunction",
-                  "meaning": "because (parce que: because)"
+                  "meaning": "because"
                 },
                 {
                   "word": "qu",
@@ -6844,7 +6844,7 @@ export const carmenAct2: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "que",
@@ -9539,7 +9539,7 @@ export const carmenAct2: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "vous",
@@ -9866,7 +9866,7 @@ export const carmenAct2: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "de",
@@ -10050,7 +10050,7 @@ export const carmenAct2: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "de",
@@ -12095,7 +12095,7 @@ export const carmenAct2: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "ne",
@@ -12113,7 +12113,7 @@ export const carmenAct2: Act = {
                   "word": "déplaise",
                   "lemma": "déplaire",
                   "pos": "verb",
-                  "meaning": "displeases (ne vous déplaise: with all due respect)"
+                  "meaning": "displeases (with your leave)"
                 }
               ]
             },
@@ -14110,7 +14110,7 @@ export const carmenAct2: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "d",
@@ -14212,7 +14212,7 @@ export const carmenAct2: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "tu",
@@ -15364,7 +15364,7 @@ export const carmenAct2: Act = {
                   "word": "Parce",
                   "lemma": "parce",
                   "pos": "conjunction",
-                  "meaning": "because (parce que: because)"
+                  "meaning": "because"
                 },
                 {
                   "word": "qu",
@@ -15430,7 +15430,7 @@ export const carmenAct2: Act = {
                   "word": "plaît",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "pleases (s'il vous plaît: please)"
+                  "meaning": "pleases"
                 }
               ]
             }
@@ -15539,7 +15539,7 @@ export const carmenAct2: Act = {
                   "word": "plaire",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "to please (s'il vous plaît: please)"
+                  "meaning": "to please"
                 },
                 {
                   "word": "aux",
@@ -17667,7 +17667,7 @@ export const carmenAct2: Act = {
                   "word": "égal",
                   "lemma": "égal",
                   "pos": "adjective",
-                  "meaning": "equal (c'est égal: it makes no difference)"
+                  "meaning": "equal (all the same)"
                 }
               ]
             }
@@ -18009,7 +18009,7 @@ export const carmenAct2: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 }
               ]
             },
@@ -19969,7 +19969,7 @@ export const carmenAct2: Act = {
                   "word": "plaît",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "pleases (s'il vous plaît: please)"
+                  "meaning": "pleases"
                 }
               ]
             }
@@ -20799,7 +20799,7 @@ export const carmenAct2: Act = {
                   "word": "Va-t",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes (va-t-en: go away)"
+                  "meaning": "goes"
                 },
                 {
                   "word": "en",
@@ -20885,7 +20885,7 @@ export const carmenAct2: Act = {
                   "word": "va-t",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes (va-t-en: go away)"
+                  "meaning": "goes"
                 },
                 {
                   "word": "en",
@@ -24254,7 +24254,7 @@ export const carmenAct2: Act = {
                   "word": "fi",
                   "lemma": "fi",
                   "pos": "interjection",
-                  "meaning": "shame! (fi donc: for shame!)"
+                  "meaning": "shame!"
                 },
                 {
                   "word": "la",
@@ -24333,7 +24333,7 @@ export const carmenAct2: Act = {
                   "word": "mésallier",
                   "lemma": "mésallier",
                   "pos": "verb",
-                  "meaning": "to marry beneath oneself (se mésallier)"
+                  "meaning": "to marry beneath oneself"
                 }
               ]
             },

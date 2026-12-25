@@ -1582,7 +1582,7 @@ export const fidelioAct1: Act = {
                   "word": "verbittert",
                   "lemma": "verbittern",
                   "pos": "verb",
-                  "meaning": "embitters"
+                  "meaning": "sours"
                 },
                 {
                   "word": "mein",
@@ -2197,8 +2197,7 @@ export const fidelioAct1: Act = {
                   "pos": "noun",
                   "meaning": "knocking"
                 }
-              ],
-              "grammarNote": "Exclamatory oath: 'Zum Henker!' stands for 'Dammit!' or 'Deuce take it!'."
+              ]
             }
           ]
         },
@@ -3277,7 +3276,7 @@ export const fidelioAct1: Act = {
                 {
                   "word": "die",
                   "lemma": "der",
-                  "pos": "verb",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6173,7 +6172,7 @@ export const fidelioAct1: Act = {
                   "word": "mächtig Ding",
                   "lemma": "Ding",
                   "pos": "noun",
-                  "meaning": "mighty thing (poetic uninflected adjective)"
+                  "meaning": "mighty thing"
                 },
                 {
                   "word": "das",
@@ -8219,7 +8218,7 @@ export const fidelioAct1: Act = {
                   "word": "Söhnchen",
                   "lemma": "Sohn",
                   "pos": "noun",
-                  "meaning": "little son (affectionate diminutive)"
+                  "meaning": "little son"
                 }
               ]
             },
@@ -9251,7 +9250,7 @@ export const fidelioAct1: Act = {
                   "word": "weilst",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "tarry"
+                  "meaning": "linger"
                 }
               ]
             }
@@ -10130,7 +10129,7 @@ export const fidelioAct1: Act = {
                   "word": "mit Herz und Hand",
                   "lemma": "Herz",
                   "pos": "verb",
-                  "meaning": "with heart and hand (sincerely and loyally)"
+                  "meaning": "with heart and hand"
                 }
               ]
             },
@@ -11771,8 +11770,7 @@ export const fidelioAct1: Act = {
                   "pos": "verb",
                   "meaning": "to slake"
                 }
-              ],
-              "grammarNote": "Idiom 'seine Rache kühlen' (to satisfy/slake one's vengeance)."
+              ]
             },
             {
               "id": "a1_s7_c5_l3",
@@ -14983,8 +14981,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Der",
                   "lemma": "der",
-                  "pos": "particle",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "blickt",

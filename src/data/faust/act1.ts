@@ -2452,7 +2452,7 @@ export const faustAct1: Act = {
                   "word": "Fi",
                   "lemma": "fi",
                   "pos": "interjection",
-                  "meaning": "shame! (fi donc: for shame!)"
+                  "meaning": "shame!"
                 },
                 {
                   "word": "c",
@@ -2629,7 +2629,7 @@ export const faustAct1: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 }
               ]
             },

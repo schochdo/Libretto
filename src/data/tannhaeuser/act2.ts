@@ -587,8 +587,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "greeted"
                 }
-              ],
-              "grammarNote": "Passive imperative construction with ethical/agentive dative 'mir', a classic formula of solemn salutation."
+              ]
             },
             {
               "id": "a2_s1_c2_l15",
@@ -639,8 +638,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "greeted"
                 }
-              ],
-              "grammarNote": "Passive imperative construction with ethical/agentive dative 'mir', a classic formula of solemn salutation."
+              ]
             }
           ]
         },
@@ -2162,7 +2160,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Bald",
                   "lemma": "bald",
                   "pos": "adverb",
-                  "meaning": "at times (correlative: bald... bald...)"
+                  "meaning": "at times"
                 },
                 {
                   "word": "wollt",
@@ -2326,8 +2324,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "known"
                 }
-              ],
-              "grammarNote": "Relative clause with omitted auxiliary 'hatte'."
+              ]
             },
             {
               "id": "a2_s2_c13_l16",
@@ -3258,8 +3255,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "hour"
                 }
-              ],
-              "grammarNote": "Solemn passive blessing formula: 'Gepriesen sei' (Blessed/Praised be)."
+              ]
             },
             {
               "id": "a2_s2_c16_l2",
@@ -3290,8 +3286,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "power"
                 }
-              ],
-              "grammarNote": "Passive blessing continuing from the previous line."
+              ]
             },
             {
               "id": "a2_s2_c16_l3",
@@ -3328,8 +3323,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "news"
                 }
-              ],
-              "grammarNote": "Relative clause with relative pronoun 'die' referring to 'die Macht'."
+              ]
             },
             {
               "id": "a2_s2_c16_l4",
@@ -4748,8 +4742,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "dwell (subjunctive)"
                 }
-              ],
-              "grammarNote": "Poetic shortening in subjunctive verb 'verweil' ('verweile') expressing wish/prayer."
+              ]
             },
             {
               "id": "a2_s4_c3_l3",
@@ -4792,8 +4785,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "resound"
                 }
-              ],
-              "grammarNote": "Subjunctive I 'erschalle'."
+              ]
             },
             {
               "id": "a2_s4_c3_l4",
@@ -4830,8 +4822,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "interjection",
                   "meaning": "hail"
                 }
-              ],
-              "grammarNote": "Acclamation formula governing dative 'Thüringens Fürsten'."
+              ]
             }
           ]
         },
@@ -10356,8 +10347,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "pronoun",
                   "meaning": "him (acc.)"
                 }
-              ],
-              "grammarNote": "Archaic 2nd person plural imperative 'Fliehet' governing transitive accusative 'ihn'."
+              ]
             },
             {
               "id": "a2_s4_c26_l2",
@@ -10400,8 +10390,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "Venusberg"
                 }
-              ],
-              "grammarNote": "Imperative 'Hört' followed by declarative clause revealing the scandal."
+              ]
             },
             {
               "id": "a2_s4_c26_l3",
@@ -11307,8 +11296,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "plead away"
                 }
-              ],
-              "grammarNote": "Infinitive clause 'zu beschwören' with 'von dem' meaning to plead away/avert punishment from someone."
+              ]
             },
             {
               "id": "a2_s4_c35_l3",
@@ -11351,8 +11339,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "betrayed"
                 }
-              ],
-              "grammarNote": "Relative clause modifying the antecedent 'dem' of the previous line."
+              ]
             }
           ]
         },
@@ -13114,8 +13101,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "life"
                 }
-              ],
-              "grammarNote": "Dramatic contrast contrasting 'Du gabst ihr Tod' and 'sie bittet für dein Leben'."
+              ]
             },
             {
               "id": "a2_s4_c42_l4",
@@ -13170,8 +13156,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "plea"
                 }
-              ],
-              "grammarNote": "Subjunctive II 'bliebe' with conditional inversion in second half ('hört er...' = 'if he hears')."
+              ]
             },
             {
               "id": "a2_s4_c42_l5",
@@ -13780,8 +13765,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "given"
                 }
-              ],
-              "grammarNote": "Passive subjunctive blessing: 'sei... gegeben'. with dative pronoun 'ihm'."
+              ]
             },
             {
               "id": "a2_s4_c44_l3",
@@ -13836,8 +13820,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "verb",
                   "meaning": "suffered"
                 }
-              ],
-              "grammarNote": "Subordinate clause of purpose/faith explaining the object of belief."
+              ]
             }
           ]
         },
@@ -14179,7 +14162,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "schon",
                   "lemma": "schon",
                   "pos": "adverb",
-                  "meaning": "already (with zu lang: far too long)"
+                  "meaning": "already"
                 },
                 {
                   "word": "birgt",
@@ -15878,7 +15861,7 @@ export const tannhaeuserAct2: Act = {
                   "meaning": "distress"
                 }
               ],
-              "grammarNote": "Subjunctive prayer or wish introduced by 'O, dass...' with passive/stative participle 'versöhnet [werde/sei]'. Apposition to the subject pronoun 'er' (referring to 'der Engel', i.e. Elisabeth)."
+              "grammarNote": "Wish clause 'O, dass...' omits auxiliary 'sei' after 'versöhnet', with 'der Engel meiner Not' in apposition to 'er' (Elisabeth)."
             },
             {
               "id": "a2_s4_c49_l11",
@@ -16201,8 +16184,7 @@ export const tannhaeuserAct2: Act = {
                   "pos": "noun",
                   "meaning": "Rome"
                 }
-              ],
-              "grammarNote": "Directional prepositional exclamation signifying Tannhäuser's sudden resolution and departure."
+              ]
             }
           ]
         },

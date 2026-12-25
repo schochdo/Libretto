@@ -1016,7 +1016,7 @@ export const trovatoreAct3: Act = {
                   "word": "ovunque",
                   "lemma": "ovunque",
                   "pos": "adverb",
-                  "meaning": "wherever, anywhere, everywhere"
+                  "meaning": "everywhere"
                 }
               ]
             },
@@ -5109,7 +5109,7 @@ export const trovatoreAct3: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sublime",
@@ -5752,7 +5752,7 @@ export const trovatoreAct3: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -6335,7 +6335,7 @@ export const trovatoreAct3: Act = {
                   "meaning": "fire"
                 }
               ],
-              "grammarNote": "'The terrible fire of that pyre burns every fiber of my being! Turn back, monsters, or I will extinguish it with your own blood!' Manrico's thrilling cabaletta rallying his soldiers to save his mother from execution."
+              "grammarNote": "Manrico's famous cabaletta ('The dreadful fire of that pyre!'), rallying his soldiers to rescue his mother from execution."
             },
             {
               "id": "a3_s6_c15_l7",
@@ -6834,7 +6834,7 @@ export const trovatoreAct3: Act = {
                   "word": "frettoloso",
                   "lemma": "frettoloso",
                   "pos": "adjective",
-                  "meaning": "hasty, rushed, hurried"
+                  "meaning": "hastily"
                 },
                 {
                   "word": "seguito",

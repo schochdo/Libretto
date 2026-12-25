@@ -314,7 +314,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -345,7 +345,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -635,7 +635,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -666,7 +666,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -856,7 +856,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -889,7 +889,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -1953,7 +1953,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -2145,7 +2145,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -3400,7 +3400,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -3486,7 +3486,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -3774,7 +3774,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -4644,7 +4644,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -7190,7 +7190,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "della",
@@ -7343,7 +7343,7 @@ export const aidaAct2: Act = {
                   "word": "clemente",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "mild, lenient, clement"
+                  "meaning": "merciful"
                 }
               ]
             },
@@ -8049,7 +8049,7 @@ export const aidaAct2: Act = {
                   "word": "clemente",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "mild, lenient, clement"
+                  "meaning": "merciful"
                 }
               ]
             },
@@ -8761,7 +8761,7 @@ export const aidaAct2: Act = {
                   "word": "clemente",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "mild, lenient, clement"
+                  "meaning": "merciful"
                 }
               ]
             }
@@ -9433,7 +9433,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -12115,7 +12115,7 @@ export const aidaAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -12184,8 +12184,7 @@ export const aidaAct2: Act = {
                   "pos": "noun",
                   "meaning": "Isis"
                 }
-              ],
-              "grammarNote": "'Glory to Egypt, and to Isis who protects the sacred soil!' The immense triumphal chorus and march welcoming the victorious Egyptian army."
+              ]
             },
             {
               "id": "a2_s2_c63_l2",
@@ -12325,7 +12324,7 @@ export const aidaAct2: Act = {
                   "word": "clemente",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "mild, lenient, clement"
+                  "meaning": "merciful"
                 },
                 {
                   "word": "Egizio",
@@ -12738,13 +12737,13 @@ export const aidaAct2: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "hopeless"
                 },
                 {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -14144,13 +14143,13 @@ export const aidaAct2: Act = {
                   "word": "disperato",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "hopeless, desperate, despairing"
+                  "meaning": "hopeless"
                 },
                 {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }

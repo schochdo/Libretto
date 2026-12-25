@@ -4084,7 +4084,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "capriola",
                   "lemma": "capriola",
                   "pos": "noun",
-                  "meaning": "somersault, caper, capriole"
+                  "meaning": "caper"
                 },
                 {
                   "word": "le",
@@ -6192,7 +6192,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense"
+                  "meaning": "good sense"
                 }
               ]
             },
@@ -8800,7 +8800,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "di",
@@ -8983,7 +8983,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "vegliando",
@@ -9014,7 +9014,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "sognando",
@@ -9290,7 +9290,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "con",
@@ -11373,7 +11373,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -13377,7 +13377,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "impostor",
                   "lemma": "impostore",
                   "pos": "noun",
-                  "meaning": "impostor, fake, pretender"
+                  "meaning": "impostor"
                 }
               ]
             }
@@ -13414,7 +13414,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "damerino",
                   "lemma": "damerino",
                   "pos": "noun",
-                  "meaning": "gallant, dandy, fop"
+                  "meaning": "dandy"
                 }
               ]
             }
@@ -13774,7 +13774,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "tavolino",
                   "lemma": "tavolino",
                   "pos": "noun",
-                  "meaning": "a small table, an occasional table, a card table"
+                  "meaning": "little table"
                 }
               ]
             },
@@ -14279,7 +14279,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "baldanza",
                   "lemma": "baldanza",
                   "pos": "noun",
-                  "meaning": "boldness, daring, self-confidence"
+                  "meaning": "boldness"
                 },
                 {
                   "word": "E",
@@ -15314,7 +15314,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "intatto",
                   "lemma": "intatto",
                   "pos": "adjective",
-                  "meaning": "intact, unbroken, whole"
+                  "meaning": "intact"
                 }
               ]
             },
@@ -16727,7 +16727,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "intatto",
                   "lemma": "intatto",
                   "pos": "adjective",
-                  "meaning": "intact, unbroken, whole"
+                  "meaning": "intact"
                 }
               ]
             },
@@ -18009,7 +18009,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -18374,7 +18374,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "word": "contante",
                   "lemma": "contante",
                   "pos": "noun",
-                  "meaning": "cash, ready cash, money"
+                  "meaning": "cash"
                 }
               ]
             },

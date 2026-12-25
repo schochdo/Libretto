@@ -605,7 +605,7 @@ export const carmenAct1: Act = {
                   "word": "cherchez-vous",
                   "lemma": "chercher",
                   "pos": "verb",
-                  "meaning": "are you looking for (chercher + vous)"
+                  "meaning": "are you looking for"
                 },
                 {
                   "word": "la",
@@ -6190,7 +6190,7 @@ export const carmenAct1: Act = {
                   "word": "fois",
                   "lemma": "fois",
                   "pos": "noun",
-                  "meaning": "time (une fois: once)"
+                  "meaning": "time"
                 },
                 {
                   "word": "déjà",
@@ -6368,7 +6368,7 @@ export const carmenAct1: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "Je",
@@ -6795,7 +6795,7 @@ export const carmenAct1: Act = {
                   "word": "Navarre",
                   "lemma": "Navarre",
                   "pos": "noun",
-                  "meaning": "Navarre (historic region in northern Spain)"
+                  "meaning": "Navarre (northern Spain)"
                 },
                 {
                   "word": "ça",
@@ -10113,7 +10113,7 @@ export const carmenAct1: Act = {
                   "word": "plaît",
                   "lemma": "plaire",
                   "pos": "verb",
-                  "meaning": "pleases (s'il vous plaît: please)"
+                  "meaning": "pleases"
                 }
               ]
             },
@@ -19488,7 +19488,7 @@ export const carmenAct1: Act = {
                   "word": "fers",
                   "lemma": "fer",
                   "pos": "noun",
-                  "meaning": "feet (les quatre fers en l'air: flat on her back)"
+                  "meaning": "feet (flat on her back)"
                 },
                 {
                   "word": "en",
@@ -20966,7 +20966,7 @@ export const carmenAct1: Act = {
                   "word": "besoin",
                   "lemma": "besoin",
                   "pos": "noun",
-                  "meaning": "need (avoir besoin: to need)"
+                  "meaning": "need"
                 },
                 {
                   "word": "de",
@@ -22069,7 +22069,7 @@ export const carmenAct1: Act = {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less (non moins: nonetheless)"
+                  "meaning": "less"
                 },
                 {
                   "word": "faire",
@@ -23485,7 +23485,7 @@ export const carmenAct1: Act = {
                   "word": "Navarre",
                   "lemma": "Navarre",
                   "pos": "noun",
-                  "meaning": "Navarre (historic region in northern Spain)"
+                  "meaning": "Navarre (northern Spain)"
                 },
                 {
                   "word": "près",
@@ -23845,7 +23845,7 @@ export const carmenAct1: Act = {
                   "word": "peur",
                   "lemma": "peur",
                   "pos": "noun",
-                  "meaning": "fear (avoir peur: to be afraid)"
+                  "meaning": "fear"
                 },
                 {
                   "word": "à",
@@ -24403,7 +24403,7 @@ export const carmenAct1: Act = {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less (non moins: nonetheless)"
+                  "meaning": "less"
                 },
                 {
                   "word": "ce",

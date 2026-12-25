@@ -466,7 +466,7 @@ export const butterflyAct2: Act = {
                   "word": "arnese",
                   "lemma": "arnese",
                   "pos": "noun",
-                  "meaning": "state (male in arnese: in a bad way)"
+                  "meaning": "state (idiom: in a bad way)"
                 }
               ]
             }
@@ -1636,7 +1636,7 @@ export const butterflyAct2: Act = {
                   "meaning": "we shall see"
                 }
               ],
-              "grammarNote": "'One fine day we shall see a thread of smoke rise on the far horizon of the sea.' Butterfly's immortal aria expressing her steadfast faith in Pinkerton's return."
+              "grammarNote": "Opening of Butterfly's aria imagining a thread of smoke on the horizon, expressing her steadfast faith in Pinkerton's return."
             },
             {
               "id": "a2_s1_c17_l5",
@@ -4860,7 +4860,7 @@ export const butterflyAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "non",
@@ -6613,7 +6613,7 @@ export const butterflyAct2: Act = {
                   "word": "cuor",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "heart (shortened poetic form)"
+                  "meaning": "heart (poetic)"
                 }
               ]
             },
@@ -10927,7 +10927,7 @@ export const butterflyAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -10989,7 +10989,7 @@ export const butterflyAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -11506,7 +11506,7 @@ export const butterflyAct2: Act = {
                   "word": "scimunito",
                   "lemma": "scimunito",
                   "pos": "adjective",
-                  "meaning": "stupid, foolish, silly"
+                  "meaning": "foolish"
                 },
                 {
                   "word": "tuo",
@@ -11660,7 +11660,7 @@ export const butterflyAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "il",
@@ -11678,7 +11678,7 @@ export const butterflyAct2: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -14020,7 +14020,7 @@ export const butterflyAct2: Act = {
                   "word": "piccino",
                   "lemma": "piccino",
                   "pos": "adjective",
-                  "meaning": "little, small, tiny"
+                  "meaning": "little one"
                 }
               ]
             },

@@ -1139,8 +1139,7 @@ export const aidaAct1: Act = {
                   "pos": "verb",
                   "meaning": "divine"
                 }
-              ],
-              "grammarNote": "'Heavenly Aida, divine form, mystical garland of light and flowers!' Radamès's celebrated romance dreaming of placing a crown upon Aida's brow."
+              ]
             },
             {
               "id": "a1_s1_c6_l17",
@@ -3397,7 +3396,7 @@ export const aidaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             }
@@ -6844,7 +6843,7 @@ export const aidaAct1: Act = {
                   "meaning": "victorious"
                 }
               ],
-              "grammarNote": "'Return victorious! And from my mouth issued the blasphemous word!' Aida's dramatic monologue torn between love for Radamès and devotion to her fatherland and enslaved father."
+              "grammarNote": "Aida's dramatic monologue, torn between love for Radamès and devotion to her homeland and enslaved father."
             }
           ]
         },
@@ -6871,8 +6870,7 @@ export const aidaAct1: Act = {
                   "pos": "adjective",
                   "meaning": "victorious"
                 }
-              ],
-              "grammarNote": "'Return victorious! And from my mouth issued the blasphemous word!' Aida's dramatic monologue torn between love for Radamès and devotion to her fatherland and enslaved father."
+              ]
             }
           ]
         },
@@ -6921,8 +6919,7 @@ export const aidaAct1: Act = {
                   "pos": "noun",
                   "meaning": "lip"
                 }
-              ],
-              "grammarNote": "'Return victorious! And from my mouth issued the blasphemous word!' Aida's dramatic monologue torn between love for Radamès and devotion to her fatherland and enslaved father."
+              ]
             },
             {
               "id": "a1_s1_c57_l2",
@@ -7233,7 +7230,7 @@ export const aidaAct1: Act = {
                   "word": "trionfar",
                   "lemma": "trionfare",
                   "pos": "verb",
-                  "meaning": "to triumph, to prevail, to win"
+                  "meaning": "to triumph"
                 },
                 {
                   "word": "nel",
@@ -7540,7 +7537,7 @@ export const aidaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "mio",
@@ -7590,7 +7587,7 @@ export const aidaAct1: Act = {
                   "word": "fervido",
                   "lemma": "fervido",
                   "pos": "adjective",
-                  "meaning": "fervid, fervent, ardent"
+                  "meaning": "passionate"
                 },
                 {
                   "word": "amore",
@@ -8326,7 +8323,7 @@ export const aidaAct1: Act = {
                   "word": "Amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 },
                 {
                   "word": "fatal",
@@ -8344,7 +8341,7 @@ export const aidaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -9035,7 +9032,7 @@ export const aidaAct1: Act = {
                   "word": "amor",
                   "lemma": "amore",
                   "pos": "noun",
-                  "meaning": "love (shortened poetic form)"
+                  "meaning": "love (poetic)"
                 }
               ]
             },
@@ -9810,8 +9807,7 @@ export const aidaAct1: Act = {
                   "pos": "adjective",
                   "meaning": "avenging, revenging"
                 }
-              ],
-              "grammarNote": "'Deity, guardian and avenger of this sacred soil, extend your hand over the land of Egypt.' Ramfis and Radamès pray for victory."
+              ]
             },
             {
               "id": "a1_s2_c17_l2",
