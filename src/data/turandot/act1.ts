@@ -598,14 +598,14 @@ export const turandotAct1: Act = {
             },
             {
               "id": "a1_s1_c4_l6",
-              "original": "non ti sveglierem!",
+              "original": "noi ti sveglierem!",
               "literal": "we'll wake you up!",
               "tokens": [
                 {
-                  "word": "non",
-                  "lemma": "non",
-                  "pos": "adverb",
-                  "meaning": "not"
+                  "word": "noi",
+                  "lemma": "noi",
+                  "pos": "pronoun",
+                  "meaning": "we"
                 },
                 {
                   "word": "ti",

@@ -2637,8 +2637,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s3_c3_l2",
-              "original": "ma qual mai s'offre, o Dei,",
-              "literal": "Oh gods, what a horrific sight",
+              "original": "ma qual mai s'offre, o Dei,\nspettacolo funesto agli occhi miei!",
+              "literal": "but what a dreadful sight, oh gods, appears before my eyes!",
               "tokens": [
                 {
                   "word": "ma",
@@ -2681,14 +2681,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "dei",
                   "pos": "preposition",
                   "meaning": "gods"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c3_l3",
-              "original": "spettacolo funesto agli occhi miei!",
-              "literal": "is before my eyes!",
-              "tokens": [
+                },
                 {
                   "word": "spettacolo",
                   "lemma": "spettacolo",
@@ -3135,7 +3128,7 @@ export const donGiovanniAct1: Act = {
             {
               "id": "a1_s3_c6_l3",
               "original": "qualche odor, qualche spirto. Ah! non tardate.",
-              "literal": "some smelling salts, some cordial. Ah! Hurry!",
+              "literal": "some smelling salts, some cordial. Ah! Don't delay.",
               "tokens": [
                 {
                   "word": "qualche",
@@ -3183,8 +3176,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s3_c6_l4",
-              "original": "Donn'Anna! sposa! amica! Il duolo",
-              "literal": "Donna Anna! My bride! My love! This terrible",
+              "original": "Donn'Anna! sposa! amica! Il duolo\nestremo la meschinella uccide.",
+              "literal": "Donna Anna! My bride! My love! Extreme grief is killing the poor girl.",
               "tokens": [
                 {
                   "word": "Donn'Anna",
@@ -3215,14 +3208,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "duolo",
                   "pos": "noun",
                   "meaning": "grief"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c6_l5",
-              "original": "estremo la meschinella uccide.",
-              "literal": "grief is killing the poor girl.",
-              "tokens": [
+                },
                 {
                   "word": "estremo",
                   "lemma": "estremo",
@@ -4886,7 +4872,7 @@ export const donGiovanniAct1: Act = {
             {
               "id": "a1_s4_c15_l1",
               "original": "Temerario, in tal guisa...",
-              "literal": "How dare you speak to me like that...",
+              "literal": "Impudent fool, in such a way...",
               "tokens": [
                 {
                   "word": "Temerario",
@@ -5461,8 +5447,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s4_c21_l4",
-              "original": "La vidi, le parlai; meco al casino",
-              "literal": "I saw her, spoke to her; she'll come with me to the cottage",
+              "original": "La vidi, le parlai; meco al casino\nquesta notte verrà...",
+              "literal": "I saw her, spoke to her; she'll come with me to the cottage tonight...",
               "tokens": [
                 {
                   "word": "La",
@@ -5505,14 +5491,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "casino",
                   "pos": "noun",
                   "meaning": "cottage"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c21_l5",
-              "original": "questa notte verrà...",
-              "literal": "tonight...",
-              "tokens": [
+                },
                 {
                   "word": "questa",
                   "lemma": "questa",
@@ -8437,7 +8416,7 @@ export const donGiovanniAct1: Act = {
             {
               "id": "a1_s5_c26_l4",
               "original": "questo non picciol libro è tutto pieno",
-              "literal": "this hefty little book is completely full",
+              "literal": "this book, no small one, is completely full",
               "tokens": [
                 {
                   "word": "questo",
@@ -14685,7 +14664,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "there"
+                  "meaning": "each other"
                 },
                 {
                   "word": "darem",
@@ -16945,8 +16924,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s11_c7_l9",
-              "original": "Il crudele chi fu che osò la calma",
-              "literal": "Who was the cruel wretch who dared disturb",
+              "original": "Il crudele chi fu che osò la calma\nturbar del viver vostro?",
+              "literal": "Who was the cruel wretch who dared disturb the peace of your life?",
               "tokens": [
                 {
                   "word": "Il",
@@ -16995,14 +16974,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "calma",
                   "pos": "noun",
                   "meaning": "peace"
-                }
-              ]
-            },
-            {
-              "id": "a1_s11_c7_l10",
-              "original": "turbar del viver vostro?",
-              "literal": "the peace of your life?",
-              "tokens": [
+                },
                 {
                   "word": "turbar",
                   "lemma": "turbare",
@@ -17708,8 +17680,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s12_c7_l3",
-              "original": "Che mi dice, di quel traditore,",
-              "literal": "telling me a hundred things about that traitor",
+              "original": "Che mi dice, di quel traditore,\nCento cose che intender non sa.",
+              "literal": "telling me a hundred things about that traitor that it cannot understand.",
               "tokens": [
                 {
                   "word": "Che",
@@ -17746,14 +17718,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "traditore",
                   "pos": "noun",
                   "meaning": "traitor"
-                }
-              ]
-            },
-            {
-              "id": "a1_s12_c7_l4",
-              "original": "Cento cose che intender non sa.",
-              "literal": "that my mind can scarcely grasp.",
-              "tokens": [
+                },
                 {
                   "word": "Cento",
                   "lemma": "cento",
@@ -19582,8 +19547,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s13_c9_l3",
-              "original": "quando nelle mie stanze, ove soletta",
-              "literal": "when into my rooms, where unfortunately",
+              "original": "quando nelle mie stanze, ove soletta\nmi trovai per sventura, entrar io vidi,",
+              "literal": "when into my rooms, where I unfortunately happened to be alone, I saw walk in,",
               "tokens": [
                 {
                   "word": "quando",
@@ -19620,14 +19585,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "soletta",
                   "pos": "adjective",
                   "meaning": "alone"
-                }
-              ]
-            },
-            {
-              "id": "a1_s13_c9_l4",
-              "original": "mi trovai per sventura, entrar io vidi,",
-              "literal": "I happened to be alone, I saw walk in,",
-              "tokens": [
+                },
                 {
                   "word": "mi",
                   "lemma": "mi",
@@ -20262,8 +20220,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s13_c13_l3",
-              "original": "accrebbe sì la lena mia, che a forza",
-              "literal": "gave me such strength that by twisting,",
+              "original": "accrebbe sì la lena mia, che a forza\ndi svincolarmi, torcermi e piegarmi,",
+              "literal": "gave me such strength that by wrenching, twisting, and bending with all my might,",
               "tokens": [
                 {
                   "word": "accrebbe",
@@ -20312,14 +20270,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "forza",
                   "pos": "noun",
                   "meaning": "force"
-                }
-              ]
-            },
-            {
-              "id": "a1_s13_c13_l4",
-              "original": "di svincolarmi, torcermi e piegarmi,",
-              "literal": "wrenching, and bending free,",
-              "tokens": [
+                },
                 {
                   "word": "di",
                   "lemma": "di",
@@ -20767,8 +20718,8 @@ export const donGiovanniAct1: Act = {
           "lines": [
             {
               "id": "a1_s13_c16_l1",
-              "original": "Or sai chi l'onore",
-              "literal": "Now you know who tried",
+              "original": "Or sai chi l'onore\nRapire a me volse,",
+              "literal": "Now you know who tried to steal my honor from me,",
               "tokens": [
                 {
                   "word": "Or",
@@ -20799,14 +20750,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "onore",
                   "pos": "noun",
                   "meaning": "honor"
-                }
-              ]
-            },
-            {
-              "id": "a1_s13_c16_l2",
-              "original": "Rapire a me volse,",
-              "literal": "to steal my honor from me,",
-              "tokens": [
+                },
                 {
                   "word": "Rapire",
                   "lemma": "rapire",
@@ -21015,8 +20959,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s13_c16_l9",
-              "original": "Rimira di sangue",
-              "literal": "picture the ground",
+              "original": "Rimira di sangue\nCoperto il terreno.",
+              "literal": "look at the ground covered in blood,",
               "tokens": [
                 {
                   "word": "Rimira",
@@ -21035,14 +20979,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "sangue",
                   "pos": "noun",
                   "meaning": "blood"
-                }
-              ]
-            },
-            {
-              "id": "a1_s13_c16_l10",
-              "original": "Coperto il terreno.",
-              "literal": "covered in blood,",
-              "tokens": [
+                },
                 {
                   "word": "Coperto",
                   "lemma": "coperto",
@@ -21187,8 +21124,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s14_c1_l2",
-              "original": "di sì nero delitto",
-              "literal": "that a gentleman is capable",
+              "original": "di sì nero delitto\ncapace un cavaliero!",
+              "literal": "that a gentleman is capable of so dark a crime!",
               "tokens": [
                 {
                   "word": "di",
@@ -21213,14 +21150,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "delitto",
                   "pos": "noun",
                   "meaning": "crime"
-                }
-              ]
-            },
-            {
-              "id": "a1_s14_c1_l3",
-              "original": "capace un cavaliero!",
-              "literal": "of so dark a crime!",
-              "tokens": [
+                },
                 {
                   "word": "capace",
                   "lemma": "capace",
@@ -21243,8 +21173,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s14_c1_l4",
-              "original": "Ah! Di scoprire il vero",
-              "literal": "Ah! We must try every way",
+              "original": "Ah! Di scoprire il vero\nogni mezzo si cerchi. Io sento in petto",
+              "literal": "Ah! We must try every way to uncover the truth. Inside my chest I feel",
               "tokens": [
                 {
                   "word": "Ah",
@@ -21275,14 +21205,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "vero",
                   "pos": "verb",
                   "meaning": "true"
-                }
-              ]
-            },
-            {
-              "id": "a1_s14_c1_l5",
-              "original": "ogni mezzo si cerchi. Io sento in petto",
-              "literal": "to uncover the truth. Inside my chest I feel",
-              "tokens": [
+                },
                 {
                   "word": "ogni",
                   "lemma": "ogni",
@@ -21335,8 +21258,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s14_c1_l6",
-              "original": "e di sposo e d'amico",
-              "literal": "the duty of both a fiancé and a friend",
+              "original": "e di sposo e d'amico\nil dover che mi parla:",
+              "literal": "the duty of both a fiancé and a friend speaking to me:",
               "tokens": [
                 {
                   "word": "e",
@@ -21373,14 +21296,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "amico",
                   "pos": "noun",
                   "meaning": "friend"
-                }
-              ]
-            },
-            {
-              "id": "a1_s14_c1_l7",
-              "original": "il dover che mi parla:",
-              "literal": "speaking to me:",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -21852,7 +21768,7 @@ export const donGiovanniAct1: Act = {
             {
               "id": "a1_s15_c1_l3",
               "original": "Eccolo qui: guardate",
-              "literal": "Here he comes: just look",
+              "literal": "Here he is: just look",
               "tokens": [
                 {
                   "word": "Eccolo",
@@ -23498,8 +23414,8 @@ export const donGiovanniAct1: Act = {
           "lines": [
             {
               "id": "a1_s15_c25_l1",
-              "original": "Finch'han dal vino",
-              "literal": "While their heads are warm",
+              "original": "Finch'han dal vino\nCalda la testa",
+              "literal": "While their heads are warm from the wine,",
               "tokens": [
                 {
                   "word": "Finch'han",
@@ -23518,14 +23434,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "vino",
                   "pos": "noun",
                   "meaning": "wine"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l2",
-              "original": "Calda la testa",
-              "literal": "from the wine,",
-              "tokens": [
+                },
                 {
                   "word": "Calda",
                   "lemma": "caldo",
@@ -23548,8 +23457,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s15_c25_l3",
-              "original": "Una gran festa",
-              "literal": "have a grand party",
+              "original": "Una gran festa\nFa preparar.",
+              "literal": "have a grand party prepared.",
               "tokens": [
                 {
                   "word": "Una",
@@ -23568,14 +23477,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "festa",
                   "pos": "noun",
                   "meaning": "party"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l4",
-              "original": "Fa preparar.",
-              "literal": "prepared.",
-              "tokens": [
+                },
                 {
                   "word": "Fa",
                   "lemma": "fare",
@@ -23642,8 +23544,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s15_c25_l7",
-              "original": "Teco ancor quella",
-              "literal": "try to bring her along",
+              "original": "Teco ancor quella\nCerca menar.",
+              "literal": "try to bring her along with you as well.",
               "tokens": [
                 {
                   "word": "Teco",
@@ -23662,14 +23564,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "quella",
                   "pos": "noun",
                   "meaning": "that"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l8",
-              "original": "Cerca menar.",
-              "literal": "with you as well.",
-              "tokens": [
+                },
                 {
                   "word": "Cerca",
                   "lemma": "cerca",
@@ -23686,8 +23581,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s15_c25_l9",
-              "original": "Senza alcun ordine",
-              "literal": "Let the dancing be",
+              "original": "Senza alcun ordine\nLa danza sia;",
+              "literal": "Let the dancing be without any order;",
               "tokens": [
                 {
                   "word": "Senza",
@@ -23706,14 +23601,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "ordine",
                   "pos": "noun",
                   "meaning": "order"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l10",
-              "original": "La danza sia;",
-              "literal": "completely free and unstructured;",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -23736,8 +23624,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s15_c25_l11",
-              "original": "Chi il minuetto,",
-              "literal": "have some dance the minuet,",
+              "original": "Chi il minuetto,\nChi la follia,\nChi l'alemanna\nFarai ballar.",
+              "literal": "have some dance the minuet, some the follia, and some the allemande!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -23756,14 +23644,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "minuetto",
                   "pos": "verb",
                   "meaning": "minuet"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l12",
-              "original": "Chi la follia,",
-              "literal": "some the follia,",
-              "tokens": [
+                },
                 {
                   "word": "Chi",
                   "lemma": "chi",
@@ -23781,14 +23662,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "follia",
                   "pos": "noun",
                   "meaning": "madness"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l13",
-              "original": "Chi l'alemanna",
-              "literal": "and some the allemande.",
-              "tokens": [
+                },
                 {
                   "word": "Chi",
                   "lemma": "chi",
@@ -23806,14 +23680,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "alemanna",
                   "pos": "noun",
                   "meaning": "allemande (German dance)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l14",
-              "original": "Farai ballar.",
-              "literal": "Get them all dancing!",
-              "tokens": [
+                },
                 {
                   "word": "Farai",
                   "lemma": "farai",
@@ -23930,8 +23797,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s15_c25_l19",
-              "original": "Ah! la mia lista",
-              "literal": "Ah! My list",
+              "original": "Ah! la mia lista\nDoman mattina\nD'una decina\nDevi aumentar!",
+              "literal": "Ah! By tomorrow morning you must increase my list by ten!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -23956,14 +23823,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "lista",
                   "pos": "noun",
                   "meaning": "list"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l20",
-              "original": "Doman mattina",
-              "literal": "by tomorrow morning",
-              "tokens": [
+                },
                 {
                   "word": "Doman",
                   "lemma": "domare",
@@ -23975,14 +23835,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "mattina",
                   "pos": "noun",
                   "meaning": "morning"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l21",
-              "original": "D'una decina",
-              "literal": "must grow",
-              "tokens": [
+                },
                 {
                   "word": "D",
                   "lemma": "d",
@@ -24000,14 +23853,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "decina",
                   "pos": "noun",
                   "meaning": "ten"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c25_l22",
-              "original": "Devi aumentar!",
-              "literal": "by another ten!",
-              "tokens": [
+                },
                 {
                   "word": "Devi",
                   "lemma": "devi",
@@ -25458,8 +25304,8 @@ export const donGiovanniAct1: Act = {
           "lines": [
             {
               "id": "a1_s17_c1_l1",
-              "original": "Guarda un po' come seppe",
-              "literal": "Just look how well",
+              "original": "Guarda un po' come seppe\nquesta strega sedurmi! Siamo pure",
+              "literal": "Just look how well this little witch knew how to charm me! We men really are",
               "tokens": [
                 {
                   "word": "Guarda",
@@ -25490,14 +25336,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "seppe",
                   "pos": "noun",
                   "meaning": "knew"
-                }
-              ]
-            },
-            {
-              "id": "a1_s17_c1_l2",
-              "original": "questa strega sedurmi! Siamo pure",
-              "literal": "this little witch knew how to charm me! We men really are",
-              "tokens": [
+                },
                 {
                   "word": "questa",
                   "lemma": "questa",
@@ -28107,8 +27946,8 @@ export const donGiovanniAct1: Act = {
             },
             {
               "id": "a1_s20_c1_l3",
-              "original": "E i suoi misfatti rei",
-              "literal": "and then we'll be able",
+              "original": "E i suoi misfatti rei\nScoprir potremo allor.",
+              "literal": "and then we'll be able to expose his wicked crimes.",
               "tokens": [
                 {
                   "word": "E",
@@ -28139,14 +27978,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "rei",
                   "pos": "adjective",
                   "meaning": "wicked"
-                }
-              ]
-            },
-            {
-              "id": "a1_s20_c1_l4",
-              "original": "Scoprir potremo allor.",
-              "literal": "to expose his wicked crimes.",
-              "tokens": [
+                },
                 {
                   "word": "Scoprir",
                   "lemma": "scoprir",
@@ -28929,8 +28761,8 @@ export const donGiovanniAct1: Act = {
           "lines": [
             {
               "id": "a1_s20_c12_l1",
-              "original": "(L'amico anche su quelle",
-              "literal": "(Our friend will try his luck at love",
+              "original": "(L'amico anche su quelle\nProva farà d'amor.)",
+              "literal": "(Our friend will try his luck at love with those two as well.)",
               "tokens": [
                 {
                   "word": "L",
@@ -28961,14 +28793,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "quelle",
                   "pos": "noun",
                   "meaning": "those"
-                }
-              ]
-            },
-            {
-              "id": "a1_s20_c12_l2",
-              "original": "Prova farà d'amor.)",
-              "literal": "with those two as well.)",
-              "tokens": [
+                },
                 {
                   "word": "Prova",
                   "lemma": "prova",
@@ -31480,8 +31305,8 @@ export const donGiovanniAct1: Act = {
           "lines": [
             {
               "id": "a1_s22_c28_l3",
-              "original": "(L'empio crede con tal frode",
-              "literal": "(The scoundrel thinks he can hide his wickedness",
+              "original": "(L'empio crede con tal frode\nDi nasconder l'empietà!)",
+              "literal": "(The scoundrel thinks he can hide his wickedness with a trick like that!)",
               "tokens": [
                 {
                   "word": "L",
@@ -31518,14 +31343,7 @@ export const donGiovanniAct1: Act = {
                   "lemma": "frode",
                   "pos": "verb",
                   "meaning": "fraud"
-                }
-              ]
-            },
-            {
-              "id": "a1_s22_c28_l4",
-              "original": "Di nasconder l'empietà!)",
-              "literal": "with a trick like that!)",
-              "tokens": [
+                },
                 {
                   "word": "Di",
                   "lemma": "di",

@@ -185,8 +185,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s1_c1_l5",
-              "original": "Vieni: sul crin ti piovano",
-              "literal": "Come: let flowers woven with laurel",
+              "original": "Vieni: sul crin ti piovano\nContesti ai lauri i fior:",
+              "literal": "Come: let flowers woven with laurel rain down upon your hair;",
               "tokens": [
                 {
                   "word": "Vieni",
@@ -217,14 +217,7 @@ export const aidaAct2: Act = {
                   "lemma": "piovano",
                   "pos": "verb",
                   "meaning": "let rain down"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c1_l6",
-              "original": "Contesti ai lauri i fior:",
-              "literal": "rain down upon your hair;",
-              "tokens": [
+                },
                 {
                   "word": "Contesti",
                   "lemma": "contestare",
@@ -531,8 +524,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s1_c3_l5",
-              "original": "Vieni: di gloria il premio",
-              "literal": "Come: claim the prize of glory,",
+              "original": "Vieni: di gloria il premio\nRaccogli, o vincitor;",
+              "literal": "Come: gather the prize of glory, victor;",
               "tokens": [
                 {
                   "word": "Vieni",
@@ -563,14 +556,7 @@ export const aidaAct2: Act = {
                   "lemma": "premio",
                   "pos": "noun",
                   "meaning": "prize"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c3_l6",
-              "original": "Raccogli, o vincitor;",
-              "literal": "victorious hero;",
-              "tokens": [
+                },
                 {
                   "word": "Raccogli",
                   "lemma": "raccogliere",
@@ -625,7 +611,7 @@ export const aidaAct2: Act = {
             {
               "id": "a2_s1_c3_l8",
               "original": "T'arriderà l'amor.",
-              "literal": "and love will smile on you too.",
+              "literal": "love will smile on you.",
               "tokens": [
                 {
                   "word": "T",
@@ -741,8 +727,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c5_l1",
-              "original": "Vieni: sul crin ti piovano",
-              "literal": "Come: let flowers woven with laurel",
+              "original": "Vieni: sul crin ti piovano\nContesti ai lauri i fior;",
+              "literal": "Come: let flowers woven with laurel rain down upon your hair;",
               "tokens": [
                 {
                   "word": "Vieni",
@@ -773,14 +759,7 @@ export const aidaAct2: Act = {
                   "lemma": "piovano",
                   "pos": "verb",
                   "meaning": "let rain down"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c5_l2",
-              "original": "Contesti ai lauri i fior;",
-              "literal": "rain down upon your hair;",
-              "tokens": [
+                },
                 {
                   "word": "Contesti",
                   "lemma": "contestare",
@@ -1071,8 +1050,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c7_l1",
-              "original": "Nel rivederla, il dubbio",
-              "literal": "(Seeing her again, this agonizing",
+              "original": "Nel rivederla, il dubbio\nAtroce in me si desta...",
+              "literal": "(Seeing her again, this terrible doubt awakens in me...",
               "tokens": [
                 {
                   "word": "Nel",
@@ -1097,14 +1076,7 @@ export const aidaAct2: Act = {
                   "lemma": "dubbio",
                   "pos": "adjective",
                   "meaning": "doubtful"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c7_l2",
-              "original": "Atroce in me si desta...",
-              "literal": "doubt wakes up inside me...",
-              "tokens": [
+                },
                 {
                   "word": "Atroce",
                   "lemma": "atroce",
@@ -1231,8 +1203,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s1_c7_l5",
-              "original": "Povera Aida! Il lutto",
-              "literal": "poor Aida! I share the grief",
+              "original": "Povera Aida! Il lutto\nChe ti pesa sul cor teco divido,",
+              "literal": "poor Aida! I share with you the grief that weighs on your heart,",
               "tokens": [
                 {
                   "word": "Povera",
@@ -1257,14 +1229,7 @@ export const aidaAct2: Act = {
                   "lemma": "lutto",
                   "pos": "verb",
                   "meaning": "mourning"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c7_l6",
-              "original": "Che ti pesa sul cor teco divido,",
-              "literal": "that weighs on your heart.",
-              "tokens": [
+                },
                 {
                   "word": "Che",
                   "lemma": "che",
@@ -2278,8 +2243,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s1_c11_l11",
-              "original": "Qualcuno... un dolce affanno",
-              "literal": "did someone... perhaps spark",
+              "original": "Qualcuno... un dolce affanno\nForse... a te in cor destò?",
+              "literal": "did someone... perhaps awaken a sweet longing in your heart?",
               "tokens": [
                 {
                   "word": "Qualcuno",
@@ -2304,14 +2269,7 @@ export const aidaAct2: Act = {
                   "lemma": "affanno",
                   "pos": "noun",
                   "meaning": "yearning (anguish)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c11_l12",
-              "original": "Forse... a te in cor destò?",
-              "literal": "a sweet yearning in your heart?",
-              "tokens": [
+                },
                 {
                   "word": "Forse",
                   "lemma": "forse",
@@ -2383,8 +2341,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c13_l1",
-              "original": "A tutti barbara",
-              "literal": "Fate did not prove cruel",
+              "original": "A tutti barbara\nNon si mostrò la sorte",
+              "literal": "Fate did not prove cruel to everyone,",
               "tokens": [
                 {
                   "word": "A",
@@ -2403,14 +2361,7 @@ export const aidaAct2: Act = {
                   "lemma": "barbara",
                   "pos": "adjective",
                   "meaning": "cruel"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c13_l2",
-              "original": "Non si mostrò la sorte",
-              "literal": "to everyone,",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -5551,8 +5502,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c3_l1",
-              "original": "Della vittoria agl'arbitri",
-              "literal": "Lift your eyes to the supreme",
+              "original": "Della vittoria agl'arbitri\nSupremi il guardo ergete;",
+              "literal": "Lift your eyes to the supreme rulers of victory;",
               "tokens": [
                 {
                   "word": "Della",
@@ -5571,14 +5522,7 @@ export const aidaAct2: Act = {
                   "lemma": "agl'arbitri",
                   "pos": "noun",
                   "meaning": "to the rulers"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c3_l2",
-              "original": "Supremi il guardo ergete;",
-              "literal": "rulers of victory;",
-              "tokens": [
+                },
                 {
                   "word": "Supremi",
                   "lemma": "supremo",
@@ -11680,8 +11624,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c59_l1",
-              "original": "Spento Amonasro, il re guerrier, non resta",
-              "literal": "With Amonasro, the warrior king, dead, there remains",
+              "original": "Spento Amonasro, il re guerrier, non resta\nSperanza ai vinti.",
+              "literal": "With Amonasro, the warrior king, dead, no hope remains for the defeated.",
               "tokens": [
                 {
                   "word": "Spento",
@@ -11724,14 +11668,7 @@ export const aidaAct2: Act = {
                   "lemma": "resta",
                   "pos": "verb",
                   "meaning": "remains"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c59_l2",
-              "original": "Speranza ai vinti.",
-              "literal": "no hope for the defeated.",
-              "tokens": [
+                },
                 {
                   "word": "Speranza",
                   "lemma": "speranza",
@@ -11773,8 +11710,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s2_c60_l2",
-              "original": "Arra di pace e securtà, fra noi",
-              "literal": "as a pledge of peace and security, let Aida",
+              "original": "Arra di pace e securtà, fra noi\nResti col padre Aida.",
+              "literal": "as a pledge of peace and security, let Aida remain among us with her father.",
               "tokens": [
                 {
                   "word": "Arra",
@@ -11817,14 +11754,7 @@ export const aidaAct2: Act = {
                   "lemma": "noi",
                   "pos": "pronoun",
                   "meaning": "we"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c60_l3",
-              "original": "Resti col padre Aida.",
-              "literal": "and her father remain among us.",
-              "tokens": [
+                },
                 {
                   "word": "Resti",
                   "lemma": "resti",
@@ -13223,8 +13153,8 @@ export const aidaAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c71_l1",
-              "original": "Fa cor: della tua patria",
-              "literal": "Take heart: wait for happy tidings",
+              "original": "Fa cor: della tua patria\nI lieti eventi aspetta;",
+              "literal": "Take heart: await the happy fortunes of your homeland;",
               "tokens": [
                 {
                   "word": "Fa",
@@ -13255,14 +13185,7 @@ export const aidaAct2: Act = {
                   "lemma": "patria",
                   "pos": "verb",
                   "meaning": "homeland"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c71_l2",
-              "original": "I lieti eventi aspetta;",
-              "literal": "for your homeland;",
-              "tokens": [
+                },
                 {
                   "word": "I",
                   "lemma": "i",
@@ -13291,8 +13214,8 @@ export const aidaAct2: Act = {
             },
             {
               "id": "a2_s2_c71_l3",
-              "original": "Per noi della vendetta",
-              "literal": "for us, the dawn of vengeance",
+              "original": "Per noi della vendetta\nGià prossimo è l'albor.",
+              "literal": "for us, the dawn of vengeance is already near.",
               "tokens": [
                 {
                   "word": "Per",
@@ -13317,14 +13240,7 @@ export const aidaAct2: Act = {
                   "lemma": "vendetta",
                   "pos": "noun",
                   "meaning": "vengeance"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c71_l4",
-              "original": "Già prossimo è l'albor.",
-              "literal": "is already near.",
-              "tokens": [
+                },
                 {
                   "word": "Già",
                   "lemma": "già",
@@ -13810,7 +13726,7 @@ export const aidaAct2: Act = {
             {
               "id": "a2_s2_c74_l1",
               "original": "Fa cor: la tua patria",
-              "literal": "Take heart: wait for happy tidings",
+              "literal": "Take heart: your homeland",
               "tokens": [
                 {
                   "word": "Fa",
@@ -13847,7 +13763,7 @@ export const aidaAct2: Act = {
             {
               "id": "a2_s2_c74_l2",
               "original": "i lieti eventi aspetta;",
-              "literal": "for your homeland;",
+              "literal": "awaits happy events;",
               "tokens": [
                 {
                   "word": "i",

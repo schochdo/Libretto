@@ -2003,8 +2003,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s2_c27_l5",
-              "original": "omai resistere",
-              "literal": "I can't hold out",
+              "original": "omai resistere\nio più non posso.",
+              "literal": "now I can't hold out any longer.",
               "tokens": [
                 {
                   "word": "omai",
@@ -2017,14 +2017,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "resistere",
                   "pos": "verb",
                   "meaning": "hold out (resist)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c27_l6",
-              "original": "io più non posso.",
-              "literal": "any longer.",
-              "tokens": [
+                },
                 {
                   "word": "io",
                   "lemma": "io",
@@ -2053,8 +2046,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s2_c27_l7",
-              "original": "Dell'età vecchia",
-              "literal": "All the aches of old age",
+              "original": "Dell'età vecchia\nscordo i malanni,",
+              "literal": "I forget all the aches of old age,",
               "tokens": [
                 {
                   "word": "Dell",
@@ -2073,14 +2066,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "vecchia",
                   "pos": "adjective",
                   "meaning": "old"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c27_l8",
-              "original": "scordo i malanni,",
-              "literal": "I forget completely;",
-              "tokens": [
+                },
                 {
                   "word": "scordo",
                   "lemma": "scordare",
@@ -4884,8 +4870,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s3_c26_l7",
-              "original": "non altri che sè stesso",
-              "literal": "and he has nobody",
+              "original": "non altri che sè stesso\negli incolpar ne de'!)",
+              "literal": "he has nobody to blame for it but himself!)",
               "tokens": [
                 {
                   "word": "non",
@@ -4916,14 +4902,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "stesso",
                   "pos": "adjective",
                   "meaning": "himself"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c26_l8",
-              "original": "egli incolpar ne de'!)",
-              "literal": "to blame but himself!)",
-              "tokens": [
+                },
                 {
                   "word": "egli",
                   "lemma": "egli",
@@ -6195,8 +6174,8 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c1_l1",
-              "original": "«Quel guardo il cavaliere",
-              "literal": "'That glance pierced the knight",
+              "original": "«Quel guardo il cavaliere\nin mezzo al cor trafisse,",
+              "literal": "'That glance pierced the knight straight through the heart;",
               "tokens": [
                 {
                   "word": "Quel",
@@ -6221,15 +6200,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "cavaliere",
                   "pos": "noun",
                   "meaning": "knight"
-                }
-              ],
-              "grammarNote": "'That glance pierced the knight in the middle of his heart.' Norina reads a romantic tale before mocking naive chivalric conventions."
-            },
-            {
-              "id": "a1_s4_c1_l2",
-              "original": "in mezzo al cor trafisse,",
-              "literal": "straight through the heart;",
-              "tokens": [
+                },
                 {
                   "word": "in",
                   "lemma": "in",
@@ -6260,7 +6231,8 @@ export const donPasqualeAct1: Act = {
                   "pos": "verb",
                   "meaning": "pierced"
                 }
-              ]
+              ],
+              "grammarNote": "'That glance pierced the knight in the middle of his heart.' Norina reads a romantic tale before mocking naive chivalric conventions."
             },
             {
               "id": "a1_s4_c1_l3",
@@ -6326,8 +6298,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s4_c1_l5",
-              "original": "E tanto era in quel guardo",
-              "literal": "And there was so much",
+              "original": "E tanto era in quel guardo\nsapor di paradiso,",
+              "literal": "And there was such a taste of paradise in that glance",
               "tokens": [
                 {
                   "word": "E",
@@ -6364,14 +6336,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "guardare",
                   "pos": "noun",
                   "meaning": "glance"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c1_l6",
-              "original": "sapor di paradiso,",
-              "literal": "taste of paradise in that glance",
-              "tokens": [
+                },
                 {
                   "word": "sapor",
                   "lemma": "sapor",
@@ -6456,8 +6421,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s4_c1_l9",
-              "original": "giurò che ad altra mai",
-              "literal": "swore that to no other woman",
+              "original": "giurò che ad altra mai\nnon volgeria il pensier.»",
+              "literal": "swore that he would never turn his thoughts to any other woman.'",
               "tokens": [
                 {
                   "word": "giurò",
@@ -6488,14 +6453,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "mai",
                   "pos": "adverb",
                   "meaning": "ever"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c1_l10",
-              "original": "non volgeria il pensier.»",
-              "literal": "would he ever turn his thoughts.'",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -7132,8 +7090,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s4_c1_l30",
-              "original": "ma in riso lo sdegno",
-              "literal": "but I'm quick to turn my anger",
+              "original": "ma in riso lo sdegno\nfo presto a cangiar.",
+              "literal": "but I'm quick to turn my anger into laughter.",
               "tokens": [
                 {
                   "word": "ma",
@@ -7164,14 +7122,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "sdegno",
                   "pos": "noun",
                   "meaning": "anger"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c1_l31",
-              "original": "fo presto a cangiar.",
-              "literal": "straight back into laughter.",
-              "tokens": [
+                },
                 {
                   "word": "fo",
                   "lemma": "fo",
@@ -9430,7 +9381,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s5_c16_l1",
               "original": "Pronta io son; pur ch'io non manchi",
-              "literal": "I'm ready, as long as I stay true",
+              "literal": "I'm ready, as long as I'm not unfaithful",
               "tokens": [
                 {
                   "word": "Pronta",
@@ -9614,8 +9565,8 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c17_l1",
-              "original": "Voi sapete se d'Ernesto",
-              "literal": "You know how devoted a friend",
+              "original": "Voi sapete se d'Ernesto\nsono amico, e ben gli voglio;",
+              "literal": "You know what a friend I am to Ernesto, and how much I care for him;",
               "tokens": [
                 {
                   "word": "Voi",
@@ -9646,14 +9597,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "Ernesto",
                   "pos": "noun",
                   "meaning": "Ernesto"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c17_l2",
-              "original": "sono amico, e ben gli voglio;",
-              "literal": "I am to Ernesto, and how much I care for him;",
-              "tokens": [
+                },
                 {
                   "word": "sono",
                   "lemma": "sono",
@@ -11035,8 +10979,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c37_l3",
-              "original": "la saetta fra non molto",
-              "literal": "before long, we're going to hear",
+              "original": "la saetta fra non molto\nsentiremo ad iscoppiar.",
+              "literal": "before long, we'll hear the lightning bolt strike.",
               "tokens": [
                 {
                   "word": "la",
@@ -11067,14 +11011,7 @@ export const donPasqualeAct1: Act = {
                   "lemma": "molto",
                   "pos": "adverb",
                   "meaning": "long"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c37_l4",
-              "original": "sentiremo ad iscoppiar.",
-              "literal": "the lightning bolt strike.",
-              "tokens": [
+                },
                 {
                   "word": "sentiremo",
                   "lemma": "sentire",

@@ -2145,8 +2145,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s2_c25_l9",
-              "original": "Pria che d' amor si perfido",
-              "literal": "Before you reveal yourself guilty",
+              "original": "Pria che d' amor si perfido\nA me svelarti rea",
+              "literal": "Before you reveal yourself guilty to me of so treacherous a love,",
               "tokens": [
                 {
                   "word": "Pria",
@@ -2183,14 +2183,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "perfido",
                   "pos": "adjective",
                   "meaning": "perfidious"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c25_l10",
-              "original": "A me svelarti rea",
-              "literal": "to me of so treacherous a love,",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",
@@ -3971,8 +3964,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s4_c3_l2",
-              "original": "Regnava nel silenzio",
-              "literal": "Silence reigned",
+              "original": "Regnava nel silenzio\nAlta la notte e bruna ...",
+              "literal": "The deep, dark night reigned in silence...",
               "tokens": [
                 {
                   "word": "Regnava",
@@ -3991,15 +3984,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "silenzio",
                   "pos": "noun",
                   "meaning": "silence"
-                }
-              ],
-              "grammarNote": "'Silence reigned over the tranquil night.' Lucia recounts the eerie legend of the ghost that haunts the fountain."
-            },
-            {
-              "id": "a1_s4_c3_l3",
-              "original": "Alta la notte e bruna ...",
-              "literal": "deep in the dark night...",
-              "tokens": [
+                },
                 {
                   "word": "Alta",
                   "lemma": "alto",
@@ -4030,12 +4015,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "pos": "adjective",
                   "meaning": "dark"
                 }
-              ]
+              ],
+              "grammarNote": "'Silence reigned over the tranquil night.' Lucia recounts the eerie legend of the ghost that haunts the fountain."
             },
             {
               "id": "a1_s4_c3_l4",
-              "original": "Colpià la fonte un pallido",
-              "literal": "A pale ray of a gloomy moon",
+              "original": "Colpià la fonte un pallido\nRaggio di tetra luna ...",
+              "literal": "A pale ray of a gloomy moon struck the fountain...",
               "tokens": [
                 {
                   "word": "Colpià",
@@ -4066,14 +4052,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "pallido",
                   "pos": "adjective",
                   "meaning": "pale"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c3_l5",
-              "original": "Raggio di tetra luna ...",
-              "literal": "struck the fountain...",
-              "tokens": [
+                },
                 {
                   "word": "Raggio",
                   "lemma": "raggio",
@@ -4244,8 +4223,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s4_c3_l10",
-              "original": "Qual di chi parla, muoversi,",
-              "literal": "Like one who speaks,",
+              "original": "Qual di chi parla, muoversi,\nIl labbro suo vedèa,",
+              "literal": "I saw her lips move, like one who speaks,",
               "tokens": [
                 {
                   "word": "Qual",
@@ -4276,14 +4255,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "muovere",
                   "pos": "verb",
                   "meaning": "to move"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c3_l11",
-              "original": "Il labbro suo vedèa,",
-              "literal": "I saw her lips move,",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -5198,8 +5170,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c1_l4",
-              "original": "A ciò mi trasse. Pria che in ciel biancheggi",
-              "literal": "drove me to it. Before the new dawn",
+              "original": "A ciò mi trasse. Pria che in ciel biancheggi\nL' alba novella, dalle patrie sponde",
+              "literal": "drove me to it. Before the new dawn whitens the sky, from my native shores",
               "tokens": [
                 {
                   "word": "A",
@@ -5254,14 +5226,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "biancheggiare",
                   "pos": "verb",
                   "meaning": "whitening"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c1_l5",
-              "original": "L' alba novella, dalle patrie sponde",
-              "literal": "whitens the sky, from my native shores",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -5722,8 +5687,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c6_l2",
-              "original": "Ah! no ... rimanga nel silenzio sepolto",
-              "literal": "Ah, no... let our secret affection remain",
+              "original": "Ah! no ... rimanga nel silenzio sepolto\nPer or l'arcano affetto ...",
+              "literal": "Ah, no... let our secret affection remain buried in silence for now...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5760,14 +5725,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "seppellire",
                   "pos": "verb",
                   "meaning": "buried"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c6_l3",
-              "original": "Per or l'arcano affetto ...",
-              "literal": "buried in silence for now...",
-              "tokens": [
+                },
                 {
                   "word": "or",
                   "lemma": "ora",
@@ -5802,8 +5760,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c7_l1",
-              "original": "Intendo! Di mia stirpe",
-              "literal": "I understand! The wicked persecutor",
+              "original": "Intendo! Di mia stirpe\nIl reo persecutor",
+              "literal": "I understand! The wicked persecutor of my race,",
               "tokens": [
                 {
                   "word": "Intendo",
@@ -5828,14 +5786,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "stirpe",
                   "pos": "noun",
                   "meaning": "race"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c7_l2",
-              "original": "Il reo persecutor",
-              "literal": "of my race,",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -5859,7 +5810,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l3",
               "original": "De mali miei",
-              "literal": "the author of my woes,",
+              "literal": "of my misfortunes,",
               "tokens": [
                 {
                   "word": "De",
@@ -7312,8 +7263,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c15_l1",
-              "original": "Porrà fine al nostro foco",
-              "literal": "Only the cold chill of death",
+              "original": "Porrà fine al nostro foco\nSol di morte il freddo gel.",
+              "literal": "Only the cold chill of death will put an end to our fire.",
               "tokens": [
                 {
                   "word": "Porrà",
@@ -7344,14 +7295,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "foco",
                   "pos": "noun",
                   "meaning": "fire"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c15_l2",
-              "original": "Sol di morte il freddo gel.",
-              "literal": "will put an end to our fire.",
-              "tokens": [
+                },
                 {
                   "word": "Sol",
                   "lemma": "sol",
@@ -7706,8 +7650,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c20_l1",
-              "original": "Io di te memoria viva",
-              "literal": "I will always keep a living memory",
+              "original": "Io di te memoria viva\nSempre, o cara, serberò.",
+              "literal": "I will always keep a living memory of you, O dearest.",
               "tokens": [
                 {
                   "word": "Io",
@@ -7738,14 +7682,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "viva",
                   "pos": "adjective",
                   "meaning": "living"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c20_l2",
-              "original": "Sempre, o cara, serberò.",
-              "literal": "of you, O dearest.",
-              "tokens": [
+                },
                 {
                   "word": "Sempre",
                   "lemma": "sempre",
@@ -7780,8 +7717,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c21_l1",
-              "original": "Verranno a te sull'aure",
-              "literal": "My ardent sighs will come to you",
+              "original": "Verranno a te sull'aure\nI miei sospiri ardenti,",
+              "literal": "My ardent sighs will come to you upon the breezes;",
               "tokens": [
                 {
                   "word": "Verranno",
@@ -7812,14 +7749,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "aura",
                   "pos": "noun",
                   "meaning": "breezes"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c21_l2",
-              "original": "I miei sospiri ardenti,",
-              "literal": "upon the breezes;",
-              "tokens": [
+                },
                 {
                   "word": "I",
                   "lemma": "i",
@@ -7922,8 +7852,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c21_l5",
-              "original": "Pensando ch' io di gemiti",
-              "literal": "Thinking that I feed",
+              "original": "Pensando ch' io di gemiti\nMi pasco, e di dolor.",
+              "literal": "Thinking that I feed on groans and on grief,",
               "tokens": [
                 {
                   "word": "Pensando",
@@ -7954,14 +7884,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "lemma": "gemito",
                   "pos": "noun",
                   "meaning": "moans"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c21_l6",
-              "original": "Mi pasco, e di dolor.",
-              "literal": "on groans and on grief,",
-              "tokens": [
+                },
                 {
                   "word": "Mi",
                   "lemma": "mi",

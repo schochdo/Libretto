@@ -313,8 +313,8 @@ export const trovatoreAct4: Act = {
             },
             {
               "id": "a4_s1_c2_l6",
-              "original": "In quest'oscura",
-              "literal": "Wrapped in this dark",
+              "original": "In quest'oscura\nNotte ravvolta, presso a te son io,",
+              "literal": "Wrapped in this dark night, I am close to you,",
               "tokens": [
                 {
                   "word": "In",
@@ -333,14 +333,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "oscura",
                   "pos": "adjective",
                   "meaning": "dark"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c2_l7",
-              "original": "Notte ravvolta, presso a te son io,",
-              "literal": "Night, I am close to you,",
-              "tokens": [
+                },
                 {
                   "word": "Notte",
                   "lemma": "notte",
@@ -567,8 +560,8 @@ export const trovatoreAct4: Act = {
             },
             {
               "id": "a4_s1_c2_l13",
-              "original": "Del prigioniero misero",
-              "literal": "Comfort the afflicted mind",
+              "original": "Del prigioniero misero\nConforta l'egra mente...",
+              "literal": "Comfort the afflicted mind of the wretched prisoner...",
               "tokens": [
                 {
                   "word": "Del",
@@ -587,14 +580,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "misero",
                   "pos": "adjective",
                   "meaning": "wretched"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c2_l14",
-              "original": "Conforta l'egra mente...",
-              "literal": "Of the wretched prisoner...",
-              "tokens": [
+                },
                 {
                   "word": "Conforta",
                   "lemma": "confortare",
@@ -1905,8 +1891,8 @@ export const trovatoreAct4: Act = {
             },
             {
               "id": "a4_s1_c10_l2",
-              "original": "Tu vedrai che amore in terra",
-              "literal": "You shall see that no love on earth",
+              "original": "Tu vedrai che amore in terra\nMai del mio non fu più forte;",
+              "literal": "You shall see that no love on earth was ever stronger than mine;",
               "tokens": [
                 {
                   "word": "Tu",
@@ -1943,14 +1929,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "terra",
                   "pos": "noun",
                   "meaning": "earth"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c10_l3",
-              "original": "Mai del mio non fu più forte;",
-              "literal": "Was ever stronger than mine;",
-              "tokens": [
+                },
                 {
                   "word": "Mai",
                   "lemma": "mai",
@@ -4591,8 +4570,8 @@ export const trovatoreAct4: Act = {
             },
             {
               "id": "a4_s2_c31_l3",
-              "original": "O mi parrà delirio",
-              "literal": "Or all I have heard until now",
+              "original": "O mi parrà delirio\nQuanto ascoltai finora...",
+              "literal": "Or all I have heard until now will seem like delirium to me...",
               "tokens": [
                 {
                   "word": "O",
@@ -4617,14 +4596,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "delirio",
                   "pos": "noun",
                   "meaning": "delirium"
-                }
-              ]
-            },
-            {
-              "id": "a4_s2_c31_l4",
-              "original": "Quanto ascoltai finora...",
-              "literal": "Will seem like delirium to me...",
-              "tokens": [
+                },
                 {
                   "word": "Quanto",
                   "lemma": "quanto",
@@ -5325,8 +5297,8 @@ export const trovatoreAct4: Act = {
           "lines": [
             {
               "id": "a4_s3_c8_l1",
-              "original": "Vedi?... Le sue fosche impronte",
-              "literal": "Do you see?... Already on my brow",
+              "original": "Vedi?... Le sue fosche impronte\nM'ha già stampato in fronte\nIl dito della morte!",
+              "literal": "Do you see?... The finger of death has already stamped its dark marks on my brow!",
               "tokens": [
                 {
                   "word": "Vedi",
@@ -5357,14 +5329,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "impronta",
                   "pos": "noun",
                   "meaning": "footprints"
-                }
-              ]
-            },
-            {
-              "id": "a4_s3_c8_l2",
-              "original": "M'ha già stampato in fronte",
-              "literal": "The finger of death has stamped",
-              "tokens": [
+                },
                 {
                   "word": "M",
                   "lemma": "m",
@@ -5400,14 +5365,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "fronte",
                   "pos": "noun",
                   "meaning": "brow (forehead)"
-                }
-              ]
-            },
-            {
-              "id": "a4_s3_c8_l3",
-              "original": "Il dito della morte!",
-              "literal": "Its dark marks!",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -5672,22 +5630,15 @@ export const trovatoreAct4: Act = {
           "lines": [
             {
               "id": "a4_s3_c13_l1",
-              "original": "Alcuno,",
-              "literal": "No one,",
+              "original": "Alcuno,\nTi rassicura, qui non volge...",
+              "literal": "No one, reassure yourself, is coming this way...",
               "tokens": [
                 {
                   "word": "Alcuno",
                   "lemma": "alcuno",
                   "pos": "pronoun",
                   "meaning": "no one (with 'non')"
-                }
-              ]
-            },
-            {
-              "id": "a4_s3_c13_l2",
-              "original": "Ti rassicura, qui non volge...",
-              "literal": "Reassure yourself, is coming this way...",
-              "tokens": [
+                },
                 {
                   "word": "Ti",
                   "lemma": "ti",
@@ -6410,8 +6361,8 @@ export const trovatoreAct4: Act = {
             },
             {
               "id": "a4_s3_c18_l3",
-              "original": "Ma se del rogo arder si veda",
-              "literal": "But if you see the horrid flame",
+              "original": "Ma se del rogo arder si veda\nL'orrida fiamma, destami allor.",
+              "literal": "But if the horrid flame of the pyre is seen blazing, wake me then.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -6454,14 +6405,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "veda",
                   "pos": "verb",
                   "meaning": "is seen"
-                }
-              ]
-            },
-            {
-              "id": "a4_s3_c18_l4",
-              "original": "L'orrida fiamma, destami allor.",
-              "literal": "Blazing, wake me then.",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -8503,8 +8447,8 @@ export const trovatoreAct4: Act = {
           "lines": [
             {
               "id": "a4_s4_c27_l1",
-              "original": "Ah, fu più rapida",
-              "literal": "Ah, the strength of the poison",
+              "original": "Ah, fu più rapida\nLa forza del veleno",
+              "literal": "Ah, the strength of the poison was swifter",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8529,14 +8473,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "rapida",
                   "pos": "verb",
                   "meaning": "quick"
-                }
-              ]
-            },
-            {
-              "id": "a4_s4_c27_l2",
-              "original": "La forza del veleno",
-              "literal": "Was swifter",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -8833,8 +8770,8 @@ export const trovatoreAct4: Act = {
           "lines": [
             {
               "id": "a4_s4_c32_l1",
-              "original": "Insano!... ed io quest'angelo",
-              "literal": "Madman!... and I dared",
+              "original": "Insano!... ed io quest'angelo\nOsava maledir!",
+              "literal": "Madman!... and I dared to curse this angel!",
               "tokens": [
                 {
                   "word": "Insano",
@@ -8865,14 +8802,7 @@ export const trovatoreAct4: Act = {
                   "lemma": "angelo",
                   "pos": "verb",
                   "meaning": "angel"
-                }
-              ]
-            },
-            {
-              "id": "a4_s4_c32_l2",
-              "original": "Osava maledir!",
-              "literal": "To curse this angel!",
-              "tokens": [
+                },
                 {
                   "word": "Osava",
                   "lemma": "osare",

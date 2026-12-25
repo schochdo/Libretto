@@ -4780,8 +4780,8 @@ export const tannhaeuserAct3: Act = {
             },
             {
               "id": "a3_s3_c25_l57",
-              "original": "Dahin zog's mich, wo ich der Wonn' und Lust",
-              "literal": "It pulled me back to where I had enjoyed so much",
+              "original": "Dahin zog's mich, wo ich der Wonn' und Lust\nso viel genoss, an ihre warme Brust!",
+              "literal": "It pulled me back to where I had enjoyed so much bliss and pleasure—back to her warm breast!",
               "tokens": [
                 {
                   "word": "Dahin",
@@ -4806,15 +4806,7 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Lust",
                   "pos": "noun",
                   "meaning": "pleasure"
-                }
-              ],
-              "grammarNote": "Partitive phrase 'der Wonn' und Lust' dependent on 'so viel' in line 166."
-            },
-            {
-              "id": "a3_s3_c25_l58",
-              "original": "so viel genoss, an ihre warme Brust!",
-              "literal": "bliss and pleasure—back to her warm breast!",
-              "tokens": [
+                },
                 {
                   "word": "genoss",
                   "lemma": "genießen",
@@ -4834,7 +4826,7 @@ export const tannhaeuserAct3: Act = {
                   "meaning": "breast"
                 }
               ],
-              "grammarNote": "Pronoun 'ihre' refers to Venus."
+              "grammarNote": "Partitive phrase 'der Wonn' und Lust' dependent on 'so viel' in line 166. Pronoun 'ihre' refers to Venus."
             }
           ]
         },

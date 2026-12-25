@@ -1436,8 +1436,8 @@ export const luciaDiLammermoorAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c13_l1",
-              "original": "Suonar di giubilo",
-              "literal": "Do you hear the shore",
+              "original": "Suonar di giubilo\nSenti la riva?",
+              "literal": "Do you hear the shore ringing with joy?",
               "tokens": [
                 {
                   "word": "Suonar",
@@ -1456,14 +1456,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "lemma": "giubilo",
                   "pos": "noun",
                   "meaning": "joy"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c13_l2",
-              "original": "Senti la riva?",
-              "literal": "ringing with joy?",
-              "tokens": [
+                },
                 {
                   "word": "Senti",
                   "lemma": "sentire",
@@ -1745,8 +1738,8 @@ export const luciaDiLammermoorAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c19_l1",
-              "original": "Spento è Guglielmo ... a scozia",
-              "literal": "William is dead... Mary will rule",
+              "original": "Spento è Guglielmo ... a scozia\nComanderà Maria ...",
+              "literal": "William is dead... Mary will rule over Scotland...",
               "tokens": [
                 {
                   "word": "Spento",
@@ -1777,14 +1770,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "lemma": "scozia",
                   "pos": "noun",
                   "meaning": "Scotland"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c19_l2",
-              "original": "Comanderà Maria ...",
-              "literal": "over Scotland...",
-              "tokens": [
+                },
                 {
                   "word": "Comanderà",
                   "lemma": "comandare",
@@ -3297,8 +3283,8 @@ export const luciaDiLammermoorAct2: Act = {
             },
             {
               "id": "a2_s2_c3_l3",
-              "original": "Sovra essa temerario",
-              "literal": "dared to raise his rash gaze",
+              "original": "Sovra essa temerario\nAlzare osò lo sguardo ...",
+              "literal": "dared to raise his rash gaze upon her...",
               "tokens": [
                 {
                   "word": "Sovra",
@@ -3317,14 +3303,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "lemma": "temerario",
                   "pos": "adjective",
                   "meaning": "reckless, rash"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c3_l4",
-              "original": "Alzare osò lo sguardo ...",
-              "literal": "upon her...",
-              "tokens": [
+                },
                 {
                   "word": "Alzare",
                   "lemma": "alzare",

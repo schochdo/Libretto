@@ -267,8 +267,8 @@ export const trovatoreAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c5_l1",
-              "original": "Più l'assalto ritardato",
-              "literal": "The assault on Castellor",
+              "original": "Più l'assalto ritardato\nOr non fia di Castellor.",
+              "literal": "The assault on Castellor will now be delayed no longer.",
               "tokens": [
                 {
                   "word": "Più",
@@ -293,14 +293,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "ritardare",
                   "pos": "verb",
                   "meaning": "delayed"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c5_l2",
-              "original": "Or non fia di Castellor.",
-              "literal": "Will now be delayed no longer.",
-              "tokens": [
+                },
                 {
                   "word": "Or",
                   "lemma": "oro",
@@ -341,8 +334,8 @@ export const trovatoreAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c6_l1",
-              "original": "Sì, prodi amici; al dì novello è mente",
-              "literal": "Yes, brave friends; at daybreak our captain",
+              "original": "Sì, prodi amici; al dì novello è mente\nDel capitan la rocca\nInvestir d'ogni parte.",
+              "literal": "Yes, brave friends; at daybreak our captain intends to storm the fortress from every side.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -391,14 +384,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "mente",
                   "pos": "noun",
                   "meaning": "mind"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c6_l2",
-              "original": "Del capitan la rocca",
-              "literal": "Intends to storm",
-              "tokens": [
+                },
                 {
                   "word": "Del",
                   "lemma": "del",
@@ -422,14 +408,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "rocca",
                   "pos": "noun",
                   "meaning": "fortress"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c6_l3",
-              "original": "Investir d'ogni parte.",
-              "literal": "The fortress from every side.",
-              "tokens": [
+                },
                 {
                   "word": "Investir",
                   "lemma": "investire",
@@ -458,8 +437,8 @@ export const trovatoreAct3: Act = {
             },
             {
               "id": "a3_s1_c6_l4",
-              "original": "Colà pingue bottino",
-              "literal": "There, finding rich booty",
+              "original": "Colà pingue bottino\nCertezza è rinvenir più che speranza.",
+              "literal": "There, finding rich booty is a certainty rather than a hope.",
               "tokens": [
                 {
                   "word": "Colà",
@@ -478,14 +457,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "bottino",
                   "pos": "verb",
                   "meaning": "loot"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c6_l5",
-              "original": "Certezza è rinvenir più che speranza.",
-              "literal": "Is a certainty rather than a hope.",
-              "tokens": [
+                },
                 {
                   "word": "Certezza",
                   "lemma": "certezza",
@@ -1517,8 +1489,8 @@ export const trovatoreAct3: Act = {
           "lines": [
             {
               "id": "a3_s3_c6_l1",
-              "original": "No; della scorta",
-              "literal": "No; the leader",
+              "original": "No; della scorta\nIl condottier m'apprese\nL'evento.",
+              "literal": "No; the leader of the escort reported the event to me.",
               "tokens": [
                 {
                   "word": "No",
@@ -1537,14 +1509,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "scorta",
                   "pos": "noun",
                   "meaning": "escort"
-                }
-              ]
-            },
-            {
-              "id": "a3_s3_c6_l2",
-              "original": "Il condottier m'apprese",
-              "literal": "Of the escort reported",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -1568,14 +1533,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "apprendere",
                   "pos": "verb",
                   "meaning": "learned"
-                }
-              ]
-            },
-            {
-              "id": "a3_s3_c6_l3",
-              "original": "L'evento.",
-              "literal": "The event to me.",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -3145,8 +3103,8 @@ export const trovatoreAct3: Act = {
             },
             {
               "id": "a3_s4_c26_l2",
-              "original": "Chi l'infame, orribil opra",
-              "literal": "Who committed that infamous,",
+              "original": "Chi l'infame, orribil opra\nCommettea...",
+              "literal": "Who committed that infamous, horrible deed...",
               "tokens": [
                 {
                   "word": "Chi",
@@ -3177,14 +3135,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "oprare",
                   "pos": "noun",
                   "meaning": "deed"
-                }
-              ]
-            },
-            {
-              "id": "a3_s4_c26_l3",
-              "original": "Commettea...",
-              "literal": "Horrible deed...",
-              "tokens": [
+                },
                 {
                   "word": "Commettea",
                   "lemma": "Commettea",
@@ -3397,8 +3348,8 @@ export const trovatoreAct3: Act = {
           "lines": [
             {
               "id": "a3_s4_c34_l1",
-              "original": "Al tuo destino",
-              "literal": "You will not escape",
+              "original": "Al tuo destino\nOr non fuggi.",
+              "literal": "You will not escape your fate now.",
               "tokens": [
                 {
                   "word": "Al",
@@ -3417,14 +3368,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "destino",
                   "pos": "verb",
                   "meaning": "destiny"
-                }
-              ]
-            },
-            {
-              "id": "a3_s4_c34_l2",
-              "original": "Or non fuggi.",
-              "literal": "Your fate now.",
-              "tokens": [
+                },
                 {
                   "word": "Or",
                   "lemma": "oro",
@@ -4396,8 +4340,8 @@ export const trovatoreAct3: Act = {
             },
             {
               "id": "a3_s4_c45_l3",
-              "original": "Né solo tuo supplizio",
-              "literal": "Nor will earthly fire",
+              "original": "Né solo tuo supplizio\nSarà terreno foco!...",
+              "literal": "Nor will earthly fire be your only torment!...",
               "tokens": [
                 {
                   "word": "Né",
@@ -4422,14 +4366,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "supplizio",
                   "pos": "noun",
                   "meaning": "torment"
-                }
-              ]
-            },
-            {
-              "id": "a3_s4_c45_l4",
-              "original": "Sarà terreno foco!...",
-              "literal": "Be your only torment!...",
-              "tokens": [
+                },
                 {
                   "word": "Sarà",
                   "lemma": "sarà",
@@ -4520,8 +4457,8 @@ export const trovatoreAct3: Act = {
             },
             {
               "id": "a3_s4_c45_l7",
-              "original": "Ivi penare ed ardere",
-              "literal": "There your soul",
+              "original": "Ivi penare ed ardere\nL'anima tua dovrà!",
+              "literal": "There your soul will have to suffer and burn!",
               "tokens": [
                 {
                   "word": "Ivi",
@@ -4546,14 +4483,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "ardere",
                   "pos": "verb",
                   "meaning": "to burn"
-                }
-              ]
-            },
-            {
-              "id": "a3_s4_c45_l8",
-              "original": "L'anima tua dovrà!",
-              "literal": "Will have to suffer and burn!",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -5084,8 +5014,8 @@ export const trovatoreAct3: Act = {
           "lines": [
             {
               "id": "a3_s6_c2_l1",
-              "original": "Il presagio funesto,",
-              "literal": "Dispel, O beloved,",
+              "original": "Il presagio funesto,\nDeh, sperdi, o cara!...",
+              "literal": "Ah, dispel the dark foreboding, O beloved!...",
               "tokens": [
                 {
                   "word": "Il",
@@ -5104,14 +5034,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "funesto",
                   "pos": "adjective",
                   "meaning": "dark (ominous)"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c2_l2",
-              "original": "Deh, sperdi, o cara!...",
-              "literal": "The dark foreboding!...",
-              "tokens": [
+                },
                 {
                   "word": "Deh",
                   "lemma": "deh",
@@ -5624,8 +5547,8 @@ export const trovatoreAct3: Act = {
             },
             {
               "id": "a3_s6_c4_l13",
-              "original": "E solo in ciel precederti",
-              "literal": "And death will seem to me",
+              "original": "E solo in ciel precederti\nLa morte a me parrà!",
+              "literal": "And death will seem to me only preceding you to heaven!",
               "tokens": [
                 {
                   "word": "E",
@@ -5656,14 +5579,7 @@ export const trovatoreAct3: Act = {
                   "lemma": "precederti",
                   "pos": "verb",
                   "meaning": "precede you"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c4_l14",
-              "original": "La morte a me parrà!",
-              "literal": "Only preceding you to heaven!",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",

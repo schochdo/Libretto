@@ -429,8 +429,8 @@ export const toscaAct1: Act = {
             },
             {
               "id": "a1_s2_c1_l5",
-              "original": "che fosse ritornato",
-              "literal": "that Cavalier Cavaradossi",
+              "original": "che fosse ritornato\nil Cavalier Cavaradossi.",
+              "literal": "that Cavalier Cavaradossi had come back.",
               "tokens": [
                 {
                   "word": "che",
@@ -449,14 +449,7 @@ export const toscaAct1: Act = {
                   "lemma": "ritornare",
                   "pos": "verb",
                   "meaning": "returned"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c1_l6",
-              "original": "il Cavalier Cavaradossi.",
-              "literal": "had come back.",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",

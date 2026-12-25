@@ -431,8 +431,8 @@ export const faustAct3: Act = {
             },
             {
               "id": "a3_s1_c1_l14",
-              "original": "Je ne puis sans qu'elle se fane",
-              "literal": "I cannot touch a flower",
+              "original": "Je ne puis sans qu'elle se fane\nToucher une fleur!",
+              "literal": "I cannot touch a flower without it withering!",
               "tokens": [
                 {
                   "word": "Je",
@@ -481,14 +481,7 @@ export const faustAct3: Act = {
                   "lemma": "fane",
                   "pos": "verb",
                   "meaning": "withers"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l15",
-              "original": "Toucher une fleur!",
-              "literal": "without it withering!",
-              "tokens": [
+                },
                 {
                   "word": "Toucher",
                   "lemma": "toucher",

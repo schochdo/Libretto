@@ -6278,8 +6278,8 @@ export const aidaAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c58_l1",
-              "original": "Sovra una terra estrania",
-              "literal": "Should I flee with you",
+              "original": "Sovra una terra estrania\nTeco fuggir dovrei!",
+              "literal": "Should I flee with you to a foreign land!",
               "tokens": [
                 {
                   "word": "Sovra",
@@ -6304,14 +6304,7 @@ export const aidaAct3: Act = {
                   "lemma": "estraniare",
                   "pos": "verb",
                   "meaning": "estranges"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c58_l2",
-              "original": "Teco fuggir dovrei!",
-              "literal": "to a foreign land!",
-              "tokens": [
+                },
                 {
                   "word": "Teco",
                   "lemma": "teco",
@@ -9317,8 +9310,8 @@ export const aidaAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c95_l1",
-              "original": "Vien: oltre il Nil ne attendono",
-              "literal": "Come: beyond the Nile, brave men",
+              "original": "Vien: oltre il Nil ne attendono\nI prodi a noi devoti.",
+              "literal": "Come: beyond the Nile, the brave men devoted to us are waiting for us.",
               "tokens": [
                 {
                   "word": "Vien",
@@ -9355,14 +9348,7 @@ export const aidaAct3: Act = {
                   "lemma": "attendono",
                   "pos": "verb",
                   "meaning": "await"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c95_l2",
-              "original": "I prodi a noi devoti.",
-              "literal": "devoted to us are waiting.",
-              "tokens": [
+                },
                 {
                   "word": "I",
                   "lemma": "i",
@@ -9397,8 +9383,8 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c95_l3",
-              "original": "Là del tuo core i voti",
-              "literal": "There, love will crown",
+              "original": "Là del tuo core i voti\nCoronerà l'amor.",
+              "literal": "There, love will crown the desires of your heart.",
               "tokens": [
                 {
                   "word": "Là",
@@ -9435,14 +9421,7 @@ export const aidaAct3: Act = {
                   "lemma": "votare",
                   "pos": "noun",
                   "meaning": "desires (vows)"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c95_l4",
-              "original": "Coronerà l'amor.",
-              "literal": "the desires of your heart.",
-              "tokens": [
+                },
                 {
                   "word": "Coronerà",
                   "lemma": "coronare",

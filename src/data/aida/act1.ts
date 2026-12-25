@@ -266,8 +266,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c3_l2",
-              "original": "Dell'Egizie falangi",
-              "literal": "the supreme commander",
+              "original": "Dell'Egizie falangi\nIl condottier supremo.",
+              "literal": "the supreme commander of the Egyptian forces.",
               "tokens": [
                 {
                   "word": "Dell",
@@ -286,14 +286,7 @@ export const aidaAct1: Act = {
                   "lemma": "falange",
                   "pos": "noun",
                   "meaning": "phalanges"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c3_l3",
-              "original": "Il condottier supremo.",
-              "literal": "of the Egyptian forces.",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -1355,8 +1348,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c7_l2",
-              "original": "Nel tuo sguardo! Di quale",
-              "literal": "is in your eyes! With what",
+              "original": "Nel tuo sguardo! Di quale\nNobil fierezza ti balena il volto!",
+              "literal": "is in your gaze! What noble pride flashes across your face!",
               "tokens": [
                 {
                   "word": "Nel",
@@ -1387,14 +1380,7 @@ export const aidaAct1: Act = {
                   "lemma": "quale",
                   "pos": "adjective",
                   "meaning": "what"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c7_l3",
-              "original": "Nobil fierezza ti balena il volto!",
-              "literal": "noble pride your face shines!",
-              "tokens": [
+                },
                 {
                   "word": "Nobil",
                   "lemma": "nobile",
@@ -1522,7 +1508,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c7_l6",
               "original": "Tanta luce di gaudio in te destasse!",
-              "literal": "awakened such bright joy in you!",
+              "literal": "could awaken such a light of joy in you!",
               "tokens": [
                 {
                   "word": "Tanta",
@@ -1576,8 +1562,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c8_l1",
-              "original": "D'un sogno avventuroso",
-              "literal": "My heart was rejoicing",
+              "original": "D'un sogno avventuroso\nSi beava il mio cuore. Oggi, la Diva",
+              "literal": "My heart was rejoicing in a glorious dream. Today, the goddess",
               "tokens": [
                 {
                   "word": "D",
@@ -1602,14 +1588,7 @@ export const aidaAct1: Act = {
                   "lemma": "avventuroso",
                   "pos": "adjective",
                   "meaning": "adventurous"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c8_l2",
-              "original": "Si beava il mio cuore. Oggi, la Diva",
-              "literal": "in a glorious dream. Today, the goddess",
-              "tokens": [
+                },
                 {
                   "word": "Si",
                   "lemma": "si",
@@ -1662,8 +1641,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c8_l3",
-              "original": "Profferse il nome del guerrier che al campo",
-              "literal": "spoke the name of the warrior who will lead",
+              "original": "Profferse il nome del guerrier che al campo\nLe schiere egizie condurrà... Ah! s'io fossi",
+              "literal": "spoke the name of the warrior who will lead the Egyptian troops to the field... Ah, if only I were",
               "tokens": [
                 {
                   "word": "Profferse",
@@ -1712,14 +1691,7 @@ export const aidaAct1: Act = {
                   "lemma": "campo",
                   "pos": "noun",
                   "meaning": "field"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c8_l4",
-              "original": "Le schiere egizie condurrà... Ah! s'io fossi",
-              "literal": "the Egyptian troops to the field... Ah, if only I were",
-              "tokens": [
+                },
                 {
                   "word": "Le",
                   "lemma": "le",
@@ -2350,8 +2322,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c13_l1",
-              "original": "(Ei si turba... e quale",
-              "literal": "(He's rattled... and what a look",
+              "original": "(Ei si turba... e quale\nSguardo rivolse a lei!",
+              "literal": "(He is uneasy... and what a look he turned toward her!",
               "tokens": [
                 {
                   "word": "Ei",
@@ -2382,14 +2354,7 @@ export const aidaAct1: Act = {
                   "lemma": "quale",
                   "pos": "adjective",
                   "meaning": "what"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c13_l2",
-              "original": "Sguardo rivolse a lei!",
-              "literal": "he just gave her!",
-              "tokens": [
+                },
                 {
                   "word": "Sguardo",
                   "lemma": "sguardo",
@@ -2418,8 +2383,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c13_l3",
-              "original": "Aida!... A me rivale",
-              "literal": "Aida!... Could she",
+              "original": "Aida!... A me rivale\nForse saria costei?)",
+              "literal": "Aida!... Could she possibly be my rival?)",
               "tokens": [
                 {
                   "word": "Aida",
@@ -2444,14 +2409,7 @@ export const aidaAct1: Act = {
                   "lemma": "rivale",
                   "pos": "adjective",
                   "meaning": "rival"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c13_l4",
-              "original": "Forse saria costei?)",
-              "literal": "possibly be my rival?)",
-              "tokens": [
+                },
                 {
                   "word": "Forse",
                   "lemma": "forse",
@@ -2610,8 +2568,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c13_l9",
-              "original": "Piangi? Delle tue lacrime",
-              "literal": "You're crying? Tell me",
+              "original": "Piangi? Delle tue lacrime\nSvela il segreto a me.",
+              "literal": "You're crying? Reveal the secret of your tears to me.",
               "tokens": [
                 {
                   "word": "Piangi",
@@ -2636,14 +2594,7 @@ export const aidaAct1: Act = {
                   "lemma": "lacrima",
                   "pos": "noun",
                   "meaning": "tears"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c13_l10",
-              "original": "Svela il segreto a me.",
-              "literal": "the secret behind your tears.",
-              "tokens": [
+                },
                 {
                   "word": "Svela",
                   "lemma": "svelare",
@@ -2684,8 +2635,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c14_l1",
-              "original": "Ohimè! di guerra fremere",
-              "literal": "Oh no! I hear the cruel",
+              "original": "Ohimè! di guerra fremere\nL'atroce grido io sento,",
+              "literal": "Oh no! I hear the cruel cry of war raging,",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -2710,14 +2661,7 @@ export const aidaAct1: Act = {
                   "lemma": "fremere",
                   "pos": "verb",
                   "meaning": "to shake, tremble"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c14_l2",
-              "original": "L'atroce grido io sento,",
-              "literal": "cry of war raging,",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -2753,7 +2697,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c14_l3",
               "original": "Per l'infelice patria,",
-              "literal": "and for my unhappy homeland,",
+              "literal": "For my unhappy homeland,",
               "tokens": [
                 {
                   "word": "Per",
@@ -3129,8 +3073,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c20_l1",
-              "original": "(Guai se l'arcano affetto",
-              "literal": "(Watch out if she reads",
+              "original": "(Guai se l'arcano affetto\nA noi leggesse in core!)",
+              "literal": "(Watch out if she reads the secret love in our hearts!)",
               "tokens": [
                 {
                   "word": "Guai",
@@ -3161,14 +3105,7 @@ export const aidaAct1: Act = {
                   "lemma": "affetto",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c20_l2",
-              "original": "A noi leggesse in core!)",
-              "literal": "the secret love in our hearts!)",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",
@@ -3209,8 +3146,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c21_l1",
-              "original": "(Trema che il ver m'apprenda",
-              "literal": "(Tremble lest those tears and blushes",
+              "original": "(Trema che il ver m'apprenda\nQuel pianto e quel rossor!)",
+              "literal": "(Tremble, for fear those tears and that blush reveal the truth to me!)",
               "tokens": [
                 {
                   "word": "Trema",
@@ -3247,14 +3184,7 @@ export const aidaAct1: Act = {
                   "lemma": "apprendere",
                   "pos": "verb",
                   "meaning": "learn"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c21_l2",
-              "original": "Quel pianto e quel rossor!)",
-              "literal": "reveal the truth to me!)",
-              "tokens": [
+                },
                 {
                   "word": "Quel",
                   "lemma": "quel",
@@ -3338,8 +3268,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c23_l1",
-              "original": "(Ah! -no, sulla mia patria",
-              "literal": "(Ah, no—my heart does not weep",
+              "original": "(Ah! -no, sulla mia patria\nNon geme il cor soltanto;",
+              "literal": "(Ah, no—my heart does not weep only for my homeland;",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3370,14 +3300,7 @@ export const aidaAct1: Act = {
                   "lemma": "patria",
                   "pos": "verb",
                   "meaning": "homeland"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c23_l2",
-              "original": "Non geme il cor soltanto;",
-              "literal": "only for my homeland;",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -3560,8 +3483,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c24_l3",
-              "original": "Guai se l'arcano affetto",
-              "literal": "Watch out if she reads",
+              "original": "Guai se l'arcano affetto\nA noi leggesse in cor!)",
+              "literal": "Watch out if she reads the secret love in our hearts!)",
               "tokens": [
                 {
                   "word": "Guai",
@@ -3592,14 +3515,7 @@ export const aidaAct1: Act = {
                   "lemma": "affetto",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c24_l4",
-              "original": "A noi leggesse in cor!)",
-              "literal": "the secret love in our hearts!)",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",
@@ -3710,8 +3626,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c25_l3",
-              "original": "Ah! trema che il ver m'apprenda",
-              "literal": "Ah, tremble lest those tears and blushes",
+              "original": "Ah! trema che il ver m'apprenda\nQuel pianto e quel rossor!)",
+              "literal": "Ah, tremble, for fear those tears and that blush reveal the truth to me!)",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3754,14 +3670,7 @@ export const aidaAct1: Act = {
                   "lemma": "apprendere",
                   "pos": "verb",
                   "meaning": "learn"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c25_l4",
-              "original": "Quel pianto e quel rossor!)",
-              "literal": "reveal the truth to me!)",
-              "tokens": [
+                },
                 {
                   "word": "Quel",
                   "lemma": "quel",
@@ -4561,8 +4470,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c32_l2",
-              "original": "Di nostre schiere invitte",
-              "literal": "has already named the supreme commander",
+              "original": "Di nostre schiere invitte\nGià designava il condottier supremo:",
+              "literal": "has already named the supreme commander of our undefeated armies:",
               "tokens": [
                 {
                   "word": "Di",
@@ -4587,14 +4496,7 @@ export const aidaAct1: Act = {
                   "lemma": "invitto",
                   "pos": "adjective",
                   "meaning": "undefeated"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c32_l3",
-              "original": "Già designava il condottier supremo:",
-              "literal": "of our undefeated armies:",
-              "tokens": [
+                },
                 {
                   "word": "Già",
                   "lemma": "già",
@@ -6981,7 +6883,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c57_l1",
               "original": "Ritorna vincitor!... E dal mio labbro",
-              "literal": "\"Return victorious!\"... And those godless words",
+              "literal": "\"Return victorious!\"... And from my lips",
               "tokens": [
                 {
                   "word": "Ritorna",
@@ -7025,7 +6927,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c57_l2",
               "original": "Uscì l'empia parola! Vincitor",
-              "literal": "came from my own lips! Victorious",
+              "literal": "came that wicked word! Victorious",
               "tokens": [
                 {
                   "word": "Uscì",
@@ -7447,8 +7349,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c57_l11",
-              "original": "L'insana parola,",
-              "literal": "Gods, scatter",
+              "original": "L'insana parola,\nO Numi, sperdete!",
+              "literal": "Gods, scatter that mad word!",
               "tokens": [
                 {
                   "word": "L",
@@ -7467,14 +7369,7 @@ export const aidaAct1: Act = {
                   "lemma": "parola",
                   "pos": "noun",
                   "meaning": "word"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c57_l12",
-              "original": "O Numi, sperdete!",
-              "literal": "those mad words!",
-              "tokens": [
+                },
                 {
                   "word": "O",
                   "lemma": "o",
@@ -7497,8 +7392,8 @@ export const aidaAct1: Act = {
             },
             {
               "id": "a1_s1_c57_l13",
-              "original": "Al seno d'un padre",
-              "literal": "Give the daughter back",
+              "original": "Al seno d'un padre\nLa figlia rendete;",
+              "literal": "Give the daughter back to her father's embrace;",
               "tokens": [
                 {
                   "word": "Al",
@@ -7529,14 +7424,7 @@ export const aidaAct1: Act = {
                   "lemma": "padre",
                   "pos": "noun",
                   "meaning": "father"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c57_l14",
-              "original": "La figlia rendete;",
-              "literal": "to her father's embrace;",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -8590,8 +8478,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c1_l1",
-              "original": "Possente, possente Fthà, del mondo",
-              "literal": "Mighty, mighty Ptah, animating spirit",
+              "original": "Possente, possente Fthà, del mondo\nSpirito animator, ah!",
+              "literal": "Mighty, mighty Ptah, animating spirit of the world, ah!",
               "tokens": [
                 {
                   "word": "Possente",
@@ -8622,14 +8510,7 @@ export const aidaAct1: Act = {
                   "lemma": "mondo",
                   "pos": "noun",
                   "meaning": "world"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c1_l2",
-              "original": "Spirito animator, ah!",
-              "literal": "of the world, ah!",
-              "tokens": [
+                },
                 {
                   "word": "Spirito",
                   "lemma": "spirito",
@@ -8808,8 +8689,8 @@ export const aidaAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c4_l1",
-              "original": "Immenso, immenso Fthà, del mondo",
-              "literal": "Boundless, boundless Ptah, life-giving",
+              "original": "Immenso, immenso Fthà, del mondo\nSpirito fecondator, ah!",
+              "literal": "Boundless, boundless Ptah, life-giving spirit of the world, ah!",
               "tokens": [
                 {
                   "word": "Immenso",
@@ -8840,14 +8721,7 @@ export const aidaAct1: Act = {
                   "lemma": "mondo",
                   "pos": "noun",
                   "meaning": "world"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c4_l2",
-              "original": "Spirito fecondator, ah!",
-              "literal": "spirit of the world, ah!",
-              "tokens": [
+                },
                 {
                   "word": "Spirito",
                   "lemma": "spirito",

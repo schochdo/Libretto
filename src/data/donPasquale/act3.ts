@@ -211,8 +211,8 @@ export const donPasqualeAct3: Act = {
             },
             {
               "id": "a3_s1_c5_l3",
-              "original": "I cavalli sul momento",
-              "literal": "Give the order to hitch up",
+              "original": "I cavalli sul momento\nordinate d'attaccar.",
+              "literal": "Give the order to hitch up the horses right away.",
               "tokens": [
                 {
                   "word": "I",
@@ -237,14 +237,7 @@ export const donPasqualeAct3: Act = {
                   "lemma": "momento",
                   "pos": "noun",
                   "meaning": "moment"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c5_l4",
-              "original": "ordinate d'attaccar.",
-              "literal": "the horses right away.",
-              "tokens": [
+                },
                 {
                   "word": "ordinate",
                   "lemma": "ordinata",
@@ -2236,8 +2229,8 @@ export const donPasqualeAct3: Act = {
             },
             {
               "id": "a3_s2_c18_l3",
-              "original": "or bisogna del progetto",
-              "literal": "now we just have to make sure",
+              "original": "or bisogna del progetto\nla vittoria assicurar.)",
+              "literal": "now we must ensure the victory of our plan.)",
               "tokens": [
                 {
                   "word": "or",
@@ -2262,14 +2255,7 @@ export const donPasqualeAct3: Act = {
                   "lemma": "progetto",
                   "pos": "noun",
                   "meaning": "plan (project)"
-                }
-              ]
-            },
-            {
-              "id": "a3_s2_c18_l4",
-              "original": "la vittoria assicurar.)",
-              "literal": "our plan ends in total victory.)",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -2660,8 +2646,8 @@ export const donPasqualeAct3: Act = {
             },
             {
               "id": "a3_s2_c22_l8",
-              "original": "per tempo a svegliarti",
-              "literal": "early tomorrow morning, your wife",
+              "original": "per tempo a svegliarti\nla sposa verrà.",
+              "literal": "your wife will come early to wake you up.",
               "tokens": [
                 {
                   "word": "per",
@@ -2686,14 +2672,7 @@ export const donPasqualeAct3: Act = {
                   "lemma": "svegliarti",
                   "pos": "verb",
                   "meaning": "wake you up"
-                }
-              ]
-            },
-            {
-              "id": "a3_s2_c22_l9",
-              "original": "la sposa verrà.",
-              "literal": "will come wake you up.",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -7252,7 +7231,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l5",
               "original": "e la coppia sciagurata",
-              "literal": "and at my signal, the wretched pair",
+              "literal": "and the wretched pair,",
               "tokens": [
                 {
                   "word": "e",
@@ -7283,7 +7262,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l6",
               "original": "a un mio cenno imprigionata,",
-              "literal": "will be trapped on the spot,",
+              "literal": "trapped at my signal,",
               "tokens": [
                 {
                   "word": "a",
@@ -7320,7 +7299,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l7",
               "original": "senza perdere",
-              "literal": "and without wasting",
+              "literal": "without wasting",
               "tokens": [
                 {
                   "word": "senza",
@@ -13549,7 +13528,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c14_l2",
               "original": "(Vero non parmi!)",
-              "literal": "(It seems too good to be true!)",
+              "literal": "(It doesn't seem true to me!)",
               "tokens": [
                 {
                   "word": "Vero",

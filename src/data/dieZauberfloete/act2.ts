@@ -21316,22 +21316,15 @@ export const dieZauberfloeteAct2: Act = {
             },
             {
               "id": "a2_s14_c3_l9",
-              "original": "Will sich eine um mich Armen,",
-              "literal": "If any girl wants to take pity on poor me",
+              "original": "Will sich eine um mich Armen,\neh' ich hänge, noch erbarmen –",
+              "literal": "If any girl still wants to take pity on poor me before I hang myself—",
               "tokens": [
                 {
                   "word": "um mich Armen",
                   "lemma": "arm",
                   "pos": "noun",
                   "meaning": "upon me poor wretch"
-                }
-              ]
-            },
-            {
-              "id": "a2_s14_c3_l10",
-              "original": "eh' ich hänge, noch erbarmen –",
-              "literal": "before I hang myself—",
-              "tokens": [
+                },
                 {
                   "word": "eh'",
                   "lemma": "ehe",

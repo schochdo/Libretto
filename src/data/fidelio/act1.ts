@@ -1783,8 +1783,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s2_c1_l3",
-              "original": "Ein Mädchen darf ja, was es meint,",
-              "literal": "A girl is only allowed to confess",
+              "original": "Ein Mädchen darf ja, was es meint,\nzur Hälfte nur bekennen.",
+              "literal": "A girl is only allowed to confess half of what she truly feels.",
               "tokens": [
                 {
                   "word": "Mädchen",
@@ -1810,14 +1810,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ja",
                   "pos": "particle",
                   "meaning": "after all (modal)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c1_l4",
-              "original": "zur Hälfte nur bekennen.",
-              "literal": "half of what she truly feels.",
-              "tokens": [
+                },
                 {
                   "word": "zur Hälfte",
                   "lemma": "Hälfte",
@@ -5570,8 +5563,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s5_c3_l2",
-              "original": "wird manchen Schmerz",
-              "literal": "will suffer many a pang",
+              "original": "wird manchen Schmerz\nin diesen Grüften leiden;",
+              "literal": "will suffer many a pang down in these vaults;",
               "tokens": [
                 {
                   "word": "wird",
@@ -5584,14 +5577,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Schmerz",
                   "pos": "noun",
                   "meaning": "pain"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c3_l3",
-              "original": "in diesen Grüften leiden;",
-              "literal": "down in those tombs;",
-              "tokens": [
+                },
                 {
                   "word": "in",
                   "lemma": "in",
@@ -10116,8 +10102,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s9_c1_l5",
-              "original": "Doch toben auch wie Meereswogen",
-              "literal": "Yet even if anger and fury",
+              "original": "Doch toben auch wie Meereswogen\ndir in der Seele Zorn und Wut,",
+              "literal": "Yet even if anger and fury rage like ocean waves inside your soul,",
               "tokens": [
                 {
                   "word": "toben",
@@ -10136,14 +10122,7 @@ export const fidelioAct1: Act = {
                   "lemma": "doch",
                   "pos": "conjunction",
                   "meaning": "yet"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c1_l6",
-              "original": "dir in der Seele Zorn und Wut,",
-              "literal": "surge like ocean waves inside your soul,",
-              "tokens": [
+                },
                 {
                   "word": "in der Seele",
                   "lemma": "Seele",
@@ -10286,8 +10265,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s9_c1_l12",
-              "original": "Komm, Hoffnung, laß den letzten Stern",
-              "literal": "Come, hope, don't let the last star",
+              "original": "Komm, Hoffnung, laß den letzten Stern\nder Müden nicht erbleichen!",
+              "literal": "Come, hope, don't let the last star fade for the weary one!",
               "tokens": [
                 {
                   "word": "Komm",
@@ -10300,14 +10279,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Stern",
                   "pos": "noun",
                   "meaning": "last star"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c1_l13",
-              "original": "der Müden nicht erbleichen!",
-              "literal": "fade for the weary one!",
-              "tokens": [
+                },
                 {
                   "word": "der Müden",
                   "lemma": "Müde",
@@ -11044,8 +11016,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s10_c1_l1",
-              "original": "O welche Lust! In freier Luft",
-              "literal": "Oh, what joy! To breathe freely",
+              "original": "O welche Lust! In freier Luft\nden Atem leicht zu heben!",
+              "literal": "Oh, what joy! To breathe freely in the open air!",
               "tokens": [
                 {
                   "word": "welche Lust",
@@ -11058,14 +11030,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Luft",
                   "pos": "noun",
                   "meaning": "In the open air"
-                }
-              ]
-            },
-            {
-              "id": "a1_s10_c1_l2",
-              "original": "den Atem leicht zu heben!",
-              "literal": "in the open air!",
-              "tokens": [
+                },
                 {
                   "word": "Atem",
                   "lemma": "Atem",
@@ -11428,8 +11393,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s10_c5_l4",
-              "original": "O welche Lust! In freier Luft",
-              "literal": "Oh, what joy! To breathe freely",
+              "original": "O welche Lust! In freier Luft\nden Atem leicht zu heben!",
+              "literal": "Oh, what joy! To breathe freely in the open air!",
               "tokens": [
                 {
                   "word": "welche Lust",
@@ -11442,14 +11407,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Luft",
                   "pos": "noun",
                   "meaning": "In the open air"
-                }
-              ]
-            },
-            {
-              "id": "a1_s10_c5_l5",
-              "original": "den Atem leicht zu heben!",
-              "literal": "in the open air!",
-              "tokens": [
+                },
                 {
                   "word": "Atem",
                   "lemma": "Atem",

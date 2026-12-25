@@ -6161,7 +6161,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s2_c2_l14",
               "original": "Toréador, en garde !",
-              "literal": "Bullfighter, on guard!",
+              "literal": "Toreador, on guard!",
               "tokens": [
                 {
                   "word": "Toréador",
@@ -6179,14 +6179,14 @@ export const carmenAct2: Act = {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "care"
+                  "meaning": "guard"
                 }
               ]
             },
             {
               "id": "a2_s2_c2_l15",
               "original": "Et songe en combattant",
-              "literal": "And dream while fighting",
+              "literal": "And think while fighting",
               "tokens": [
                 {
                   "word": "Et",

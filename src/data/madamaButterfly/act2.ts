@@ -5259,7 +5259,7 @@ export const butterflyAct2: Act = {
             {
               "id": "a2_s2_c43_l1",
               "original": "Il messaggio, ho gran paura,",
-              "literal": "I'm very much afraid",
+              "literal": "The message, I'm very much afraid,",
               "tokens": [
                 {
                   "word": "Il",
@@ -5296,7 +5296,7 @@ export const butterflyAct2: Act = {
             {
               "id": "a2_s2_c43_l2",
               "original": "a trasmetter non riesco.",
-              "literal": "I won't manage to deliver the message.",
+              "literal": "I won't manage to deliver.",
               "tokens": [
                 {
                   "word": "a",
@@ -9133,8 +9133,8 @@ export const butterflyAct2: Act = {
             },
             {
               "id": "a2_s3_c30_l11",
-              "original": "Sai cos'ebbe cuore di pensare",
-              "literal": "Do you know what that gentleman",
+              "original": "Sai cos'ebbe cuore di pensare\nquel signore?",
+              "literal": "Do you know what that gentleman had the heart to think?",
               "tokens": [
                 {
                   "word": "Sai",
@@ -9165,14 +9165,7 @@ export const butterflyAct2: Act = {
                   "lemma": "pensare",
                   "pos": "noun",
                   "meaning": "to think"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c30_l12",
-              "original": "quel signore?",
-              "literal": "had the heart to think?",
-              "tokens": [
+                },
                 {
                   "word": "quel",
                   "lemma": "quel",

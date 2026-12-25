@@ -6634,8 +6634,8 @@ export const toscaAct2: Act = {
           "lines": [
             {
               "id": "a2_s4_c42_l1",
-              "original": "Non vale",
-              "literal": "Was that test",
+              "original": "Non vale\nquella prova? Roberti, ripigliamo...",
+              "literal": "Is that test not enough? Roberti, let's resume...",
               "tokens": [
                 {
                   "word": "Non",
@@ -6648,14 +6648,7 @@ export const toscaAct2: Act = {
                   "lemma": "valere",
                   "pos": "verb",
                   "meaning": "it's worth it"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c42_l2",
-              "original": "quella prova? Roberti, ripigliamo...",
-              "literal": "not enough? Roberti, let's resume...",
-              "tokens": [
+                },
                 {
                   "word": "quella",
                   "lemma": "quella",
@@ -9804,8 +9797,8 @@ export const toscaAct2: Act = {
             },
             {
               "id": "a2_s5_c6_l3",
-              "original": "Se la giurata fede",
-              "literal": "If I am to betray my sworn duty,",
+              "original": "Se la giurata fede\ndevo tradir... ne voglio altra mercede.",
+              "literal": "If I must betray my sworn duty... I want another kind of reward.",
               "tokens": [
                 {
                   "word": "Se",
@@ -9830,14 +9823,7 @@ export const toscaAct2: Act = {
                   "lemma": "fede",
                   "pos": "noun",
                   "meaning": "faith"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c6_l4",
-              "original": "devo tradir... ne voglio altra mercede.",
-              "literal": "I want another kind of reward.",
-              "tokens": [
+                },
                 {
                   "word": "devo",
                   "lemma": "devo",
@@ -9915,8 +9901,8 @@ export const toscaAct2: Act = {
             },
             {
               "id": "a2_s5_c6_l6",
-              "original": "Già mi struggea",
-              "literal": "Already love for the diva",
+              "original": "Già mi struggea\nl'amor della diva!",
+              "literal": "Already love for the diva was consuming me!",
               "tokens": [
                 {
                   "word": "Già",
@@ -9935,14 +9921,7 @@ export const toscaAct2: Act = {
                   "lemma": "struggea",
                   "pos": "verb",
                   "meaning": "was consuming"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c6_l7",
-              "original": "l'amor della diva!",
-              "literal": "was consuming me!",
-              "tokens": [
+                },
                 {
                   "word": "l",
                   "lemma": "l",

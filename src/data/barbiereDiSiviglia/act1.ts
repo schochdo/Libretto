@@ -203,8 +203,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s1_c3_l3",
-              "original": "che i nostri canti",
-              "literal": "who could disturb",
+              "original": "che i nostri canti\npossa turbar.",
+              "literal": "who could disturb our singing.",
               "tokens": [
                 {
                   "word": "che",
@@ -229,14 +229,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "canti",
                   "pos": "verb",
                   "meaning": "you sing"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c3_l4",
-              "original": "possa turbar.",
-              "literal": "our singing.",
-              "tokens": [
+                },
                 {
                   "word": "possa",
                   "lemma": "possa",
@@ -2542,8 +2535,8 @@ export const barbiereDiSivigliaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c24_l1",
-              "original": "Ah, quasi",
-              "literal": "Ah, they almost",
+              "original": "Ah, quasi\ncon quel chiasso importuno\ntutto quanto il quartiere han risvegliato.",
+              "literal": "Ah, with that annoying racket they almost woke up the entire neighborhood.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2556,14 +2549,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "quasi",
                   "pos": "verb",
                   "meaning": "almost"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c24_l2",
-              "original": "con quel chiasso importuno",
-              "literal": "woke up the entire neighborhood",
-              "tokens": [
+                },
                 {
                   "word": "con",
                   "lemma": "con",
@@ -2587,14 +2573,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "importuno",
                   "pos": "adjective",
                   "meaning": "annoying"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c24_l3",
-              "original": "tutto quanto il quartiere han risvegliato.",
-              "literal": "with that annoying racket.",
-              "tokens": [
+                },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
@@ -9163,8 +9142,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s4_c13_l2",
-              "original": "della bella Rosina",
-              "literal": "satisfying the wishes",
+              "original": "della bella Rosina\na soddisfar le brame.",
+              "literal": "satisfying the wishes of lovely Rosina.",
               "tokens": [
                 {
                   "word": "della",
@@ -9183,14 +9162,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "Rosina",
                   "pos": "noun",
                   "meaning": "Rosina"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c13_l3",
-              "original": "a soddisfar le brame.",
-              "literal": "of lovely Rosina.",
-              "tokens": [
+                },
                 {
                   "word": "a",
                   "lemma": "a",
@@ -10881,19 +10853,19 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c31_l1",
               "original": "Ih, ih, che furia!",
-              "literal": "I...",
+              "literal": "Whoa, whoa, what a rush!",
               "tokens": [
                 {
                   "word": "Ih",
                   "lemma": "Ih",
-                  "pos": "noun",
-                  "meaning": "Hee"
+                  "pos": "interjection",
+                  "meaning": "Whoa"
                 },
                 {
                   "word": "ih",
                   "lemma": "ih",
-                  "pos": "noun",
-                  "meaning": "hee"
+                  "pos": "interjection",
+                  "meaning": "whoa"
                 },
                 {
                   "word": "che",
@@ -13834,8 +13806,8 @@ export const barbiereDiSivigliaAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c74_l1",
-              "original": "Ah, che d'amore",
-              "literal": "Ah, how I feel the flame",
+              "original": "Ah, che d'amore\nla fiamma io sento,",
+              "literal": "Ah, how I feel the flame of love,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -13860,14 +13832,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "amore",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c74_l2",
-              "original": "la fiamma io sento,",
-              "literal": "of love,",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -13996,8 +13961,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s4_c74_l7",
-              "original": "e di me stesso",
-              "literal": "and makes me greater",
+              "original": "e di me stesso\nmaggior mi fa.",
+              "literal": "and makes me greater than myself.",
               "tokens": [
                 {
                   "word": "e",
@@ -14022,14 +13987,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "stesso",
                   "pos": "adjective",
                   "meaning": "myself"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c74_l8",
-              "original": "maggior mi fa.",
-              "literal": "than myself.",
-              "tokens": [
+                },
                 {
                   "word": "maggior",
                   "lemma": "maggior",
@@ -14052,8 +14010,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s4_c74_l9",
-              "original": "Ah, che d'amore",
-              "literal": "Ah, how I feel the flame",
+              "original": "Ah, che d'amore\nla fiamma sento!",
+              "literal": "Ah, how I feel the flame of love!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14078,14 +14036,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "amore",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c74_l10",
-              "original": "la fiamma sento!",
-              "literal": "of love!",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -14172,8 +14123,8 @@ export const barbiereDiSivigliaAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c75_l1",
-              "original": "Delle monete",
-              "literal": "The sound of coins",
+              "original": "Delle monete\nil suon già sento!",
+              "literal": "I already hear the sound of coins!",
               "tokens": [
                 {
                   "word": "Delle",
@@ -14186,14 +14137,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "monete",
                   "pos": "noun",
                   "meaning": "coins"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c75_l2",
-              "original": "il suon già sento!",
-              "literal": "I already hear!",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -14328,8 +14272,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s4_c75_l7",
-              "original": "delle monete",
-              "literal": "the sound of coins",
+              "original": "delle monete\nil suon già sento!",
+              "literal": "I already hear the sound of coins!",
               "tokens": [
                 {
                   "word": "delle",
@@ -14342,14 +14286,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "monete",
                   "pos": "noun",
                   "meaning": "coins"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c75_l8",
-              "original": "il suon già sento!",
-              "literal": "I already hear!",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -14428,8 +14365,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s4_c75_l11",
-              "original": "e di me stesso",
-              "literal": "and makes me greater",
+              "original": "e di me stesso\nmaggior mi fa.",
+              "literal": "and makes me greater than myself.",
               "tokens": [
                 {
                   "word": "e",
@@ -14454,14 +14391,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "stesso",
                   "pos": "adjective",
                   "meaning": "myself"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c75_l12",
-              "original": "maggior mi fa.",
-              "literal": "than myself.",
-              "tokens": [
+                },
                 {
                   "word": "maggior",
                   "lemma": "maggior",
@@ -16646,7 +16576,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l5",
               "original": "Signorina, il barbiere",
-              "literal": "Young lady, did you see",
+              "literal": "Young lady, the barber—",
               "tokens": [
                 {
                   "word": "Signorina",
@@ -16671,7 +16601,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l6",
               "original": "lo vedeste?",
-              "literal": "the barber?",
+              "literal": "did you see him?",
               "tokens": [
                 {
                   "word": "lo",
@@ -17508,8 +17438,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s8_c2_l3",
-              "original": "Ma segretezza! ... È giunto",
-              "literal": "But keep it secret!... Count Almaviva",
+              "original": "Ma segretezza! ... È giunto\nil Conte d'Almaviva.",
+              "literal": "But keep it secret!... Count Almaviva has arrived.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17534,14 +17464,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "giunto",
                   "pos": "verb",
                   "meaning": "arrived"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c2_l4",
-              "original": "il Conte d'Almaviva.",
-              "literal": "has arrived.",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -17577,7 +17500,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c3_l1",
               "original": "Chi? L'incognito amante",
-              "literal": "Who? Rosina's unknown",
+              "literal": "Who? The unknown lover",
               "tokens": [
                 {
                   "word": "Chi",
@@ -17608,7 +17531,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c3_l2",
               "original": "della Rosina?",
-              "literal": "lover?",
+              "literal": "of Rosina?",
               "tokens": [
                 {
                   "word": "della",
@@ -18710,8 +18633,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s8_c15_l11",
-              "original": "e le teste ed i cervelli",
-              "literal": "and makes heads and brains",
+              "original": "e le teste ed i cervelli\nfa stordire e fa gonfiar.",
+              "literal": "and makes heads and brains dizzy and swollen.",
               "tokens": [
                 {
                   "word": "e",
@@ -18748,14 +18671,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "cervello",
                   "pos": "noun",
                   "meaning": "brains"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c15_l12",
-              "original": "fa stordire e fa gonfiar.",
-              "literal": "dizzy and swollen.",
-              "tokens": [
+                },
                 {
                   "word": "fa",
                   "lemma": "fare",
@@ -25327,8 +25243,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s10_c23_l23",
-              "original": "la consegna ai servitori",
-              "literal": "he will know how to give orders",
+              "original": "la consegna ai servitori\na suo modo far saprà.",
+              "literal": "he will know how to give orders to the servants in his own way.",
               "tokens": [
                 {
                   "word": "la",
@@ -25353,14 +25269,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "servitore",
                   "pos": "noun",
                   "meaning": "servants"
-                }
-              ]
-            },
-            {
-              "id": "a1_s10_c23_l24",
-              "original": "a suo modo far saprà.",
-              "literal": "to the servants in his own way.",
-              "tokens": [
+                },
                 {
                   "word": "a",
                   "lemma": "a",
@@ -30910,8 +30819,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s14_c1_l8",
-              "original": "s'è radunata",
-              "literal": "half the city",
+              "original": "s'è radunata\nmezza città.",
+              "literal": "half the city has gathered.",
               "tokens": [
                 {
                   "word": "s",
@@ -30930,14 +30839,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "radunata",
                   "pos": "verb",
                   "meaning": "gathered"
-                }
-              ]
-            },
-            {
-              "id": "a1_s14_c1_l9",
-              "original": "mezza città.",
-              "literal": "has gathered.",
-              "tokens": [
+                },
                 {
                   "word": "mezza",
                   "lemma": "mezza",
@@ -32221,8 +32123,8 @@ export const barbiereDiSivigliaAct1: Act = {
           "lines": [
             {
               "id": "a1_s15_c4_l1",
-              "original": "In alloggio quel briccone",
-              "literal": "That scoundrel refused",
+              "original": "In alloggio quel briccone\nnon mi volle qui accettare.",
+              "literal": "That scoundrel refused to accept me for lodging here.",
               "tokens": [
                 {
                   "word": "In",
@@ -32247,14 +32149,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "briccone",
                   "pos": "noun",
                   "meaning": "scoundrel"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c4_l2",
-              "original": "non mi volle qui accettare.",
-              "literal": "to accept me in billet here.",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -33487,8 +33382,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s15_c23_l3",
-              "original": "dove cresce e mai non resta",
-              "literal": "where the annoying clanging",
+              "original": "dove cresce e mai non resta\ndelle incudini sonore\nl'importuno strepitar.",
+              "literal": "where the annoying clanging of resounding anvils grows and never stops.",
               "tokens": [
                 {
                   "word": "dove",
@@ -33525,14 +33420,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "resta",
                   "pos": "verb",
                   "meaning": "stops (remains)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c23_l4",
-              "original": "delle incudini sonore",
-              "literal": "of resounding anvils",
-              "tokens": [
+                },
                 {
                   "word": "delle",
                   "lemma": "delle",
@@ -33550,14 +33438,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "sonoro",
                   "pos": "adjective",
                   "meaning": "sonorous"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c23_l5",
-              "original": "l'importuno strepitar.",
-              "literal": "grows and never stops.",
-              "tokens": [
+                },
                 {
                   "word": "l",
                   "lemma": "l",
@@ -33630,8 +33511,8 @@ export const barbiereDiSivigliaAct1: Act = {
             },
             {
               "id": "a1_s15_c23_l8",
-              "original": "fa con barbara armonia",
-              "literal": "with barbarous harmony",
+              "original": "fa con barbara armonia\nmuri e volte rimbombar.",
+              "literal": "makes walls and vaults resound with barbarous harmony.",
               "tokens": [
                 {
                   "word": "fa",
@@ -33656,14 +33537,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "armonia",
                   "pos": "noun",
                   "meaning": "harmony"
-                }
-              ]
-            },
-            {
-              "id": "a1_s15_c23_l9",
-              "original": "muri e volte rimbombar.",
-              "literal": "makes walls and vaults resound.",
-              "tokens": [
+                },
                 {
                   "word": "muri",
                   "lemma": "muro",

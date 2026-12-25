@@ -6226,8 +6226,8 @@ export const donPasqualeAct2: Act = {
           "lines": [
             {
               "id": "a2_s4_c23_l1",
-              "original": "Rivela il vostro core",
-              "literal": "This generous act",
+              "original": "Rivela il vostro core\nquest'atto di bontà.",
+              "literal": "This act of kindness reveals your heart.",
               "tokens": [
                 {
                   "word": "Rivela",
@@ -6252,14 +6252,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "core",
                   "pos": "noun",
                   "meaning": "heart"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c23_l2",
-              "original": "quest'atto di bontà.",
-              "literal": "shows what kind of heart you have.",
-              "tokens": [
+                },
                 {
                   "word": "quest",
                   "lemma": "quest",
@@ -7004,8 +6997,8 @@ export const donPasqualeAct2: Act = {
           "lines": [
             {
               "id": "a2_s5_c2_l1",
-              "original": "S'era in faccende: giunto",
-              "literal": "We were busy with something; actually,",
+              "original": "S'era in faccende: giunto\nperò voi siete in punto.",
+              "literal": "We were busy with matters; however, you arrived right on time.",
               "tokens": [
                 {
                   "word": "S",
@@ -7036,14 +7029,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "giunto",
                   "pos": "verb",
                   "meaning": "arrived"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c2_l2",
-              "original": "però voi siete in punto.",
-              "literal": "you arrived right on cue.",
-              "tokens": [
+                },
                 {
                   "word": "però",
                   "lemma": "però",
@@ -8555,8 +8541,8 @@ export const donPasqualeAct2: Act = {
           "lines": [
             {
               "id": "a2_s5_c27_l1",
-              "original": "(In fede mia, dal ridere",
-              "literal": "(Honestly, I can barely",
+              "original": "(In fede mia, dal ridere\nfrenarmi più non so)",
+              "literal": "(Honestly, I can't keep myself from laughing any longer.)",
               "tokens": [
                 {
                   "word": "In",
@@ -8587,14 +8573,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "ridere",
                   "pos": "noun",
                   "meaning": "to laugh"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c27_l2",
-              "original": "frenarmi più non so)",
-              "literal": "keep myself from laughing any longer!)",
-              "tokens": [
+                },
                 {
                   "word": "frenarmi",
                   "lemma": "frenarmi",
@@ -10285,8 +10264,8 @@ export const donPasqualeAct2: Act = {
           "lines": [
             {
               "id": "a2_s5_c50_l4",
-              "original": "Riunita immantinente",
-              "literal": "I want the entire staff",
+              "original": "Riunita immantinente\nla servitù qui voglio.",
+              "literal": "I want the staff assembled right here immediately.",
               "tokens": [
                 {
                   "word": "Riunita",
@@ -10299,14 +10278,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "immantinente",
                   "pos": "adverb",
                   "meaning": "immediately, right away"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c50_l5",
-              "original": "la servitù qui voglio.",
-              "literal": "assembled right here immediately.",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -10612,7 +10584,7 @@ export const donPasqualeAct2: Act = {
             {
               "id": "a2_s5_c53_l7",
               "original": "Subito v'incomincio",
-              "literal": "Starting right now,",
+              "literal": "Right away I'm starting",
               "tokens": [
                 {
                   "word": "Subito",
@@ -10637,7 +10609,7 @@ export const donPasqualeAct2: Act = {
             {
               "id": "a2_s5_c53_l8",
               "original": "la paga a raddoppiar.",
-              "literal": "I'm doubling your pay.",
+              "literal": "to double your pay.",
               "tokens": [
                 {
                   "word": "la",
@@ -10735,8 +10707,8 @@ export const donPasqualeAct2: Act = {
             },
             {
               "id": "a2_s5_c53_l11",
-              "original": "Di servitù novella",
-              "literal": "See to hiring",
+              "original": "Di servitù novella\npensate a provvedermi;",
+              "literal": "See to providing me with new servants;",
               "tokens": [
                 {
                   "word": "Di",
@@ -10755,14 +10727,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "novello",
                   "pos": "adjective",
                   "meaning": "novel"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c53_l12",
-              "original": "pensate a provvedermi;",
-              "literal": "new servants for me;",
-              "tokens": [
+                },
                 {
                   "word": "pensate",
                   "lemma": "pensata",
@@ -12388,8 +12353,8 @@ export const donPasqualeAct2: Act = {
             },
             {
               "id": "a2_s5_c83_l2",
-              "original": "che presto alla ragione",
-              "literal": "whom I'll soon know how",
+              "original": "che presto alla ragione\nrimettere saprò.",
+              "literal": "whom I'll soon know how to bring back to his senses.",
               "tokens": [
                 {
                   "word": "che",
@@ -12414,14 +12379,7 @@ export const donPasqualeAct2: Act = {
                   "lemma": "ragione",
                   "pos": "noun",
                   "meaning": "reason (senses)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c83_l3",
-              "original": "rimettere saprò.",
-              "literal": "to bring back to his senses.",
-              "tokens": [
+                },
                 {
                   "word": "rimettere",
                   "lemma": "rimettere",

@@ -4616,8 +4616,8 @@ export const laBohemeAct3: Act = {
           "lines": [
             {
               "id": "a3_s3_c7_l1",
-              "original": "La mia stanza è una tana",
-              "literal": "My room is a squalid",
+              "original": "La mia stanza è una tana\nsquallida...",
+              "literal": "My room is a squalid den...",
               "tokens": [
                 {
                   "word": "La",
@@ -4654,14 +4654,7 @@ export const laBohemeAct3: Act = {
                   "lemma": "tana",
                   "pos": "noun",
                   "meaning": "den"
-                }
-              ]
-            },
-            {
-              "id": "a3_s3_c7_l2",
-              "original": "squallida...",
-              "literal": "den...",
-              "tokens": [
+                },
                 {
                   "word": "squallida",
                   "lemma": "squallida",
@@ -4703,8 +4696,8 @@ export const laBohemeAct3: Act = {
             },
             {
               "id": "a3_s3_c7_l4",
-              "original": "V'entra e l'aggira il vento",
-              "literal": "The north wind enters",
+              "original": "V'entra e l'aggira il vento\ndi tramontana.",
+              "literal": "The north wind enters and swirls around it.",
               "tokens": [
                 {
                   "word": "V",
@@ -4726,9 +4719,9 @@ export const laBohemeAct3: Act = {
                 },
                 {
                   "word": "l",
-                  "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "lemma": "la",
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "aggira",
@@ -4747,14 +4740,7 @@ export const laBohemeAct3: Act = {
                   "lemma": "vento",
                   "pos": "noun",
                   "meaning": "wind"
-                }
-              ]
-            },
-            {
-              "id": "a3_s3_c7_l5",
-              "original": "di tramontana.",
-              "literal": "and swirls all around.",
-              "tokens": [
+                },
                 {
                   "word": "di",
                   "lemma": "di",

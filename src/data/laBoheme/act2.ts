@@ -4663,8 +4663,8 @@ export const laBohemeAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c27_l1",
-              "original": "... che ha già diplomi e non son armi prime",
-              "literal": "... who already holds diplomas, and these rhymes of his",
+              "original": "... che ha già diplomi e non son armi prime\nle sue rime...",
+              "literal": "... who already holds diplomas, and his rhymes are not his first weapons...",
               "tokens": [
                 {
                   "word": "che",
@@ -4719,14 +4719,7 @@ export const laBohemeAct2: Act = {
                   "lemma": "prime",
                   "pos": "adjective",
                   "meaning": "first"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c27_l2",
-              "original": "le sue rime...",
-              "literal": "are not a young woman's weapons...",
-              "tokens": [
+                },
                 {
                   "word": "le",
                   "lemma": "le",

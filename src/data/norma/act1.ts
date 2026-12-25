@@ -93,8 +93,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s1_c1_l3",
-              "original": "Quando il suo disco argenteo",
-              "literal": "For when the new moon reveals",
+              "original": "Quando il suo disco argenteo\nLa nuova Luna sveli!",
+              "literal": "When the new moon reveals her silver disk!",
               "tokens": [
                 {
                   "word": "Quando",
@@ -125,14 +125,7 @@ export const normaAct1: Act = {
                   "lemma": "argenteo",
                   "pos": "adjective",
                   "meaning": "silver, silvery"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c1_l4",
-              "original": "La nuova Luna sveli!",
-              "literal": "Her silver disk!",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -161,8 +154,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s1_c1_l5",
-              "original": "Ed il primier sorriso",
-              "literal": "And let the sacred bronze",
+              "original": "Ed il primier sorriso\nDel virginal suo viso\nTre volte annunzi il mistico\nBronzo sacerdotal!",
+              "literal": "And let the mystical priestly bronze announce three times the first smile of her virgin face!",
               "tokens": [
                 {
                   "word": "Ed",
@@ -187,14 +180,7 @@ export const normaAct1: Act = {
                   "lemma": "sorriso",
                   "pos": "noun",
                   "meaning": "smile"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c1_l6",
-              "original": "Del virginal suo viso",
-              "literal": "Sound three times to announce",
-              "tokens": [
+                },
                 {
                   "word": "Del",
                   "lemma": "del",
@@ -218,14 +204,7 @@ export const normaAct1: Act = {
                   "lemma": "viso",
                   "pos": "noun",
                   "meaning": "face"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c1_l7",
-              "original": "Tre volte annunzi il mistico",
-              "literal": "The first smile",
-              "tokens": [
+                },
                 {
                   "word": "Tre",
                   "lemma": "tre",
@@ -255,14 +234,7 @@ export const normaAct1: Act = {
                   "lemma": "mistico",
                   "pos": "adjective",
                   "meaning": "mystical"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c1_l8",
-              "original": "Bronzo sacerdotal!",
-              "literal": "Of her virgin face!",
-              "tokens": [
+                },
                 {
                   "word": "Bronzo",
                   "lemma": "bronzo",
@@ -285,8 +257,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c2_l1",
-              "original": "Il sacro vischio a mietere",
-              "literal": "Will Norma come",
+              "original": "Il sacro vischio a mietere\nNorma verrà?",
+              "literal": "Will Norma come to cut the sacred mistletoe?",
               "tokens": [
                 {
                   "word": "Il",
@@ -317,14 +289,7 @@ export const normaAct1: Act = {
                   "lemma": "mietere",
                   "pos": "verb",
                   "meaning": "reap (cut)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c2_l2",
-              "original": "Norma verrà?",
-              "literal": "To cut the sacred mistletoe?",
-              "tokens": [
+                },
                 {
                   "word": "Norma",
                   "lemma": "Norma",
@@ -435,7 +400,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s1_c6_l1",
               "original": "Dell'aura tua profetica,",
-              "literal": "Fill her, dread God,",
+              "literal": "With your prophetic breath,",
               "tokens": [
                 {
                   "word": "Dell",
@@ -466,7 +431,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s1_c6_l2",
               "original": "Terribil Dio, l'informa!",
-              "literal": "With your prophetic breath!",
+              "literal": "Dread God, fill her!",
               "tokens": [
                 {
                   "word": "Terribil",
@@ -849,7 +814,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s1_c7_l7",
               "original": "Nella città dei Cesari",
-              "literal": "Will echo dreadfully",
+              "literal": "In the city of the Caesars",
               "tokens": [
                 {
                   "word": "Nella",
@@ -880,7 +845,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s1_c7_l8",
               "original": "Tremendo echeggerà!",
-              "literal": "In the city of the Caesars!",
+              "literal": "Will echo dreadfully!",
               "tokens": [
                 {
                   "word": "Tremendo",
@@ -1422,8 +1387,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s2_c5_l3",
-              "original": "Ma nel mio core è spenta",
-              "literal": "But in my heart the first flame",
+              "original": "Ma nel mio core è spenta\nLa prima fiamma,",
+              "literal": "But in my heart the first flame is extinguished,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1460,14 +1425,7 @@ export const normaAct1: Act = {
                   "lemma": "spento",
                   "pos": "adjective",
                   "meaning": "extinguished"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c5_l4",
-              "original": "La prima fiamma,",
-              "literal": "Is extinguished,",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -2101,8 +2059,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c10_l1",
-              "original": "E l'ira",
-              "literal": "And do you not fear",
+              "original": "E l'ira\nNon temi tu di Norma?",
+              "literal": "And do you not fear Norma's wrath?",
               "tokens": [
                 {
                   "word": "E",
@@ -2121,14 +2079,7 @@ export const normaAct1: Act = {
                   "lemma": "ira",
                   "pos": "noun",
                   "meaning": "wrath"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c10_l2",
-              "original": "Non temi tu di Norma?",
-              "literal": "Norma's wrath?",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -2169,8 +2120,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c11_l1",
-              "original": "Atroce, orrenda me la presenta",
-              "literal": "My deepest remorse",
+              "original": "Atroce, orrenda me la presenta\nIl mio rimorso estremo …",
+              "literal": "My deepest remorse pictures it to me as atrocious, horrific…",
               "tokens": [
                 {
                   "word": "Atroce",
@@ -2201,14 +2152,7 @@ export const normaAct1: Act = {
                   "lemma": "presenta",
                   "pos": "verb",
                   "meaning": "presents"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c11_l2",
-              "original": "Il mio rimorso estremo …",
-              "literal": "Pictures it to me as atrocious, horrific…",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -2803,8 +2747,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s2_c13_l16",
-              "original": "Muto si spande intorno",
-              "literal": "A silent, sepulchral horror",
+              "original": "Muto si spande intorno\nUn sepolcrale orror.",
+              "literal": "A silent, sepulchral horror spread all around.",
               "tokens": [
                 {
                   "word": "Muto",
@@ -2829,14 +2773,7 @@ export const normaAct1: Act = {
                   "lemma": "intorno",
                   "pos": "adverb",
                   "meaning": "all around"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c13_l17",
-              "original": "Un sepolcrale orror.",
-              "literal": "Spread all around.",
-              "tokens": [
+                },
                 {
                   "word": "Un",
                   "lemma": "un",
@@ -2859,8 +2796,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s2_c13_l18",
-              "original": "Più l'adorata vergine",
-              "literal": "No longer did I find",
+              "original": "Più l'adorata vergine\nIo non mi trovo accanto;",
+              "literal": "No longer did I find the adored young woman beside me;",
               "tokens": [
                 {
                   "word": "Più",
@@ -2885,14 +2822,7 @@ export const normaAct1: Act = {
                   "lemma": "vergine",
                   "pos": "noun",
                   "meaning": "young woman"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c13_l19",
-              "original": "Io non mi trovo accanto;",
-              "literal": "the adored young woman beside me;",
-              "tokens": [
+                },
                 {
                   "word": "Io",
                   "lemma": "io",
@@ -3138,7 +3068,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s2_c14_l1",
               "original": "Odi? I suoi riti a compiere Norma,",
-              "literal": "Do you hear? To perform her rites,",
+              "literal": "Do you hear? To perform her rites, Norma,",
               "tokens": [
                 {
                   "word": "Odi",
@@ -3693,8 +3623,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c26_l1",
-              "original": "Me protegge, me difende",
-              "literal": "A power greater than theirs",
+              "original": "Me protegge, me difende\nUn poter maggior di loro",
+              "literal": "A power greater than theirs protects me, defends me:",
               "tokens": [
                 {
                   "word": "Me",
@@ -3719,14 +3649,7 @@ export const normaAct1: Act = {
                   "lemma": "difendere",
                   "pos": "verb",
                   "meaning": "defends"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c26_l2",
-              "original": "Un poter maggior di loro",
-              "literal": "Protects me, defends me:",
-              "tokens": [
+                },
                 {
                   "word": "Un",
                   "lemma": "un",
@@ -4949,8 +4872,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s4_c2_l3",
-              "original": "Contaminate assai",
-              "literal": "Have our native forests",
+              "original": "Contaminate assai\nNon fur le patrie selve\nE i templi aviti",
+              "literal": "Have our native forests and ancestral temples not been defiled enough",
               "tokens": [
                 {
                   "word": "Contaminate",
@@ -4963,14 +4886,7 @@ export const normaAct1: Act = {
                   "lemma": "assai",
                   "pos": "adverb",
                   "meaning": "enough"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l4",
-              "original": "Non fur le patrie selve",
-              "literal": "And ancestral temples",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -5000,14 +4916,7 @@ export const normaAct1: Act = {
                   "lemma": "selva",
                   "pos": "noun",
                   "meaning": "woods"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l5",
-              "original": "E i templi aviti",
-              "literal": "Not been defiled enough",
-              "tokens": [
+                },
                 {
                   "word": "E",
                   "lemma": "e",
@@ -5061,8 +4970,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s4_c2_l7",
-              "original": "Omai di Brenno oziosa",
-              "literal": "Brennus's sword can no longer",
+              "original": "Omai di Brenno oziosa\nNon può starsi la spada.",
+              "literal": "Now Brennus's sword can no longer rest idle.",
               "tokens": [
                 {
                   "word": "Omai",
@@ -5087,14 +4996,7 @@ export const normaAct1: Act = {
                   "lemma": "ozioso",
                   "pos": "adjective",
                   "meaning": "idle"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l8",
-              "original": "Non può starsi la spada.",
-              "literal": "Rest idle.",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -5271,8 +5173,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s4_c4_l4",
-              "original": "Ancor non sono della nostra vendetta",
-              "literal": "The days of our vengeance",
+              "original": "Ancor non sono della nostra vendetta\nI dì maturi.",
+              "literal": "The days of our vengeance are not yet ripe.",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -5309,14 +5211,7 @@ export const normaAct1: Act = {
                   "lemma": "vendetta",
                   "pos": "noun",
                   "meaning": "vengeance"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c4_l5",
-              "original": "I dì maturi.",
-              "literal": "Are not yet ripe.",
-              "tokens": [
+                },
                 {
                   "word": "I",
                   "lemma": "i",
@@ -5339,8 +5234,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s4_c4_l6",
-              "original": "Delle sicambre scuri",
-              "literal": "The Roman javelins are still stronger",
+              "original": "Delle sicambre scuri\nSono i pili romani ancor più forti.",
+              "literal": "The Roman javelins are still stronger than the Sicambrian axes.",
               "tokens": [
                 {
                   "word": "Delle",
@@ -5359,14 +5254,7 @@ export const normaAct1: Act = {
                   "lemma": "scure",
                   "pos": "noun",
                   "meaning": "axes"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c4_l7",
-              "original": "Sono i pili romani ancor più forti.",
-              "literal": "Than our Sicambrian axes.",
-              "tokens": [
+                },
                 {
                   "word": "Sono",
                   "lemma": "sono",
@@ -6715,8 +6603,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s4_c11_l2",
-              "original": "E un sol del popolo empio",
-              "literal": "And let not one of that wicked people",
+              "original": "E un sol del popolo empio\nNon isfugga al giusto scempio;",
+              "literal": "And let not a single one of that wicked people escape just slaughter;",
               "tokens": [
                 {
                   "word": "E",
@@ -6753,14 +6641,7 @@ export const normaAct1: Act = {
                   "lemma": "empio",
                   "pos": "adjective",
                   "meaning": "wicked"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c11_l3",
-              "original": "Non isfugga al giusto scempio;",
-              "literal": "Escape just slaughter;",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -7965,8 +7846,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s5_c1_l11",
-              "original": "E di quel caro aspetto",
-              "literal": "And my heart feeds",
+              "original": "E di quel caro aspetto\nIl cor si pasce,",
+              "literal": "And my heart feeds on that dear image,",
               "tokens": [
                 {
                   "word": "E",
@@ -7997,14 +7878,7 @@ export const normaAct1: Act = {
                   "lemma": "aspetto",
                   "pos": "noun",
                   "meaning": "image (appearance)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c1_l12",
-              "original": "Il cor si pasce,",
-              "literal": "On that dear image,",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -8033,8 +7907,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s5_c1_l13",
-              "original": "E di sua cara voce",
-              "literal": "And the blowing breeze",
+              "original": "E di sua cara voce\nL'aura che spira mi ripete il suono.",
+              "literal": "And the blowing breeze repeats to me the sound of his dear voice.",
               "tokens": [
                 {
                   "word": "E",
@@ -8065,14 +7939,7 @@ export const normaAct1: Act = {
                   "lemma": "voce",
                   "pos": "noun",
                   "meaning": "voice"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c1_l14",
-              "original": "L'aura che spira mi ripete il suono.",
-              "literal": "Repeats to me the sound of his dear voice.",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -8969,8 +8836,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s6_c11_l1",
-              "original": "Va, crudele, al Dio spietato",
-              "literal": "Go, cruel one, offer my blood",
+              "original": "Va, crudele, al Dio spietato\nOffri in dono il sangue mio.",
+              "literal": "Go, cruel one, offer my blood as a gift to the pitiless God.",
               "tokens": [
                 {
                   "word": "Va",
@@ -9001,14 +8868,7 @@ export const normaAct1: Act = {
                   "lemma": "spietato",
                   "pos": "adjective",
                   "meaning": "merciless"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c11_l2",
-              "original": "Offri in dono il sangue mio.",
-              "literal": "As a gift to your pitiless God.",
-              "tokens": [
+                },
                 {
                   "word": "Offri",
                   "lemma": "offrire",
@@ -12796,7 +12656,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s7_c11_l2",
               "original": "È troppo tormentoso,",
-              "literal": "Such a doubt is too tormenting,",
+              "literal": "It is too tormenting,",
               "tokens": [
                 {
                   "word": "È",
@@ -12821,7 +12681,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s7_c11_l3",
               "original": "Troppo orrendo è un tal dubbio.",
-              "literal": "Too horrific.",
+              "literal": "Such a doubt is too horrific.",
               "tokens": [
                 {
                   "word": "Troppo",
@@ -13035,8 +12895,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s8_c3_l3",
-              "original": "Udii che grave a me segreto",
-              "literal": "I heard that you wish to reveal",
+              "original": "Udii che grave a me segreto\nPalesar tu voglia.",
+              "literal": "I heard that you wish to reveal a grave secret to me.",
               "tokens": [
                 {
                   "word": "Udii",
@@ -13073,14 +12933,7 @@ export const normaAct1: Act = {
                   "lemma": "segreto",
                   "pos": "noun",
                   "meaning": "secret"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c3_l4",
-              "original": "Palesar tu voglia.",
-              "literal": "A grave secret to me.",
-              "tokens": [
+                },
                 {
                   "word": "Palesar",
                   "lemma": "palesare",
@@ -13705,8 +13558,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s8_c7_l2",
-              "original": "Del tuo primier mattino",
-              "literal": "Is the serenity of your earliest morning",
+              "original": "Del tuo primier mattino\nGià turbato è il sereno?",
+              "literal": "Is the serenity of your earliest morning already clouded?",
               "tokens": [
                 {
                   "word": "Del",
@@ -13731,14 +13584,7 @@ export const normaAct1: Act = {
                   "lemma": "mattino",
                   "pos": "noun",
                   "meaning": "morning"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c7_l3",
-              "original": "Già turbato è il sereno?",
-              "literal": "Already clouded?",
-              "tokens": [
+                },
                 {
                   "word": "Già",
                   "lemma": "già",
@@ -14749,8 +14595,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s8_c18_l2",
-              "original": "Del tuo bel crin le anella",
-              "literal": "Grant, grant that I may kiss",
+              "original": "Del tuo bel crin le anella\nDammi, dammi poter baciar.",
+              "literal": "Grant, grant that I may kiss the ringlets of your lovely hair.”",
               "tokens": [
                 {
                   "word": "Del",
@@ -14787,14 +14633,7 @@ export const normaAct1: Act = {
                   "lemma": "anellare",
                   "pos": "noun",
                   "meaning": "ringlets"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c18_l3",
-              "original": "Dammi, dammi poter baciar.",
-              "literal": "The ringlets of your lovely hair.”",
-              "tokens": [
+                },
                 {
                   "word": "Dammi",
                   "lemma": "dammi",
@@ -15915,8 +15754,8 @@ export const normaAct1: Act = {
             },
             {
               "id": "a1_s8_c32_l3",
-              "original": "Per te, per te, s'acquetano",
-              "literal": "Through you, through you, my long torments",
+              "original": "Per te, per te, s'acquetano\nI lunghi miei tormenti.",
+              "literal": "Through you, through you, my long torments are stilled.",
               "tokens": [
                 {
                   "word": "Per",
@@ -15953,14 +15792,7 @@ export const normaAct1: Act = {
                   "lemma": "acquetare",
                   "pos": "verb",
                   "meaning": "are stilled"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c32_l4",
-              "original": "I lunghi miei tormenti.",
-              "literal": "Are stilled.",
-              "tokens": [
+                },
                 {
                   "word": "I",
                   "lemma": "i",
@@ -16872,8 +16704,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c10_l1",
-              "original": "Oh! Di qual sei tu vittima",
-              "literal": "Oh! Of what a cruel and fatal deception",
+              "original": "Oh! Di qual sei tu vittima\nCrudo e funesto inganno!",
+              "literal": "Oh! What a cruel and fatal deception you are the victim of!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -16910,14 +16742,7 @@ export const normaAct1: Act = {
                   "lemma": "vittima",
                   "pos": "noun",
                   "meaning": "victim"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c10_l2",
-              "original": "Crudo e funesto inganno!",
-              "literal": "Are you the victim!",
-              "tokens": [
+                },
                 {
                   "word": "Crudo",
                   "lemma": "crudo",
@@ -17174,8 +16999,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c11_l1",
-              "original": "Norma! De' tuoi rimproveri",
-              "literal": "Norma! Do not make me the target",
+              "original": "Norma! De' tuoi rimproveri\nSegno non farmi adesso!",
+              "literal": "Norma! Do not make me the target of your reproaches now!",
               "tokens": [
                 {
                   "word": "Norma",
@@ -17200,14 +17025,7 @@ export const normaAct1: Act = {
                   "lemma": "rimprovero",
                   "pos": "noun",
                   "meaning": "reproaches"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c11_l2",
-              "original": "Segno non farmi adesso!",
-              "literal": "Of your reproaches now!",
-              "tokens": [
+                },
                 {
                   "word": "Segno",
                   "lemma": "segno",
@@ -17551,8 +17369,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c13_l1",
-              "original": "Copra a quell'alma ingenua,",
-              "literal": "Let a veil cover our shame",
+              "original": "Copra a quell'alma ingenua,\nCopra nostr'onte un velo!",
+              "literal": "Let a veil cover—cover our shame from that innocent soul!",
               "tokens": [
                 {
                   "word": "Copra",
@@ -17583,14 +17401,7 @@ export const normaAct1: Act = {
                   "lemma": "ingenuo",
                   "pos": "adjective",
                   "meaning": "innocent"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c13_l2",
-              "original": "Copra nostr'onte un velo!",
-              "literal": "From that innocent soul!",
-              "tokens": [
+                },
                 {
                   "word": "Copra",
                   "lemma": "coprire",
@@ -18403,8 +18214,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c30_l1",
-              "original": "Fremi pure, e angoscia eterna",
-              "literal": "Rage on, and let your fury",
+              "original": "Fremi pure, e angoscia eterna\nPur m'imprechi il tuo furore!",
+              "literal": "Rage on, and let your fury curse me with eternal anguish!",
               "tokens": [
                 {
                   "word": "Fremi",
@@ -18435,14 +18246,7 @@ export const normaAct1: Act = {
                   "lemma": "eterno",
                   "pos": "adjective",
                   "meaning": "eternal"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c30_l2",
-              "original": "Pur m'imprechi il tuo furore!",
-              "literal": "Curse me with eternal anguish!",
-              "tokens": [
+                },
                 {
                   "word": "Pur",
                   "lemma": "pur",
@@ -18651,8 +18455,8 @@ export const normaAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c32_l1",
-              "original": "Fremi pure, e angoscia eterna",
-              "literal": "Rage on, and let your fury",
+              "original": "Fremi pure, e angoscia eterna\nPur m'imprechi il tuo furore!",
+              "literal": "Rage on, and let your fury curse me with eternal anguish!",
               "tokens": [
                 {
                   "word": "Fremi",
@@ -18683,14 +18487,7 @@ export const normaAct1: Act = {
                   "lemma": "eterno",
                   "pos": "adjective",
                   "meaning": "eternal"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c32_l2",
-              "original": "Pur m'imprechi il tuo furore!",
-              "literal": "Curse me with eternal anguish!",
-              "tokens": [
+                },
                 {
                   "word": "Pur",
                   "lemma": "pur",

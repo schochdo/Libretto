@@ -4924,8 +4924,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s1_c70_l2",
-              "original": "Ah sì, a turbare",
-              "literal": "Ah yes, I will come",
+              "original": "Ah sì, a turbare\nSarò vostr'orgie... verrò a gridare",
+              "literal": "Ah yes, I will be there to disrupt your orgies... I will come shouting",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4950,14 +4950,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "turbare",
                   "pos": "verb",
                   "meaning": "disrupt"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c70_l3",
-              "original": "Sarò vostr'orgie... verrò a gridare",
-              "literal": "to disrupt your orgies... I will come shouting",
-              "tokens": [
+                },
                 {
                   "word": "Sarò",
                   "lemma": "sarò",
@@ -4992,8 +4985,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s1_c70_l4",
-              "original": "Fino a che vegga restarsi inulto",
-              "literal": "as long as I see the atrocious insult",
+              "original": "Fino a che vegga restarsi inulto\nDi mia famiglia l'atroce insulto;",
+              "literal": "as long as I see the atrocious insult to my family go unavenged;",
               "tokens": [
                 {
                   "word": "Fino",
@@ -5030,14 +5023,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "inulto",
                   "pos": "adjective",
                   "meaning": "unavenged"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c70_l5",
-              "original": "Di mia famiglia l'atroce insulto;",
-              "literal": "to my family go unavenged;",
-              "tokens": [
+                },
                 {
                   "word": "Di",
                   "lemma": "di",
@@ -11442,8 +11428,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s3_c31_l5",
-              "original": "Da noi stoglie le sventure",
-              "literal": "My mother's holy prayer",
+              "original": "Da noi stoglie le sventure\nDi mia madre il priego santo;",
+              "literal": "My mother's holy prayer turns misfortune away from us;",
               "tokens": [
                 {
                   "word": "Da",
@@ -11474,14 +11460,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "sventura",
                   "pos": "noun",
                   "meaning": "misfortunes"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c31_l6",
-              "original": "Di mia madre il priego santo;",
-              "literal": "turns misfortune away from us;",
-              "tokens": [
+                },
                 {
                   "word": "Di",
                   "lemma": "di",
@@ -11522,8 +11501,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s3_c31_l7",
-              "original": "Non fia mai disvelto o franto",
-              "literal": "this flower so dear to you",
+              "original": "Non fia mai disvelto o franto\nQuesto a voi diletto fior.",
+              "literal": "this flower so dear to you will never be uprooted or broken.",
               "tokens": [
                 {
                   "word": "Non",
@@ -11560,14 +11539,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "frangere",
                   "pos": "verb",
                   "meaning": "shattered"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c31_l8",
-              "original": "Questo a voi diletto fior.",
-              "literal": "shall never be uprooted or broken.",
-              "tokens": [
+                },
                 {
                   "word": "Questo",
                   "lemma": "questo",
@@ -14002,8 +13974,8 @@ export const rigolettoAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c15_l1",
-              "original": "(Ah, de' miei vergini sogni son queste",
-              "literal": "(Ah, these are the tender words",
+              "original": "(Ah, de' miei vergini sogni son queste\nLe voci tenere sì care a me!)",
+              "literal": "(Ah, these are the tender words of my young dreams, so dear to me!)",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14046,14 +14018,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "queste",
                   "pos": "noun",
                   "meaning": "these"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c15_l2",
-              "original": "Le voci tenere sì care a me!)",
-              "literal": "of my young dreams, so dear to me!)",
-              "tokens": [
+                },
                 {
                   "word": "Le",
                   "lemma": "le",
@@ -14855,8 +14820,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s4_c32_l3",
-              "original": "Addio... vivrà immutabile",
-              "literal": "Farewell... my affection for you",
+              "original": "Addio... vivrà immutabile\nL'affetto mio per te.",
+              "literal": "Farewell... my affection for you will live unchanging.",
               "tokens": [
                 {
                   "word": "Addio",
@@ -14875,14 +14840,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "immutabile",
                   "pos": "adjective",
                   "meaning": "unchanging"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c32_l4",
-              "original": "L'affetto mio per te.",
-              "literal": "will live unchanging.",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -15112,8 +15070,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s5_c1_l3",
-              "original": "Caro nome che il mio cor",
-              "literal": "Dear name that first made",
+              "original": "Caro nome che il mio cor\nFesti primo palpitar,",
+              "literal": "Dear name that first made my heart beat,",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15150,15 +15108,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "cor",
                   "pos": "noun",
                   "meaning": "heart"
-                }
-              ],
-              "grammarNote": "'Dear name that first made my heart throb.' 'Festi' is an archaic poetic contraction for 'facesti' (you made)."
-            },
-            {
-              "id": "a1_s5_c1_l4",
-              "original": "Festi primo palpitar,",
-              "literal": "my heart beat,",
-              "tokens": [
+                },
                 {
                   "word": "Festi",
                   "lemma": "fare",
@@ -15177,12 +15127,13 @@ export const rigolettoAct1: Act = {
                   "pos": "verb",
                   "meaning": "beat"
                 }
-              ]
+              ],
+              "grammarNote": "'Dear name that first made my heart throb.' 'Festi' is an archaic poetic contraction for 'facesti' (you made)."
             },
             {
               "id": "a1_s5_c1_l5",
-              "original": "Le delizie dell'amor",
-              "literal": "you must always remind me",
+              "original": "Le delizie dell'amor\nMi dei sempre rammentar!",
+              "literal": "you must always remind me of the delights of love!",
               "tokens": [
                 {
                   "word": "Le",
@@ -15207,14 +15158,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "amore",
                   "pos": "noun",
                   "meaning": "love (shortened poetic form)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c1_l6",
-              "original": "Mi dei sempre rammentar!",
-              "literal": "of the delights of love!",
-              "tokens": [
+                },
                 {
                   "word": "Mi",
                   "lemma": "mi",
@@ -15404,8 +15348,8 @@ export const rigolettoAct1: Act = {
             },
             {
               "id": "a1_s5_c1_l12",
-              "original": "Caro nome che il mio cor",
-              "literal": "Dear name that first made",
+              "original": "Caro nome che il mio cor\nfesti primo palpitar...",
+              "literal": "Dear name that first made my heart beat...",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15442,14 +15386,7 @@ export const rigolettoAct1: Act = {
                   "lemma": "cuore",
                   "pos": "noun",
                   "meaning": "heart"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c1_l13",
-              "original": "festi primo palpitar...",
-              "literal": "my heart beat...",
-              "tokens": [
+                },
                 {
                   "word": "festi",
                   "lemma": "fare",

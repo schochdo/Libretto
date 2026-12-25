@@ -292,8 +292,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s1_c1_l7",
-              "original": "Colei che prima poté in questo core",
-              "literal": "She who first was able to kindle",
+              "original": "Colei che prima poté in questo core\nDestar la fiamma di costanti affetti?",
+              "literal": "She who first was able to kindle the flame of constant affection in this heart?",
               "tokens": [
                 {
                   "word": "Colei",
@@ -336,14 +336,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "core",
                   "pos": "noun",
                   "meaning": "heart"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c1_l8",
-              "original": "Destar la fiamma di costanti affetti?",
-              "literal": "the flame of constant affection in this heart?",
-              "tokens": [
+                },
                 {
                   "word": "Destar",
                   "lemma": "destare",
@@ -935,8 +928,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s1_c1_l24",
-              "original": "Ei che le sfere agli angeli",
-              "literal": "he who for your sake did not envy",
+              "original": "Ei che le sfere agli angeli\nPer te non invidiò.",
+              "literal": "he who for your sake did not envy the angels their heavenly spheres.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -973,14 +966,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "angeli",
                   "pos": "verb",
                   "meaning": "angels"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c1_l25",
-              "original": "Per te non invidiò.",
-              "literal": "the angels their heavenly spheres.",
-              "tokens": [
+                },
                 {
                   "word": "Per",
                   "lemma": "per",
@@ -1060,7 +1046,7 @@ export const rigolettoAct2: Act = {
             {
               "id": "a2_s1_c4_l1",
               "original": "L'amante",
-              "literal": "Rigoletto's mistress",
+              "literal": "The mistress",
               "tokens": [
                 {
                   "word": "L",
@@ -1079,7 +1065,7 @@ export const rigolettoAct2: Act = {
             {
               "id": "a2_s1_c4_l2",
               "original": "Fu rapita a Rigoletto.",
-              "literal": "was abducted.",
+              "literal": "was abducted from Rigoletto.",
               "tokens": [
                 {
                   "word": "Fu",
@@ -1548,8 +1534,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s1_c8_l9",
-              "original": "Che di Ceprano noi la contessa",
-              "literal": "that we meant to abduct Ceprano's countess,",
+              "original": "Che di Ceprano noi la contessa\nRapir volessimo, stolto, credé;",
+              "literal": "that we meant to abduct Ceprano's countess, the fool believed;",
               "tokens": [
                 {
                   "word": "Che",
@@ -1586,14 +1572,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "contessa",
                   "pos": "noun",
                   "meaning": "countess"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c8_l10",
-              "original": "Rapir volessimo, stolto, credé;",
-              "literal": "the fool believed;",
-              "tokens": [
+                },
                 {
                   "word": "Rapir",
                   "lemma": "rapire",
@@ -1702,8 +1681,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s1_c8_l13",
-              "original": "Salimmo, e rapidi la giovinetta",
-              "literal": "We climbed up, and swiftly we managed",
+              "original": "Salimmo, e rapidi la giovinetta\nA noi riusciva quindi asportar.",
+              "literal": "We climbed up, and swiftly we managed to carry the young girl off.",
               "tokens": [
                 {
                   "word": "Salimmo",
@@ -1734,14 +1713,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "giovinetta",
                   "pos": "noun",
                   "meaning": "young girl"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c8_l14",
-              "original": "A noi riusciva quindi asportar.",
-              "literal": "to carry the young girl off.",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",
@@ -2685,8 +2657,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s2_c7_l2",
-              "original": "Che dell'usato",
-              "literal": "That you are more tiresome",
+              "original": "Che dell'usato\nPiù noioso voi siete.",
+              "literal": "That you are more tiresome than usual.",
               "tokens": [
                 {
                   "word": "Che",
@@ -2705,14 +2677,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "usare",
                   "pos": "verb",
                   "meaning": "used"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c7_l3",
-              "original": "Più noioso voi siete.",
-              "literal": "than usual.",
-              "tokens": [
+                },
                 {
                   "word": "Più",
                   "lemma": "più",
@@ -2998,8 +2963,8 @@ export const rigolettoAct2: Act = {
             },
             {
               "id": "a2_s2_c13_l2",
-              "original": "Che nulla a voi nuocesse",
-              "literal": "that last night's air",
+              "original": "Che nulla a voi nuocesse\nL'aria di questa notte...",
+              "literal": "that last night's air did you no harm...",
               "tokens": [
                 {
                   "word": "Che",
@@ -3030,14 +2995,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "nuocere",
                   "pos": "verb",
                   "meaning": "harm"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c13_l3",
-              "original": "L'aria di questa notte...",
-              "literal": "did none of you any harm...",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -3788,8 +3746,8 @@ export const rigolettoAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c29_l1",
-              "original": "La giovin che stanotte",
-              "literal": "The young girl you stole",
+              "original": "La giovin che stanotte\nAl mio tetto rapiste.",
+              "literal": "The young girl you stole from my house last night.",
               "tokens": [
                 {
                   "word": "La",
@@ -3814,14 +3772,7 @@ export const rigolettoAct2: Act = {
                   "lemma": "stanotte",
                   "pos": "verb",
                   "meaning": "tonight"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c29_l2",
-              "original": "Al mio tetto rapiste.",
-              "literal": "from my house last night.",
-              "tokens": [
+                },
                 {
                   "word": "Al",
                   "lemma": "al",

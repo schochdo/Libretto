@@ -606,8 +606,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c2_l3",
-              "original": "Pur dell'accusa orribile",
-              "literal": "yet you still have a chance",
+              "original": "Pur dell'accusa orribile\nScolparti ancor t'è dato;",
+              "literal": "yet you still have the chance to clear yourself of this terrible charge;",
               "tokens": [
                 {
                   "word": "Pur",
@@ -632,14 +632,7 @@ export const aidaAct4: Act = {
                   "lemma": "orribile",
                   "pos": "adjective",
                   "meaning": "terrible"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c2_l4",
-              "original": "Scolparti ancor t'è dato;",
-              "literal": "to clear yourself of this terrible charge;",
-              "tokens": [
+                },
                 {
                   "word": "Scolparti",
                   "lemma": "scolparti",
@@ -741,8 +734,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c2_l6",
-              "original": "E nunzia di perdono,",
-              "literal": "and I will be a messenger of forgiveness",
+              "original": "E nunzia di perdono,\nDi vita te sarò.",
+              "literal": "and I will be a messenger of forgiveness and life to you.",
               "tokens": [
                 {
                   "word": "E",
@@ -767,14 +760,7 @@ export const aidaAct4: Act = {
                   "lemma": "perdono",
                   "pos": "noun",
                   "meaning": "forgiveness"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c2_l7",
-              "original": "Di vita te sarò.",
-              "literal": "and life for you.",
-              "tokens": [
+                },
                 {
                   "word": "Di",
                   "lemma": "di",
@@ -809,8 +795,8 @@ export const aidaAct4: Act = {
           "lines": [
             {
               "id": "a4_s1_c3_l1",
-              "original": "Di mie discolpe i giudici",
-              "literal": "The judges will never hear",
+              "original": "Di mie discolpe i giudici\nMai non udran l'accento;",
+              "literal": "The judges will never hear a word of defense from me;",
               "tokens": [
                 {
                   "word": "Di",
@@ -841,14 +827,7 @@ export const aidaAct4: Act = {
                   "lemma": "giudici",
                   "pos": "noun",
                   "meaning": "judges"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c3_l2",
-              "original": "Mai non udran l'accento;",
-              "literal": "a word of defense from me;",
-              "tokens": [
+                },
                 {
                   "word": "Mai",
                   "lemma": "mai",
@@ -1019,8 +998,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c3_l7",
-              "original": "Ma puro il mio pensiero",
-              "literal": "but my intentions",
+              "original": "Ma puro il mio pensiero\nE l'onor mio restò.",
+              "literal": "but my thoughts and my honor remained pure.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1051,14 +1030,7 @@ export const aidaAct4: Act = {
                   "lemma": "pensiero",
                   "pos": "noun",
                   "meaning": "thought"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c3_l8",
-              "original": "E l'onor mio restò.",
-              "literal": "and my honor remained pure.",
-              "tokens": [
+                },
                 {
                   "word": "E",
                   "lemma": "e",
@@ -1391,8 +1363,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c8_l3",
-              "original": "Per te le angosce orribili",
-              "literal": "for you, I have already suffered",
+              "original": "Per te le angosce orribili\nDi morte io già provai;",
+              "literal": "for you, I have already suffered the terrible agonies of death;",
               "tokens": [
                 {
                   "word": "Per",
@@ -1423,14 +1395,7 @@ export const aidaAct4: Act = {
                   "lemma": "orribile",
                   "pos": "adjective",
                   "meaning": "horrible"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c8_l4",
-              "original": "Di morte io già provai;",
-              "literal": "the terrible agonies of death;",
-              "tokens": [
+                },
                 {
                   "word": "Di",
                   "lemma": "di",
@@ -2856,8 +2821,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c26_l5",
-              "original": "De' miei pianti la vendetta",
-              "literal": "Heaven will now carry out",
+              "original": "De' miei pianti la vendetta\nOr dal ciel si compirà.",
+              "literal": "Vengeance for my tears will now be carried out by heaven.",
               "tokens": [
                 {
                   "word": "De'",
@@ -2888,14 +2853,7 @@ export const aidaAct4: Act = {
                   "lemma": "vendetta",
                   "pos": "noun",
                   "meaning": "vengeance"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c26_l6",
-              "original": "Or dal ciel si compirà.",
-              "literal": "vengeance for my tears.",
-              "tokens": [
+                },
                 {
                   "word": "Or",
                   "lemma": "oro",
@@ -3221,8 +3179,8 @@ export const aidaAct4: Act = {
             },
             {
               "id": "a4_s1_c28_l2",
-              "original": "De' miei pianti la vendetta",
-              "literal": "Heaven will now carry out",
+              "original": "De' miei pianti la vendetta\nOr dal ciel si compirà.",
+              "literal": "Vengeance for my tears will now be carried out by heaven.",
               "tokens": [
                 {
                   "word": "De'",
@@ -3253,14 +3211,7 @@ export const aidaAct4: Act = {
                   "lemma": "vendetta",
                   "pos": "noun",
                   "meaning": "vengeance"
-                }
-              ]
-            },
-            {
-              "id": "a4_s1_c28_l3",
-              "original": "Or dal ciel si compirà.",
-              "literal": "vengeance for my tears.",
-              "tokens": [
+                },
                 {
                   "word": "Or",
                   "lemma": "oro",
@@ -7255,8 +7206,8 @@ export const aidaAct4: Act = {
           "lines": [
             {
               "id": "a4_s2_c7_l1",
-              "original": "Immenso Fthà, del mondo",
-              "literal": "Boundless Ptah, animating spirit",
+              "original": "Immenso Fthà, del mondo\nSpirito animator...",
+              "literal": "Boundless Ptah, animating spirit of the world...",
               "tokens": [
                 {
                   "word": "Immenso",
@@ -7281,14 +7232,7 @@ export const aidaAct4: Act = {
                   "lemma": "mondo",
                   "pos": "noun",
                   "meaning": "world"
-                }
-              ]
-            },
-            {
-              "id": "a4_s2_c7_l2",
-              "original": "Spirito animator...",
-              "literal": "of the world...",
-              "tokens": [
+                },
                 {
                   "word": "Spirito",
                   "lemma": "spirito",

@@ -9355,8 +9355,8 @@ export const fidelioAct2: Act = {
             },
             {
               "id": "a2_s6_c28_l3",
-              "original": "Gerechtigkeit hält zum Gericht",
-              "literal": "Justice holds the sword of vengeance",
+              "original": "Gerechtigkeit hält zum Gericht\nder Rache Schwert gezückt.",
+              "literal": "Justice holds the sword of vengeance drawn for judgment.",
               "tokens": [
                 {
                   "word": "Gerechtigkeit",
@@ -9381,14 +9381,7 @@ export const fidelioAct2: Act = {
                   "lemma": "gericht",
                   "pos": "noun",
                   "meaning": "judgment"
-                }
-              ]
-            },
-            {
-              "id": "a2_s6_c28_l4",
-              "original": "der Rache Schwert gezückt.",
-              "literal": "drawn for judgment.",
-              "tokens": [
+                },
                 {
                   "word": "der",
                   "lemma": "der",

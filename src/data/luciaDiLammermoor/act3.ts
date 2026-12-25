@@ -19,8 +19,8 @@ export const luciaDiLammermoorAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c1_l1",
-              "original": "Di vivo giubilo",
-              "literal": "Let a cry of lively joy",
+              "original": "Di vivo giubilo\nS' innalzi un grido:",
+              "literal": "Let a cry of lively joy rise up:",
               "tokens": [
                 {
                   "word": "Di",
@@ -39,14 +39,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "giubilo",
                   "pos": "noun",
                   "meaning": "joy"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l2",
-              "original": "S' innalzi un grido:",
-              "literal": "rise up:",
-              "tokens": [
+                },
                 {
                   "word": "S",
                   "lemma": "s",
@@ -175,8 +168,8 @@ export const luciaDiLammermoorAct3: Act = {
             },
             {
               "id": "a3_s1_c1_l7",
-              "original": "Che più terribili,",
-              "literal": "that the breeze of high favor",
+              "original": "Che più terribili,\nChe più felici\nNe rende l' aura\nO' alto favor;",
+              "literal": "that the breeze of high favor makes us more terrible, makes us happier;",
               "tokens": [
                 {
                   "word": "Che",
@@ -195,14 +188,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "terribile",
                   "pos": "adjective",
                   "meaning": "terrible"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l8",
-              "original": "Che più felici",
-              "literal": "makes us more terrible,",
-              "tokens": [
+                },
                 {
                   "word": "Che",
                   "lemma": "che",
@@ -220,14 +206,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "felice",
                   "pos": "adjective",
                   "meaning": "happy"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l9",
-              "original": "Ne rende l' aura",
-              "literal": "makes us happier;",
-              "tokens": [
+                },
                 {
                   "word": "Ne",
                   "lemma": "ne",
@@ -251,19 +230,12 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "aura",
                   "pos": "noun",
                   "meaning": "breeze"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l10",
-              "original": "O' alto favor;",
-              "literal": "O high favor,",
-              "tokens": [
+                },
                 {
                   "word": "O",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "O"
+                  "meaning": "of"
                 },
                 {
                   "word": "alto",
@@ -281,8 +253,8 @@ export const luciaDiLammermoorAct3: Act = {
             },
             {
               "id": "a3_s1_c1_l11",
-              "original": "Ch'a noi sorridono",
-              "literal": "for the stars still",
+              "original": "Ch'a noi sorridono\nLe stelle ancor.",
+              "literal": "for the stars still smile upon us.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -307,14 +279,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "sorridere",
                   "pos": "verb",
                   "meaning": "smile"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c1_l12",
-              "original": "Le stelle ancor.",
-              "literal": "smile upon us.",
-              "tokens": [
+                },
                 {
                   "word": "Le",
                   "lemma": "le",
@@ -3789,8 +3754,8 @@ export const luciaDiLammermoorAct3: Act = {
           "lines": [
             {
               "id": "a3_s5_c1_l1",
-              "original": "Tombe degli avi miei, l' ultimo avanzo",
-              "literal": "Tombs of my ancestors, receive the last",
+              "original": "Tombe degli avi miei, l' ultimo avanzo\nD' una stirpe infelice\nDeh'! raccogliete voi. – Cessò dell' ira\nIl breve foco ... sul nemico acciaro",
+              "literal": "Tombs of my ancestors, please receive the last remnant of an unhappy race! — The brief fire of wrath has ceased... upon my enemy's blade",
               "tokens": [
                 {
                   "word": "Tombe",
@@ -3833,15 +3798,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "avanzo",
                   "pos": "noun",
                   "meaning": "remnant"
-                }
-              ],
-              "grammarNote": "'Tombs of my ancestors, receive the last of your unhappy race.' Edgardo's solemn monologue among the Ravenswood graves."
-            },
-            {
-              "id": "a3_s5_c1_l2",
-              "original": "D' una stirpe infelice",
-              "literal": "remnant of an unhappy race,",
-              "tokens": [
+                },
                 {
                   "word": "D",
                   "lemma": "d",
@@ -3865,14 +3822,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "infelice",
                   "pos": "adjective",
                   "meaning": "unhappy"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c1_l3",
-              "original": "Deh'! raccogliete voi. – Cessò dell' ira",
-              "literal": "I beg you! The brief fire of wrath",
-              "tokens": [
+                },
                 {
                   "word": "Deh",
                   "lemma": "deh",
@@ -3914,14 +3864,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "ira",
                   "pos": "noun",
                   "meaning": "wrath"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c1_l4",
-              "original": "Il breve foco ... sul nemico acciaro",
-              "literal": "has ceased... upon my enemy's blade",
-              "tokens": [
+                },
                 {
                   "word": "Il",
                   "lemma": "il",
@@ -3958,7 +3901,8 @@ export const luciaDiLammermoorAct3: Act = {
                   "pos": "noun",
                   "meaning": "blade"
                 }
-              ]
+              ],
+              "grammarNote": "'Tombs of my ancestors, receive the last of your unhappy race.' Edgardo's solemn monologue among the Ravenswood graves."
             },
             {
               "id": "a3_s5_c1_l5",
@@ -4380,8 +4324,8 @@ export const luciaDiLammermoorAct3: Act = {
             },
             {
               "id": "a3_s5_c1_l15",
-              "original": "Fra poco a me ricovero",
-              "literal": "Soon a neglected tomb",
+              "original": "Fra poco a me ricovero\nDarà negletto avello ...",
+              "literal": "Soon a neglected tomb will give me shelter...",
               "tokens": [
                 {
                   "word": "Fra",
@@ -4412,14 +4356,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "ricovero",
                   "pos": "noun",
                   "meaning": "shelter"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c1_l16",
-              "original": "Darà negletto avello ...",
-              "literal": "will give me shelter...",
-              "tokens": [
+                },
                 {
                   "word": "Darà",
                   "lemma": "dare",
@@ -4442,8 +4379,8 @@ export const luciaDiLammermoorAct3: Act = {
             },
             {
               "id": "a3_s5_c1_l17",
-              "original": "Una pietosa lagrima",
-              "literal": "Not one pitying tear",
+              "original": "Una pietosa lagrima\nNon scorrerà sù quello!",
+              "literal": "Not one pitying tear will flow upon it!",
               "tokens": [
                 {
                   "word": "Una",
@@ -4462,14 +4399,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "lagrima",
                   "pos": "noun",
                   "meaning": "tear"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c1_l18",
-              "original": "Non scorrerà sù quello!",
-              "literal": "will flow upon it!",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -4498,8 +4428,8 @@ export const luciaDiLammermoorAct3: Act = {
             },
             {
               "id": "a3_s5_c1_l19",
-              "original": "Fin degli estinti, ahi misero!",
-              "literal": "Even the comfort of the dead, oh wretched me!",
+              "original": "Fin degli estinti, ahi misero!\nManca il conforto a me!",
+              "literal": "Even the comfort of the dead, oh wretched me, is denied to me!",
               "tokens": [
                 {
                   "word": "Fin",
@@ -4530,14 +4460,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "lemma": "misero",
                   "pos": "adjective",
                   "meaning": "wretched"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c1_l20",
-              "original": "Manca il conforto a me!",
-              "literal": "is denied to me!",
-              "tokens": [
+                },
                 {
                   "word": "Manca",
                   "lemma": "manca",

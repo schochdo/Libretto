@@ -7289,7 +7289,7 @@ export const carmenAct4: Act = {
             {
               "id": "a4_s2_c34_l1",
               "original": "Toréador, en garde !",
-              "literal": "Bullfighter, on guard!",
+              "literal": "Toreador, on guard!",
               "tokens": [
                 {
                   "word": "Toréador",
@@ -7301,20 +7301,20 @@ export const carmenAct4: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "preposition",
-                  "meaning": "in"
+                  "meaning": "on"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "care"
+                  "meaning": "guard"
                 }
               ]
             },
             {
               "id": "a4_s2_c34_l2",
               "original": "Et songe en combattant",
-              "literal": "And dream while fighting",
+              "literal": "And think while fighting",
               "tokens": [
                 {
                   "word": "Et",
@@ -7332,7 +7332,7 @@ export const carmenAct4: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "preposition",
-                  "meaning": "in"
+                  "meaning": "while"
                 },
                 {
                   "word": "combattant",

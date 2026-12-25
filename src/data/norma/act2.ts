@@ -2663,8 +2663,8 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s3_c15_l3",
-              "original": "Vado al campo ed all'ingrato",
-              "literal": "I will go to the camp and bring",
+              "original": "Vado al campo ed all'ingrato\nTutti io reco i tuoi lamenti.",
+              "literal": "I will go to the camp and bring all your laments to that ungrateful man.",
               "tokens": [
                 {
                   "word": "Vado",
@@ -2701,14 +2701,7 @@ export const normaAct2: Act = {
                   "lemma": "ingrato",
                   "pos": "adjective",
                   "meaning": "ungrateful, ingrate"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c15_l4",
-              "original": "Tutti io reco i tuoi lamenti.",
-              "literal": "All your laments to that ungrateful man.",
-              "tokens": [
+                },
                 {
                   "word": "Tutti",
                   "lemma": "tutti",
@@ -2817,8 +2810,8 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s3_c15_l7",
-              "original": "Spera, ah, spera, amor, natura",
-              "literal": "Hope, ah, hope: you will see love and nature",
+              "original": "Spera, ah, spera, amor, natura\nRidestar in lui vedrai.",
+              "literal": "Hope, ah, hope: you will see love and nature reawaken in him.",
               "tokens": [
                 {
                   "word": "Spera",
@@ -2849,14 +2842,7 @@ export const normaAct2: Act = {
                   "lemma": "natura",
                   "pos": "noun",
                   "meaning": "nature"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c15_l8",
-              "original": "Ridestar in lui vedrai.",
-              "literal": "Reawaken in him.",
-              "tokens": [
+                },
                 {
                   "word": "Ridestar",
                   "lemma": "ridestare",
@@ -3336,8 +3322,8 @@ export const normaAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c20_l1",
-              "original": "Ah! Perchè, perchè la mia costanza",
-              "literal": "Ah! Why, why do you want to weaken",
+              "original": "Ah! Perchè, perchè la mia costanza\nVuoi scemar con molli affetti?",
+              "literal": "Ah! Why, why do you want to weaken my resolve with tender feelings?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3374,14 +3360,7 @@ export const normaAct2: Act = {
                   "lemma": "costanza",
                   "pos": "noun",
                   "meaning": "resolve (constancy)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c20_l2",
-              "original": "Vuoi scemar con molli affetti?",
-              "literal": "My resolve with tender feelings?",
-              "tokens": [
+                },
                 {
                   "word": "Vuoi",
                   "lemma": "vuoi",
@@ -3416,8 +3395,8 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s3_c20_l3",
-              "original": "Più lusinghe, ah, più speranza",
-              "literal": "A heart near death no longer has",
+              "original": "Più lusinghe, ah, più speranza\nPresso a morte un cor non ha!",
+              "literal": "A heart near death no longer has illusions, ah, or hope!",
               "tokens": [
                 {
                   "word": "Più",
@@ -3448,14 +3427,7 @@ export const normaAct2: Act = {
                   "lemma": "speranza",
                   "pos": "verb",
                   "meaning": "hope"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c20_l4",
-              "original": "Presso a morte un cor non ha!",
-              "literal": "Illusions, ah, or hope!",
-              "tokens": [
+                },
                 {
                   "word": "Presso",
                   "lemma": "presso",
@@ -3742,8 +3714,8 @@ export const normaAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c22_l1",
-              "original": "Ah! perché, perché la mia costanza",
-              "literal": "Ah! Why, why do you want to weaken",
+              "original": "Ah! perché, perché la mia costanza\nvuoi scemar con questi pianti?",
+              "literal": "Ah! Why, why do you want to weaken my resolve with these tears?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3780,14 +3752,7 @@ export const normaAct2: Act = {
                   "lemma": "costanza",
                   "pos": "noun",
                   "meaning": "resolve (constancy)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c22_l2",
-              "original": "vuoi scemar con questi pianti?",
-              "literal": "My resolve with these tears?",
-              "tokens": [
+                },
                 {
                   "word": "vuoi",
                   "lemma": "volere",
@@ -4198,8 +4163,8 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s3_c29_l2",
-              "original": "O teco al cielo agli uomini",
-              "literal": "Or with you, I swear to hide myself forever",
+              "original": "O teco al cielo agli uomini\nGiuro celarmi ognor.",
+              "literal": "Or with you, I swear to hide myself forever from heaven and from men.",
               "tokens": [
                 {
                   "word": "O",
@@ -4236,14 +4201,7 @@ export const normaAct2: Act = {
                   "lemma": "uomini",
                   "pos": "noun",
                   "meaning": "men"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c29_l3",
-              "original": "Giuro celarmi ognor.",
-              "literal": "From heaven and from men.",
-              "tokens": [
+                },
                 {
                   "word": "Giuro",
                   "lemma": "giuro",
@@ -4412,7 +4370,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c31_l3",
               "original": "Per ricovrarci insieme",
-              "literal": "The earth is wide enough",
+              "literal": "To shelter us together,",
               "tokens": [
                 {
                   "word": "Per",
@@ -4437,7 +4395,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c31_l4",
               "original": "Ampia è la terra assai.",
-              "literal": "To shelter us together.",
+              "literal": "The earth is wide enough.",
               "tokens": [
                 {
                   "word": "Ampia",
@@ -4474,7 +4432,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c31_l5",
               "original": "Teco del fato all'onte",
-              "literal": "With you, I will stand firm",
+              "literal": "With you, against the insults of fate,",
               "tokens": [
                 {
                   "word": "Teco",
@@ -4511,7 +4469,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c31_l6",
               "original": "Ferma opporrò la fronte,",
-              "literal": "Against the insults of fate,",
+              "literal": "I will stand firm,",
               "tokens": [
                 {
                   "word": "Ferma",
@@ -4541,8 +4499,8 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s3_c31_l7",
-              "original": "Finchè il tuo core a battere",
-              "literal": "As long as I feel your heart",
+              "original": "Finchè il tuo core a battere\nIo senta sul mio cor, sì.",
+              "literal": "As long as I feel your heart beating against my heart, yes.",
               "tokens": [
                 {
                   "word": "Finchè",
@@ -4579,14 +4537,7 @@ export const normaAct2: Act = {
                   "lemma": "battere",
                   "pos": "verb",
                   "meaning": "beat"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c31_l8",
-              "original": "Io senta sul mio cor, sì.",
-              "literal": "Beating against my heart, yes.",
-              "tokens": [
+                },
                 {
                   "word": "Io",
                   "lemma": "io",
@@ -5302,8 +5253,8 @@ export const normaAct2: Act = {
           "lines": [
             {
               "id": "a2_s5_c2_l1",
-              "original": "Come? Le nostre selve",
-              "literal": "What? Is the hated Proconsul",
+              "original": "Come? Le nostre selve\nL'abborrito Proconsole non lascia?",
+              "literal": "What? Is the hated Proconsul not leaving our forests?",
               "tokens": [
                 {
                   "word": "Come",
@@ -5328,14 +5279,7 @@ export const normaAct2: Act = {
                   "lemma": "selva",
                   "pos": "noun",
                   "meaning": "woods"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c2_l2",
-              "original": "L'abborrito Proconsole non lascia?",
-              "literal": "Not leaving our forests?",
-              "tokens": [
+                },
                 {
                   "word": "L",
                   "lemma": "l",
@@ -7921,8 +7865,8 @@ export const normaAct2: Act = {
           "lines": [
             {
               "id": "a2_s7_c3_l1",
-              "original": "A noi pur dianzi pace",
-              "literal": "Just now peace was imposed on us",
+              "original": "A noi pur dianzi pace\nS'imponea pel tuo labbro!",
+              "literal": "Just now peace was imposed on us by your lips!",
               "tokens": [
                 {
                   "word": "A",
@@ -7953,14 +7897,7 @@ export const normaAct2: Act = {
                   "lemma": "pace",
                   "pos": "noun",
                   "meaning": "peace"
-                }
-              ]
-            },
-            {
-              "id": "a2_s7_c3_l2",
-              "original": "S'imponea pel tuo labbro!",
-              "literal": "By your own lips!",
-              "tokens": [
+                },
                 {
                   "word": "S",
                   "lemma": "s",
@@ -9037,8 +8974,8 @@ export const normaAct2: Act = {
           "lines": [
             {
               "id": "a2_s8_c1_l1",
-              "original": "Al nostro tempio insulto",
-              "literal": "A Roman has outraged",
+              "original": "Al nostro tempio insulto\nFece un Romano.",
+              "literal": "A Roman has outraged our temple.",
               "tokens": [
                 {
                   "word": "Al",
@@ -9063,14 +9000,7 @@ export const normaAct2: Act = {
                   "lemma": "insulto",
                   "pos": "noun",
                   "meaning": "outrage (insult)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c1_l2",
-              "original": "Fece un Romano.",
-              "literal": "Our temple.",
-              "tokens": [
+                },
                 {
                   "word": "Fece",
                   "lemma": "fece",

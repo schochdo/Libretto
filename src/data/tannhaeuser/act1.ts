@@ -10643,8 +10643,8 @@ export const tannhaeuserAct1: Act = {
             },
             {
               "id": "a1_s4_c40_l5",
-              "original": "Nun lausche unsern Hochgesängen",
-              "literal": "Now let her ear listen once more",
+              "original": "Nun lausche unsern Hochgesängen\nvon neuem der Gepriesnen Ohr!",
+              "literal": "Now let the ear of the praised one listen once more to our songs of praise!",
               "tokens": [
                 {
                   "word": "Nun",
@@ -10663,15 +10663,7 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Hochgesang",
                   "pos": "noun",
                   "meaning": "our high songs"
-                }
-              ],
-              "grammarNote": "Subjunctive verb governing dative complement 'unsern Hochgesängen' with fronted adverb 'Nun'."
-            },
-            {
-              "id": "a1_s4_c40_l6",
-              "original": "von neuem der Gepriesnen Ohr!",
-              "literal": "to our songs of praise!",
-              "tokens": [
+                },
                 {
                   "word": "von neuem",
                   "lemma": "von neuem",
@@ -10691,12 +10683,12 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "ear"
                 }
               ],
-              "grammarNote": "Subject noun 'Ohr' preceded by preposed genitive attribute 'der Gepriesnen' (referring to Elisabeth)."
+              "grammarNote": "Subjunctive verb governing dative complement 'unsern Hochgesängen' with fronted adverb 'Nun'. Subject noun 'Ohr' preceded by preposed genitive attribute 'der Gepriesnen' (referring to Elisabeth)."
             },
             {
               "id": "a1_s4_c40_l7",
-              "original": "Es tön in froh belebten Klängen",
-              "literal": "Let the song ring out in joyful, lively strains",
+              "original": "Es tön in froh belebten Klängen\ndas Lied aus jeder Brust hervor!",
+              "literal": "Let the song ring out in joyful, lively strains from every heart!",
               "tokens": [
                 {
                   "word": "Es tön",
@@ -10715,15 +10707,7 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Klang",
                   "pos": "noun",
                   "meaning": "sounds"
-                }
-              ],
-              "grammarNote": "Subjunctive expression with placeholder pronoun 'Es' and separable prefix deferred to the next line."
-            },
-            {
-              "id": "a1_s4_c40_l8",
-              "original": "das Lied aus jeder Brust hervor!",
-              "literal": "from every heart!",
-              "tokens": [
+                },
                 {
                   "word": "das Lied",
                   "lemma": "Lied",
@@ -10743,7 +10727,7 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "forth (separable prefix completing hervortönen)"
                 }
               ],
-              "grammarNote": "True subject 'das Lied' and separable particle 'hervor' completing the subjunctive wish predicate."
+              "grammarNote": "Subjunctive expression with placeholder pronoun 'Es' and separable prefix deferred to the next line. True subject 'das Lied' and separable particle 'hervor' completing the subjunctive wish predicate."
             }
           ]
         },

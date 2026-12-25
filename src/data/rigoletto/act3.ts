@@ -1088,8 +1088,8 @@ export const rigolettoAct3: Act = {
             },
             {
               "id": "a3_s1_c20_l11",
-              "original": "Chi le confida",
-              "literal": "whoever foolishly entrusts",
+              "original": "Chi le confida\nMal cauto il core!",
+              "literal": "whoever foolishly entrusts his heart to her!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1108,14 +1108,7 @@ export const rigolettoAct3: Act = {
                   "lemma": "confidare",
                   "pos": "verb",
                   "meaning": "entrusts"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c20_l12",
-              "original": "Mal cauto il core!",
-              "literal": "his heart to her!",
-              "tokens": [
+                },
                 {
                   "word": "Mal",
                   "lemma": "male",
@@ -1195,8 +1188,8 @@ export const rigolettoAct3: Act = {
             },
             {
               "id": "a3_s1_c20_l15",
-              "original": "Chi su quel seno",
-              "literal": "who does not drink love",
+              "original": "Chi su quel seno\nNon liba amore!",
+              "literal": "who does not drink love from that breast!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1221,14 +1214,7 @@ export const rigolettoAct3: Act = {
                   "lemma": "seno",
                   "pos": "noun",
                   "meaning": "breast"
-                }
-              ]
-            },
-            {
-              "id": "a3_s1_c20_l16",
-              "original": "Non liba amore!",
-              "literal": "from that breast!",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -2945,8 +2931,8 @@ export const rigolettoAct3: Act = {
             },
             {
               "id": "a3_s2_c24_l3",
-              "original": "Quanto valga il vostro gioco,",
-              "literal": "believe me, I know how to judge",
+              "original": "Quanto valga il vostro gioco,\nMel credete, so apprezzar.",
+              "literal": "believe me, I know how to judge what your game is worth.",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -2977,14 +2963,7 @@ export const rigolettoAct3: Act = {
                   "lemma": "gioco",
                   "pos": "noun",
                   "meaning": "game"
-                }
-              ]
-            },
-            {
-              "id": "a3_s2_c24_l4",
-              "original": "Mel credete, so apprezzar.",
-              "literal": "what your game is worth.",
-              "tokens": [
+                },
                 {
                   "word": "Mel",
                   "lemma": "mela",
@@ -3081,8 +3060,8 @@ export const rigolettoAct3: Act = {
           "lines": [
             {
               "id": "a3_s2_c25_l1",
-              "original": "Ah, così parlar d'amore",
-              "literal": "Ah, I heard that wretch speak",
+              "original": "Ah, così parlar d'amore\nA me pur infame ho udito!",
+              "literal": "Ah, I heard that wretch speak of love to me just like that!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3113,14 +3092,7 @@ export const rigolettoAct3: Act = {
                   "lemma": "amore",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a3_s2_c25_l2",
-              "original": "A me pur infame ho udito!",
-              "literal": "of love to me just like that!",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",

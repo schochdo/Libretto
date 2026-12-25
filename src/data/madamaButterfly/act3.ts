@@ -944,8 +944,8 @@ export const butterflyAct3: Act = {
             },
             {
               "id": "a3_s2_c15_l2",
-              "original": "che da lunge Butterfly",
-              "literal": "without Butterfly from afar",
+              "original": "che da lunge Butterfly\nnon ne scruti il color, la bandiera.",
+              "literal": "without Butterfly studying its colors, its flag from afar.",
               "tokens": [
                 {
                   "word": "che",
@@ -970,14 +970,7 @@ export const butterflyAct3: Act = {
                   "lemma": "Butterfly",
                   "pos": "noun",
                   "meaning": "Butterfly"
-                }
-              ]
-            },
-            {
-              "id": "a3_s2_c15_l3",
-              "original": "non ne scruti il color, la bandiera.",
-              "literal": "studying its colors, its flag.",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",

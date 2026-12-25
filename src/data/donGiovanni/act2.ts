@@ -1540,8 +1540,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c21_l1",
-              "original": "Odi ! Vedesti tu la cameriera di",
-              "literal": "Listen! Have you seen Donna Elvira's",
+              "original": "Odi ! Vedesti tu la cameriera di\nDonna Elvira?",
+              "literal": "Listen! Have you seen Donna Elvira's maid?",
               "tokens": [
                 {
                   "word": "Odi",
@@ -1578,14 +1578,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "di",
                   "pos": "preposition",
                   "meaning": "of"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c21_l2",
-              "original": "Donna Elvira?",
-              "literal": "maid?",
-              "tokens": [
+                },
                 {
                   "word": "Donna",
                   "lemma": "donna",
@@ -1984,8 +1977,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c25_l1",
-              "original": "Han poco credito",
-              "literal": "A gentleman's fine clothes",
+              "original": "Han poco credito\ncon genti di tal rango\ngli abiti signorili.",
+              "literal": "A gentleman's fine clothes don't earn much trust with people of her station.",
               "tokens": [
                 {
                   "word": "Han",
@@ -2004,14 +1997,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "credito",
                   "pos": "noun",
                   "meaning": "credit"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c25_l2",
-              "original": "con genti di tal rango",
-              "literal": "don't earn much trust",
-              "tokens": [
+                },
                 {
                   "word": "con",
                   "lemma": "con",
@@ -2041,14 +2027,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "rango",
                   "pos": "noun",
                   "meaning": "station"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c25_l3",
-              "original": "gli abiti signorili.",
-              "literal": "with women of her station.",
-              "tokens": [
+                },
                 {
                   "word": "gli",
                   "lemma": "gli",
@@ -2361,8 +2340,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c2_l1",
-              "original": "Zitto! di Donna Elvira,",
-              "literal": "Quiet! Sir, I hear",
+              "original": "Zitto! di Donna Elvira,\nSignor, la voce io sento!",
+              "literal": "Quiet! Sir, I hear Donna Elvira's voice!",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -2387,14 +2366,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "Donna Elvira",
                   "pos": "noun",
                   "meaning": "Donna Elvira"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c2_l2",
-              "original": "Signor, la voce io sento!",
-              "literal": "Donna Elvira's voice!",
-              "tokens": [
+                },
                 {
                   "word": "Signor",
                   "lemma": "signor",
@@ -8808,7 +8780,7 @@ export const donGiovanniAct2: Act = {
             {
               "id": "a2_s6_c12_l1",
               "original": "E poi non ti duol altro?",
-              "literal": "Does anything else hurt?",
+              "literal": "And nothing else hurts you?",
               "tokens": [
                 {
                   "word": "E",
@@ -11460,8 +11432,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s9_c8_l1",
-              "original": "Dunque quello sei tu, che il mio Masetto",
-              "literal": "So you're the one who just a little while ago",
+              "original": "Dunque quello sei tu, che il mio Masetto\npoco fa crudelmente maltrattasti!",
+              "literal": "So you're the one who just a little while ago cruelly beat up my Masetto!",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -11510,14 +11482,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "Masetto",
                   "pos": "noun",
                   "meaning": "Masetto"
-                }
-              ]
-            },
-            {
-              "id": "a2_s9_c8_l2",
-              "original": "poco fa crudelmente maltrattasti!",
-              "literal": "cruelly beat up my Masetto!",
-              "tokens": [
+                },
                 {
                   "word": "poco",
                   "lemma": "poco",
@@ -12516,7 +12481,7 @@ export const donGiovanniAct2: Act = {
             {
               "id": "a2_s9_c15_l18",
               "original": "Ma s'io sapeva, fuggìa per qua!",
-              "literal": "If I'd known, I'd have escaped out that way!",
+              "literal": "But if I'd known, I'd have escaped out this way!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -12846,8 +12811,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s10_c4_l4",
-              "original": "del padre di Donn'Anna; in questa casa",
-              "literal": "of Donna Anna's father; stay in this house",
+              "original": "del padre di Donn'Anna; in questa casa\nper poche ore fermatevi, un ricorso\nvo'far a chi si deve, e in pochi istanti",
+              "literal": "of Donna Anna's father; stay in this house for a few hours—I am going to file an appeal with the proper authorities, and in a short time",
               "tokens": [
                 {
                   "word": "del",
@@ -12890,14 +12855,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "casa",
                   "pos": "noun",
                   "meaning": "house"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c4_l5",
-              "original": "per poche ore fermatevi, un ricorso",
-              "literal": "for a few hours—I am going to file",
-              "tokens": [
+                },
                 {
                   "word": "per",
                   "lemma": "per",
@@ -12933,14 +12891,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "ricorrere",
                   "pos": "verb",
                   "meaning": "appeal"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c4_l6",
-              "original": "vo'far a chi si deve, e in pochi istanti",
-              "literal": "an appeal with the proper authorities, and in a short time",
-              "tokens": [
+                },
                 {
                   "word": "vo'far",
                   "lemma": "vo'far",
@@ -13061,8 +13012,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s10_c5_l1",
-              "original": "Il mio tesoro intanto",
-              "literal": "Meanwhile, go and comfort",
+              "original": "Il mio tesoro intanto\nAndate a consolar,",
+              "literal": "Meanwhile, go and comfort my treasure,",
               "tokens": [
                 {
                   "word": "Il",
@@ -13087,14 +13038,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "intanto",
                   "pos": "adverb",
                   "meaning": "meanwhile"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c5_l2",
-              "original": "Andate a consolar,",
-              "literal": "my treasure,",
-              "tokens": [
+                },
                 {
                   "word": "Andate",
                   "lemma": "andate",
@@ -13117,8 +13061,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s10_c5_l3",
-              "original": "E del bel ciglio il pianto",
-              "literal": "and try to dry the tears",
+              "original": "E del bel ciglio il pianto\nCercate di asciugar.",
+              "literal": "and try to dry the tears from her lovely eyes.",
               "tokens": [
                 {
                   "word": "E",
@@ -13155,14 +13099,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "pianto",
                   "pos": "noun",
                   "meaning": "tears"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c5_l4",
-              "original": "Cercate di asciugar.",
-              "literal": "from her lovely eyes.",
-              "tokens": [
+                },
                 {
                   "word": "Cercate",
                   "lemma": "cercate",
@@ -13185,8 +13122,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s10_c5_l5",
-              "original": "Ditele che i suoi torti",
-              "literal": "Tell her that I am going",
+              "original": "Ditele che i suoi torti\nA vendicar io vado;",
+              "literal": "Tell her that I am going to avenge the wrongs done to her,",
               "tokens": [
                 {
                   "word": "Ditele",
@@ -13217,14 +13154,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "torto",
                   "pos": "noun",
                   "meaning": "wrongs"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c5_l6",
-              "original": "A vendicar io vado;",
-              "literal": "to avenge the wrongs done to her,",
-              "tokens": [
+                },
                 {
                   "word": "A",
                   "lemma": "a",
@@ -13253,8 +13183,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s10_c5_l7",
-              "original": "Che sol di stragi e morti",
-              "literal": "and that I want to return only",
+              "original": "Che sol di stragi e morti\nNunzio vogl'io tornar.",
+              "literal": "and that I want to return only as the messenger of slaughter and death.",
               "tokens": [
                 {
                   "word": "Che",
@@ -13291,14 +13221,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "morte",
                   "pos": "noun",
                   "meaning": "dead"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c5_l8",
-              "original": "Nunzio vogl'io tornar.",
-              "literal": "as the messenger of slaughter and death.",
-              "tokens": [
+                },
                 {
                   "word": "Nunzio",
                   "lemma": "nunzio",
@@ -14978,8 +14901,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s11_c28_l2",
-              "original": "In mano di costei",
-              "literal": "Who landed me",
+              "original": "In mano di costei\nchi capitar mi fe'?",
+              "literal": "Who landed me in this woman's clutches?",
               "tokens": [
                 {
                   "word": "In",
@@ -15004,14 +14927,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "costei",
                   "pos": "noun",
                   "meaning": "this woman"
-                }
-              ]
-            },
-            {
-              "id": "a2_s11_c28_l3",
-              "original": "chi capitar mi fe'?",
-              "literal": "in this woman's clutches?",
-              "tokens": [
+                },
                 {
                   "word": "chi",
                   "lemma": "chi",
@@ -16392,8 +16308,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s13_c5_l1",
-              "original": "Fu desso senza fallo: anche di questo",
-              "literal": "It was him without a doubt: let's tell Don Ottavio",
+              "original": "Fu desso senza fallo: anche di questo\ninformiam Don Ottavio; a lui si spetta",
+              "literal": "It was him without a doubt: let's inform Don Ottavio about this too; it's up to him",
               "tokens": [
                 {
                   "word": "Fu",
@@ -16436,14 +16352,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "questo",
                   "pos": "noun",
                   "meaning": "this"
-                }
-              ]
-            },
-            {
-              "id": "a2_s13_c5_l2",
-              "original": "informiam Don Ottavio; a lui si spetta",
-              "literal": "about this too; it's up to him",
-              "tokens": [
+                },
                 {
                   "word": "informiam",
                   "lemma": "informare",
@@ -16556,8 +16465,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s14_c1_l1",
-              "original": "In quali eccessi, o Numi, in quai misfatti",
-              "literal": "Into what outrages, oh gods, into what horrible,",
+              "original": "In quali eccessi, o Numi, in quai misfatti\norribili, tremendi",
+              "literal": "Into what outrages, oh gods, into what horrible, dreadful crimes",
               "tokens": [
                 {
                   "word": "In",
@@ -16606,14 +16515,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "misfatto",
                   "pos": "noun",
                   "meaning": "misdeeds"
-                }
-              ]
-            },
-            {
-              "id": "a2_s14_c1_l2",
-              "original": "orribili, tremendi",
-              "literal": "dreadful crimes",
-              "tokens": [
+                },
                 {
                   "word": "orribili",
                   "lemma": "orribile",
@@ -19901,8 +19803,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s15_c38_l3",
-              "original": "Ehi, del Commendatore",
-              "literal": "Hey, isn't this the statue",
+              "original": "Ehi, del Commendatore\nnon è questa la statua? Leggi un poco",
+              "literal": "Hey, isn't this the statue of the Commendatore? Go ahead and read",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -19921,14 +19823,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "Commendatore",
                   "pos": "noun",
                   "meaning": "Commendatore"
-                }
-              ]
-            },
-            {
-              "id": "a2_s15_c38_l4",
-              "original": "non è questa la statua? Leggi un poco",
-              "literal": "of the Commendatore? Go ahead and read",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -22463,8 +22358,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s16_c6_l3",
-              "original": "allontanarti un ben che lungamente",
-              "literal": "to put off a joy that both our souls",
+              "original": "allontanarti un ben che lungamente\nla nostr'alma desia... Ma il mondo, o Dio!",
+              "literal": "to put off a joy that our souls have longed for so long... But the world, oh God!",
               "tokens": [
                 {
                   "word": "allontanarti",
@@ -22495,14 +22390,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "lungamente",
                   "pos": "adverb",
                   "meaning": "for a long time"
-                }
-              ]
-            },
-            {
-              "id": "a2_s16_c6_l4",
-              "original": "la nostr'alma desia... Ma il mondo, o Dio!",
-              "literal": "have longed for so long... But the world, oh God!",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -24651,8 +24539,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s18_c2_l1",
-              "original": "Da te non chiede",
-              "literal": "This crushed soul",
+              "original": "Da te non chiede\nquest'alma oppressa\nDella sua fede\nqualche merce'.",
+              "literal": "This crushed soul asks you for no reward for its faithfulness.",
               "tokens": [
                 {
                   "word": "Da",
@@ -24677,14 +24565,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "chiede",
                   "pos": "verb",
                   "meaning": "asks"
-                }
-              ]
-            },
-            {
-              "id": "a2_s18_c2_l2",
-              "original": "quest'alma oppressa",
-              "literal": "asks you for",
-              "tokens": [
+                },
                 {
                   "word": "quest",
                   "lemma": "quest",
@@ -24702,14 +24583,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "oppresso",
                   "pos": "verb",
                   "meaning": "oppressed"
-                }
-              ]
-            },
-            {
-              "id": "a2_s18_c2_l3",
-              "original": "Della sua fede",
-              "literal": "no reward",
-              "tokens": [
+                },
                 {
                   "word": "Della",
                   "lemma": "della",
@@ -24727,14 +24601,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "fede",
                   "pos": "noun",
                   "meaning": "faith"
-                }
-              ]
-            },
-            {
-              "id": "a2_s18_c2_l4",
-              "original": "qualche merce'.",
-              "literal": "for its faithfulness.",
-              "tokens": [
+                },
                 {
                   "word": "qualche",
                   "lemma": "qualche",
@@ -24939,8 +24806,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s18_c5_l1",
-              "original": "(Quasi da piangere",
-              "literal": "(She almost makes me",
+              "original": "(Quasi da piangere\nmi fa costei.)",
+              "literal": "(This woman almost makes me want to cry.)",
               "tokens": [
                 {
                   "word": "Quasi",
@@ -24959,14 +24826,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "piangere",
                   "pos": "noun",
                   "meaning": "to weep"
-                }
-              ]
-            },
-            {
-              "id": "a2_s18_c5_l2",
-              "original": "mi fa costei.)",
-              "literal": "want to cry.)",
-              "tokens": [
+                },
                 {
                   "word": "mi",
                   "lemma": "mi",
@@ -25255,7 +25115,7 @@ export const donGiovanniAct2: Act = {
             {
               "id": "a2_s18_c11_l1",
               "original": "Rèstati, barbaro!",
-              "literal": "Stay right where you are, you monster,",
+              "literal": "Stay, you monster,",
               "tokens": [
                 {
                   "word": "Rèstati",
@@ -26739,8 +26599,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s19_c5_l2",
-              "original": "Non si pasce di cibo mortale",
-              "literal": "One who feeds on heavenly food",
+              "original": "Non si pasce di cibo mortale\nchi si pasce di cibo celeste;",
+              "literal": "One who feeds on heavenly food does not eat mortal food;",
               "tokens": [
                 {
                   "word": "Non",
@@ -26777,14 +26637,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "mortale",
                   "pos": "adjective",
                   "meaning": "mortal, transitory, transient"
-                }
-              ]
-            },
-            {
-              "id": "a2_s19_c5_l3",
-              "original": "chi si pasce di cibo celeste;",
-              "literal": "does not eat mortal food;",
-              "tokens": [
+                },
                 {
                   "word": "chi",
                   "lemma": "chi",
@@ -26957,7 +26810,7 @@ export const donGiovanniAct2: Act = {
             {
               "id": "a2_s19_c6_l2",
               "original": "E le membra fermar più non so.)",
-              "literal": "and I can't keep my legs from shaking anymore.)",
+              "literal": "and I can't hold my limbs still anymore.)",
               "tokens": [
                 {
                   "word": "E",
@@ -27334,8 +27187,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s19_c12_l1",
-              "original": "A torto di viltate",
-              "literal": "I will never let myself",
+              "original": "A torto di viltate\nTacciato mai sarò.",
+              "literal": "I will never be falsely accused of cowardice.",
               "tokens": [
                 {
                   "word": "A",
@@ -27360,14 +27213,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "viltate",
                   "pos": "noun",
                   "meaning": "cowardly"
-                }
-              ]
-            },
-            {
-              "id": "a2_s19_c12_l2",
-              "original": "Tacciato mai sarò.",
-              "literal": "be falsely called a coward.",
-              "tokens": [
+                },
                 {
                   "word": "Tacciato",
                   "lemma": "tacciare",
@@ -28016,7 +27862,7 @@ export const donGiovanniAct2: Act = {
             {
               "id": "a2_s19_c30_l1",
               "original": "Ah! tempo più non v'è!",
-              "literal": "Ah! Your time is up!",
+              "literal": "Ah! There is no more time!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -28617,8 +28463,8 @@ export const donGiovanniAct2: Act = {
             },
             {
               "id": "a2_s20_c1_l3",
-              "original": "Alle mie pene",
-              "literal": "will I bring peace",
+              "original": "Alle mie pene\nCalma darò.",
+              "literal": "will I bring calm to my suffering.",
               "tokens": [
                 {
                   "word": "Alle",
@@ -28637,14 +28483,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "pene",
                   "pos": "noun",
                   "meaning": "suffering"
-                }
-              ]
-            },
-            {
-              "id": "a2_s20_c1_l4",
-              "original": "Calma darò.",
-              "literal": "to my suffering.",
-              "tokens": [
+                },
                 {
                   "word": "Calma",
                   "lemma": "calma",
@@ -29485,8 +29324,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s20_c10_l1",
-              "original": "Al desio di chi m'adora",
-              "literal": "Faithful love must yield",
+              "original": "Al desio di chi m'adora\nCeder deve un fido amor.",
+              "literal": "Faithful love must yield to the wishes of the one who adores me.",
               "tokens": [
                 {
                   "word": "Al",
@@ -29522,15 +29361,8 @@ export const donGiovanniAct2: Act = {
                   "word": "adora",
                   "lemma": "adorare",
                   "pos": "verb",
-                  "meaning": "adore"
-                }
-              ]
-            },
-            {
-              "id": "a2_s20_c10_l2",
-              "original": "Ceder deve un fido amor.",
-              "literal": "to the wishes of the one I adore.",
-              "tokens": [
+                  "meaning": "adores"
+                },
                 {
                   "word": "Ceder",
                   "lemma": "cedere",
@@ -29571,8 +29403,8 @@ export const donGiovanniAct2: Act = {
           "lines": [
             {
               "id": "a2_s20_c11_l1",
-              "original": "Al desio di chi t'adora",
-              "literal": "Faithful love must yield",
+              "original": "Al desio di chi t'adora\nCeder deve un fido amor.",
+              "literal": "Faithful love must yield to the wishes of the one who adores you.",
               "tokens": [
                 {
                   "word": "Al",
@@ -29609,14 +29441,7 @@ export const donGiovanniAct2: Act = {
                   "lemma": "adorare",
                   "pos": "verb",
                   "meaning": "adore"
-                }
-              ]
-            },
-            {
-              "id": "a2_s20_c11_l2",
-              "original": "Ceder deve un fido amor.",
-              "literal": "to the wishes of the one who adores you.",
-              "tokens": [
+                },
                 {
                   "word": "Ceder",
                   "lemma": "cedere",

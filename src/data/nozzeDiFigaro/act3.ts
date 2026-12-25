@@ -3488,8 +3488,8 @@ export const nozzeDiFigaroAct3: Act = {
             },
             {
               "id": "a3_s4_c1_l7",
-              "original": "che a un incognito Figaro ricusa",
-              "literal": "who refuses to give a niece in marriage",
+              "original": "che a un incognito Figaro ricusa\ndi dare una nipote in matrimonio.",
+              "literal": "who refuses to give a niece in marriage to an unknown Figaro.",
               "tokens": [
                 {
                   "word": "che",
@@ -3526,14 +3526,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "lemma": "ricusare",
                   "pos": "verb",
                   "meaning": "he refuses"
-                }
-              ]
-            },
-            {
-              "id": "a3_s4_c1_l8",
-              "original": "di dare una nipote in matrimonio.",
-              "literal": "to an unknown Figaro.",
-              "tokens": [
+                },
                 {
                   "word": "di",
                   "lemma": "di",
@@ -6115,8 +6108,8 @@ export const nozzeDiFigaroAct3: Act = {
           "lines": [
             {
               "id": "a3_s5_c39_l1",
-              "original": "Resistenza la coscienza",
-              "literal": "Conscience does not let me",
+              "original": "Resistenza la coscienza\nfar non lascia al tuo desir.",
+              "literal": "Conscience does not let me resist your wish.",
               "tokens": [
                 {
                   "word": "Resistenza",
@@ -6135,14 +6128,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "lemma": "coscienza",
                   "pos": "noun",
                   "meaning": "conscience"
-                }
-              ]
-            },
-            {
-              "id": "a3_s5_c39_l2",
-              "original": "far non lascia al tuo desir.",
-              "literal": "resist your wish.",
-              "tokens": [
+                },
                 {
                   "word": "far",
                   "lemma": "far",
@@ -8314,8 +8300,8 @@ export const nozzeDiFigaroAct3: Act = {
           "lines": [
             {
               "id": "a3_s6_c7_l1",
-              "original": "Voliamo ad informar d'ogni avventura",
-              "literal": "Let's fly to inform my lady",
+              "original": "Voliamo ad informar d'ogni avventura\nmadama e nostro zio.",
+              "literal": "Let's fly to inform my lady and our uncle of every adventure.",
               "tokens": [
                 {
                   "word": "Voliamo",
@@ -8352,14 +8338,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "lemma": "avventura",
                   "pos": "noun",
                   "meaning": "adventure"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c7_l2",
-              "original": "madama e nostro zio.",
-              "literal": "and our uncle of every adventure.",
-              "tokens": [
+                },
                 {
                   "word": "madama",
                   "lemma": "madama",

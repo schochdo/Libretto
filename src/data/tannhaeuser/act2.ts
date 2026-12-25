@@ -2465,8 +2465,8 @@ export const tannhaeuserAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c6_l1",
-              "original": "Noch bleibe denn unausgesprochen",
-              "literal": "Then let your sweet secret remain",
+              "original": "Noch bleibe denn unausgesprochen\ndein süss Geheimnis kurze Frist;",
+              "literal": "Then let your sweet secret remain unspoken for a short while longer;",
               "tokens": [
                 {
                   "word": "bleibe",
@@ -2485,15 +2485,7 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "denn",
                   "pos": "particle",
                   "meaning": "then (modal)"
-                }
-              ],
-              "grammarNote": "Subjunctive wish 'bleibe'."
-            },
-            {
-              "id": "a2_s3_c6_l2",
-              "original": "dein süss Geheimnis kurze Frist;",
-              "literal": "unspoken for a short while longer;",
-              "tokens": [
+                },
                 {
                   "word": "süss",
                   "lemma": "süss",
@@ -2513,7 +2505,7 @@ export const tannhaeuserAct2: Act = {
                   "meaning": "for a short while"
                 }
               ],
-              "grammarNote": "Accusative of duration 'kurze Frist'."
+              "grammarNote": "Subjunctive wish 'bleibe'. Accusative of duration 'kurze Frist'."
             },
             {
               "id": "a2_s3_c6_l3",
@@ -10188,8 +10180,8 @@ export const tannhaeuserAct2: Act = {
             },
             {
               "id": "a2_s4_c49_l9",
-              "original": "O, dass nur er versöhnet,",
-              "literal": "Oh, if only that angel in my distress",
+              "original": "O, dass nur er versöhnet,\nder Engel meiner Not,",
+              "literal": "Oh, if only the angel of my distress may be reconciled—",
               "tokens": [
                 {
                   "word": "O",
@@ -10214,15 +10206,7 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "versöhnen",
                   "pos": "verb",
                   "meaning": "reconciled"
-                }
-              ],
-              "grammarNote": "Subjunctive prayer or wish introduced by 'O, dass...' with passive/stative participle 'versöhnet [werde/sei]'."
-            },
-            {
-              "id": "a2_s4_c49_l10",
-              "original": "der Engel meiner Not,",
-              "literal": "may be reconciled—",
-              "tokens": [
+                },
                 {
                   "word": "Engel",
                   "lemma": "Engel",
@@ -10242,7 +10226,7 @@ export const tannhaeuserAct2: Act = {
                   "meaning": "distress"
                 }
               ],
-              "grammarNote": "Apposition to the subject pronoun 'er' (referring to 'der Engel', i.e. Elisabeth)."
+              "grammarNote": "Subjunctive prayer or wish introduced by 'O, dass...' with passive/stative participle 'versöhnet [werde/sei]'. Apposition to the subject pronoun 'er' (referring to 'der Engel', i.e. Elisabeth)."
             },
             {
               "id": "a2_s4_c49_l11",

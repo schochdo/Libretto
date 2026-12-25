@@ -1289,8 +1289,8 @@ export const cosiFanTutteAct2: Act = {
             },
             {
               "id": "a2_s1_c15_l5",
-              "original": "Nobili, generosi, come fede",
-              "literal": "noble, generous, as Don Alfonso",
+              "original": "Nobili, generosi, come fede\nFece a voi Don Alfonso; avean coraggio",
+              "literal": "noble, generous, as Don Alfonso vouched to you; they had the courage",
               "tokens": [
                 {
                   "word": "Nobili",
@@ -1315,14 +1315,7 @@ export const cosiFanTutteAct2: Act = {
                   "lemma": "fede",
                   "pos": "noun",
                   "meaning": "faith"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c15_l6",
-              "original": "Fece a voi Don Alfonso; avean coraggio",
-              "literal": "vouched to you; they had the courage",
-              "tokens": [
+                },
                 {
                   "word": "Fece",
                   "lemma": "fece",
@@ -2211,8 +2204,8 @@ export const cosiFanTutteAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c21_l1",
-              "original": "Oh bella! Non ha forse",
-              "literal": "Oh, that's rich! Does a maid",
+              "original": "Oh bella! Non ha forse\nMerto una cameriera",
+              "literal": "Oh, that's rich! Does a maid not perhaps deserve",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2243,14 +2236,7 @@ export const cosiFanTutteAct2: Act = {
                   "lemma": "forse",
                   "pos": "noun",
                   "meaning": "perhaps"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c21_l2",
-              "original": "Merto una cameriera",
-              "literal": "not perhaps deserve",
-              "tokens": [
+                },
                 {
                   "word": "Merto",
                   "lemma": "mertare",
@@ -15599,8 +15585,8 @@ export const cosiFanTutteAct2: Act = {
             },
             {
               "id": "a2_s8_c23_l3",
-              "original": "Prenderti meco spasso: ella non ama,",
-              "literal": "to have fun with me: she loves,",
+              "original": "Prenderti meco spasso: ella non ama,\nNon adora che me.",
+              "literal": "to have fun with me: she loves no one, adores no one but me.",
               "tokens": [
                 {
                   "word": "Prenderti",
@@ -15637,14 +15623,7 @@ export const cosiFanTutteAct2: Act = {
                   "lemma": "amare",
                   "pos": "verb",
                   "meaning": "loves"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c23_l4",
-              "original": "Non adora che me.",
-              "literal": "she adores no one but me.",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -20372,7 +20351,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c12_l1",
               "original": "Ah, purtroppo per noi.",
-              "literal": "Ah, how terrible for us.",
+              "literal": "Ah, unfortunately for us.",
               "tokens": [
                 {
                   "word": "Ah",

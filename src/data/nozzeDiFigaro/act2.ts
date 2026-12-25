@@ -4041,8 +4041,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s2_c6_l2",
-              "original": "Via presto la canzone",
-              "literal": "Come on, quickly, sing to my lady",
+              "original": "Via presto la canzone\nche stamane a me deste\na madama cantate.",
+              "literal": "Come on, quickly, sing to my lady the song you gave me this morning.",
               "tokens": [
                 {
                   "word": "Via",
@@ -4067,14 +4067,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "canzone",
                   "pos": "noun",
                   "meaning": "song"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c6_l3",
-              "original": "che stamane a me deste",
-              "literal": "the song",
-              "tokens": [
+                },
                 {
                   "word": "che",
                   "lemma": "che",
@@ -4104,14 +4097,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "dare",
                   "pos": "verb",
                   "meaning": "you gave"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c6_l4",
-              "original": "a madama cantate.",
-              "literal": "you gave me this morning.",
-              "tokens": [
+                },
                 {
                   "word": "a",
                   "lemma": "a",
@@ -11348,8 +11334,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s3_c26_l2",
-              "original": "Un abito da sposa",
-              "literal": "She is trying on",
+              "original": "Un abito da sposa\nprovando ella si sta.",
+              "literal": "She is trying on a wedding dress.",
               "tokens": [
                 {
                   "word": "Un",
@@ -11374,14 +11360,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "sposa",
                   "pos": "noun",
                   "meaning": "bride"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c26_l3",
-              "original": "provando ella si sta.",
-              "literal": "a wedding dress.",
-              "tokens": [
+                },
                 {
                   "word": "provando",
                   "lemma": "provare",
@@ -14253,8 +14232,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s5_c6_l2",
-              "original": "che ragion di sospetto",
-              "literal": "who shouldn't leave you",
+              "original": "che ragion di sospetto\nnon vi deve lasciar. Per questa sera...",
+              "literal": "who shouldn't leave you any reason for suspicion. For this evening...",
               "tokens": [
                 {
                   "word": "che",
@@ -14279,14 +14258,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "sospetto",
                   "pos": "noun",
                   "meaning": "suspicion"
-                }
-              ]
-            },
-            {
-              "id": "a2_s5_c6_l3",
-              "original": "non vi deve lasciar. Per questa sera...",
-              "literal": "any reason for suspicion. For this evening...",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -17065,8 +17037,8 @@ export const nozzeDiFigaroAct2: Act = {
           "lines": [
             {
               "id": "a2_s8_c8_l1",
-              "original": "Quell'ira, Susanna,",
-              "literal": "Help me calm",
+              "original": "Quell'ira, Susanna,\nm'aita a calmar.",
+              "literal": "Help me calm that anger, Susanna.",
               "tokens": [
                 {
                   "word": "Quell",
@@ -17085,14 +17057,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "susanna",
                   "pos": "verb",
                   "meaning": "susanna"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c8_l2",
-              "original": "m'aita a calmar.",
-              "literal": "that anger, Susanna.",
-              "tokens": [
+                },
                 {
                   "word": "m",
                   "lemma": "m",
@@ -17239,8 +17204,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s8_c10_l3",
-              "original": "sì fiera mercede",
-              "literal": "had to expect",
+              "original": "sì fiera mercede\ndoveva sperar?",
+              "literal": "had to expect so cruel a reward?",
               "tokens": [
                 {
                   "word": "sì",
@@ -17259,14 +17224,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "mercede",
                   "pos": "noun",
                   "meaning": "reward"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c10_l4",
-              "original": "doveva sperar?",
-              "literal": "so cruel a reward?",
-              "tokens": [
+                },
                 {
                   "word": "doveva",
                   "lemma": "dovere",
@@ -17623,8 +17581,8 @@ export const nozzeDiFigaroAct2: Act = {
           "lines": [
             {
               "id": "a2_s8_c16_l1",
-              "original": "Soffrir sì gran torto",
-              "literal": "This soul cannot bear",
+              "original": "Soffrir sì gran torto\nquest'alma non sa.",
+              "literal": "This soul cannot bear so great a wrong.",
               "tokens": [
                 {
                   "word": "Soffrir",
@@ -17649,14 +17607,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "torto",
                   "pos": "noun",
                   "meaning": "wrong"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c16_l2",
-              "original": "quest'alma non sa.",
-              "literal": "so great a wrong.",
-              "tokens": [
+                },
                 {
                   "word": "quest",
                   "lemma": "quest",
@@ -18135,8 +18086,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s8_c23_l3",
-              "original": "Rosina inflessibile",
-              "literal": "Rosina will not be",
+              "original": "Rosina inflessibile\ncon me non sarà.",
+              "literal": "Rosina will not be unyielding with me.",
               "tokens": [
                 {
                   "word": "Rosina",
@@ -18149,14 +18100,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "inflessibile",
                   "pos": "adjective",
                   "meaning": "inflexible, unbending"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c23_l4",
-              "original": "con me non sarà.",
-              "literal": "unyielding with me.",
-              "tokens": [
+                },
                 {
                   "word": "con",
                   "lemma": "con",
@@ -18247,8 +18191,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s8_c24_l3",
-              "original": "Di donne al furore",
-              "literal": "Who will ever believe",
+              "original": "Di donne al furore\nchi più crederà?",
+              "literal": "Who will ever believe in women's anger again?",
               "tokens": [
                 {
                   "word": "Di",
@@ -18273,14 +18217,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "furore",
                   "pos": "noun",
                   "meaning": "anger"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c24_l4",
-              "original": "chi più crederà?",
-              "literal": "a woman's anger again?",
-              "tokens": [
+                },
                 {
                   "word": "chi",
                   "lemma": "chi",
@@ -18515,8 +18452,8 @@ export const nozzeDiFigaroAct2: Act = {
             },
             {
               "id": "a2_s8_c28_l4",
-              "original": "quest'alma a conoscermi/conoscerla/conoscervi",
-              "literal": "this soul will be able to learn",
+              "original": "quest'alma a conoscermi/conoscerla/conoscervi\napprender potrà.",
+              "literal": "this soul will be able to learn to know me/her/you.",
               "tokens": [
                 {
                   "word": "quest",
@@ -18541,14 +18478,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "lemma": "conoscermi/conoscerla/conoscervi",
                   "pos": "verb",
                   "meaning": "to know me, her, and you"
-                }
-              ]
-            },
-            {
-              "id": "a2_s8_c28_l5",
-              "original": "apprender potrà.",
-              "literal": "to know me/her/you.",
-              "tokens": [
+                },
                 {
                   "word": "apprender",
                   "lemma": "apprendere",

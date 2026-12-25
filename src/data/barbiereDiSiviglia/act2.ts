@@ -8122,8 +8122,8 @@ export const barbiereDiSivigliaAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c45_l1",
-              "original": "Vedete che gran cosa! Ad una chiave",
-              "literal": "See what a big deal! If I hadn't caught myself",
+              "original": "Vedete che gran cosa! Ad una chiave\nse io non mi attaccava per fortuna,",
+              "literal": "See what a big deal! If I hadn't caught myself on a key by good luck,",
               "tokens": [
                 {
                   "word": "Vedete",
@@ -8166,14 +8166,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "chiave",
                   "pos": "noun",
                   "meaning": "key"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c45_l2",
-              "original": "se io non mi attaccava per fortuna,",
-              "literal": "on a key by good luck,",
-              "tokens": [
+                },
                 {
                   "word": "se",
                   "lemma": "se",
@@ -11600,8 +11593,8 @@ export const barbiereDiSivigliaAct2: Act = {
             },
             {
               "id": "a2_s4_c50_l3",
-              "original": "perché non fosse inutile",
-              "literal": "so that my disguise",
+              "original": "perché non fosse inutile\nil mio travestimento …",
+              "literal": "so that my disguise would not be useless...",
               "tokens": [
                 {
                   "word": "perché",
@@ -11626,14 +11619,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "inutile",
                   "pos": "adjective",
                   "meaning": "useless"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c50_l4",
-              "original": "il mio travestimento …",
-              "literal": "would not be useless...",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -13732,8 +13718,8 @@ export const barbiereDiSivigliaAct2: Act = {
           "lines": [
             {
               "id": "a2_s7_c1_l1",
-              "original": "Dunque voi Don Alonso",
-              "literal": "So you do not know Don Alonso",
+              "original": "Dunque voi Don Alonso\nnon conoscete affatto?",
+              "literal": "So you do not know Don Alonso at all?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -13758,14 +13744,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "Alonso",
                   "pos": "noun",
                   "meaning": "Alonso"
-                }
-              ]
-            },
-            {
-              "id": "a2_s7_c1_l2",
-              "original": "non conoscete affatto?",
-              "literal": "at all?",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -14731,8 +14710,8 @@ export const barbiereDiSivigliaAct2: Act = {
             },
             {
               "id": "a2_s9_c7_l2",
-              "original": "anima scellerata; io qui di mia",
-              "literal": "wicked soul; I came here only",
+              "original": "anima scellerata; io qui di mia\nstolta credulità venni soltanto\na riparar lo scorno, a dimostrarti",
+              "literal": "wicked soul; I came here only to mend the shame of my foolish credulity, to show you",
               "tokens": [
                 {
                   "word": "anima",
@@ -14769,14 +14748,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "mia",
                   "pos": "noun",
                   "meaning": "my"
-                }
-              ]
-            },
-            {
-              "id": "a2_s9_c7_l3",
-              "original": "stolta credulità venni soltanto",
-              "literal": "to mend the shame of my foolish credulity,",
-              "tokens": [
+                },
                 {
                   "word": "stolta",
                   "lemma": "stolto",
@@ -14800,14 +14772,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "soltanto",
                   "pos": "adverb",
                   "meaning": "only"
-                }
-              ]
-            },
-            {
-              "id": "a2_s9_c7_l4",
-              "original": "a riparar lo scorno, a dimostrarti",
-              "literal": "to show you",
-              "tokens": [
+                },
                 {
                   "word": "a",
                   "lemma": "a",
@@ -17321,8 +17286,8 @@ export const barbiereDiSivigliaAct2: Act = {
             },
             {
               "id": "a2_s10_c4_l3",
-              "original": "dovevate in mia casa",
-              "literal": "you were supposed to draw up this evening",
+              "original": "dovevate in mia casa\nstipular questa sera",
+              "literal": "you were supposed to draw up in my house this evening",
               "tokens": [
                 {
                   "word": "dovevate",
@@ -17347,14 +17312,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "casa",
                   "pos": "noun",
                   "meaning": "house"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c4_l4",
-              "original": "stipular questa sera",
-              "literal": "in my house",
-              "tokens": [
+                },
                 {
                   "word": "stipular",
                   "lemma": "stipulare",
@@ -17463,8 +17421,8 @@ export const barbiereDiSivigliaAct2: Act = {
             },
             {
               "id": "a2_s10_c4_l7",
-              "original": "Gli sposi, eccoli qua. Avete indosso",
-              "literal": "The bride and groom, here they are. Do you have",
+              "original": "Gli sposi, eccoli qua. Avete indosso\nla scrittura? Benissimo.",
+              "literal": "The bride and groom, here they are. Do you have the deed on you? Very good.",
               "tokens": [
                 {
                   "word": "Gli",
@@ -17501,14 +17459,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "lemma": "indosso",
                   "pos": "adverb",
                   "meaning": "on"
-                }
-              ]
-            },
-            {
-              "id": "a2_s10_c4_l8",
-              "original": "la scrittura? Benissimo.",
-              "literal": "the deed on you? Very good.",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",

@@ -1688,8 +1688,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c13_l2",
-              "original": "Tu pur!... Ma, giovinetto, i passi tuoi",
-              "literal": "You too!... But, as a young man, the spur of ambition",
+              "original": "Tu pur!... Ma, giovinetto, i passi tuoi\nD'ambizion lo sprone\nLungi traea!... Dell'ava il fine acerbo",
+              "literal": "You too!... But, as a young man, the spur of ambition drew your footsteps far away!... Your grandmother's bitter end",
               "tokens": [
                 {
                   "word": "Tu",
@@ -1732,14 +1732,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "tuoi",
                   "pos": "noun",
                   "meaning": "your"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c13_l3",
-              "original": "D'ambizion lo sprone",
-              "literal": "Drew your footsteps",
-              "tokens": [
+                },
                 {
                   "word": "D",
                   "lemma": "d",
@@ -1763,14 +1756,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "sprone",
                   "pos": "noun",
                   "meaning": "spur"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c13_l4",
-              "original": "Lungi traea!... Dell'ava il fine acerbo",
-              "literal": "Far away!... It is the story of your grandmother's",
-              "tokens": [
+                },
                 {
                   "word": "Lungi",
                   "lemma": "lungi",
@@ -1817,8 +1803,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c13_l5",
-              "original": "E quest'istoria... La incolpò superbo",
-              "literal": "Bitter end... A proud Count accused her",
+              "original": "E quest'istoria... La incolpò superbo\nConte di malefizio, onde asserìa",
+              "literal": "Is this story... A proud Count accused her of witchcraft, by which he claimed",
               "tokens": [
                 {
                   "word": "E",
@@ -1855,14 +1841,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "superbo",
                   "pos": "adjective",
                   "meaning": "proud"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c13_l6",
-              "original": "Conte di malefizio, onde asserìa",
-              "literal": "Of witchcraft, by which he claimed",
-              "tokens": [
+                },
                 {
                   "word": "Conte",
                   "lemma": "conte",
@@ -3932,8 +3911,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c29_l3",
-              "original": "Di Pelilla, ove spento",
-              "literal": "Of Pelilla, where rumor said",
+              "original": "Di Pelilla, ove spento\nFama ti disse, a darti\nSepoltura non mossi?",
+              "literal": "Of Pelilla, where rumor said you were dead, did I not set out to give you burial?",
               "tokens": [
                 {
                   "word": "Di",
@@ -3958,14 +3937,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "spegnere",
                   "pos": "adjective",
                   "meaning": "dead (extinguished)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c29_l4",
-              "original": "Fama ti disse, a darti",
-              "literal": "You were dead, did I not set out",
-              "tokens": [
+                },
                 {
                   "word": "Fama",
                   "lemma": "fama",
@@ -3995,14 +3967,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "darti",
                   "pos": "verb",
                   "meaning": "give you"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c29_l5",
-              "original": "Sepoltura non mossi?",
-              "literal": "To give you burial?",
-              "tokens": [
+                },
                 {
                   "word": "Sepoltura",
                   "lemma": "sepoltura",
@@ -4025,8 +3990,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c29_l6",
-              "original": "La fuggente aura vital",
-              "literal": "Did I not discover the fleeting breath of life,",
+              "original": "La fuggente aura vital\nNon iscovrì, nel seno\nNon t'arrestò materno affetto?...",
+              "literal": "Did a mother's love not discover the fleeting breath of life, and did it not hold it back in your breast?...",
               "tokens": [
                 {
                   "word": "La",
@@ -4051,14 +4016,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "vitale",
                   "pos": "adjective",
                   "meaning": "living (vital)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c29_l7",
-              "original": "Non iscovrì, nel seno",
-              "literal": "Did a mother's love not hold it back",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -4082,14 +4040,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "seno",
                   "pos": "noun",
                   "meaning": "breast"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c29_l8",
-              "original": "Non t'arrestò materno affetto?...",
-              "literal": "In your breast?...",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -4544,8 +4495,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c31_l3",
-              "original": "Nel singolar certame",
-              "literal": "Had spared by you",
+              "original": "Nel singolar certame\nEbbe salvi da te!... Qual t'acciecava\nStrana pietà per esso?",
+              "literal": "Had spared by you in single combat!... What strange pity for him blinded you?",
               "tokens": [
                 {
                   "word": "Nel",
@@ -4564,14 +4515,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "certame",
                   "pos": "noun",
                   "meaning": "contest"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c31_l4",
-              "original": "Ebbe salvi da te!... Qual t'acciecava",
-              "literal": "In single combat!... What strange pity",
-              "tokens": [
+                },
                 {
                   "word": "Ebbe",
                   "lemma": "ebbe",
@@ -4613,14 +4557,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "acciecare",
                   "pos": "verb",
                   "meaning": "it blinded"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c31_l5",
-              "original": "Strana pietà per esso?",
-              "literal": "For him blinded you?",
-              "tokens": [
+                },
                 {
                   "word": "Strana",
                   "lemma": "strana",
@@ -4920,8 +4857,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s1_c32_l8",
-              "original": "Le mie fibre acuto gelo",
-              "literal": "A sharp chill suddenly makes",
+              "original": "Le mie fibre acuto gelo\nFa repente abbrividir!",
+              "literal": "A sharp chill suddenly makes my fibers shudder!",
               "tokens": [
                 {
                   "word": "Le",
@@ -4952,14 +4889,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "gelo",
                   "pos": "noun",
                   "meaning": "chill"
-                }
-              ]
-            },
-            {
-              "id": "a2_s1_c32_l9",
-              "original": "Fa repente abbrividir!",
-              "literal": "My fibers shudder!",
-              "tokens": [
+                },
                 {
                   "word": "Fa",
                   "lemma": "fare",
@@ -5931,8 +5861,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s2_c3_l7",
-              "original": "Nel vicin Chiostro della croce il velo",
-              "literal": "In the nearby Convent of the Cross, Leonora",
+              "original": "Nel vicin Chiostro della croce il velo\nCingerà Leonora\".",
+              "literal": "In the nearby Convent of the Cross, Leonora will take the veil.'",
               "tokens": [
                 {
                   "word": "Nel",
@@ -5975,14 +5905,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "velo",
                   "pos": "noun",
                   "meaning": "veil"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c3_l8",
-              "original": "Cingerà Leonora\".",
-              "literal": "Will take the veil.'",
-              "tokens": [
+                },
                 {
                   "word": "Cingerà",
                   "lemma": "cingere",
@@ -6885,8 +6808,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s2_c16_l3",
-              "original": "No, che basti ad arrestarmi",
-              "literal": "No, earth and heaven have no power",
+              "original": "No, che basti ad arrestarmi\nTerra e ciel non han possanza...",
+              "literal": "No, earth and heaven do not have power enough to stop me...",
               "tokens": [
                 {
                   "word": "No",
@@ -6917,14 +6840,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "arrestarmi",
                   "pos": "verb",
                   "meaning": "arrest me"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c16_l4",
-              "original": "Terra e ciel non han possanza...",
-              "literal": "Enough to stop me...",
-              "tokens": [
+                },
                 {
                   "word": "Terra",
                   "lemma": "terra",
@@ -7389,8 +7305,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s3_c3_l3",
-              "original": "Chiesero a me. Spento il rival, caduto",
-              "literal": "Demanded of me. With my rival dead,",
+              "original": "Chiesero a me. Spento il rival, caduto\nOgni ostacol sembrava a' miei desiri;",
+              "literal": "Demanded of me. With my rival dead, every obstacle to my desires seemed fallen;",
               "tokens": [
                 {
                   "word": "Chiesero",
@@ -7433,14 +7349,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "caduto",
                   "pos": "noun",
                   "meaning": "fallen"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c3_l4",
-              "original": "Ogni ostacol sembrava a' miei desiri;",
-              "literal": "Every obstacle to my desires seemed fallen;",
-              "tokens": [
+                },
                 {
                   "word": "Ogni",
                   "lemma": "ogni",
@@ -7530,8 +7439,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s3_c3_l6",
-              "original": "L'altare! Ah no, non fia",
-              "literal": "The altar! Ah no, Leonora shall not belong",
+              "original": "L'altare! Ah no, non fia\nD'altri Leonora!...",
+              "literal": "The altar! Ah no, Leonora shall not belong to another!...",
               "tokens": [
                 {
                   "word": "L",
@@ -7568,14 +7477,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "essere",
                   "pos": "verb",
                   "meaning": "shall be (poetic future of essere)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c3_l7",
-              "original": "D'altri Leonora!...",
-              "literal": "To another!...",
-              "tokens": [
+                },
                 {
                   "word": "D",
                   "lemma": "d",
@@ -8666,8 +8568,8 @@ export const trovatoreAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c10_l1",
-              "original": "Ah!... se l'error t'ingombra,",
-              "literal": "Ah!... if error clouds, O daughter of Eve,",
+              "original": "Ah!... se l'error t'ingombra,\nO figlia d'Eva, i rai,",
+              "literal": "Ah!... if error clouds your eyes, O daughter of Eve,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8704,14 +8606,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "ingombrare",
                   "pos": "verb",
                   "meaning": "cluttered"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c10_l2",
-              "original": "O figlia d'Eva, i rai,",
-              "literal": "Your eyes,",
-              "tokens": [
+                },
                 {
                   "word": "O",
                   "lemma": "o",
@@ -8783,8 +8678,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s3_c10_l4",
-              "original": "Che un'ombra, un sogno fu,",
-              "literal": "That earthly hope was a shadow, a dream,",
+              "original": "Che un'ombra, un sogno fu,\nAnzi del sogno un'ombra\nLa speme di quaggiù!",
+              "literal": "That the hope of this world below was a shadow, a dream—indeed the shadow of a dream!",
               "tokens": [
                 {
                   "word": "Che",
@@ -8821,14 +8716,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "fu",
                   "pos": "noun",
                   "meaning": "was"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c10_l5",
-              "original": "Anzi del sogno un'ombra",
-              "literal": "Indeed the shadow of a dream,",
-              "tokens": [
+                },
                 {
                   "word": "Anzi",
                   "lemma": "anzi",
@@ -8858,14 +8746,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "ombra",
                   "pos": "noun",
                   "meaning": "shadow"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c10_l6",
-              "original": "La speme di quaggiù!",
-              "literal": "The hope of this world below!",
-              "tokens": [
+                },
                 {
                   "word": "La",
                   "lemma": "la",
@@ -9245,8 +9126,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c3_l2",
-              "original": "Un riso, una speranza, un fior la terra",
-              "literal": "The earth has no smile, no hope, no flower",
+              "original": "Un riso, una speranza, un fior la terra\nNon ha per me! Degg'io",
+              "literal": "The earth has no smile, no hope, no flower for me! I must",
               "tokens": [
                 {
                   "word": "Un",
@@ -9295,14 +9176,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "terra",
                   "pos": "noun",
                   "meaning": "earth"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c3_l3",
-              "original": "Non ha per me! Degg'io",
-              "literal": "For me! I must",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -9337,8 +9211,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c3_l4",
-              "original": "Volgermi a Quei che degli afflitti è solo",
-              "literal": "Turn to Him who is the sole support",
+              "original": "Volgermi a Quei che degli afflitti è solo\nSostegno e dopo i penitenti giorni",
+              "literal": "Turn to Him who is the sole support of the afflicted, and after days of penance",
               "tokens": [
                 {
                   "word": "Volgermi",
@@ -9387,14 +9261,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "solo",
                   "pos": "adjective",
                   "meaning": "sole"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c3_l5",
-              "original": "Sostegno e dopo i penitenti giorni",
-              "literal": "Of the afflicted, and after days of penance",
-              "tokens": [
+                },
                 {
                   "word": "Sostegno",
                   "lemma": "sostegno",
@@ -9435,8 +9302,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c3_l6",
-              "original": "Può fra gli eletti al mio perduto bene",
-              "literal": "Can reunite me one day among the blessed",
+              "original": "Può fra gli eletti al mio perduto bene\nRicongiungermi un dì!... Tergete i rai",
+              "literal": "Can reunite me one day among the blessed with my lost beloved!... Dry your eyes",
               "tokens": [
                 {
                   "word": "Può",
@@ -9485,14 +9352,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "bene",
                   "pos": "noun",
                   "meaning": "beloved (good)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c3_l7",
-              "original": "Ricongiungermi un dì!... Tergete i rai",
-              "literal": "With my lost beloved!... Dry your eyes",
-              "tokens": [
+                },
                 {
                   "word": "Ricongiungermi",
                   "lemma": "ricongiungermi",
@@ -9964,8 +9824,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c11_l5",
-              "original": "Non regge a tanto giubilo",
-              "literal": "My enraptured, suspended heart",
+              "original": "Non regge a tanto giubilo\nRapito, il cor sospeso!",
+              "literal": "My enraptured, suspended heart cannot bear so much joy!",
               "tokens": [
                 {
                   "word": "Non",
@@ -9996,14 +9856,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "giubilo",
                   "pos": "noun",
                   "meaning": "joy (rejoicing)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c11_l6",
-              "original": "Rapito, il cor sospeso!",
-              "literal": "Cannot bear so much joy!",
-              "tokens": [
+                },
                 {
                   "word": "Rapito",
                   "lemma": "rapire",
@@ -10186,8 +10039,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c12_l3",
-              "original": "A danno mio rinunzia",
-              "literal": "To my harm, hell gives up",
+              "original": "A danno mio rinunzia\nLe prede sue l'inferno!",
+              "literal": "To my harm, hell gives up its prey!",
               "tokens": [
                 {
                   "word": "A",
@@ -10212,14 +10065,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "rinunzia",
                   "pos": "noun",
                   "meaning": "renounces"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c12_l4",
-              "original": "Le prede sue l'inferno!",
-              "literal": "Its prey!",
-              "tokens": [
+                },
                 {
                   "word": "Le",
                   "lemma": "le",
@@ -10254,8 +10100,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c12_l5",
-              "original": "Ma se non mai si fransero",
-              "literal": "But if the threads of your days",
+              "original": "Ma se non mai si fransero\nDe' giorni tuoi gli stami,",
+              "literal": "But if the threads of your days were never broken,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -10292,14 +10138,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "frangere",
                   "pos": "verb",
                   "meaning": "were broken"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c12_l6",
-              "original": "De' giorni tuoi gli stami,",
-              "literal": "Were never broken,",
-              "tokens": [
+                },
                 {
                   "word": "De",
                   "lemma": "de",
@@ -10550,8 +10389,8 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c12_l13",
-              "original": "Potenza irresistibile",
-              "literal": "The waves of rivers have",
+              "original": "Potenza irresistibile\nHanno de' fiumi l'onde!",
+              "literal": "The waves of rivers have irresistible power!",
               "tokens": [
                 {
                   "word": "Potenza",
@@ -10564,14 +10403,7 @@ export const trovatoreAct2: Act = {
                   "lemma": "irresistibile",
                   "pos": "verb",
                   "meaning": "irresistible"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c12_l14",
-              "original": "Hanno de' fiumi l'onde!",
-              "literal": "Irresistible power!",
-              "tokens": [
+                },
                 {
                   "word": "Hanno",
                   "lemma": "hanno",

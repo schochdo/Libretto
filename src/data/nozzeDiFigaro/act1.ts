@@ -725,8 +725,8 @@ export const nozzeDiFigaroAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c7_l1",
-              "original": "Certo: a noi la cede",
-              "literal": "Of course: our generous master",
+              "original": "Certo: a noi la cede\ngeneroso il padrone.",
+              "literal": "Of course: our generous master is giving it to us.",
               "tokens": [
                 {
                   "word": "Certo",
@@ -757,14 +757,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "cedere",
                   "pos": "verb",
                   "meaning": "gives in"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c7_l2",
-              "original": "generoso il padrone.",
-              "literal": "is giving it to us.",
-              "tokens": [
+                },
                 {
                   "word": "generoso",
                   "lemma": "generoso",
@@ -2217,8 +2210,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s1_c25_l2",
-              "original": "stanco di andar cacciando le straniere",
-              "literal": "tired of chasing",
+              "original": "stanco di andar cacciando le straniere\nbellezze forestiere,",
+              "literal": "tired of chasing foreign beauties from abroad,",
               "tokens": [
                 {
                   "word": "stanco",
@@ -2255,14 +2248,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "straniero",
                   "pos": "adjective",
                   "meaning": "foreign"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c25_l3",
-              "original": "bellezze forestiere,",
-              "literal": "foreign beauties outside,",
-              "tokens": [
+                },
                 {
                   "word": "bellezze",
                   "lemma": "bellezze",
@@ -2279,8 +2265,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s1_c25_l4",
-              "original": "vuole ancor nel castello",
-              "literal": "wants to try his luck again",
+              "original": "vuole ancor nel castello\nritentar la sua sorte,",
+              "literal": "wants to try his luck again in the castle,",
               "tokens": [
                 {
                   "word": "vuole",
@@ -2305,14 +2291,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "castello",
                   "pos": "noun",
                   "meaning": "castle"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c25_l5",
-              "original": "ritentar la sua sorte,",
-              "literal": "right here in the castle,",
-              "tokens": [
+                },
                 {
                   "word": "ritentar",
                   "lemma": "ritentare",
@@ -4011,8 +3990,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s2_c3_l3",
-              "original": "il chitarrino",
-              "literal": "I'll play the little guitar",
+              "original": "il chitarrino\nle suonerò.",
+              "literal": "I'll play the little guitar for you.",
               "tokens": [
                 {
                   "word": "il",
@@ -4025,14 +4004,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "chitarrino",
                   "pos": "noun",
                   "meaning": "a small guitar"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c3_l4",
-              "original": "le suonerò.",
-              "literal": "for you.",
-              "tokens": [
+                },
                 {
                   "word": "le",
                   "lemma": "le",
@@ -4099,8 +4071,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s2_c3_l7",
-              "original": "la capriola",
-              "literal": "I'll teach you",
+              "original": "la capriola\nle insegnerò.",
+              "literal": "I'll teach you how to caper.",
               "tokens": [
                 {
                   "word": "la",
@@ -4113,14 +4085,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "capriola",
                   "pos": "noun",
                   "meaning": "somersault, caper, capriole"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c3_l8",
-              "original": "le insegnerò.",
-              "literal": "how to caper.",
-              "tokens": [
+                },
                 {
                   "word": "le",
                   "lemma": "le",
@@ -4401,8 +4366,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s2_c3_l21",
-              "original": "il chitarrino",
-              "literal": "I'll play the little guitar",
+              "original": "il chitarrino\nle suonerò.",
+              "literal": "I'll play the little guitar for you.",
               "tokens": [
                 {
                   "word": "il",
@@ -4415,14 +4380,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "chitarrino",
                   "pos": "noun",
                   "meaning": "a small guitar"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c3_l22",
-              "original": "le suonerò.",
-              "literal": "for you.",
-              "tokens": [
+                },
                 {
                   "word": "le",
                   "lemma": "le",
@@ -5525,8 +5483,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s3_c4_l9",
-              "original": "Se tutto il codice",
-              "literal": "If I had to turn through",
+              "original": "Se tutto il codice\ndovessi volgere,",
+              "literal": "If I had to turn through the whole law code,",
               "tokens": [
                 {
                   "word": "Se",
@@ -5551,14 +5509,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "codice",
                   "pos": "noun",
                   "meaning": "law code"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c4_l10",
-              "original": "dovessi volgere,",
-              "literal": "the whole law code,",
-              "tokens": [
+                },
                 {
                   "word": "dovessi",
                   "lemma": "dovere",
@@ -5575,8 +5526,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s3_c4_l11",
-              "original": "se tutto l'indice",
-              "literal": "if I had to read",
+              "original": "se tutto l'indice\ndovessi leggere,",
+              "literal": "if I had to read the whole index,",
               "tokens": [
                 {
                   "word": "se",
@@ -5601,14 +5552,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "indice",
                   "pos": "noun",
                   "meaning": "index"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c4_l12",
-              "original": "dovessi leggere,",
-              "literal": "the whole index,",
-              "tokens": [
+                },
                 {
                   "word": "dovessi",
                   "lemma": "dovere",
@@ -8929,8 +8873,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s5_c18_l7",
-              "original": "e a parlare mi sforza d'amore",
-              "literal": "and a desire I cannot explain",
+              "original": "e a parlare mi sforza d'amore\nun desio ch'io non posso spiegar.",
+              "literal": "and a desire I cannot explain forces me to speak of love.",
               "tokens": [
                 {
                   "word": "e",
@@ -8973,14 +8917,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "amore",
                   "pos": "noun",
                   "meaning": "love"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c18_l8",
-              "original": "un desio ch'io non posso spiegar.",
-              "literal": "forces me to speak of love.",
-              "tokens": [
+                },
                 {
                   "word": "un",
                   "lemma": "un",
@@ -9218,8 +9155,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s5_c18_l14",
-              "original": "che il suon de' vani accenti",
-              "literal": "which carry away with them",
+              "original": "che il suon de' vani accenti\nportano via con sé.",
+              "literal": "which carry away with them the sound of my vain words.",
               "tokens": [
                 {
                   "word": "che",
@@ -9256,14 +9193,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "accento",
                   "pos": "noun",
                   "meaning": "accents"
-                }
-              ]
-            },
-            {
-              "id": "a1_s5_c18_l15",
-              "original": "portano via con sé.",
-              "literal": "the sound of my vain words.",
-              "tokens": [
+                },
                 {
                   "word": "portano",
                   "lemma": "portano",
@@ -9752,8 +9682,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s6_c7_l2",
-              "original": "che ambasciatore a Londra",
-              "literal": "that the king has named me",
+              "original": "che ambasciatore a Londra\nil re mi dichiarò; di condur meco\nFigaro destinai.",
+              "literal": "that the king has named me ambassador to London; I've chosen Figaro to come with me.",
               "tokens": [
                 {
                   "word": "che",
@@ -9778,14 +9708,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "londra",
                   "pos": "noun",
                   "meaning": "London"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c7_l3",
-              "original": "il re mi dichiarò; di condur meco",
-              "literal": "ambassador to London; I've appointed Figaro",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",
@@ -9827,14 +9750,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "meco",
                   "pos": "pronoun",
                   "meaning": "with me"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c7_l4",
-              "original": "Figaro destinai.",
-              "literal": "to come with me.",
-              "tokens": [
+                },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
@@ -15404,8 +15320,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s8_c1_l7",
-              "original": "d'un più bel fiore",
-              "literal": "the pure whiteness",
+              "original": "d'un più bel fiore\nl'almo candor.",
+              "literal": "the pure whiteness of a lovelier flower.",
               "tokens": [
                 {
                   "word": "d",
@@ -15436,14 +15352,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "fiore",
                   "pos": "noun",
                   "meaning": "flower"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c1_l8",
-              "original": "l'almo candor.",
-              "literal": "of a fairer flower.",
-              "tokens": [
+                },
                 {
                   "word": "l",
                   "lemma": "l",
@@ -16229,8 +16138,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s8_c8_l6",
-              "original": "né tributi, né lodi; e un dritto ingiusto",
-              "literal": "either tributes or praise; and by abolishing",
+              "original": "né tributi, né lodi; e un dritto ingiusto\nne' miei feudi abolendo,",
+              "literal": "either tributes or praise; and by abolishing an unjust right on my estates,",
               "tokens": [
                 {
                   "word": "né",
@@ -16279,14 +16188,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "ingiusto",
                   "pos": "adjective",
                   "meaning": "unjust"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c8_l7",
-              "original": "ne' miei feudi abolendo,",
-              "literal": "an unjust right on my estates,",
-              "tokens": [
+                },
                 {
                   "word": "ne",
                   "lemma": "ne",
@@ -16831,8 +16733,8 @@ export const nozzeDiFigaroAct1: Act = {
             },
             {
               "id": "a1_s8_c13_l7",
-              "original": "d'un più bel fiore",
-              "literal": "the pure whiteness",
+              "original": "d'un più bel fiore\nl'almo candor.",
+              "literal": "the pure whiteness of a lovelier flower.",
               "tokens": [
                 {
                   "word": "d",
@@ -16863,14 +16765,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "lemma": "fiore",
                   "pos": "noun",
                   "meaning": "flower"
-                }
-              ]
-            },
-            {
-              "id": "a1_s8_c13_l8",
-              "original": "l'almo candor.",
-              "literal": "of a fairer flower.",
-              "tokens": [
+                },
                 {
                   "word": "l",
                   "lemma": "l",

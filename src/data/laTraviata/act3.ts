@@ -5948,8 +5948,8 @@ export const laTraviataAct3: Act = {
             },
             {
               "id": "a3_s6_c20_l7",
-              "original": "Ah! tutto alla speranza",
-              "literal": "ah! do not close your heart",
+              "original": "Ah! tutto alla speranza\nNon chiudere il tuo cor.",
+              "literal": "Ah! Do not close your heart completely to hope.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5974,14 +5974,7 @@ export const laTraviataAct3: Act = {
                   "lemma": "speranza",
                   "pos": "verb",
                   "meaning": "hope"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c20_l8",
-              "original": "Non chiudere il tuo cor.",
-              "literal": "completely to hope.",
-              "tokens": [
+                },
                 {
                   "word": "Non",
                   "lemma": "non",
@@ -7398,8 +7391,8 @@ export const laTraviataAct3: Act = {
             },
             {
               "id": "a3_s6_c31_l5",
-              "original": "Sì presto, ah no, dividerti",
-              "literal": "so soon, ah no, death cannot",
+              "original": "Sì presto, ah no, dividerti\nMorte non può da me.",
+              "literal": "So soon, ah no, death cannot separate you from me.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -7430,14 +7423,7 @@ export const laTraviataAct3: Act = {
                   "lemma": "dividerti",
                   "pos": "verb",
                   "meaning": "separate you"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c31_l6",
-              "original": "Morte non può da me.",
-              "literal": "separate you from me.",
-              "tokens": [
+                },
                 {
                   "word": "Morte",
                   "lemma": "morte",
@@ -7864,22 +7850,15 @@ export const laTraviataAct3: Act = {
           "lines": [
             {
               "id": "a3_s6_c36_l1",
-              "original": "Cessarono",
-              "literal": "The spasms of pain",
+              "original": "Cessarono\nGli spasmi del dolore.",
+              "literal": "The spasms of pain have ceased.",
               "tokens": [
                 {
                   "word": "Cessarono",
                   "lemma": "cessare",
                   "pos": "verb",
                   "meaning": "They stopped"
-                }
-              ]
-            },
-            {
-              "id": "a3_s6_c36_l2",
-              "original": "Gli spasmi del dolore.",
-              "literal": "have ceased.",
-              "tokens": [
+                },
                 {
                   "word": "Gli",
                   "lemma": "gli",

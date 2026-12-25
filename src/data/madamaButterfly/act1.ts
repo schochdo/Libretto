@@ -620,8 +620,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s1_c13_l2",
-              "original": "che della vostra sposa",
-              "literal": "who was once the devoted servant",
+              "original": "che della vostra sposa\nfu già serva amorosa.",
+              "literal": "who was once the devoted servant of your bride.",
               "tokens": [
                 {
                   "word": "che",
@@ -646,14 +646,7 @@ export const butterflyAct1: Act = {
                   "lemma": "sposa",
                   "pos": "noun",
                   "meaning": "bride"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c13_l3",
-              "original": "fu già serva amorosa.",
-              "literal": "of your bride.",
-              "tokens": [
+                },
                 {
                   "word": "fu",
                   "lemma": "fu",
@@ -967,8 +960,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s1_c16_l4",
-              "original": "dei crucci la trama",
-              "literal": "a smile unravels",
+              "original": "dei crucci la trama\nsmaglia il sorriso.",
+              "literal": "a smile unravels the web of sorrows.",
               "tokens": [
                 {
                   "word": "dei",
@@ -993,14 +986,7 @@ export const butterflyAct1: Act = {
                   "lemma": "trama",
                   "pos": "noun",
                   "meaning": "web"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c16_l5",
-              "original": "smaglia il sorriso.",
-              "literal": "the web of sorrows.",
-              "tokens": [
+                },
                 {
                   "word": "smaglia",
                   "lemma": "smagliare",
@@ -1197,8 +1183,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s1_c16_l12",
-              "original": "dei crucci la trama",
-              "literal": "a smile unravels",
+              "original": "dei crucci la trama\nsmaglia il sorriso.",
+              "literal": "a smile unravels the web of sorrows.",
               "tokens": [
                 {
                   "word": "dei",
@@ -1223,14 +1209,7 @@ export const butterflyAct1: Act = {
                   "lemma": "trama",
                   "pos": "noun",
                   "meaning": "web"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c16_l13",
-              "original": "smaglia il sorriso.",
-              "literal": "the web of sorrows.",
-              "tokens": [
+                },
                 {
                   "word": "smaglia",
                   "lemma": "smagliare",
@@ -1918,8 +1897,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s1_c24_l7",
-              "original": "provvederanno assai",
-              "literal": "Your Grace and the lovely Butterfly",
+              "original": "provvederanno assai\nVostra Grazia e la bella Butterfly.",
+              "literal": "Your Grace and the lovely Butterfly will provide plenty of those.",
               "tokens": [
                 {
                   "word": "provvederanno",
@@ -1932,14 +1911,7 @@ export const butterflyAct1: Act = {
                   "lemma": "assai",
                   "pos": "adverb",
                   "meaning": "plenty"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c24_l8",
-              "original": "Vostra Grazia e la bella Butterfly.",
-              "literal": "will provide plenty of those.",
-              "tokens": [
+                },
                 {
                   "word": "Vostra",
                   "lemma": "vostra",
@@ -11577,7 +11549,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c52_l1",
               "original": "Non più bella è d'assai ...",
-              "literal": "No lovelier...",
+              "literal": "No lovelier by far...",
               "tokens": [
                 {
                   "word": "Non",
@@ -11761,8 +11733,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s4_c53_l3",
-              "original": "E se a voi sembran scede",
-              "literal": "And if to you the contract and her faith",
+              "original": "E se a voi sembran scede\nil patto e la sua fede ...",
+              "literal": "And if the contract and her faith seem like a joke to you...",
               "tokens": [
                 {
                   "word": "E",
@@ -11799,14 +11771,7 @@ export const butterflyAct1: Act = {
                   "lemma": "sceda",
                   "pos": "noun",
                   "meaning": "jokes"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c53_l4",
-              "original": "il patto e la sua fede ...",
-              "literal": "seem like a joke...",
-              "tokens": [
+                },
                 {
                   "word": "il",
                   "lemma": "il",

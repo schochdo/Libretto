@@ -8994,8 +8994,8 @@ export const laTraviataAct2: Act = {
           "lines": [
             {
               "id": "a2_s7_c5_l1",
-              "original": "Va forse d'ogni avere",
-              "literal": "She is perhaps going to hasten the loss",
+              "original": "Va forse d'ogni avere\nAd affrettar la perdita. Ma Annina",
+              "literal": "She is perhaps going to hasten the loss of all her possessions. But Annina",
               "tokens": [
                 {
                   "word": "Va",
@@ -9026,14 +9026,7 @@ export const laTraviataAct2: Act = {
                   "lemma": "avere",
                   "pos": "noun",
                   "meaning": "possessions"
-                }
-              ]
-            },
-            {
-              "id": "a2_s7_c5_l2",
-              "original": "Ad affrettar la perdita. Ma Annina",
-              "literal": "of all her possessions. But Annina",
-              "tokens": [
+                },
                 {
                   "word": "Ad",
                   "lemma": "ad",
@@ -18924,8 +18917,8 @@ export const laTraviataAct2: Act = {
             },
             {
               "id": "a2_s15_c5_l2",
-              "original": "Qui tutti offese, ma non inulto",
-              "literal": "offended everyone here, but unavenged",
+              "original": "Qui tutti offese, ma non inulto\nFia tanto oltraggio - provar vi voglio",
+              "literal": "offended everyone here, but such an outrage will not go unavenged — I want to prove to you",
               "tokens": [
                 {
                   "word": "Qui",
@@ -18962,14 +18955,7 @@ export const laTraviataAct2: Act = {
                   "lemma": "inulto",
                   "pos": "adjective",
                   "meaning": "unavenged"
-                }
-              ]
-            },
-            {
-              "id": "a2_s15_c5_l3",
-              "original": "Fia tanto oltraggio - provar vi voglio",
-              "literal": "such an outrage will not go; I want to prove to you",
-              "tokens": [
+                },
                 {
                   "word": "Fia",
                   "lemma": "essere",

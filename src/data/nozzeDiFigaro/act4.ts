@@ -2754,8 +2754,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s4_c3_l3",
-              "original": "l'agnello all'agnelletta",
-              "literal": "the ram never makes war",
+              "original": "l'agnello all'agnelletta\nla guerra mai non fa.",
+              "literal": "the ram never makes war on the ewe.",
               "tokens": [
                 {
                   "word": "l",
@@ -2780,14 +2780,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "agnelletta",
                   "pos": "noun",
                   "meaning": "little lamb"
-                }
-              ]
-            },
-            {
-              "id": "a4_s4_c3_l4",
-              "original": "la guerra mai non fa.",
-              "literal": "on the ewe.",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -4018,8 +4011,8 @@ export const nozzeDiFigaroAct4: Act = {
           "lines": [
             {
               "id": "a4_s6_c6_l1",
-              "original": "Voi da questi contorni",
-              "literal": "Don't wander away",
+              "original": "Voi da questi contorni\nnon vi scostate; intanto",
+              "literal": "Don't wander away from these parts; meanwhile",
               "tokens": [
                 {
                   "word": "Voi",
@@ -4044,14 +4037,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "contorno",
                   "pos": "noun",
                   "meaning": "parts (surroundings)"
-                }
-              ]
-            },
-            {
-              "id": "a4_s6_c6_l2",
-              "original": "non vi scostate; intanto",
-              "literal": "from these parts; meanwhile",
-              "tokens": [
+                },
                 {
                   "word": "non",
                   "lemma": "non",
@@ -4738,8 +4724,8 @@ export const nozzeDiFigaroAct4: Act = {
           "lines": [
             {
               "id": "a4_s7_c6_l1",
-              "original": "In quegl'anni, in cui val poco",
-              "literal": "In those years when",
+              "original": "In quegl'anni, in cui val poco\nla mal pratica ragion,",
+              "literal": "In those years when inexperienced reason is worth little,",
               "tokens": [
                 {
                   "word": "In",
@@ -4776,14 +4762,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "poco",
                   "pos": "adverb",
                   "meaning": "little"
-                }
-              ]
-            },
-            {
-              "id": "a4_s7_c6_l2",
-              "original": "la mal pratica ragion,",
-              "literal": "inexperienced reason is worth little,",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -5437,8 +5416,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s7_c6_l22",
-              "original": "ecco le membra",
-              "literal": "now it helps me",
+              "original": "ecco le membra\ncoprir mi giova",
+              "literal": "now it helps me to cover my limbs",
               "tokens": [
                 {
                   "word": "ecco",
@@ -5457,14 +5436,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "membro",
                   "pos": "noun",
                   "meaning": "limbs"
-                }
-              ]
-            },
-            {
-              "id": "a4_s7_c6_l23",
-              "original": "coprir mi giova",
-              "literal": "to cover my limbs",
-              "tokens": [
+                },
                 {
                   "word": "coprir",
                   "lemma": "coprire",
@@ -5655,8 +5627,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s7_c6_l30",
-              "original": "già già mi tocca",
-              "literal": "already its greedy mouth",
+              "original": "già già mi tocca\nl'ingorda bocca,",
+              "literal": "already its greedy mouth is touching me,",
               "tokens": [
                 {
                   "word": "già",
@@ -5681,14 +5653,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "tocc",
                   "pos": "verb",
                   "meaning": "touches (tocca)"
-                }
-              ]
-            },
-            {
-              "id": "a4_s7_c6_l31",
-              "original": "l'ingorda bocca,",
-              "literal": "is touching me,",
-              "tokens": [
+                },
                 {
                   "word": "l",
                   "lemma": "l",
@@ -5818,7 +5783,7 @@ export const nozzeDiFigaroAct4: Act = {
             {
               "id": "a4_s7_c6_l36",
               "original": "tolse alla belva",
-              "literal": "so took away the beast's",
+              "literal": "took away the beast's",
               "tokens": [
                 {
                   "word": "tolse",
@@ -5843,7 +5808,7 @@ export const nozzeDiFigaroAct4: Act = {
             {
               "id": "a4_s7_c6_l37",
               "original": "sì l'appetito,",
-              "literal": "appetite,",
+              "literal": "appetite so completely,",
               "tokens": [
                 {
                   "word": "sì",
@@ -5905,8 +5870,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s7_c6_l40",
-              "original": "Così conoscere",
-              "literal": "Thus fortune made me",
+              "original": "Così conoscere\nmi fè la sorte,",
+              "literal": "Thus fortune made me learn",
               "tokens": [
                 {
                   "word": "Così",
@@ -5919,14 +5884,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "conoscere",
                   "pos": "noun",
                   "meaning": "to know"
-                }
-              ]
-            },
-            {
-              "id": "a4_s7_c6_l41",
-              "original": "mi fè la sorte,",
-              "literal": "learn",
-              "tokens": [
+                },
                 {
                   "word": "mi",
                   "lemma": "mi",
@@ -6815,8 +6773,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s8_c1_l23",
-              "original": "a cui tributa incensi",
-              "literal": "to whom weak reason",
+              "original": "a cui tributa incensi\nla debole ragion,",
+              "literal": "to whom weak reason offers incense,",
               "tokens": [
                 {
                   "word": "a",
@@ -6841,14 +6799,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "incenso",
                   "pos": "noun",
                   "meaning": "incense"
-                }
-              ]
-            },
-            {
-              "id": "a4_s8_c1_l24",
-              "original": "la debole ragion,",
-              "literal": "pays incense,",
-              "tokens": [
+                },
                 {
                   "word": "la",
                   "lemma": "la",
@@ -11986,8 +11937,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s12_c24_l2",
-              "original": "Tu sai che là per leggere",
-              "literal": "You know I don't wish to go in there",
+              "original": "Tu sai che là per leggere\nio non desio d'entrar.",
+              "literal": "You know I don't wish to go in there to read.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -12024,14 +11975,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "leggere",
                   "pos": "verb",
                   "meaning": "to read"
-                }
-              ]
-            },
-            {
-              "id": "a4_s12_c24_l3",
-              "original": "io non desio d'entrar.",
-              "literal": "to read.",
-              "tokens": [
+                },
                 {
                   "word": "io",
                   "lemma": "io",
@@ -12421,8 +12365,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s13_c1_l3",
-              "original": "col vago Marte a prendere",
-              "literal": "like a new Vulcan of the century,",
+              "original": "col vago Marte a prendere\nnuovo Vulcan del secolo\nin rete la potrò.",
+              "literal": "like a new Vulcan of the century, I'll be able to catch her in a net with handsome Mars.",
               "tokens": [
                 {
                   "word": "col",
@@ -12453,14 +12397,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "prendere",
                   "pos": "noun",
                   "meaning": "to take"
-                }
-              ]
-            },
-            {
-              "id": "a4_s13_c1_l4",
-              "original": "nuovo Vulcan del secolo",
-              "literal": "I'll be able to catch her in a net",
-              "tokens": [
+                },
                 {
                   "word": "nuovo",
                   "lemma": "nuovo",
@@ -12484,14 +12421,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "secolo",
                   "pos": "noun",
                   "meaning": "century"
-                }
-              ]
-            },
-            {
-              "id": "a4_s13_c1_l5",
-              "original": "in rete la potrò.",
-              "literal": "with handsome Mars.",
-              "tokens": [
+                },
                 {
                   "word": "in",
                   "lemma": "in",
@@ -12699,8 +12629,8 @@ export const nozzeDiFigaroAct4: Act = {
             },
             {
               "id": "a4_s13_c3_l5",
-              "original": "di propria man la cosa",
-              "literal": "I'll make you touch the thing",
+              "original": "di propria man la cosa\ntoccar io vi farò.",
+              "literal": "I'll make you touch the thing with your own hand.",
               "tokens": [
                 {
                   "word": "di",
@@ -12731,14 +12661,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "lemma": "cosa",
                   "pos": "noun",
                   "meaning": "thing"
-                }
-              ]
-            },
-            {
-              "id": "a4_s13_c3_l6",
-              "original": "toccar io vi farò.",
-              "literal": "with your own hand.",
-              "tokens": [
+                },
                 {
                   "word": "toccar",
                   "lemma": "toccar",
@@ -15999,7 +15922,7 @@ export const nozzeDiFigaroAct4: Act = {
             {
               "id": "a4_s14_c31_l6",
               "original": "Che creder non so?)",
-              "literal": "What can I believe?)",
+              "literal": "I don't know what to believe.)",
               "tokens": [
                 {
                   "word": "Che",

@@ -1055,8 +1055,8 @@ export const cosiFanTutteAct1: Act = {
             },
             {
               "id": "a1_s1_c7_l2",
-              "original": "Perché d'infedeltà le nostre amanti",
-              "literal": "why you suspect our sweethearts",
+              "original": "Perché d'infedeltà le nostre amanti\nSospettate capaci!",
+              "literal": "why you suspect our sweethearts are capable of infidelity!",
               "tokens": [
                 {
                   "word": "Perché",
@@ -1093,14 +1093,7 @@ export const cosiFanTutteAct1: Act = {
                   "lemma": "amanti",
                   "pos": "noun",
                   "meaning": "lovers"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c7_l3",
-              "original": "Sospettate capaci!",
-              "literal": "are capable of infidelity!",
-              "tokens": [
+                },
                 {
                   "word": "Sospettate",
                   "lemma": "sospettare",
@@ -3082,8 +3075,8 @@ export const cosiFanTutteAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c39_l1",
-              "original": "E un cenno, un motto, un gesto",
-              "literal": "And not a hint, a word, or a gesture",
+              "original": "E un cenno, un motto, un gesto\nGiurate di non far di tutto questo",
+              "literal": "And swear not to make a hint, a word, or a gesture of all this",
               "tokens": [
                 {
                   "word": "E",
@@ -3126,14 +3119,7 @@ export const cosiFanTutteAct1: Act = {
                   "lemma": "gesto",
                   "pos": "noun",
                   "meaning": "gesture"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c39_l2",
-              "original": "Giurate di non far di tutto questo",
-              "literal": "do you swear to give of all this",
-              "tokens": [
+                },
                 {
                   "word": "Giurate",
                   "lemma": "giurare",
@@ -13655,7 +13641,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c25_l1",
               "original": "Brave, «vi par», ma non è ver: ancora",
-              "literal": "Bravo, \"you feel,\" but it isn't true: never yet",
+              "literal": "Bravo, \"you feel,\" but it isn't true: so far",
               "tokens": [
                 {
                   "word": "Brave",
@@ -13710,7 +13696,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c25_l2",
               "original": "Non vi fu donna che d'amor sia morta.",
-              "literal": "was there a woman who died of love.",
+              "literal": "there has been no woman who died of love.",
               "tokens": [
                 {
                   "word": "Non",
