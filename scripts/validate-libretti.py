@@ -60,8 +60,13 @@ BROKEN_CALQUE_RE = re.compile(
     re.I,
 )
 ARCHAIC_RE = re.compile(
-    r"\b(methinks|forsooth|prithee|hither|thither|whither|tarry|nevermore|woe|alas|behold|hark|thee|thou|thy|ye|befits|dally|what think you|maiden|slay|slain|naught|aught|ere|perchance|betwixt|whereupon|therein|thereof|wherein|fie|aye|embitters|bring forth)\b|\'tis\b",
+    r"\b(methinks|forsooth|prithee|hither|thither|whither|tarry|nevermore|woe|alas|behold|hark|thee|thou|thy|ye|befits|dally|what think you|maiden|slay|slain|naught|aught|ere|perchance|betwixt|whereupon|therein|thereof|wherein|fie|aye|embitters|bring forth|bringest|findest|callest|fleest|lookest|listenest|wantest|hearest|speakest|knowest|believest|openest|returnest|givest|comest|seest|goest)\b|\'tis\b",
     re.I,
+)
+WORD_RE = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæß']+")
+GERMAN_OPERAS = {"fidelio", "dieZauberfloete", "tannhaeuser"}
+LEAKED_SPEAKER_PREFIX_RE = re.compile(
+    r"^(FALSTAFF|FORD|ALICE|MEG|QUICKLY|FATE|NANNETTA|FENTON|BARDOLFO|PISTOLA|CAJUS|LE AMICHE|CORO degl'INVITATI|SCHAUNARD e COLLINE|CUGINA, e dei PARENTI|MADRE, ed altre PARENTI)\b"
 )
 
 
@@ -69,6 +74,8 @@ def is_leaked_speaker(orig: str) -> bool:
     s = orig.strip()
     if len(s) < 4 or EXCLAMATION_RE.match(s):
         return False
+    if LEAKED_SPEAKER_PREFIX_RE.match(s):
+        return True
     if ALLCAPS_LEAK_RE.match(s) and s == s.upper():
         return True
     words = [w.strip(",.:;!") for w in s.split() if w.strip(",.:;!")]
@@ -101,6 +108,10 @@ def main() -> int:
             errors.append(f"{rel}: invalid JSON ({e})")
             continue
 
+        op_name = rel.split("/")[0]
+        act_orig_words = 0
+        act_cov_words = 0
+
         for scene in data.get("scenes", []):
             s_num = scene.get("sceneNumber")
             cues = scene.get("cues", [])
@@ -129,13 +140,33 @@ def main() -> int:
                     if (rel, lid) not in ALLOWED_ARCHAIC_LINES and ARCHAIC_RE.search(lit):
                         errors.append(f"{rel} {lid}: archaic idiom in literal '{lit}'")
 
-                    for tok in line.get("tokens", []):
+                    gn = (line.get("grammarNote") or "").strip()
+                    if len(gn) > 180:
+                        errors.append(f"{rel} {lid}: overly long grammarNote ({len(gn)} chars)")
+
+                    toks = line.get("tokens", [])
+                    tok_words = set()
+                    for tok in toks:
                         w = tok.get("word", "")
                         wl = w.lower()
                         pos = tok.get("pos", "")
                         meaning = tok.get("meaning", "")
                         if not w or not tok.get("lemma") or not pos or not meaning:
                             errors.append(f"{rel} {lid} ({w}): empty token field")
+                        if "/" in meaning:
+                            errors.append(f"{rel} {lid} ({w}): slash in token meaning '{meaning}'")
+                        if BRACKET_GLOSS_RE.search(meaning):
+                            errors.append(f"{rel} {lid} ({w}): bracketed gloss in token meaning '{meaning}'")
+                        if HYPHEN_CALQUE_RE.search(meaning):
+                            errors.append(f"{rel} {lid} ({w}): hyphenated calque in token meaning '{meaning}'")
+                        if (rel, lid) not in ALLOWED_ARCHAIC_LINES and ARCHAIC_RE.search(meaning):
+                            errors.append(f"{rel} {lid} ({w}): archaic word in token meaning '{meaning}'")
+                        if len(meaning) > 45:
+                            errors.append(f"{rel} {lid} ({w}): verbose token meaning ({len(meaning)} chars): '{meaning}'")
+                        if meaning.count(",") >= 2 and "(" not in meaning:
+                            errors.append(f"{rel} {lid} ({w}): comma synonym dump in token meaning '{meaning}'")
+                        if op_name not in GERMAN_OPERAS and ("..." in w or "…" in w):
+                            errors.append(f"{rel} {lid} ({w}): punctuation-merged token word")
                         if wl == "sei" and pos == "noun" and meaning == "six":
                             errors.append(f"{rel} {lid} ({w}): 'sei' tagged as 'six' (noun)")
                         if pos == "noun" and (
@@ -150,6 +181,27 @@ def main() -> int:
                             or wl in GERMAN_PREPS
                         ):
                             errors.append(f"{rel} {lid} ({w}): closed-class word tagged as 'noun'")
+                        for sw in WORD_RE.findall(wl):
+                            sw = sw.strip("'")
+                            if sw:
+                                tok_words.add(sw)
+                                for p in sw.split("'"):
+                                    if p:
+                                        tok_words.add(p)
+
+                    for rw in WORD_RE.findall(orig):
+                        rw = rw.strip("'")
+                        if not rw:
+                            continue
+                        act_orig_words += 1
+                        rl = rw.lower()
+                        parts = [p for p in rl.split("'") if p]
+                        if rl in tok_words or (len(parts) > 1 and max(parts, key=len) in tok_words):
+                            act_cov_words += 1
+
+        if act_orig_words > 0 and (act_cov_words / act_orig_words) < 0.985:
+            pct = act_cov_words / act_orig_words * 100
+            errors.append(f"{rel}: token coverage too low ({pct:.1f}%, {act_cov_words}/{act_orig_words})")
 
     if errors:
         print(f"FAILED: {len(errors)} validation error(s):", file=sys.stderr)

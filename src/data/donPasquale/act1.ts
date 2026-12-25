@@ -6089,7 +6089,7 @@ export const donPasqualeAct1: Act = {
                   "word": "conviene",
                   "lemma": "conviene",
                   "pos": "verb",
-                  "meaning": "deserves (befits)"
+                  "meaning": "suits"
                 }
               ]
             },

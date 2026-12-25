@@ -13890,7 +13890,7 @@ export const falstaffAct1: Act = {
                   "word": "pulzelle",
                   "lemma": "pulzella",
                   "pos": "noun",
-                  "meaning": "maidens"
+                  "meaning": "young women"
                 },
                 {
                   "word": "o",

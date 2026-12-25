@@ -799,7 +799,7 @@ export const laBohemeAct2: Act = {
                   "word": "donnine",
                   "lemma": "donnine",
                   "pos": "noun",
-                  "meaning": "maidens"
+                  "meaning": "young women"
                 },
                 {
                   "word": "allegre",

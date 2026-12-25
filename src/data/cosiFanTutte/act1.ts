@@ -30208,7 +30208,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "puellae",
                   "lemma": "puella",
                   "pos": "noun",
-                  "meaning": "maidens (Latin)"
+                  "meaning": "young women (Latin)"
                 }
               ]
             }

@@ -13,11 +13,11 @@ _Written 2026-12-24 at end of session. Supersedes the "Helium handoff" below for
 | :--- | :--- | :--- |
 | 1. UI `\n` support, 28 speaker-prefix leaks, 13 prose stage directions → cues, 21 `...`-merged tokens, 2,103 hyphenated preps, 113 archaic token glosses | DONE | `c59e216` |
 | 2. Misaligned/swapped splits + drops, all 21 operas (≈332 clauses merged, 47 line rewrites, token/OCR fixes) | DONE | `e86427e` |
-| 3. Token backfill in `dieZauberfloete`, `fidelio`, `tannhaeuser`, `falstaff` (≈7,000 tokens; coverage 60–75% → 99.7–100%) | DONE (committed with this handoff) | see git log |
-| 4. Trim verbose glosses / notes | **NOT STARTED** | — |
-| 5. Validator regression gates | **NOT STARTED** | — |
+| 3. Token backfill in `dieZauberfloete`, `fidelio`, `tannhaeuser`, `falstaff` (≈7,000 tokens; coverage 60–75% → 99.7–100%) | DONE | `9d3b10a` |
+| 4. Trim verbose glosses (>35c → 0), synonym dumps (214 → 0), out-of-context static idioms (102 stripped), duplicate & long grammar notes (>160c → 0) | DONE | `d611893` |
+| 5. Validator regression gates in `scripts/validate-libretti.py` + 88 bracket/archaic token cleanups caught by new gates | DONE | see git log |
 
-Verified at handoff: `validate-libretti.py` OK (64 files), `verify_translation_standard.py` 0 violations, `tsc --noEmit` clean, `npm run build` OK. Sweep: real cross-line shifts 164→5 (remaining 5 reviewed as likely false positives — short interjections/lists; spot-check if desired).
+Verified at completion: `validate-libretti.py` OK (64 files, 0 errors with all new gates), `verify_translation_standard.py` 0 violations, `scripts/sweep_audit.py` (99.9% token coverage, 0 tokens >35c, 0 synonym dumps, 0 hyphenated preps, 0 grammar notes >160c, 0 real cross-line shifts), `tsc --noEmit` clean, `npm run build` OK.
 
 ## Phase 4 — remaining work (baseline from `python3 scripts/sweep_audit.py`)
 - **`falstaff`: 395 token meanings >35 chars** (e.g. `"let us speak (1st plural hortatory subjunctive, shortened form of parliamo)"`) → reduce to `"let us speak (parliamo)"` style: plain English + short anchor only for contracted/poetic forms (see Section 6.5 below). Also `dieZauberfloete` 53, `tannhaeuser` 15, others ≤10. Total 536.

@@ -3847,7 +3847,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [this region]"
+                  "meaning": "it"
                 }
               ],
               "grammarNote": "'Schon recht!' is an idiom meaning 'Fair enough!' or 'Right you are!' (literally: 'Already right!')."
@@ -4321,7 +4321,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her [my mother]"
+                  "meaning": "her"
                 },
                 {
                   "word": "nicht",
@@ -4445,7 +4445,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [my mother]"
+                  "meaning": "she"
                 },
                 {
                   "word": "noch",
@@ -4884,7 +4884,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "von ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "from her [the Queen]"
+                  "meaning": "from her"
                 }
               ],
               "grammarNote": "'Speis' und Trank' is a classic pairing meaning 'food and drink' (sustenance)."
@@ -5503,7 +5503,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "they [the Queen and her maidens]"
+                  "meaning": "they"
                 },
                 {
                   "word": "meinetwegen",
@@ -5630,7 +5630,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her [the Queen]"
+                  "meaning": "her"
                 },
                 {
                   "word": "je",
@@ -5680,7 +5680,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "ihren",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her [the Queen's]"
+                  "meaning": "her"
                 },
                 {
                   "word": "schwarz durchwebten",
@@ -6249,7 +6249,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "halt'",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "I take [you for]"
+                  "meaning": "I take (for)"
                 },
                 {
                   "word": "halt",
@@ -6400,7 +6400,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "he [Tamino]"
+                  "meaning": "he"
                 },
                 {
                   "word": "sich",
@@ -6442,7 +6442,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "schrecken läßt",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "lets [himself] be frightened"
+                  "meaning": "lets himself be frightened"
                 },
                 {
                   "word": "so",
@@ -6602,7 +6602,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [the serpent]"
+                  "meaning": "it"
                 },
                 {
                   "word": "todt",
@@ -6826,7 +6826,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [the serpent]"
+                  "meaning": "it"
                 },
                 {
                   "word": "glücklich",
@@ -7063,7 +7063,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "it [the serpent]"
+                  "meaning": "it"
                 },
                 {
                   "word": "also",
@@ -7325,7 +7325,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "they [the Ladies]"
+                  "meaning": "they"
                 },
                 {
                   "word": "eigentlich",
@@ -7506,7 +7506,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "They [the Ladies]"
+                  "meaning": "They"
                 },
                 {
                   "word": "sind",
@@ -9927,7 +9927,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "She [the Queen]"
+                  "meaning": "She"
                 },
                 {
                   "word": "hat",
@@ -10310,7 +10310,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Original",
                   "lemma": "Original",
                   "pos": "noun",
-                  "meaning": "original [the living Pamina]"
+                  "meaning": "original"
                 }
               ],
               "grammarNote": "'Das Original' refers back to the portrait's living subject (Pamina)."
@@ -10361,7 +10361,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "from her [the Queen]"
+                  "meaning": "from her"
                 },
                 {
                   "word": "entrissen",
@@ -10456,7 +10456,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "She [Pamina]"
+                  "meaning": "She"
                 },
                 {
                   "word": "saß",
@@ -10618,7 +10618,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her [Pamina]"
+                  "meaning": "her"
                 },
                 {
                   "word": "und",
@@ -11144,7 +11144,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "her [Pamina]"
+                  "meaning": "her"
                 },
                 {
                   "word": "zum",
@@ -11201,7 +11201,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "maidens"
+                  "meaning": "young women"
                 },
                 {
                   "word": "wo",
@@ -11642,7 +11642,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "She [the Queen]"
+                  "meaning": "She"
                 },
                 {
                   "word": "kommt",
@@ -15735,7 +15735,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [Pamina]"
+                  "meaning": "she"
                 },
                 {
                   "word": "entkam",
@@ -16045,7 +16045,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "der Mohr",
                   "lemma": "Mohr",
                   "pos": "noun",
-                  "meaning": "the Moor [Monostatos]"
+                  "meaning": "the Moor"
                 },
                 {
                   "word": "zu",
@@ -16077,7 +16077,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "he [Monostatos]"
+                  "meaning": "he"
                 },
                 {
                   "word": "weiß",
@@ -16164,7 +16164,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Brüder",
                   "lemma": "Bruder",
                   "pos": "noun",
-                  "meaning": "brothers [fellow slaves]"
+                  "meaning": "brothers"
                 },
                 {
                   "word": "der",
@@ -17042,7 +17042,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Teufel",
                   "lemma": "Teufel",
                   "pos": "noun",
-                  "meaning": "devil [Monostatos]"
+                  "meaning": "devil"
                 },
                 {
                   "word": "sie",
@@ -18256,7 +18256,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Mutter",
                   "lemma": "Mutter",
                   "pos": "noun",
-                  "meaning": "Mother [Queen of the Night]"
+                  "meaning": "Mother"
                 }
               ]
             },
@@ -18634,7 +18634,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Königinn",
                   "lemma": "Königin",
                   "pos": "noun",
-                  "meaning": "Queen [Queen of the Night]",
+                  "meaning": "Queen",
                   "notes": "Archaic spelling with double 'n'."
                 }
               ],
@@ -19373,7 +19373,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "kam es",
                   "lemma": "kommen",
                   "pos": "verb",
-                  "meaning": "came it [the portrait]"
+                  "meaning": "came it"
                 },
                 {
                   "word": "in",
@@ -19491,7 +19491,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "in die deinige",
                   "lemma": "deinige",
                   "pos": "pronoun",
-                  "meaning": "into yours [your hand]"
+                  "meaning": "into yours"
                 }
               ],
               "grammarNote": "Substantivized possessive pronoun 'die deinige' referring to 'Hand'."
@@ -19783,7 +19783,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Jungfrauen",
                   "lemma": "Jungfrau",
                   "pos": "noun",
-                  "meaning": "maidens [Three Ladies]"
+                  "meaning": "young women"
                 },
                 {
                   "word": "schon",
@@ -21009,7 +21009,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "holde Knaben",
                   "lemma": "Knabe",
                   "pos": "noun",
-                  "meaning": "lovely boys [Three Boys]"
+                  "meaning": "lovely boys"
                 },
                 {
                   "word": "würden",
@@ -21825,7 +21825,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "schönen Jüngling",
                   "lemma": "Jüngling",
                   "pos": "noun",
-                  "meaning": "handsome youth [Tamino]"
+                  "meaning": "handsome youth"
                 },
                 {
                   "word": "erblickst",
@@ -26992,7 +26992,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [Pamina]"
+                  "meaning": "she"
                 },
                 {
                   "word": "lebt",
@@ -30037,7 +30037,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [her mother]"
+                  "meaning": "she"
                 },
                 {
                   "word": "ist",
@@ -30276,7 +30276,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "he [Tamino]"
+                  "meaning": "he"
                 },
                 {
                   "word": "ist's",
@@ -30302,7 +30302,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [Pamina]"
+                  "meaning": "she"
                 },
                 {
                   "word": "ist's",
@@ -30366,7 +30366,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "she [Pamina]"
+                  "meaning": "she"
                 },
                 {
                   "word": "ist's",
@@ -30392,7 +30392,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "er",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "he [Tamino]"
+                  "meaning": "he"
                 },
                 {
                   "word": "ist's",
@@ -31088,7 +31088,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Nicht Dank",
                   "lemma": "Dank",
                   "pos": "noun",
-                  "meaning": "no thanks [are needed]"
+                  "meaning": "no thanks needed"
                 },
                 {
                   "word": "Es",

@@ -7128,7 +7128,7 @@ export const faustAct3: Act = {
                   "word": "sied",
                   "lemma": "seoir",
                   "pos": "verb",
-                  "meaning": "befits"
+                  "meaning": "suits"
                 },
                 {
                   "word": "encore",
