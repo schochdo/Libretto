@@ -175,8 +175,8 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search by opera title, composer, celebrated aria (e.g., 'Nessun dorma', 'Casta diva'), or theme..."
-              className="w-full pl-11 pr-4 py-2.5 rounded-xl border text-sm font-serif focus:outline-none focus:ring-1 transition-all"
+              placeholder="Search operas, composers, arias..."
+              className="w-full pl-11 pr-4 py-2.5 rounded-xl border text-base sm:text-sm font-serif focus:outline-none focus:ring-1 transition-all"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -235,7 +235,7 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
 
             {/* Sort Dropdown & Count */}
             <div className="flex items-center gap-3 text-xs">
-              <span className="opacity-60 font-serif">
+              <span className="opacity-60 font-serif whitespace-nowrap shrink-0">
                 {filteredCatalog.length} of {catalog.length} operas
               </span>
 

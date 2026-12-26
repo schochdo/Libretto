@@ -1,6 +1,6 @@
 import React from 'react';
 import { Opera, OperaSummary, ThemeMode } from '../types/libretto';
-import { isIOS, isTouchDevice, getMuted, setMuted } from '../utils/speech';
+import { isIOS, isTouchDevice, getMuted, setMuted, onMuteChanged } from '../utils/speech';
 import { 
   Sun, 
   Moon, 
@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Volume2,
   VolumeX,
+  AudioLines,
   Maximize2,
   Minimize2,
   BookOpen,
@@ -66,6 +67,10 @@ export const Navbar: React.FC<NavbarProps> = ({
   const searchContainerRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
+    return onMuteChanged(setIsMuted);
+  }, []);
+
+  React.useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (searchContainerRef.current && !searchContainerRef.current.contains(e.target as Node)) {
         setIsSearchFocused(false);
@@ -102,20 +107,26 @@ export const Navbar: React.FC<NavbarProps> = ({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [isOperaDropdownOpen]);
 
-  // Escape key to close opera dropdown
+  // Escape key to close opera dropdown or mobile search modal
   React.useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (isOperaDropdownOpen && e.key === 'Escape') {
-        setIsOperaDropdownOpen(false);
+      if (e.key === 'Escape') {
+        if (isOperaDropdownOpen) setIsOperaDropdownOpen(false);
+        if (isMobileSearchOpen) setIsMobileSearchOpen(false);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOperaDropdownOpen]);
+  }, [isOperaDropdownOpen, isMobileSearchOpen]);
 
   const currentSummary = React.useMemo(() => {
-    return catalog.find(o => o.id === currentOperaId);
-  }, [catalog, currentOperaId]);
+    const resolvedId = currentOpera?.id || (currentOperaId === 'magic-flute' ? 'die-zauberfloete' : currentOperaId);
+    return (
+      catalog.find(o => o.id === resolvedId) ||
+      catalog.find(o => o.id === 'die-zauberfloete') ||
+      catalog[0]
+    );
+  }, [catalog, currentOpera, currentOperaId]);
 
   const currentComposerLast = currentSummary 
     ? (currentSummary.composer.split(' ').pop() || currentSummary.composer)
@@ -231,6 +242,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     return enabled && hasFn;
   }, []);
 
+  const wasNativeFsRef = React.useRef(false);
+
   React.useEffect(() => {
     // Only listen for native fullscreen events if native fullscreen is actually supported
     // (prevents spurious resets on iPad / iOS / WKWebView)
@@ -244,7 +257,13 @@ export const Navbar: React.FC<NavbarProps> = ({
         doc.mozFullScreenElement ||
         doc.msFullscreenElement
       );
-      setIsFullscreen(isNativeFs);
+      if (isNativeFs) {
+        wasNativeFsRef.current = true;
+        setIsFullscreen(true);
+      } else if (wasNativeFsRef.current) {
+        wasNativeFsRef.current = false;
+        setIsFullscreen(false);
+      }
     };
 
     document.addEventListener('fullscreenchange', handleFsChange);
@@ -283,6 +302,27 @@ export const Navbar: React.FC<NavbarProps> = ({
     return () => window.removeEventListener('keydown', handleKeyDown, true);
   }, [isFullscreen, isNativeFsSupported]);
 
+  // Reset fullscreen when returning to Catalog view
+  React.useEffect(() => {
+    if (currentView === 'catalog' && isFullscreen) {
+      if (isNativeFsSupported()) {
+        try {
+          const doc = document as any;
+          if (document.fullscreenElement || doc.webkitFullscreenElement || doc.mozFullScreenElement) {
+            if (typeof document.exitFullscreen === 'function') {
+              const res = document.exitFullscreen();
+              if (res && typeof res.catch === 'function') res.catch(() => {});
+            } else if (typeof doc.webkitExitFullscreen === 'function') {
+              doc.webkitExitFullscreen();
+            }
+          }
+        } catch (_) {}
+      }
+      wasNativeFsRef.current = false;
+      setIsFullscreen(false);
+    }
+  }, [currentView, isFullscreen, isNativeFsSupported]);
+
   const toggleFullscreen = () => {
     // 1. If native fullscreen is not supported or on iPad/iOS (Brave, Safari, Chrome):
     // Pure, instant, crash-proof in-app Immersive Fullscreen toggle!
@@ -302,44 +342,41 @@ export const Navbar: React.FC<NavbarProps> = ({
         doc.msFullscreenElement
       );
 
+      if (isFullscreen && !isNativeFs) {
+        // Exited from in-app fallback fullscreen
+        wasNativeFsRef.current = false;
+        setIsFullscreen(false);
+        return;
+      }
+
       if (!isNativeFs) {
+        // Immediately engage compact in-app fullscreen so restricted webviews/iframes always respond
+        setIsFullscreen(true);
         if (typeof docEl.requestFullscreen === 'function') {
           const res = docEl.requestFullscreen();
-          if (res && typeof res.then === 'function') {
-            res
-              .then(() => setIsFullscreen(true))
-              .catch(() => {
-                // If native fullscreen was blocked by browser permissions, use in-app fullscreen
-                setIsFullscreen(true);
-              });
-          } else {
-            setIsFullscreen(true);
+          if (res && typeof res.catch === 'function') {
+            res.catch(() => {
+              // Stay in in-app immersive fullscreen if native API was blocked
+            });
           }
         } else if (typeof docEl.webkitRequestFullscreen === 'function') {
           docEl.webkitRequestFullscreen();
-          setIsFullscreen(true);
-        } else {
-          setIsFullscreen(true);
         }
       } else {
+        wasNativeFsRef.current = false;
+        setIsFullscreen(false);
         if (typeof document.exitFullscreen === 'function') {
           const res = document.exitFullscreen();
-          if (res && typeof res.then === 'function') {
-            res
-              .then(() => setIsFullscreen(false))
-              .catch(() => setIsFullscreen(false));
-          } else {
-            setIsFullscreen(false);
+          if (res && typeof res.catch === 'function') {
+            res.catch(() => {});
           }
         } else if (typeof doc.webkitExitFullscreen === 'function') {
           doc.webkitExitFullscreen();
-          setIsFullscreen(false);
-        } else {
-          setIsFullscreen(false);
         }
       }
     } catch (_) {
       // Guaranteed fallback: toggle in-app fullscreen even if native API throws
+      wasNativeFsRef.current = false;
       setIsFullscreen(prev => !prev);
     }
   };
@@ -357,7 +394,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     if (!isOperaDropdownOpen) return null;
     return (
       <div 
-        className="absolute left-0 top-full mt-1.5 w-[min(94vw,22rem)] sm:w-[26rem] md:w-[28rem] rounded-xl border shadow-2xl z-50 overflow-hidden animate-fadeIn backdrop-blur-md flex flex-col"
+        className="absolute left-0 right-0 sm:right-auto top-full mt-1.5 sm:w-[24rem] md:w-[26rem] lg:w-[28rem] rounded-xl border shadow-2xl z-50 overflow-hidden animate-fadeIn backdrop-blur-md flex flex-col"
         style={{
           backgroundColor: 'var(--bg-secondary)',
           borderColor: 'var(--border-color)',
@@ -405,7 +442,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               value={operaFilterQuery}
               onChange={(e) => setOperaFilterQuery(e.target.value)}
               placeholder="Filter 21 operas or composers..."
-              className="w-full text-xs py-1.5 pl-8 pr-7 rounded-lg border focus:outline-none transition-colors"
+              className="w-full text-base sm:text-xs py-1.5 pl-8 pr-7 rounded-lg border focus:outline-none transition-colors"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -489,7 +526,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className={`relative z-30 shrink-0 border-b opacity-100 transition-colors ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5'}`}
+    <header className={`relative z-30 shrink-0 border-b opacity-100 transition-colors ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5 [@media(max-height:500px)]:py-1'}`}
       style={{
         backgroundColor: 'var(--bg-secondary)',
         borderColor: 'var(--border-color)',
@@ -497,16 +534,94 @@ export const Navbar: React.FC<NavbarProps> = ({
         ...headerPaddingStyle
       }}
     >
-      {isFullscreen ? (
+      {currentView === 'catalog' ? (
+        /* Clean Editorial Header for Catalog View */
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
+          <button
+            onClick={onNavigateToCatalog}
+            className="flex items-center gap-2 sm:gap-2.5 text-left cursor-pointer hover:opacity-85 transition-opacity select-none group shrink-0"
+            title="Libretto Opera Library"
+            aria-label="Libretto Library Catalog"
+          >
+            <div 
+              className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg flex items-center justify-center shrink-0 border shadow-xs group-hover:scale-105 transition-transform"
+              style={{
+                backgroundColor: 'var(--bg-primary)',
+                borderColor: 'var(--border-color)',
+                color: 'var(--accent)'
+              }}
+            >
+              <span className="font-display font-bold text-sm sm:text-base leading-none">L</span>
+            </div>
+            <div className="shrink-0">
+              <span className="font-display font-bold tracking-widest text-sm sm:text-base block leading-tight whitespace-nowrap" style={{ color: 'var(--accent)' }}>
+                LIBRETTO
+              </span>
+              <span className="text-[10px] tracking-wider uppercase opacity-65 whitespace-nowrap font-medium hidden sm:block">
+                Study Edition
+              </span>
+            </div>
+          </button>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <div 
+              className="flex items-center p-0.5 gap-0.5 rounded-lg border shadow-2xs" 
+              style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-primary)' }}
+            >
+              <button
+                onClick={() => onSelectTheme('day')}
+                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                style={theme === 'day' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
+                title="Day Mode (Warm Parchment)"
+                aria-label="Day Mode"
+              >
+                <Sun className="w-3.5 h-3.5" />
+              </button>
+              <button
+                onClick={() => onSelectTheme('night')}
+                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                style={theme === 'night' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
+                title="Night Mode (Dark Obsidian)"
+                aria-label="Night Mode"
+              >
+                <Moon className="w-3.5 h-3.5" />
+              </button>
+              <button
+                onClick={() => onSelectTheme('astro-red')}
+                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                style={theme === 'astro-red' ? { backgroundColor: '#2d0606', color: '#ef4444' } : {}}
+                title="Astro Red (Theater Night Vision)"
+                aria-label="Astro Red Mode"
+              >
+                <Eye className="w-3.5 h-3.5" />
+              </button>
+            </div>
+
+            <button
+              onClick={onOpenAbout}
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center"
+              style={{
+                backgroundColor: 'var(--bg-primary)',
+                borderColor: 'var(--border-color)',
+                color: 'var(--text-secondary)'
+              }}
+              title="About Libretto & Shortcuts"
+              aria-label="About Libretto"
+            >
+              <Info className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+      ) : isFullscreen ? (
         /* Immersive Fullscreen Reading Bar (Single Row, Streamlined, No Clutter) */
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 min-h-[36px]">
+        <div className="relative max-w-7xl mx-auto flex items-center justify-between gap-1.5 sm:gap-2 min-h-[36px]">
           {/* Left: Branding & Current Opera / Scene */}
-          <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
+          <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0 flex-1">
             <button
               onClick={onNavigateToCatalog}
               className="flex items-center gap-2 text-left cursor-pointer hover:opacity-85 transition-opacity shrink-0"
-              title="Return to Opera Library Catalog"
-              aria-label="Libretto Library Catalog"
+              title="Back to Opera Library"
+              aria-label="Back to Opera Library"
             >
               <div 
                 className="w-7 h-7 rounded-lg flex items-center justify-center shrink-0 border shadow-xs"
@@ -516,47 +631,39 @@ export const Navbar: React.FC<NavbarProps> = ({
                   color: 'var(--accent)'
                 }}
               >
-                <span className="font-display font-bold text-sm leading-none">L</span>
+                <Library className="w-3.5 h-3.5 sm:hidden [@media(max-height:500px)]:block" />
+                <span className="font-display font-bold text-sm leading-none hidden sm:inline [@media(max-height:500px)]:hidden">L</span>
               </div>
-              <span className="font-display font-bold tracking-widest text-sm hidden sm:inline" style={{ color: 'var(--accent)' }}>
+              <span className="font-display font-bold tracking-widest text-sm hidden sm:inline [@media(max-height:500px)]:hidden" style={{ color: 'var(--accent)' }}>
                 LIBRETTO
               </span>
             </button>
 
             {/* Clickable Opera Selector Dropdown in Fullscreen */}
-            <div ref={isFullscreen ? operaDropdownRef : undefined} className="relative min-w-0 max-w-[200px] sm:max-w-xs md:max-w-sm">
+            <div ref={isFullscreen ? operaDropdownRef : undefined} className="sm:relative min-w-0 flex-1 max-w-[200px] sm:max-w-xs md:max-w-sm">
               <button
                 type="button"
                 onClick={() => {
                   setIsOperaDropdownOpen(!isOperaDropdownOpen);
                   setOperaFilterQuery('');
                 }}
-                className="flex items-center gap-1.5 font-serif text-xs sm:text-sm py-1 pl-2.5 pr-2 rounded-lg border cursor-pointer focus:outline-none transition-all truncate font-medium shadow-2xs select-none hover:opacity-95 active:scale-98"
+                className="max-w-full flex items-center gap-1.5 font-serif text-xs sm:text-sm py-1 pl-2.5 pr-2 rounded-lg border cursor-pointer focus:outline-none transition-all truncate font-medium shadow-2xs select-none hover:opacity-95 active:scale-98"
                 style={{
                   backgroundColor: 'var(--bg-primary)',
                   borderColor: isOperaDropdownOpen ? 'var(--border-active)' : 'var(--border-color)',
                   color: 'var(--text-primary)',
                 }}
-                title={currentView === 'catalog' ? 'Opera Library (21 Operas)' : `${currentSummary?.composer}: ${currentTitle} (Click to switch opera)`}
+                title={`${currentSummary?.composer}: ${currentTitle} (Click to switch opera)`}
                 aria-haspopup="listbox"
                 aria-expanded={isOperaDropdownOpen}
               >
                 <div className="flex items-center gap-1.5 truncate min-w-0">
-                  {currentView === 'catalog' ? (
-                    <span className="truncate flex items-center gap-1 font-semibold" style={{ color: 'var(--accent)' }}>
-                      <span>✦</span>
-                      <span>Browse Library</span>
-                    </span>
-                  ) : (
-                    <>
-                      <span style={{ color: 'var(--accent)' }} className="font-bold shrink-0">
-                        {currentComposerLast}:
-                      </span>
-                      <span className="truncate">
-                        {currentTitle}
-                      </span>
-                    </>
-                  )}
+                  <span style={{ color: 'var(--accent)' }} className="font-bold shrink-0">
+                    {currentComposerLast}:
+                  </span>
+                  <span className="truncate">
+                    {currentTitle}
+                  </span>
                 </div>
                 <ChevronDown className={`w-3.5 h-3.5 shrink-0 opacity-50 transition-transform duration-200 ${isOperaDropdownOpen ? 'rotate-180' : ''}`} />
               </button>
@@ -566,11 +673,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Right: Essential Reading Controls */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             {currentOpera && (
               <button
                 onClick={onOpenToc}
-                className="flex items-center gap-1.5 text-xs py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 min-h-[32px] cursor-pointer"
+                className="hidden sm:flex items-center gap-1.5 text-xs py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 min-h-[32px] cursor-pointer"
                 style={{
                   backgroundColor: 'var(--bg-primary)',
                   borderColor: 'var(--border-color)',
@@ -579,7 +686,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 title="View Synopsis and Characters"
               >
                 <BookOpen className="w-3.5 h-3.5" style={{ color: 'var(--accent)' }} />
-                <span className="font-medium hidden sm:inline">Cast</span>
+                <span className="font-medium">Cast</span>
               </button>
             )}
 
@@ -608,7 +715,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             {/* Quick Theme Toggle */}
             <div 
-              className="flex items-center p-0.5 gap-0.5 rounded-lg border shadow-2xs" 
+              className="hidden sm:flex items-center p-0.5 gap-0.5 rounded-lg border shadow-2xs" 
               style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-primary)' }}
             >
               <button
@@ -660,7 +767,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Audio Voice Settings Button */}
             <button
               onClick={onOpenVoiceSettings}
-              className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 text-xs rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-h-[32px]"
+              className="hidden md:flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 text-xs rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-h-[32px]"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -669,8 +776,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               title="Pronunciation Voice Settings"
               aria-label="Audio & Voice Settings"
             >
-              <Volume2 className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
-              <span className="hidden md:inline font-serif font-medium max-w-[85px] truncate">
+              <AudioLines className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
+              <span className="font-serif font-medium max-w-[85px] truncate">
                 {activeVoiceName || 'Voice'}
               </span>
             </button>
@@ -693,17 +800,17 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
       ) : (
-        /* Normal Mode Layout (Rows 1 & 2) */
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2 lg:gap-3">
+        /* Normal Mode Layout (Rows 1 & 2, collapses to single compact row on short landscape) */
+        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2 lg:gap-3 [@media(max-height:500px)]:flex-row [@media(max-height:500px)]:items-center [@media(max-height:500px)]:justify-between [@media(max-height:500px)]:gap-1.5">
         
         {/* Row 1 on Mobile & Tablet Portrait / Left Section on Desktop: Branding, Opera Selector, Synopsis, and Mobile Search */}
-        <div className="flex items-center justify-between lg:justify-start gap-2 min-w-0 flex-1 lg:flex-initial">
-          <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1 lg:flex-initial">
+        <div className="relative flex items-center justify-between lg:justify-start gap-2 [@media(max-height:500px)]:gap-1.5 min-w-0 flex-1 lg:flex-initial">
+          <div className="flex items-center gap-2 sm:gap-2.5 [@media(max-height:500px)]:gap-1.5 min-w-0 flex-1 lg:flex-initial">
             <button
               onClick={onNavigateToCatalog}
               className="flex items-center gap-2 sm:gap-2.5 text-left cursor-pointer hover:opacity-85 transition-opacity select-none group shrink-0"
-              title="Return to Opera Library Catalog"
-              aria-label="Libretto Library Catalog"
+              title="Back to Opera Library"
+              aria-label="Back to Opera Library"
             >
               <div 
                 className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg flex items-center justify-center shrink-0 border shadow-xs group-hover:scale-105 transition-transform"
@@ -713,9 +820,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                   color: 'var(--accent)'
                 }}
               >
-                <span className="font-display font-bold text-sm sm:text-base leading-none">L</span>
+                <Library className="w-4 h-4 sm:hidden [@media(max-height:500px)]:block" />
+                <span className="font-display font-bold text-sm sm:text-base leading-none hidden sm:inline [@media(max-height:500px)]:hidden">L</span>
               </div>
-              <div className="hidden sm:block shrink-0">
+              <div className="hidden sm:block [@media(max-height:500px)]:hidden shrink-0">
                 <span className="font-display font-bold tracking-widest text-sm sm:text-base block leading-tight whitespace-nowrap" style={{ color: 'var(--accent)' }}>
                   LIBRETTO
                 </span>
@@ -728,11 +836,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Catalog Button */}
             <button
               onClick={onNavigateToCatalog}
-              className={`hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all shrink-0 cursor-pointer shadow-xs ${currentView === 'catalog' ? 'font-bold' : 'opacity-80 hover:opacity-100'}`}
+              className="hidden sm:flex [@media(max-height:500px)]:hidden items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all shrink-0 cursor-pointer shadow-xs opacity-80 hover:opacity-100"
               style={{
-                backgroundColor: currentView === 'catalog' ? 'var(--bg-tertiary)' : 'var(--bg-primary)',
-                borderColor: currentView === 'catalog' ? 'var(--border-active)' : 'var(--border-color)',
-                color: currentView === 'catalog' ? 'var(--accent)' : 'var(--text-primary)'
+                backgroundColor: 'var(--bg-primary)',
+                borderColor: 'var(--border-color)',
+                color: 'var(--text-primary)'
               }}
               title="Browse complete catalog of 21 operas"
             >
@@ -741,7 +849,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
 
             {/* Themed Opera Dropdown (Fine book-binding style) */}
-            <div ref={!isFullscreen ? operaDropdownRef : undefined} className="relative flex-1 min-w-0 max-w-full sm:max-w-md lg:max-w-[210px] xl:max-w-xs 2xl:max-w-md">
+            <div ref={!isFullscreen ? operaDropdownRef : undefined} className="sm:relative flex-1 min-w-0 max-w-full sm:max-w-md lg:max-w-[210px] xl:max-w-xs 2xl:max-w-md">
               <button
                 type="button"
                 onClick={() => {
@@ -754,33 +862,24 @@ export const Navbar: React.FC<NavbarProps> = ({
                   borderColor: isOperaDropdownOpen ? 'var(--border-active)' : 'var(--border-color)',
                   color: 'var(--text-primary)',
                 }}
-                title={currentView === 'catalog' ? 'Opera Library (21 Operas)' : `${currentSummary?.composer}: ${currentTitle}`}
+                title={`${currentSummary?.composer}: ${currentTitle}`}
                 aria-haspopup="listbox"
                 aria-expanded={isOperaDropdownOpen}
               >
                 <div className="flex items-center gap-1.5 truncate min-w-0 flex-1">
-                  {currentView === 'catalog' ? (
-                    <span className="truncate flex items-center gap-1 font-semibold" style={{ color: 'var(--accent)' }}>
-                      <span>✦</span>
-                      <span>Browse Library (21 Operas)</span>
+                  <span style={{ color: 'var(--accent)' }} className="font-bold shrink-0">
+                    {currentComposerLast}:
+                  </span>
+                  <span className="truncate">
+                    {currentTitle}
+                  </span>
+                  {currentSummary?.languageLabel && (
+                    <span 
+                      className="text-[10px] px-1.5 py-0.2 rounded border opacity-65 shrink-0 hidden md:inline lg:hidden xl:inline [@media(max-height:500px)]:hidden font-sans"
+                      style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-tertiary)' }}
+                    >
+                      {currentSummary.languageLabel}
                     </span>
-                  ) : (
-                    <>
-                      <span style={{ color: 'var(--accent)' }} className="font-bold shrink-0">
-                        {currentComposerLast}:
-                      </span>
-                      <span className="truncate">
-                        {currentTitle}
-                      </span>
-                      {currentSummary?.languageLabel && (
-                        <span 
-                          className="text-[10px] px-1.5 py-0.2 rounded border opacity-65 shrink-0 hidden md:inline font-sans"
-                          style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-tertiary)' }}
-                        >
-                          {currentSummary.languageLabel}
-                        </span>
-                      )}
-                    </>
                   )}
                 </div>
                 <ChevronDown className={`w-3.5 h-3.5 shrink-0 opacity-50 transition-transform duration-200 ${isOperaDropdownOpen ? 'rotate-180' : ''}`} />
@@ -821,8 +920,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               title="View Synopsis and Characters"
             >
               <BookOpen className="w-3.5 h-3.5" style={{ color: 'var(--accent)' }} />
-              <span className="font-medium hidden sm:inline lg:hidden xl:inline">Synopsis & Cast</span>
-              <span className="font-medium hidden min-[360px]:inline sm:hidden lg:inline xl:hidden">Cast</span>
+              <span className="font-medium hidden sm:inline lg:hidden xl:inline [@media(max-height:500px)]:hidden">Synopsis & Cast</span>
+              <span className="font-medium hidden min-[360px]:inline sm:hidden lg:inline xl:hidden [@media(max-height:500px)]:hidden">Cast</span>
             </button>
           </div>
         </div>
@@ -832,7 +931,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 opacity-50" />
           <input
             type="text"
-            placeholder="Search 21 operas, composers, arias, lines..."
+            placeholder="Search operas, arias, lines..."
             value={searchQuery}
             onFocus={() => setIsSearchFocused(true)}
             onChange={(e) => {
@@ -865,7 +964,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Omni-Search Results Popover */}
           {isSearchFocused && searchQuery.trim().length >= 2 && (
             <div 
-              className="absolute top-full left-0 right-0 mt-2 max-h-[min(70dvh,26rem)] overflow-y-auto rounded-xl shadow-2xl border z-50 p-2 space-y-2.5 text-xs backdrop-blur-md"
+              className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[min(calc(100vw-2rem),26rem)] xl:w-[28rem] max-h-[min(70dvh,26rem)] overflow-y-auto rounded-xl shadow-2xl border z-50 p-2 space-y-2.5 text-xs backdrop-blur-md"
               style={{
                 backgroundColor: 'var(--bg-secondary)',
                 borderColor: 'var(--border-color)',
@@ -996,7 +1095,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Row 2 on Mobile & Tablet Portrait / Right Controls on Desktop: Reading Palette & Utilities */}
-        <div className="flex items-center justify-between lg:justify-end gap-2 pt-1.5 lg:pt-0 border-t lg:border-t-0 border-[var(--border-color)]/30 lg:border-transparent shrink-0">
+        <div className="flex items-center justify-between lg:justify-end gap-2 [@media(max-height:500px)]:gap-1.5 pt-1.5 lg:pt-0 [@media(max-height:500px)]:pt-0 border-t lg:border-t-0 [@media(max-height:500px)]:border-t-0 border-[var(--border-color)]/30 lg:border-transparent shrink-0">
           
           {/* Reading Controls Palette: Font Size & Theme */}
           <div 
@@ -1085,9 +1184,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 color: 'var(--text-secondary)'
               }}
               title="Pronunciation Voice Settings"
+              aria-label="Pronunciation Voice Settings"
             >
-              <Volume2 className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
-              <span className="hidden sm:inline lg:hidden xl:inline font-serif font-medium max-w-[85px] truncate">
+              <AudioLines className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
+              <span className="hidden sm:inline lg:hidden xl:inline [@media(max-height:500px)]:hidden font-serif font-medium max-w-[85px] truncate">
                 {activeVoiceName || 'Voice'}
               </span>
             </button>
@@ -1131,6 +1231,9 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div 
           className="fixed inset-0 z-50 flex items-start sm:items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fadeIn overflow-y-auto"
           onClick={() => setIsMobileSearchOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Search operas and lines"
         >
           <div 
             className="w-full max-w-lg max-h-[min(88dvh,calc(100dvh-2rem))] rounded-2xl border shadow-2xl flex flex-col overflow-hidden my-auto"
@@ -1154,7 +1257,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   placeholder="Search 21 operas, composers, arias, lines..."
                   value={searchQuery}
                   onChange={(e) => onSearchChange(e.target.value)}
-                  className="w-full text-xs sm:text-sm py-2 pl-9 pr-8 rounded-lg border focus:outline-none transition-colors"
+                  className="w-full text-base sm:text-sm py-2 pl-9 pr-8 rounded-lg border focus:outline-none transition-colors"
                   style={{
                     backgroundColor: 'var(--bg-primary)',
                     borderColor: 'var(--border-color)',

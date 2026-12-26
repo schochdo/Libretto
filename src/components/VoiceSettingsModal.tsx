@@ -8,9 +8,14 @@ import {
   getBestVoiceForLanguage,
   getVoiceQualityScore,
   getBaseVoiceName,
+  getSpeechRate,
+  setSpeechRate as persistSpeechRate,
+  getMuted,
+  setMuted,
+  onMuteChanged,
   isIOS
 } from '../utils/speech';
-import { X, Volume2, Play, Check, Sliders, HelpCircle } from 'lucide-react';
+import { X, Volume2, VolumeX, Play, Check, Sliders, HelpCircle } from 'lucide-react';
 
 interface VoiceSettingsModalProps {
   isOpen: boolean;
@@ -38,9 +43,21 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
 }) => {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoiceURI, setSelectedVoice] = useState<string>('');
-  const [speechRate, setSpeechRate] = useState<number>(0.85);
+  const [speechRate, setSpeechRate] = useState<number>(() => getSpeechRate());
   const [hdOnly, setHdOnly] = useState<boolean>(true);
+  const [isMuted, setIsMuted] = useState<boolean>(() => getMuted());
   const isDeviceIOS = isIOS();
+
+  useEffect(() => {
+    if (isOpen) {
+      setSpeechRate(getSpeechRate());
+      setIsMuted(getMuted());
+    }
+  }, [isOpen]);
+
+  useEffect(() => {
+    return onMuteChanged(setIsMuted);
+  }, []);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -122,6 +139,9 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
     <div 
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fadeIn overflow-y-auto"
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Audio and Voice Settings"
     >
       <div 
         className="w-full max-w-lg max-h-[min(90dvh,calc(100dvh-2rem))] rounded-2xl border shadow-2xl flex flex-col overflow-hidden my-auto"
@@ -162,6 +182,34 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
         {/* Content */}
         <div className="p-4 sm:p-6 space-y-5 overflow-y-auto flex-1 min-h-0 overscroll-contain">
           
+          {isMuted && (
+            <div
+              className="px-3.5 py-2.5 rounded-xl border flex items-center justify-between gap-3 text-xs sm:text-sm"
+              style={{
+                backgroundColor: 'var(--bg-active)',
+                borderColor: 'var(--border-active)',
+                color: 'var(--text-primary)'
+              }}
+            >
+              <div className="flex items-center gap-2 min-w-0">
+                <VolumeX className="w-4 h-4 shrink-0" style={{ color: 'var(--accent)' }} />
+                <span className="font-medium truncate">Audio is currently muted</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setMuted(false)}
+                className="px-3 py-1 rounded-lg border text-xs font-semibold shrink-0 hover:opacity-85 active:scale-95 transition-all cursor-pointer"
+                style={{
+                  backgroundColor: 'var(--bg-primary)',
+                  borderColor: 'var(--border-active)',
+                  color: 'var(--accent)'
+                }}
+              >
+                Unmute
+              </button>
+            </div>
+          )}
+
           {/* Speed slider */}
           <div className="p-3.5 rounded-xl border" style={{ backgroundColor: 'var(--bg-primary)', borderColor: 'var(--border-color)' }}>
             <div className="flex items-center justify-between mb-2">
@@ -179,8 +227,13 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
               max="1.15" 
               step="0.05"
               value={speechRate}
-              onChange={(e) => setSpeechRate(parseFloat(e.target.value))}
-              className="w-full accent-amber-600 cursor-pointer"
+              onChange={(e) => {
+                const next = parseFloat(e.target.value);
+                setSpeechRate(next);
+                persistSpeechRate(next);
+              }}
+              className="w-full cursor-pointer"
+              style={{ accentColor: 'var(--accent)' }}
             />
           </div>
 
@@ -204,7 +257,8 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
                           type="checkbox"
                           checked={hdOnly}
                           onChange={(e) => setHdOnly(e.target.checked)}
-                          className="rounded accent-amber-600 cursor-pointer"
+                          className="rounded cursor-pointer"
+                          style={{ accentColor: 'var(--accent)' }}
                         />
                         <span className="opacity-90 font-medium">Enhanced / Premium Only</span>
                       </label>
@@ -239,9 +293,10 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
                             }}
                           >
                             <div className="flex items-center gap-2 overflow-hidden pr-2">
-                              <div className={`w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
-                                isSelected ? 'bg-amber-600 border-amber-600 text-white' : 'border-gray-500'
-                              }`}>
+                              <div
+                                className="w-4 h-4 rounded-full border flex items-center justify-center shrink-0"
+                                style={isSelected ? { backgroundColor: 'var(--accent)', borderColor: 'var(--accent)', color: 'var(--bg-primary)' } : { borderColor: 'var(--text-muted)' }}
+                              >
                                 {isSelected && <Check className="w-2.5 h-2.5" />}
                               </div>
                               <div className="truncate flex items-center gap-1.5 flex-wrap">

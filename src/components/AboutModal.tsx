@@ -13,6 +13,9 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose }) => {
     <div 
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fadeIn overflow-y-auto"
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="About Libretto"
     >
       <div 
         className="w-full max-w-lg max-h-[min(90dvh,calc(100dvh-2rem))] rounded-2xl border shadow-2xl flex flex-col overflow-hidden my-auto"
@@ -56,7 +59,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose }) => {
           </div>
 
           {/* Astronomy Red Vision Mode Callout */}
-          <div className="p-4 rounded-xl border" style={{ backgroundColor: '#1a0303', borderColor: '#450a0a', color: '#fca5a5' }}>
+          <div className="p-4 rounded-xl border selection:bg-red-500/35 selection:text-red-200 [&_*]:selection:bg-red-500/35 [&_*]:selection:text-red-200" style={{ backgroundColor: '#1a0303', borderColor: '#450a0a', color: '#fca5a5' }}>
             <h5 className="font-bold text-xs uppercase tracking-wide flex items-center gap-1.5 mb-1.5 text-red-400">
               <Eye className="w-4 h-4 text-red-500" /> Astronomy / Red Theater Mode
             </h5>

@@ -85,13 +85,6 @@ export const App: React.FC = () => {
   }, []);
 
   const handleSelectTheme = (newTheme: ThemeMode) => {
-    const manual = localStorage.getItem('libretto_theme_manual');
-    if (manual === newTheme) {
-      // Clicking the currently active manual theme toggles back to system preference
-      localStorage.removeItem('libretto_theme_manual');
-      setTheme(getSystemTheme());
-      return;
-    }
     setTheme(newTheme);
     localStorage.setItem('libretto_theme_manual', newTheme);
   };
@@ -149,6 +142,50 @@ export const App: React.FC = () => {
   const [isVoiceSettingsOpen, setIsVoiceSettingsOpen] = useState<boolean>(false);
   const [isScenePickerOpen, setIsScenePickerOpen] = useState<boolean>(false);
   const [voiceVersion, setVoiceVersion] = useState<number>(0);
+
+  // Mobile bottom-sheet swipe-to-dismiss state
+  const [drawerDragY, setDrawerDragY] = useState<number>(0);
+  const [isDraggingDrawer, setIsDraggingDrawer] = useState<boolean>(false);
+  const dragStartYRef = useRef<number | null>(null);
+  const dragStartTimeRef = useRef<number>(0);
+
+  const closeInspector = useCallback(() => {
+    setDrawerDragY(0);
+    setIsDraggingDrawer(false);
+    dragStartYRef.current = null;
+    setActiveLine(null);
+    setActiveLineId(null);
+    setSelectedToken(null);
+  }, []);
+
+  const handleDrawerTouchStart = useCallback((e: React.TouchEvent) => {
+    // Only enable swipe-to-dismiss on bottom-sheet layout (< lg / 1024px)
+    if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
+    if (e.touches.length !== 1) return;
+    dragStartYRef.current = e.touches[0].clientY;
+    dragStartTimeRef.current = Date.now();
+    setIsDraggingDrawer(true);
+  }, []);
+
+  const handleDrawerTouchMove = useCallback((e: React.TouchEvent) => {
+    if (dragStartYRef.current === null || e.touches.length !== 1) return;
+    const delta = e.touches[0].clientY - dragStartYRef.current;
+    setDrawerDragY(delta > 0 ? delta : 0);
+  }, []);
+
+  const handleDrawerTouchEnd = useCallback(() => {
+    if (dragStartYRef.current === null) return;
+    const elapsed = Math.max(1, Date.now() - dragStartTimeRef.current);
+    const velocity = drawerDragY / elapsed;
+    const shouldClose = drawerDragY >= 80 || (drawerDragY >= 25 && velocity > 0.5);
+    dragStartYRef.current = null;
+    setIsDraggingDrawer(false);
+    if (shouldClose) {
+      closeInspector();
+    } else {
+      setDrawerDragY(0);
+    }
+  }, [drawerDragY, closeInspector]);
 
   const currentAct = currentOpera ? (currentOpera.acts[currentActIndex] || currentOpera.acts[0]) : null;
   const currentScene = currentAct ? (currentAct.scenes[currentSceneIndex] || currentAct.scenes[0]) : null;
@@ -213,8 +250,29 @@ export const App: React.FC = () => {
   // Keyboard navigation (Space, ArrowDown, ArrowUp)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      // Don't trigger navigation if typing inside search input
-      if (document.activeElement?.tagName === 'INPUT') return;
+      const activeEl = document.activeElement as HTMLElement | null;
+      const tag = activeEl?.tagName;
+      const isTypingOrInteractive =
+        tag === 'INPUT' ||
+        tag === 'TEXTAREA' ||
+        tag === 'SELECT' ||
+        tag === 'BUTTON' ||
+        Boolean(activeEl?.isContentEditable);
+
+      if (e.key === 'Escape') {
+        setIsTocOpen(false);
+        setIsAboutOpen(false);
+        setIsVoiceSettingsOpen(false);
+        setIsScenePickerOpen(false);
+        setActiveLine(null);
+        setActiveLineId(null);
+        setSelectedToken(null);
+        return;
+      }
+
+      // Only intercept line-stepping shortcuts while actively reading with no modal open
+      const anyModalOpen = isTocOpen || isAboutOpen || isVoiceSettingsOpen || isScenePickerOpen;
+      if (currentView !== 'reader' || anyModalOpen || isTypingOrInteractive) return;
 
       if (e.key === 'ArrowDown' || e.code === 'Space') {
         e.preventDefault();
@@ -234,20 +292,12 @@ export const App: React.FC = () => {
           const prev = flatLines[currentIndex - 1];
           handleSelectLine(prev.line, prev.cue);
         }
-      } else if (e.key === 'Escape') {
-        setIsTocOpen(false);
-        setIsAboutOpen(false);
-        setIsVoiceSettingsOpen(false);
-        setIsScenePickerOpen(false);
-        setActiveLine(null);
-        setActiveLineId(null);
-        setSelectedToken(null);
       }
     };
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [flatLines, activeLineId, handleSelectLine]);
+  }, [flatLines, activeLineId, handleSelectLine, currentView, isTocOpen, isAboutOpen, isVoiceSettingsOpen, isScenePickerOpen]);
 
   // Browser Back/Forward history navigation listener
   useEffect(() => {
@@ -339,6 +389,14 @@ export const App: React.FC = () => {
   // Navigate directly to line from global search
   const handleNavigateToLine = useCallback((actIndex: number, sceneIndex: number, lineId: string) => {
     if (!currentOpera) return;
+    if (currentView !== 'reader') {
+      setCurrentView('reader');
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set('opera', currentOpera.id);
+        window.history.pushState({ opera: currentOpera.id }, '', url.toString());
+      } catch (_) {}
+    }
     setCurrentActIndex(actIndex);
     setCurrentSceneIndex(sceneIndex);
     setActiveLineId(lineId);
@@ -365,7 +423,7 @@ export const App: React.FC = () => {
         el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     }, 150);
-  }, [currentOpera]);
+  }, [currentOpera, currentView]);
 
   // Active scene displayed in reader
   const displayedScene = currentScene;
@@ -403,11 +461,11 @@ export const App: React.FC = () => {
       ) : (
         <div className="flex-1 flex overflow-hidden min-h-0">
         {/* Main Reader Column */}
-        <section className="flex-1 flex flex-col overflow-hidden min-w-0 min-h-0">
+        <section className="@container flex-1 flex flex-col overflow-hidden min-w-0 min-h-0">
           {/* Pinned Top Scene Navigation Bar - cleanly positioned above the scroll container */}
           {displayedScene && currentOpera && (
             <div 
-              className="py-2 sm:py-2.5 border-b shadow-xs flex items-center justify-between gap-1.5 sm:gap-3 shrink-0 transition-colors"
+              className="py-2 sm:py-2.5 [@media(max-height:500px)]:py-1 border-b shadow-xs flex items-center justify-between gap-1.5 @[540px]:gap-3 shrink-0 transition-colors"
               style={{ 
                 backgroundColor: 'var(--bg-secondary)', 
                 borderColor: 'var(--border-color)',
@@ -418,7 +476,7 @@ export const App: React.FC = () => {
               <button
                 onClick={handlePrevScene}
                 disabled={!hasPrevScene}
-                className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80 active:scale-95 shrink-0"
+                className="flex items-center gap-1 @[540px]:gap-1.5 px-2 @[540px]:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80 active:scale-95 shrink-0 cursor-pointer"
                 style={{ 
                   backgroundColor: 'var(--bg-primary)',
                   borderColor: 'var(--border-color)',
@@ -426,16 +484,16 @@ export const App: React.FC = () => {
                 }}
                 title="Go to previous scene"
               >
-                <ChevronLeft className="w-4 h-4" />
-                <span className="hidden sm:inline">Previous Scene</span>
-                <span className="sm:hidden">Prev</span>
+                <ChevronLeft className="w-4 h-4 shrink-0" />
+                <span className="hidden @[540px]:inline">Previous Scene</span>
+                <span className="@[540px]:hidden">Prev</span>
               </button>
 
               {/* Center Scene/Act Interactive Dropdown Button */}
               <div className="relative flex-1 min-w-0 flex justify-center">
                 <button
                   onClick={() => setIsScenePickerOpen(!isScenePickerOpen)}
-                  className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-semibold transition-all hover:opacity-90 active:scale-98 max-w-[260px] sm:max-w-md md:max-w-lg lg:max-w-xl truncate cursor-pointer shadow-2xs"
+                  className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-semibold transition-all hover:opacity-90 active:scale-98 max-w-full @[680px]:max-w-xl truncate cursor-pointer shadow-2xs"
                   style={{ 
                     backgroundColor: 'var(--bg-primary)',
                     borderColor: isScenePickerOpen ? 'var(--border-active)' : 'var(--border-color)',
@@ -447,7 +505,7 @@ export const App: React.FC = () => {
                   <span className="opacity-40 shrink-0">•</span>
                   <span className="truncate">Scene {displayedScene.sceneNumber}: {displayedScene.title}</span>
                   {displayedScene.titleTranslation && (
-                    <span className="hidden lg:inline opacity-70 italic truncate">
+                    <span className="hidden @[680px]:inline opacity-70 italic truncate">
                       — "{displayedScene.titleTranslation}"
                     </span>
                   )}
@@ -459,6 +517,9 @@ export const App: React.FC = () => {
                   <div 
                     className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm animate-fadeIn overflow-y-auto"
                     onClick={() => setIsScenePickerOpen(false)}
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Jump to Act and Scene"
                   >
                     <div 
                       className="w-full max-w-lg max-h-[min(85dvh,calc(100dvh-2rem))] rounded-2xl border shadow-2xl flex flex-col overflow-hidden my-auto"
@@ -567,7 +628,7 @@ export const App: React.FC = () => {
               <button
                 onClick={handleNextScene}
                 disabled={!hasNextScene}
-                className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80 active:scale-95 shrink-0"
+                className="flex items-center gap-1 @[540px]:gap-1.5 px-2 @[540px]:px-3 py-1.5 rounded-lg border text-xs sm:text-sm font-medium transition-all disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-80 active:scale-95 shrink-0 cursor-pointer"
                 style={{ 
                   backgroundColor: 'var(--bg-primary)',
                   borderColor: 'var(--border-color)',
@@ -575,9 +636,9 @@ export const App: React.FC = () => {
                 }}
                 title="Go to next scene"
               >
-                <span className="hidden sm:inline">Next Scene</span>
-                <span className="sm:hidden">Next</span>
-                <ChevronRight className="w-4 h-4" />
+                <span className="hidden @[540px]:inline">Next Scene</span>
+                <span className="@[540px]:hidden">Next</span>
+                <ChevronRight className="w-4 h-4 shrink-0" />
               </button>
             </div>
           )}
@@ -624,33 +685,39 @@ export const App: React.FC = () => {
           </main>
         </section>
 
-        {/* Linguistic Deep Dive Inspector: Bottom Sheet on Mobile (< md), Side Panel on Desktop (>= md) */}
+        {/* Linguistic Deep Dive Inspector: Bottom Sheet on Mobile & Tablet Portrait (< lg), Side Panel on Tablet Landscape & Desktop (>= lg) */}
         {activeLine && currentOpera && (
           <>
-            {/* Mobile Backdrop Overlay (< md) */}
+            {/* Bottom Sheet Backdrop Overlay (< lg) */}
             <div 
-              className="md:hidden fixed inset-0 z-40 bg-black/60 backdrop-blur-xs transition-opacity animate-fadeIn"
-              onClick={() => {
-                setActiveLine(null);
-                setActiveLineId(null);
-                setSelectedToken(null);
-              }}
+              className="lg:hidden fixed inset-0 z-40 bg-black/60 backdrop-blur-xs transition-opacity animate-fadeIn"
+              style={
+                drawerDragY > 0
+                  ? { opacity: Math.max(0, 1 - drawerDragY / 300), transition: isDraggingDrawer ? 'none' : 'opacity 0.2s ease' }
+                  : undefined
+              }
+              onClick={closeInspector}
             />
 
             {/* Inspector Container */}
             <aside 
-              className="fixed inset-x-0 bottom-0 max-h-[85dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t animate-slideUp md:animate-none md:relative md:inset-auto md:max-h-none md:rounded-none md:border-t-0 md:border-l md:w-[26rem] lg:w-[30rem] xl:w-[34rem] md:shrink-0 md:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))]" 
-              style={{ backgroundColor: 'var(--bg-secondary)', borderColor: 'var(--border-color)' }}
+              className={`fixed inset-x-0 bottom-0 max-h-[82dvh] [@media(max-height:500px)]:max-h-[88dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t lg:animate-none lg:relative lg:inset-auto lg:max-h-none lg:rounded-none lg:border-t-0 lg:border-l lg:w-[24rem] xl:w-[28rem] 2xl:w-[32rem] lg:shrink-0 lg:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))] ${drawerDragY === 0 && !isDraggingDrawer ? 'animate-slideUp' : ''}`}
+              style={{
+                backgroundColor: 'var(--bg-secondary)',
+                borderColor: 'var(--border-color)',
+                transform: drawerDragY > 0 ? `translateY(${drawerDragY}px)` : undefined,
+                transition: isDraggingDrawer ? 'none' : 'transform 0.22s cubic-bezier(0.16, 1, 0.3, 1)',
+              }}
             >
-              {/* Mobile Drawer Pull Bar Handle */}
+              {/* Bottom-Sheet Pull Bar Handle */}
               <div 
-                className="md:hidden flex justify-center pt-3 pb-1.5 cursor-pointer shrink-0"
-                onClick={() => {
-                  setActiveLine(null);
-                  setActiveLineId(null);
-                  setSelectedToken(null);
-                }}
-                aria-label="Tap to close inspector"
+                className="lg:hidden flex justify-center pt-3 pb-2 cursor-grab active:cursor-grabbing shrink-0 touch-none select-none"
+                onClick={closeInspector}
+                onTouchStart={handleDrawerTouchStart}
+                onTouchMove={handleDrawerTouchMove}
+                onTouchEnd={handleDrawerTouchEnd}
+                onTouchCancel={handleDrawerTouchEnd}
+                aria-label="Swipe down or tap to close inspector"
               >
                 <div 
                   className="w-12 h-1.5 rounded-full opacity-40 hover:opacity-70 transition-opacity"
@@ -664,14 +731,16 @@ export const App: React.FC = () => {
                 speaker={activeCue?.speaker || ''}
                 pieceTitle={activeCue?.pieceTitle}
                 language={currentOpera.language}
-                onClose={() => {
-                  setActiveLine(null);
-                  setActiveLineId(null);
-                  setSelectedToken(null);
-                }}
+                onClose={closeInspector}
                 selectedToken={selectedToken}
                 onSelectToken={setSelectedToken}
                 characters={currentOpera.characters}
+                dragHandlers={{
+                  onTouchStart: handleDrawerTouchStart,
+                  onTouchMove: handleDrawerTouchMove,
+                  onTouchEnd: handleDrawerTouchEnd,
+                  onTouchCancel: handleDrawerTouchEnd,
+                }}
               />
             </aside>
           </>

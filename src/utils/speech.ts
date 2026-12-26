@@ -398,6 +398,41 @@ export const getBestVoiceForLanguage = (language: SupportedLanguage, requestedGe
 };
 
 const MUTE_STORAGE_KEY = 'libretto_muted';
+const RATE_STORAGE_KEY = 'libretto_speech_rate';
+const DEFAULT_SPEECH_RATE = 0.85;
+const muteListeners: Set<(muted: boolean) => void> = new Set();
+
+export const onMuteChanged = (listener: (muted: boolean) => void): (() => void) => {
+  muteListeners.add(listener);
+  return () => {
+    muteListeners.delete(listener);
+  };
+};
+
+export const getSpeechRate = (): number => {
+  if (typeof window === 'undefined') return DEFAULT_SPEECH_RATE;
+  try {
+    const raw = localStorage.getItem(RATE_STORAGE_KEY);
+    if (!raw) return DEFAULT_SPEECH_RATE;
+    const parsed = parseFloat(raw);
+    if (Number.isFinite(parsed)) {
+      return Math.min(1.15, Math.max(0.65, parsed));
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return DEFAULT_SPEECH_RATE;
+};
+
+export const setSpeechRate = (rate: number): void => {
+  if (typeof window === 'undefined') return;
+  const clamped = Math.min(1.15, Math.max(0.65, Number.isFinite(rate) ? rate : DEFAULT_SPEECH_RATE));
+  try {
+    localStorage.setItem(RATE_STORAGE_KEY, clamped.toFixed(2));
+  } catch {
+    // ignore storage errors
+  }
+};
 
 export const getMuted = (): boolean => {
   if (typeof window === 'undefined') return false;
@@ -435,12 +470,13 @@ export const setMuted = (muted: boolean): void => {
   if (muted) {
     stopSpeech();
   }
+  muteListeners.forEach(fn => fn(muted));
 };
 
 export const speakText = (
   text: string, 
   language: SupportedLanguage, 
-  rate: number = 0.85,
+  rate: number = getSpeechRate(),
   explicitVoice?: SpeechSynthesisVoice,
   fallbackPhoneticText?: string,
   gender?: 'male' | 'female',

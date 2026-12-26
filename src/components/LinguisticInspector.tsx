@@ -1,7 +1,7 @@
 import React from 'react';
 import { Line, Token, SupportedLanguage, Character } from '../types/libretto';
 import { BookOpen, AlertCircle, X, Volume2, Square } from 'lucide-react';
-import { speakText, stopSpeech, getGenderForSpeaker } from '../utils/speech';
+import { speakText, stopSpeech, getGenderForSpeaker, getSpeechRate } from '../utils/speech';
 
 interface LinguisticInspectorProps {
   line: Line | null;
@@ -12,6 +12,7 @@ interface LinguisticInspectorProps {
   selectedToken: Token | null;
   onSelectToken: (token: Token) => void;
   characters?: Character[];
+  dragHandlers?: Pick<React.HTMLAttributes<HTMLDivElement>, 'onTouchStart' | 'onTouchMove' | 'onTouchEnd' | 'onTouchCancel'>;
 }
 
 export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
@@ -22,13 +23,15 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
   onClose,
   selectedToken,
   onSelectToken,
-  characters
+  characters,
+  dragHandlers
 }) => {
   if (!line) return null;
 
   const handleSpeak = (text: string, isFullLine: boolean = false) => {
     const gender = getGenderForSpeaker(speaker, characters);
-    speakText(text, language, isFullLine ? 0.85 : 1.0, undefined, isFullLine ? line.transliteration : undefined, gender);
+    const rate = getSpeechRate();
+    speakText(text, language, rate, undefined, isFullLine ? line.transliteration : undefined, gender);
   };
 
   return (
@@ -41,8 +44,9 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
     >
       {/* Drawer Header */}
       <div 
-        className="px-4 py-3 sm:py-3.5 border-b flex items-center justify-between gap-3 shrink-0"
+        className="px-4 py-3 sm:py-3.5 border-b flex items-center justify-between gap-3 shrink-0 touch-none lg:touch-auto"
         style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-secondary)' }}
+        {...dragHandlers}
       >
         <div className="flex items-center gap-2.5 min-w-0 flex-1">
           <BookOpen className="w-4 h-4 shrink-0" style={{ color: 'var(--accent)' }} />
@@ -142,7 +146,7 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
 
             <div className="flex flex-wrap gap-2">
               {line.tokens.map((tok, idx) => {
-                const isSelected = selectedToken?.word === tok.word;
+                const isSelected = selectedToken === tok;
 
                 return (
                   <button
@@ -150,9 +154,9 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
                     onClick={() => {
                       onSelectToken(tok);
                     }}
-                    className={`text-sm px-3 py-1.5 rounded-lg border text-left transition-all flex items-center gap-1.5 ${
+                    className={`text-sm px-3 py-1.5 rounded-lg border text-left transition-all flex items-center gap-1.5 cursor-pointer ${
                       isSelected 
-                        ? 'ring-2 font-semibold' 
+                        ? 'ring-2 ring-[var(--border-active)] font-semibold' 
                         : 'hover:opacity-85'
                     }`}
                     style={{

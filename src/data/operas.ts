@@ -420,7 +420,11 @@ export const OPERA_CATALOG: OperaSummary[] = [
 
 export const getOperaSummaryById = (id: string): OperaSummary => {
   const norm = id === 'magic-flute' ? 'die-zauberfloete' : id;
-  return OPERA_CATALOG.find(o => o.id === norm) || OPERA_CATALOG[0];
+  return (
+    OPERA_CATALOG.find(o => o.id === norm) ||
+    OPERA_CATALOG.find(o => o.id === 'die-zauberfloete') ||
+    OPERA_CATALOG[0]
+  );
 };
 
 const OPERA_LOADERS: Record<string, () => Promise<{ default: Opera }>> = {

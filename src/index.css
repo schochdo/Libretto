@@ -27,6 +27,7 @@
   --border-color: #e5dfd3;
   --border-active: #d97706;
   --accent: #b45309;
+  --accent-rgb: 180, 83, 9;
   --accent-soft: rgba(180, 83, 9, 0.12);
   --speaker-badge: #e8e0d1;
   --speaker-text: #44403c;
@@ -50,6 +51,7 @@
   --border-color: #262930;
   --border-active: #d97706;
   --accent: #f59e0b;
+  --accent-rgb: 245, 158, 11;
   --accent-soft: rgba(245, 158, 11, 0.18);
   --speaker-badge: #1f232b;
   --speaker-text: #fbbf24;
@@ -73,6 +75,7 @@
   --border-color: #3f0909;
   --border-active: #dc2626;
   --accent: #ef4444;
+  --accent-rgb: 239, 68, 68;
   --accent-soft: rgba(239, 68, 68, 0.22);
   --speaker-badge: #1c0505;
   --speaker-text: #fca5a5;
@@ -135,6 +138,15 @@ textarea,
 button {
   font-family: inherit;
   color-scheme: inherit;
+}
+
+/* Prevent iOS Safari auto-zoom on input focus (< 16px triggers zoom on touch devices) */
+@media (hover: none) and (pointer: coarse), (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
 }
 
 select {

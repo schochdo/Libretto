@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Volume2, Square, BookOpen, Layers, AlignLeft } from 'lucide-react';
 import { SupportedLanguage, SettingSegment } from '../types/libretto';
-import { speakText, stopSpeech } from '../utils/speech';
+import { speakText, stopSpeech, getSpeechRate } from '../utils/speech';
 
 interface SceneSettingCardProps {
   originalDescription?: string;
@@ -196,6 +196,7 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
 }) => {
   const [viewMode, setViewMode] = useState<'aligned' | 'paragraph'>('aligned');
   const [hoveredSegmentId, setHoveredSegmentId] = useState<string | null>(null);
+  const [selectedSegmentId, setSelectedSegmentId] = useState<string | null>(null);
   const [activeAudioId, setActiveAudioId] = useState<string | null>(null);
   const activeAudioIdRef = useRef<string | null>(null);
   activeAudioIdRef.current = activeAudioId;
@@ -221,7 +222,7 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
       return;
     }
     setActiveAudioId(id);
-    const started = speakText(text, language, 0.85, undefined, undefined, undefined, () => {
+    const started = speakText(text, language, getSpeechRate(), undefined, undefined, undefined, () => {
       setActiveAudioId(current => (current === id ? null : current));
     });
     if (!started) {
@@ -276,23 +277,23 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
             )}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 text-sm sm:text-base leading-relaxed">
+          <div className="grid grid-cols-1 @[540px]:grid-cols-2 gap-4 @[540px]:gap-6 text-sm sm:text-base leading-relaxed">
             {actOriginalSetting && (
-              <div>
+              <div className="min-w-0">
                 <span className="text-xs font-semibold uppercase tracking-wider block mb-1 opacity-70">
                   Original Setting
                 </span>
-                <p className="font-libretto italic text-base sm:text-lg opacity-95">
+                <p className="font-libretto italic text-base sm:text-lg opacity-95 break-words">
                   {actOriginalSetting}
                 </p>
               </div>
             )}
             {actSetting && (
-              <div>
+              <div className="min-w-0">
                 <span className="text-xs font-semibold uppercase tracking-wider block mb-1 opacity-70" style={{ color: 'var(--accent)' }}>
                   Setting Translation
                 </span>
-                <p className="opacity-90 font-sans leading-relaxed">
+                <p className="opacity-90 font-sans leading-relaxed break-words">
                   {actSetting}
                 </p>
               </div>
@@ -312,33 +313,33 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
         >
           {/* Card Header & View Switcher */}
           <div 
-            className="px-4 sm:px-5 py-3 border-b flex flex-wrap items-center justify-between gap-3"
+            className="px-3.5 @[520px]:px-5 py-3 border-b flex flex-wrap items-center justify-between gap-2.5"
             style={{ 
               borderColor: 'var(--border-color)',
               backgroundColor: 'rgba(var(--accent-rgb, 180, 140, 60), 0.05)'
             }}
           >
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 min-w-0">
               <span 
-                className="font-display font-bold uppercase tracking-wider text-xs sm:text-sm flex items-center gap-1.5"
+                className="font-display font-bold uppercase tracking-wider text-xs @[520px]:text-sm flex items-center gap-1.5"
                 style={{ color: 'var(--accent)' }}
               >
-                <Layers className="w-4 h-4" />
-                Scene Action & Stage Directions
+                <Layers className="w-4 h-4 shrink-0" />
+                <span>Scene Action & Stage Directions</span>
               </span>
-              <span className="text-xs opacity-65 hidden sm:inline">
+              <span className="text-xs opacity-65 hidden @[560px]:inline shrink-0">
                 ({sections.reduce((acc, s) => acc + s.segments.length, 0)} aligned sentences)
               </span>
             </div>
 
             {/* View Mode Controls */}
             <div 
-              className="inline-flex items-center rounded-lg p-0.5 border text-xs font-medium shrink-0"
+              className="inline-flex items-center rounded-lg p-0.5 border text-xs font-medium shrink-0 max-w-full"
               style={{ borderColor: 'var(--border-color)' }}
             >
               <button
                 onClick={() => setViewMode('aligned')}
-                className={`flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-md transition-colors cursor-pointer ${
+                className={`flex items-center gap-1 px-2 @[460px]:px-2.5 py-1 rounded-md transition-colors cursor-pointer ${
                   viewMode === 'aligned' 
                     ? 'shadow-xs font-semibold' 
                     : 'opacity-70 hover:opacity-100'
@@ -349,14 +350,14 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                 }}
                 title="View sentence-by-sentence translation pairs"
               >
-                <Layers className="w-3 h-3" />
-                <span className="hidden sm:inline">Aligned Sentences</span>
-                <span className="sm:hidden">Aligned</span>
+                <Layers className="w-3 h-3 shrink-0" />
+                <span className="hidden @[460px]:inline">Aligned Sentences</span>
+                <span className="@[460px]:hidden">Aligned</span>
               </button>
 
               <button
                 onClick={() => setViewMode('paragraph')}
-                className={`flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-md transition-colors cursor-pointer ${
+                className={`flex items-center gap-1 px-2 @[460px]:px-2.5 py-1 rounded-md transition-colors cursor-pointer ${
                   viewMode === 'paragraph' 
                     ? 'shadow-xs font-semibold' 
                     : 'opacity-70 hover:opacity-100'
@@ -365,17 +366,17 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                   backgroundColor: viewMode === 'paragraph' ? 'var(--bg-active)' : 'transparent',
                   color: viewMode === 'paragraph' ? 'var(--accent)' : 'inherit'
                 }}
-                title="View as continuous paragraphs with interactive hover sync"
+                title="View as continuous paragraphs with interactive tap/hover sync"
               >
-                <AlignLeft className="w-3 h-3" />
-                <span className="hidden sm:inline">Paragraph Flow</span>
-                <span className="sm:hidden">Paragraph</span>
+                <AlignLeft className="w-3 h-3 shrink-0" />
+                <span className="hidden @[460px]:inline">Paragraph Flow</span>
+                <span className="@[460px]:hidden">Paragraph</span>
               </button>
             </div>
           </div>
 
           {/* Content Area */}
-          <div className="p-4 sm:p-5 space-y-6">
+          <div className="p-3.5 @[520px]:p-5 space-y-6">
             {sections.map((section, secIdx) => (
               <div key={secIdx} className="space-y-3">
                 {/* Movement / Paragraph Heading (if multi-paragraph) */}
@@ -398,25 +399,28 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                   <div className="space-y-2">
                     {section.segments.map((seg, sIdx) => {
                       const isHovered = hoveredSegmentId === seg.id;
+                      const isSelected = selectedSegmentId === seg.id;
                       const isPlaying = activeAudioId === seg.id;
+                      const isHighlighted = isHovered || isSelected || isPlaying;
 
                       return (
                         <div
                           key={seg.id}
                           onMouseEnter={() => setHoveredSegmentId(seg.id)}
                           onMouseLeave={() => setHoveredSegmentId(null)}
-                          className={`grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 p-3 rounded-lg border transition-all duration-150 ${
-                            isHovered 
-                              ? 'shadow-xs scale-[1.003]' 
+                          onClick={() => setSelectedSegmentId(curr => (curr === seg.id ? null : seg.id))}
+                          className={`grid grid-cols-1 @[540px]:grid-cols-2 gap-3 @[540px]:gap-6 p-3 rounded-lg border transition-all duration-150 cursor-pointer ${
+                            isHighlighted 
+                              ? 'shadow-xs' 
                               : 'border-transparent'
                           }`}
                           style={{
-                            borderColor: isHovered ? 'var(--accent)' : 'var(--border-color)',
-                            backgroundColor: isHovered ? 'var(--bg-active)' : 'rgba(var(--accent-rgb, 180, 140, 60), 0.02)'
+                            borderColor: isHighlighted ? 'var(--accent)' : 'var(--border-color)',
+                            backgroundColor: isHighlighted ? 'var(--bg-active)' : 'rgba(var(--accent-rgb, 180, 140, 60), 0.02)'
                           }}
                         >
                           {/* Original German/Italian Sentence */}
-                          <div className="flex items-start gap-2.5">
+                          <div className="flex items-start gap-2.5 min-w-0">
                             <span 
                               className="text-xs font-mono font-bold w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5 opacity-75"
                               style={{ 
@@ -426,17 +430,20 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                             >
                               {sIdx + 1}
                             </span>
-                            <div className="flex-1">
-                              <p className="font-libretto italic text-base sm:text-lg opacity-95 leading-relaxed">
+                            <div className="flex-1 min-w-0">
+                              <p className="font-libretto italic text-base sm:text-lg opacity-95 leading-relaxed break-words">
                                 {seg.original}
                               </p>
                             </div>
                             {seg.original && (
                               <button
                                 type="button"
-                                onClick={() => handleSpeak(seg.original, seg.id)}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  handleSpeak(seg.original, seg.id);
+                                }}
                                 className={`p-1 rounded-md shrink-0 transition-opacity cursor-pointer ${
-                                  isHovered || isPlaying ? 'opacity-100' : 'opacity-60 md:opacity-40'
+                                  isHighlighted ? 'opacity-100' : 'opacity-65 @[540px]:opacity-45'
                                 }`}
                                 style={{ color: 'var(--accent)' }}
                                 title={isPlaying ? 'Stop reading' : 'Listen to this sentence'}
@@ -448,8 +455,8 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                           </div>
 
                           {/* Corresponding Aligned English Translation */}
-                          <div className="pl-7 md:pl-0 border-t md:border-t-0 pt-2 md:pt-0" style={{ borderColor: 'var(--border-color)' }}>
-                            <p className="font-sans text-sm sm:text-base opacity-90 leading-relaxed">
+                          <div className="min-w-0 pl-7 @[540px]:pl-0 border-t @[540px]:border-t-0 pt-2 @[540px]:pt-0" style={{ borderColor: 'var(--border-color)' }}>
+                            <p className="font-sans text-sm sm:text-base opacity-90 leading-relaxed break-words">
                               {seg.translation}
                             </p>
                           </div>
@@ -458,31 +465,36 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                     })}
                   </div>
                 ) : (
-                  /* View 2: Continuous Paragraph Flow with Interactive Sentence Hover Sync */
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 leading-relaxed">
+                  /* View 2: Continuous Paragraph Flow with Interactive Sentence Hover/Tap Sync */
+                  <div className="grid grid-cols-1 @[540px]:grid-cols-2 gap-5 @[540px]:gap-8 leading-relaxed">
                     {/* Original Column */}
-                    <div>
+                    <div className="min-w-0">
                       <span className="font-semibold uppercase tracking-wider text-xs block mb-2 opacity-75" style={{ color: 'var(--accent)' }}>
-                        Original Direction (Hover sentence to match)
+                        Original Direction (Tap to listen & match)
                       </span>
-                      <div className="font-libretto italic text-base sm:text-lg opacity-95 space-y-1">
+                      <div className="font-libretto italic text-base sm:text-lg opacity-95 space-y-1 break-words">
                         {section.segments.map((seg) => {
                           const isHovered = hoveredSegmentId === seg.id;
+                          const isSelected = selectedSegmentId === seg.id;
                           const isPlaying = activeAudioId === seg.id;
+                          const isHighlighted = isHovered || isSelected || isPlaying;
                           return (
                             <span
                               key={seg.id}
                               onMouseEnter={() => setHoveredSegmentId(seg.id)}
                               onMouseLeave={() => setHoveredSegmentId(null)}
-                              onClick={() => seg.original && handleSpeak(seg.original, seg.id)}
+                              onClick={() => {
+                                setSelectedSegmentId(seg.id);
+                                if (seg.original) handleSpeak(seg.original, seg.id);
+                              }}
                               className={`cursor-pointer rounded px-1 transition-colors duration-150 inline ${
-                                isHovered || isPlaying ? 'underline decoration-2' : ''
+                                isHighlighted ? 'underline decoration-2' : ''
                               }`}
                               style={{
-                                backgroundColor: isPlaying ? 'var(--bg-active)' : isHovered ? 'var(--bg-active)' : 'transparent',
-                                textDecorationColor: isPlaying || isHovered ? 'var(--accent)' : 'transparent'
+                                backgroundColor: isHighlighted ? 'var(--bg-active)' : 'transparent',
+                                textDecorationColor: isHighlighted ? 'var(--accent)' : 'transparent'
                               }}
-                              title={isPlaying ? 'Tap to stop reading' : 'Click to listen; hover to align translation'}
+                              title={isPlaying ? 'Tap to stop reading' : 'Tap to listen and highlight translation'}
                             >
                               {seg.original}{' '}
                             </span>
@@ -492,24 +504,25 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                     </div>
 
                     {/* Translation Column */}
-                    <div>
+                    <div className="min-w-0">
                       <span className="font-semibold uppercase tracking-wider text-xs block mb-2 opacity-75" style={{ color: 'var(--accent)' }}>
                         Aligned Translation
                       </span>
-                      <div className="font-sans text-sm sm:text-base opacity-90 space-y-1">
+                      <div className="font-sans text-sm sm:text-base opacity-90 space-y-1 break-words">
                         {section.segments.map((seg) => {
-                          const isHovered = hoveredSegmentId === seg.id;
+                          const isHighlighted = hoveredSegmentId === seg.id || selectedSegmentId === seg.id || activeAudioId === seg.id;
                           return (
                             <span
                               key={seg.id}
                               onMouseEnter={() => setHoveredSegmentId(seg.id)}
                               onMouseLeave={() => setHoveredSegmentId(null)}
-                              className={`rounded px-1 transition-colors duration-150 inline ${
-                                isHovered ? 'font-medium' : ''
+                              onClick={() => setSelectedSegmentId(curr => (curr === seg.id ? null : seg.id))}
+                              className={`cursor-pointer rounded px-1 transition-colors duration-150 inline ${
+                                isHighlighted ? 'font-medium' : ''
                               }`}
                               style={{
-                                backgroundColor: isHovered ? 'var(--bg-active)' : 'transparent',
-                                color: isHovered ? 'var(--accent)' : 'inherit'
+                                backgroundColor: isHighlighted ? 'var(--bg-active)' : 'transparent',
+                                color: isHighlighted ? 'var(--accent)' : 'inherit'
                               }}
                             >
                               {seg.translation}{' '}
