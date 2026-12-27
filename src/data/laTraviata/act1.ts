@@ -8170,8 +8170,7 @@ export const laTraviataAct1: Act = {
                   "pos": "noun",
                   "meaning": "thought"
                 }
-              ],
-              "poeticContext": "Score note: Verdi's score continues after this first statement with Alfredo's offstage voice ('Amor è palpito dell'universo intero...'), answered by Violetta's reprise of 'Sempre libera' with 'Gioir! Gioir!' coda repetitions."
+              ]
             }
           ],
           "stageDirection": "Resta concentrata un istante; alla fine dell'aria esce a sinistra.",

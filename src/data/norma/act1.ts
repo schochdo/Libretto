@@ -6250,8 +6250,7 @@ export const normaAct1: Act = {
                   "pos": "noun",
                   "meaning": "heaven"
                 }
-              ],
-              "poeticContext": "Score note: Bellini's score repeats both stanzas of 'Casta Diva' / 'Tempra, o Diva' with the chorus joining underneath (often trimmed to one verse in some productions)."
+              ]
             }
           ]
         },

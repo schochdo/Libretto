@@ -6630,8 +6630,7 @@ export const trovatoreAct3: Act = {
                   "pos": "noun",
                   "meaning": "to die"
                 }
-              ],
-              "poeticContext": "Score note: After a brief interjection from Leonora and 'All'armi!' from Ruiz and the soldiers, Verdi's score gives a second verse/repeat of 'Di quella pira' before the closing 'All'armi!' coda (traditional performances also add the interpolated high C)."
+              ]
             }
           ]
         },

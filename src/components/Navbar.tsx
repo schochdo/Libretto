@@ -1274,15 +1274,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                   </button>
                 )}
               </div>
-              <button
-                onClick={() => setIsMobileSearchOpen(false)}
-                className="p-2 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer"
-                style={{ borderColor: 'var(--border-color)' }}
-                aria-label="Close search"
-                title="Close search"
-              >
-                <X className="w-4 h-4" />
-              </button>
             </div>
 
             {/* Live Search Results */}

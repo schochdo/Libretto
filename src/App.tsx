@@ -148,11 +148,14 @@ export const App: React.FC = () => {
   const [isDraggingDrawer, setIsDraggingDrawer] = useState<boolean>(false);
   const dragStartYRef = useRef<number | null>(null);
   const dragStartTimeRef = useRef<number>(0);
+  const hasDraggedDrawerRef = useRef<boolean>(false);
+  const pendingScrollLineIdRef = useRef<string | null>(null);
 
   const closeInspector = useCallback(() => {
     setDrawerDragY(0);
     setIsDraggingDrawer(false);
     dragStartYRef.current = null;
+    hasDraggedDrawerRef.current = false;
     setActiveLine(null);
     setActiveLineId(null);
     setSelectedToken(null);
@@ -161,6 +164,7 @@ export const App: React.FC = () => {
   const handleDrawerTouchStart = useCallback((e: React.TouchEvent) => {
     // Only enable swipe-to-dismiss on bottom-sheet layout (< lg / 1024px)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
+    if ((e.target as HTMLElement)?.closest('button, a, input, select, textarea')) return;
     if (e.touches.length !== 1) return;
     dragStartYRef.current = e.touches[0].clientY;
     dragStartTimeRef.current = Date.now();
@@ -169,6 +173,7 @@ export const App: React.FC = () => {
 
   const handleDrawerTouchMove = useCallback((e: React.TouchEvent) => {
     if (dragStartYRef.current === null || e.touches.length !== 1) return;
+    hasDraggedDrawerRef.current = true;
     const delta = e.touches[0].clientY - dragStartYRef.current;
     setDrawerDragY(delta > 0 ? delta : 0);
   }, []);
@@ -190,12 +195,28 @@ export const App: React.FC = () => {
   const currentAct = currentOpera ? (currentOpera.acts[currentActIndex] || currentOpera.acts[0]) : null;
   const currentScene = currentAct ? (currentAct.scenes[currentSceneIndex] || currentAct.scenes[0]) : null;
 
-  // Scroll reader pane to top when opera, act, or scene changes
+  // Scroll reader pane to top when opera, act, or scene changes (unless navigating to a specific line)
   useEffect(() => {
+    if (pendingScrollLineIdRef.current) return;
     if (mainScrollRef.current) {
       mainScrollRef.current.scrollTo({ top: 0, behavior: 'instant' });
     }
   }, [currentOperaId, currentActIndex, currentSceneIndex]);
+
+  // Deterministically scroll to the exact line once its scene is rendered
+  useEffect(() => {
+    const targetId = pendingScrollLineIdRef.current;
+    if (!targetId || currentView !== 'reader') return;
+
+    const rafId = requestAnimationFrame(() => {
+      const el = document.getElementById(`line-${targetId}`);
+      if (el) {
+        pendingScrollLineIdRef.current = null;
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+    return () => cancelAnimationFrame(rafId);
+  }, [currentView, currentActIndex, currentSceneIndex, activeLineId, currentScene]);
 
   const activeVoiceName = useMemo(() => {
     const lang = currentOpera ? currentOpera.language : currentSummary.language;
@@ -203,8 +224,9 @@ export const App: React.FC = () => {
     return v ? v.name : '';
   }, [currentOpera, currentSummary.language, voiceVersion]);
 
-  // Apply theme class to document body and update browser tab color
+  // Apply theme class to document root & body and update browser tab/status bar color
   useEffect(() => {
+    document.documentElement.className = `theme-${theme}`;
     document.body.className = `theme-${theme}`;
 
     // Update browser theme color to match the Navbar's --bg-secondary
@@ -213,6 +235,11 @@ export const App: React.FC = () => {
       if (theme === 'day') metaThemeColor.setAttribute('content', '#f4f1ea');
       else if (theme === 'night') metaThemeColor.setAttribute('content', '#14161a');
       else if (theme === 'astro-red') metaThemeColor.setAttribute('content', '#0a0202');
+    }
+
+    const metaAppleStatusBar = document.getElementById('meta-apple-status-bar');
+    if (metaAppleStatusBar) {
+      metaAppleStatusBar.setAttribute('content', theme === 'day' ? 'default' : 'black-translucent');
     }
   }, [theme]);
 
@@ -246,6 +273,28 @@ export const App: React.FC = () => {
     setActiveCue(cue);
     setSelectedToken(token || line.tokens?.[0] || null);
   }, []);
+
+  const activeLineIndex = useMemo(
+    () => flatLines.findIndex(item => item.line.id === activeLineId),
+    [flatLines, activeLineId]
+  );
+
+  const hasPrevLine = activeLineIndex > 0;
+  const hasNextLine = activeLineIndex >= 0 && activeLineIndex < flatLines.length - 1;
+
+  const handlePrevLine = useCallback(() => {
+    if (activeLineIndex > 0) {
+      const prev = flatLines[activeLineIndex - 1];
+      handleSelectLine(prev.line, prev.cue);
+    }
+  }, [activeLineIndex, flatLines, handleSelectLine]);
+
+  const handleNextLine = useCallback(() => {
+    if (activeLineIndex >= 0 && activeLineIndex < flatLines.length - 1) {
+      const next = flatLines[activeLineIndex + 1];
+      handleSelectLine(next.line, next.cue);
+    }
+  }, [activeLineIndex, flatLines, handleSelectLine]);
 
   // Keyboard navigation (Space, ArrowDown, ArrowUp)
   useEffect(() => {
@@ -397,6 +446,7 @@ export const App: React.FC = () => {
         window.history.pushState({ opera: currentOpera.id }, '', url.toString());
       } catch (_) {}
     }
+    pendingScrollLineIdRef.current = lineId;
     setCurrentActIndex(actIndex);
     setCurrentSceneIndex(sceneIndex);
     setActiveLineId(lineId);
@@ -416,13 +466,6 @@ export const App: React.FC = () => {
         }
       }
     }
-
-    setTimeout(() => {
-      const el = document.getElementById(`line-${lineId}`);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    }, 150);
   }, [currentOpera, currentView]);
 
   // Active scene displayed in reader
@@ -701,7 +744,7 @@ export const App: React.FC = () => {
 
             {/* Inspector Container */}
             <aside 
-              className={`fixed inset-x-0 bottom-0 max-h-[82dvh] [@media(max-height:500px)]:max-h-[88dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t lg:animate-none lg:relative lg:inset-auto lg:max-h-none lg:rounded-none lg:border-t-0 lg:border-l lg:w-[24rem] xl:w-[28rem] 2xl:w-[32rem] lg:shrink-0 lg:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))] ${drawerDragY === 0 && !isDraggingDrawer ? 'animate-slideUp' : ''}`}
+              className={`fixed inset-x-0 bottom-0 max-h-[82dvh] [@media(max-height:500px)]:max-h-[88dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t lg:animate-none lg:relative lg:inset-auto lg:max-h-none lg:rounded-none lg:border-t-0 lg:border-l lg:w-[24rem] xl:w-[28rem] 2xl:w-[32rem] lg:shrink-0 lg:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))] ${drawerDragY === 0 && !isDraggingDrawer && !hasDraggedDrawerRef.current ? 'animate-slideUp' : ''}`}
               style={{
                 backgroundColor: 'var(--bg-secondary)',
                 borderColor: 'var(--border-color)',
@@ -732,6 +775,10 @@ export const App: React.FC = () => {
                 pieceTitle={activeCue?.pieceTitle}
                 language={currentOpera.language}
                 onClose={closeInspector}
+                onPrevLine={handlePrevLine}
+                onNextLine={handleNextLine}
+                hasPrevLine={hasPrevLine}
+                hasNextLine={hasNextLine}
                 selectedToken={selectedToken}
                 onSelectToken={setSelectedToken}
                 characters={currentOpera.characters}

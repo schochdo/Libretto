@@ -18159,8 +18159,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "pos": "noun",
                   "meaning": "complexion (colore)"
                 }
-              ],
-              "poeticContext": "Score note: Mozart's score repeats the opening refrain ('Non più andrai, farfallone amoroso...') here after verse 2."
+              ]
             },
             {
               "id": "a1_s8_c29_l9",
@@ -18710,8 +18709,7 @@ export const nozzeDiFigaroAct1: Act = {
                   "pos": "adjective",
                   "meaning": "military"
                 }
-              ],
-              "poeticContext": "Score note: Mozart's score repeats 'Cherubino alla vittoria: alla gloria militar!' several times in the closing martial cadence."
+              ]
             }
           ]
         }

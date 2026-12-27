@@ -1311,8 +1311,7 @@ export const aidaAct1: Act = {
                   "pos": "noun",
                   "meaning": "sun"
                 }
-              ],
-              "poeticContext": "Score note: Verdi's score repeats 'Un trono vicino al sol' and 'vicino al sol' quietly at the closing cadence."
+              ]
             }
           ]
         },

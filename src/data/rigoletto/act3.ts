@@ -1021,8 +1021,7 @@ export const rigolettoAct3: Act = {
                   "pos": "adjective",
                   "meaning": "deceitful"
                 }
-              ],
-              "poeticContext": "Score note: Verdi's score repeats the refrain here between stanzas ('La donna è mobil / qual piuma al vento, / muta d'accento / e di pensier!'), which Piave's printed libretto omits."
+              ]
             },
             {
               "id": "a3_s1_c20_l9",
@@ -1395,8 +1394,7 @@ export const rigolettoAct3: Act = {
                   "pos": "noun",
                   "meaning": "thought"
                 }
-              ],
-              "poeticContext": "Score note: In performance, 'e di pensier' is repeated three times at the cadence (the final two repeats are omitted in some printed libretti)."
+              ]
             }
           ],
           "pieceTitle": "Canzone: La donna è mobile"

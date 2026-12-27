@@ -1,6 +1,6 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Line, Token, SupportedLanguage, Character } from '../types/libretto';
-import { BookOpen, AlertCircle, X, Volume2, Square } from 'lucide-react';
+import { BookOpen, AlertCircle, X, Volume2, Square, ChevronLeft, ChevronRight } from 'lucide-react';
 import { speakText, stopSpeech, getGenderForSpeaker, getSpeechRate } from '../utils/speech';
 
 interface LinguisticInspectorProps {
@@ -9,6 +9,10 @@ interface LinguisticInspectorProps {
   pieceTitle?: string;
   language: SupportedLanguage;
   onClose: () => void;
+  onPrevLine?: () => void;
+  onNextLine?: () => void;
+  hasPrevLine?: boolean;
+  hasNextLine?: boolean;
   selectedToken: Token | null;
   onSelectToken: (token: Token) => void;
   characters?: Character[];
@@ -21,17 +25,42 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
   pieceTitle,
   language,
   onClose,
+  onPrevLine,
+  onNextLine,
+  hasPrevLine = false,
+  hasNextLine = false,
   selectedToken,
   onSelectToken,
   characters,
   dragHandlers
 }) => {
+  const [playingTarget, setPlayingTarget] = useState<'line' | 'token' | null>(null);
+
+  useEffect(() => {
+    setPlayingTarget(null);
+  }, [line?.id, selectedToken?.word]);
+
   if (!line) return null;
 
-  const handleSpeak = (text: string, isFullLine: boolean = false) => {
+  const handleToggleSpeak = (text: string, target: 'line' | 'token') => {
+    if (playingTarget === target) {
+      stopSpeech();
+      setPlayingTarget(null);
+      return;
+    }
+    stopSpeech();
     const gender = getGenderForSpeaker(speaker, characters);
     const rate = getSpeechRate();
-    speakText(text, language, rate, undefined, isFullLine ? line.transliteration : undefined, gender);
+    const started = speakText(
+      text,
+      language,
+      rate,
+      undefined,
+      target === 'line' ? line.transliteration : undefined,
+      gender,
+      () => setPlayingTarget((curr) => (curr === target ? null : curr))
+    );
+    setPlayingTarget(started ? target : null);
   };
 
   return (
@@ -64,7 +93,31 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-1.5 shrink-0">
+          {(onPrevLine || onNextLine) && (
+            <>
+              <button
+                onClick={onPrevLine}
+                disabled={!hasPrevLine}
+                className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
+                style={{ borderColor: 'var(--border-color)' }}
+                aria-label="Previous line"
+                title="Previous line"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                onClick={onNextLine}
+                disabled={!hasNextLine}
+                className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
+                style={{ borderColor: 'var(--border-color)' }}
+                aria-label="Next line"
+                title="Next line"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </>
+          )}
           <button
             onClick={onClose}
             className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer"
@@ -91,24 +144,19 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
               <span className="text-xs uppercase font-bold tracking-wider opacity-75">
                 Original Verse ({language.toUpperCase()})
               </span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  onClick={() => handleSpeak(line.original, true)}
-                  className="opacity-75 hover:opacity-100 p-1 rounded hover:bg-black/5 dark:hover:bg-white/10"
-                  title="Pronounce original verse"
-                  aria-label="Pronounce original verse"
-                >
+              <button
+                onClick={() => handleToggleSpeak(line.original, 'line')}
+                className={`p-1 rounded transition-opacity hover:bg-black/5 dark:hover:bg-white/10 ${playingTarget === 'line' ? 'opacity-100' : 'opacity-75 hover:opacity-100'}`}
+                style={playingTarget === 'line' ? { color: 'var(--accent)' } : undefined}
+                title={playingTarget === 'line' ? 'Stop audio' : 'Pronounce original verse'}
+                aria-label={playingTarget === 'line' ? 'Stop audio' : 'Pronounce original verse'}
+              >
+                {playingTarget === 'line' ? (
+                  <Square className="w-3 h-3 fill-current" />
+                ) : (
                   <Volume2 className="w-3.5 h-3.5" />
-                </button>
-                <button
-                  onClick={() => stopSpeech()}
-                  className="opacity-75 hover:opacity-100 p-1 rounded hover:bg-black/5 dark:hover:bg-white/10"
-                  title="Stop audio"
-                  aria-label="Stop audio"
-                >
-                  <Square className="w-3 h-3" />
-                </button>
-              </div>
+                )}
+              </button>
             </div>
             <p className="font-libretto text-base sm:text-lg font-normal leading-relaxed whitespace-pre-line">
               {line.original}
@@ -196,22 +244,17 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
                         {selectedToken.word}
                       </span>
                       <button
-                        onClick={() => handleSpeak(selectedToken.word, false)}
+                        onClick={() => handleToggleSpeak(selectedToken.word, 'token')}
                         className="p-1 rounded hover:opacity-80 transition-opacity"
                         style={{ color: 'var(--accent)' }}
-                        title="Pronounce word"
-                        aria-label="Pronounce word"
+                        title={playingTarget === 'token' ? 'Stop audio' : 'Pronounce word'}
+                        aria-label={playingTarget === 'token' ? 'Stop audio' : 'Pronounce word'}
                       >
-                        <Volume2 className="w-4 h-4" />
-                      </button>
-                      <button
-                        onClick={() => stopSpeech()}
-                        className="p-1 rounded opacity-75 hover:opacity-100 transition-opacity"
-                        style={{ color: 'var(--text-secondary)' }}
-                        title="Stop audio"
-                        aria-label="Stop audio"
-                      >
-                        <Square className="w-3.5 h-3.5" />
+                        {playingTarget === 'token' ? (
+                          <Square className="w-3.5 h-3.5 fill-current" />
+                        ) : (
+                          <Volume2 className="w-4 h-4" />
+                        )}
                       </button>
                     </div>
 

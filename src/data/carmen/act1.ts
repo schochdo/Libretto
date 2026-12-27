@@ -10329,8 +10329,7 @@ export const carmenAct1: Act = {
                   "pos": "pronoun",
                   "meaning": "yourself"
                 }
-              ],
-              "poeticContext": "Score note: Bizet's score inserts the chorus refrain here ('L'amour est enfant de Bohême / Il n'a jamais, jamais connu de loi; / Si tu ne m'aimes pas, je t'aime; / Si je t'aime, prends garde à toi!')."
+              ]
             },
             {
               "id": "a1_s5_c4_l16",
@@ -10936,8 +10935,7 @@ export const carmenAct1: Act = {
                   "pos": "pronoun",
                   "meaning": "yourself"
                 }
-              ],
-              "poeticContext": "Score note: Bizet's score closes with the chorus repeating the 'L'amour est enfant de Bohême...' refrain and 'Prends garde à toi!'."
+              ]
             }
           ]
         },

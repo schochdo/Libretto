@@ -840,8 +840,7 @@ export const turandotAct3: Act = {
                   "pos": "verb",
                   "meaning": "I shall conquer"
                 }
-              ],
-              "poeticContext": "Score note: In the Puccini/Alfano score, 'Vincerò!' is sung three times ('All'alba vincerò! Vincerò! Vincerò!')."
+              ]
             }
           ]
         },
