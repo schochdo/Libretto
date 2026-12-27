@@ -925,7 +925,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 opacity-50" />
           <input
             type="text"
-            placeholder="Search operas, arias, lines..."
+            placeholder={currentView === 'reader' && currentOpera ? `Search lines in ${currentOpera.title}...` : 'Search operas and arias...'}
             value={searchQuery}
             onFocus={() => setIsSearchFocused(true)}
             onChange={(e) => {
@@ -1249,7 +1249,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <input
                   type="text"
                   autoFocus
-                  placeholder="Search 21 operas, composers, arias, lines..."
+                  placeholder={currentView === 'reader' && currentOpera ? `Search lines in ${currentOpera.title}...` : 'Search operas and arias...'}
                   value={searchQuery}
                   onChange={(e) => onSearchChange(e.target.value)}
                   className="w-full text-base sm:text-sm py-2 pl-9 pr-8 rounded-lg border focus:outline-none transition-colors"

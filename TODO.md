@@ -98,3 +98,29 @@ This document tracks identified shortcomings, in-progress enhancements, and futu
 - [ ] **Puccini**:
   - *La Bohème* (Italian, 1896)
   - *Tosca* (Italian, 1900)
+
+---
+
+## Aria / Piece Tagging (prerequisite for top-level aria search)
+
+**Goal:** top-level search finds opera names and arias and opens the exact start of the piece. Line-by-line search stays inside the open opera. See the search design discussion: top level = opera + aria index (small, build-time), in-opera = line search over the already-loaded opera (no extra load).
+
+**Why this is blocked:** `pieceTitle` on cues is very uneven. Run `npm run tag-report` for current coverage. At last count 10 of 21 operas had no tags at all (aida, barbiereDiSiviglia, donPasquale, faust, ilTrovatore, luciaDiLammermoor, madamaButterfly, norma, tosca, turandot) and Rigoletto and La Traviata had 1 tagged cue each.
+
+**Tag rule (follows the libretto-fidelity rule):**
+- Name each piece as the printed libretto names it (numbered-piece heading, or first line of the piece when the libretto has no title). Never invent or guess a title or a location; if unsure, leave untagged and note it.
+- Set `"pieceTitle"` on every cue that belongs to the piece, so the first tagged cue marks the start.
+- Piece types to tag: arias, cavatinas, duets, trios and larger ensembles, choruses, finales. Do not tag plain recitative or dialogue.
+- No score commentary, no duplicated lines for sung repeats.
+
+**Work order:**
+1. The four `celebratedPieces` per opera in `src/data/operas.ts` first (Casta diva, Nessun dorma, La donna è mobile, ...).
+2. The 10 untagged operas, then thin ones (Rigoletto, La Traviata, Falstaff).
+3. Remaining pieces per opera.
+
+**After tagging coverage is decent:**
+- [ ] Build-time script writes a small piece index (opera, act, scene, piece title, first line id) for top-level search.
+- [ ] Top-level search groups results as Operas and Pieces, each labeled with its full path (e.g. "Rigoletto · Act 3 · Scene 1 · La donna è mobile") and opens at that line.
+- [ ] Top-level search no longer returns line matches; in-opera search stays line by line.
+
+**Not planned:** a full-text line index across all operas (would add 1-2 MB to search; the piece index covers how people actually look things up).
