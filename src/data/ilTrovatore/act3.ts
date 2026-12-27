@@ -16,6 +16,7 @@ export const trovatoreAct3: Act = {
         {
           "id": "a3_s1_c1",
           "speaker": "Armigeri",
+          "pieceTitle": "Or co' dadi, ma fra poco",
           "lines": [
             {
               "id": "a3_s1_c1_l1",
@@ -532,6 +533,7 @@ export const trovatoreAct3: Act = {
         {
           "id": "a3_s1_c7",
           "speaker": "Tutti",
+          "pieceTitle": "Squilli, echeggi la tromba guerriera",
           "stageDirection": "Si disperdono",
           "stageDirectionTranslation": "They disperse",
           "lines": [
@@ -2199,6 +2201,7 @@ export const trovatoreAct3: Act = {
         {
           "id": "a3_s4_c13",
           "speaker": "Azucena",
+          "pieceTitle": "Giorni poveri vivea",
           "lines": [
             {
               "id": "a3_s4_c13_l1",
@@ -5097,6 +5100,7 @@ export const trovatoreAct3: Act = {
         {
           "id": "a3_s6_c4",
           "speaker": "Manrico",
+          "pieceTitle": "Ah! sì, ben mio",
           "stageDirection": "Odesi il suono dell'organo della vicina cappella",
           "stageDirectionTranslation": "You can hear the sound of the organ in the nearby chapel",
           "lines": [
@@ -6135,6 +6139,7 @@ export const trovatoreAct3: Act = {
         {
           "id": "a3_s6_c15",
           "speaker": "Manrico",
+          "pieceTitle": "Di quella pira",
           "stageDirection": "Ruiz parte",
           "stageDirectionTranslation": "Ruiz leaves",
           "lines": [

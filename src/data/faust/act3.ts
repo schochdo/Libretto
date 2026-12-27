@@ -16,6 +16,7 @@ export const faustAct3: Act = {
         {
           "id": "a3_s1_c1",
           "speaker": "Siébel",
+          "pieceTitle": "Faites-lui mes aveux",
           "stageDirection": "Il cueille une fleur.",
           "stageDirectionTranslation": "He picks a flower.",
           "lines": [
@@ -2497,6 +2498,7 @@ export const faustAct3: Act = {
         {
           "id": "a3_s3_c1",
           "speaker": "Marguerite",
+          "pieceTitle": "Ah! je ris de me voir",
           "stageDirection": "S'interrompant",
           "stageDirectionTranslation": "Interrupting",
           "lines": [
@@ -11276,6 +11278,7 @@ export const faustAct3: Act = {
         {
           "id": "a3_s5_c9",
           "speaker": "Faust",
+          "pieceTitle": "Ô nuit d'amour! ciel radieux!",
           "lines": [
             {
               "id": "a3_s5_c9_l1",

@@ -16,6 +16,7 @@ export const luciaDiLammermoorAct1: Act = {
         {
           "id": "a1_s1_c1",
           "speaker": "Normanno e Coro",
+          "pieceTitle": "Percorrete le spiagge vicine",
           "lines": [
             {
               "id": "a1_s1_c1_l1",
@@ -1870,6 +1871,7 @@ export const luciaDiLammermoorAct1: Act = {
         {
           "id": "a1_s2_c25",
           "speaker": "Lord Enrico Ashton",
+          "pieceTitle": "Cruda, funesta smania",
           "lines": [
             {
               "id": "a1_s2_c25_l1",
@@ -3948,6 +3950,7 @@ export const luciaDiLammermoorAct1: Act = {
         {
           "id": "a1_s4_c3",
           "speaker": "Lucia",
+          "pieceTitle": "Regnava nel silenzio",
           "lines": [
             {
               "id": "a1_s4_c3_l1",
@@ -7714,6 +7717,7 @@ export const luciaDiLammermoorAct1: Act = {
         {
           "id": "a1_s5_c21",
           "speaker": "Lucia Edgardo",
+          "pieceTitle": "Verranno a te sull'aure",
           "lines": [
             {
               "id": "a1_s5_c21_l1",

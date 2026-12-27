@@ -1278,6 +1278,7 @@ export const toscaAct1: Act = {
         {
           "id": "a1_s3_c7",
           "speaker": "Mario Cavaradossi",
+          "pieceTitle": "Recondita armonia",
           "stageDirection": "al Sagrestano",
           "stageDirectionTranslation": "to the Sacristan",
           "lines": [
@@ -4539,6 +4540,7 @@ export const toscaAct1: Act = {
         {
           "id": "a1_s5_c19",
           "speaker": "Floria Tosca",
+          "pieceTitle": "Non la sospiri la nostra casetta",
           "stageDirection": "stizzita",
           "stageDirectionTranslation": "annoyed",
           "lines": [
@@ -10986,6 +10988,7 @@ export const toscaAct1: Act = {
         {
           "id": "a1_s8_c1",
           "speaker": "Il Barone Scarpia",
+          "pieceTitle": "Un tal baccano in chiesa!",
           "stageDirection": "con grande autorità",
           "stageDirectionTranslation": "with great authority",
           "lines": [

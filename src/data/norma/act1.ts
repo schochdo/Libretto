@@ -16,6 +16,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s1_c1",
           "speaker": "Oroveso",
+          "pieceTitle": "Ite sul colle, o Druidi",
           "lines": [
             {
               "id": "a1_s1_c1_l1",
@@ -2228,6 +2229,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s2_c13",
           "speaker": "Pollione",
+          "pieceTitle": "Meco all'altar di Venere",
           "stageDirection": "Squilla il sacro bronzo.",
           "stageDirectionTranslation": "The sacred bronze rings.",
           "lines": [
@@ -5378,6 +5380,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s4_c6",
           "speaker": "Norma",
+          "pieceTitle": "Casta Diva, che inargenti",
           "stageDirection": "Falca il vischio; le Sacerdotesse lo raccolgono in canestri di vimini; Norma si avanza e stende le braccia al cielo; la luna splende in tutta la sua luce; tutti si prostrano.",
           "stageDirectionTranslation": "Mow the mistletoe; the Priestesses collect it in wicker baskets; Norma steps forward and extends her arms to the sky; the moon shines in all its light; everyone prostrates.",
           "lines": [
@@ -6739,6 +6742,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s4_c12",
           "speaker": "Norma",
+          "pieceTitle": "Ah! bello a me ritorna",
           "lines": [
             {
               "id": "a1_s4_c12_l1",
@@ -7504,6 +7508,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s5_c1",
           "speaker": "Adalgisa",
+          "pieceTitle": "Sgombra è la sacra selva",
           "stageDirection": "Corre a prostrarsi sulla pietra d'Irminsul.",
           "stageDirectionTranslation": "He runs to prostrate himself on the stone of Irminsul.",
           "lines": [
@@ -8830,6 +8835,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s6_c11",
           "speaker": "Pollione",
+          "pieceTitle": "Va, crudele",
           "lines": [
             {
               "id": "a1_s6_c11_l1",
@@ -14020,6 +14026,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s8_c9",
           "speaker": "Norma",
+          "pieceTitle": "Oh! Rimembranza!",
           "lines": [
             {
               "id": "a1_s8_c9_l1",
@@ -16317,6 +16324,7 @@ export const normaAct1: Act = {
         {
           "id": "a1_s9_c8",
           "speaker": "Norma",
+          "pieceTitle": "Oh, non tremare, o perfido",
           "stageDirection": "a Pollione",
           "stageDirectionTranslation": "to Pollione",
           "lines": [

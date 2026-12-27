@@ -16,6 +16,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Alfredo",
+          "pieceTitle": "De' miei bollenti spiriti",
           "lines": [
             {
               "id": "a2_s1_c1_l1",
@@ -3487,6 +3488,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s5_c24",
           "speaker": "Giorgio Germont",
+          "pieceTitle": "Pura siccome un angelo",
           "lines": [
             {
               "id": "a2_s5_c24_l1",
@@ -5621,6 +5623,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s5_c39",
           "speaker": "Violetta",
+          "pieceTitle": "Dite alla giovine",
           "lines": [
             {
               "id": "a2_s5_c39_l1",
@@ -8408,6 +8411,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s6_c21",
           "speaker": "Violetta",
+          "pieceTitle": "Amami, Alfredo",
           "lines": [
             {
               "id": "a2_s6_c21_l1",
@@ -9675,6 +9679,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s8_c4",
           "speaker": "Giorgio Germont",
+          "pieceTitle": "Di Provenza il mar, il suol",
           "lines": [
             {
               "id": "a2_s8_c4_l1",
@@ -11449,6 +11454,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s10_c1",
           "speaker": "Coro di zingare",
+          "pieceTitle": "Noi siamo zingarelle",
           "lines": [
             {
               "id": "a2_s10_c1_l1",
@@ -12253,6 +12259,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s11_c1",
           "speaker": "Coro di mattadori",
+          "pieceTitle": "Di Madride noi siam mattadori",
           "lines": [
             {
               "id": "a2_s11_c1_l1",
@@ -17186,6 +17193,7 @@ export const laTraviataAct2: Act = {
         {
           "id": "a2_s14_c2",
           "speaker": "Alfredo",
+          "pieceTitle": "Questa donna conoscete?",
           "lines": [
             {
               "id": "a2_s14_c2_l1",

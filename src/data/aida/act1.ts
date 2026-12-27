@@ -443,6 +443,7 @@ export const aidaAct1: Act = {
         {
           "id": "a1_s1_c6",
           "speaker": "Radamès",
+          "pieceTitle": "Celeste Aida",
           "stageDirection": "Entra Amneris",
           "stageDirectionTranslation": "Amneris enters",
           "lines": [
@@ -4731,6 +4732,7 @@ export const aidaAct1: Act = {
         {
           "id": "a1_s1_c38",
           "speaker": "Il Re d'Egitto",
+          "pieceTitle": "Su! del Nilo al sacro lido",
           "lines": [
             {
               "id": "a1_s1_c38_l1",
@@ -6821,6 +6823,7 @@ export const aidaAct1: Act = {
         {
           "id": "a1_s1_c55",
           "speaker": "Amneris",
+          "pieceTitle": "Ritorna vincitor!",
           "stageDirection": "a Radamès",
           "stageDirectionTranslation": "to Radamès",
           "lines": [
@@ -8469,6 +8472,7 @@ export const aidaAct1: Act = {
         {
           "id": "a1_s2_c1",
           "speaker": "Sacerdotessa",
+          "pieceTitle": "Possente, possente Fthà",
           "stageDirection": "nell'interno",
           "stageDirectionTranslation": "from within",
           "lines": [
@@ -9482,6 +9486,7 @@ export const aidaAct1: Act = {
         {
           "id": "a1_s2_c15",
           "speaker": "Ramfis",
+          "pieceTitle": "Nume, custode e vindice",
           "stageDirection": "volgendosi al Nume",
           "stageDirectionTranslation": "turning toward the god",
           "lines": [

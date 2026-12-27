@@ -3577,6 +3577,7 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s2_c12",
           "speaker": "B. F. Pinkerton",
+          "pieceTitle": "Amore o grillo",
           "lines": [
             {
               "id": "a1_s2_c12_l1",
@@ -5258,6 +5259,7 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s2_c23",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "pieceTitle": "Ancora un passo or via",
           "stageDirection": "interno",
           "stageDirectionTranslation": "internal",
           "lines": [
@@ -18610,6 +18612,7 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s7_c20",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "pieceTitle": "Vogliatemi bene",
           "stageDirection": "con intenso sentimento",
           "stageDirectionTranslation": "with intense feeling",
           "lines": [

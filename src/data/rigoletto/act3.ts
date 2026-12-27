@@ -2629,6 +2629,7 @@ export const rigolettoAct3: Act = {
         {
           "id": "a3_s2_c23",
           "speaker": "Il Duca di Mantova",
+          "pieceTitle": "Bella figlia dell'amore",
           "lines": [
             {
               "id": "a3_s2_c23_l1",
@@ -10778,6 +10779,7 @@ export const rigolettoAct3: Act = {
         {
           "id": "a3_s4_c20",
           "speaker": "Gilda",
+          "pieceTitle": "Lassù in cielo",
           "lines": [
             {
               "id": "a3_s4_c20_l1",

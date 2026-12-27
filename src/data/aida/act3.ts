@@ -742,6 +742,7 @@ export const aidaAct3: Act = {
         {
           "id": "a3_s1_c6",
           "speaker": "Aida",
+          "pieceTitle": "O patria mia",
           "stageDirection": "entra cautamente",
           "stageDirectionTranslation": "enters cautiously",
           "lines": [
@@ -1806,6 +1807,7 @@ export const aidaAct3: Act = {
         {
           "id": "a3_s1_c9",
           "speaker": "Amonasro",
+          "pieceTitle": "Rivedrai le foreste imbalsamate",
           "lines": [
             {
               "id": "a3_s1_c9_l1",
@@ -4601,6 +4603,7 @@ export const aidaAct3: Act = {
         {
           "id": "a3_s1_c42",
           "speaker": "Radamès",
+          "pieceTitle": "Pur ti riveggo, mia dolce Aida",
           "stageDirection": "entrando",
           "stageDirectionTranslation": "entering",
           "lines": [

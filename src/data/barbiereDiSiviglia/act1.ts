@@ -16,6 +16,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s1_c1",
           "speaker": "Fiorello",
+          "pieceTitle": "Piano, pianissimo",
           "stageDirection": "avanzandosi con cautela",
           "stageDirectionTranslation": "advancing with caution",
           "lines": [
@@ -2838,6 +2839,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s2_c1",
           "speaker": "Figaro",
+          "pieceTitle": "Largo al factotum",
           "stageDirection": "Figaro, poi il Conte",
           "stageDirectionTranslation": "Figaro, then the Count",
           "lines": [
@@ -9724,6 +9726,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s4_c21",
           "speaker": "Il Conte d'Almaviva",
+          "pieceTitle": "Se il mio nome saper voi bramate",
           "lines": [
             {
               "id": "a1_s4_c21_l1",
@@ -11558,6 +11561,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s4_c40",
           "speaker": "Figaro",
+          "pieceTitle": "All'idea di quel metallo",
           "lines": [
             {
               "id": "a1_s4_c40_l1",
@@ -14424,6 +14428,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s5_c1",
           "speaker": "Rosina",
+          "pieceTitle": "Una voce poco fa",
           "stageDirection": "con una lettera in mano",
           "stageDirectionTranslation": "with a letter in hand",
           "lines": [
@@ -18353,6 +18358,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s8_c15",
           "speaker": "Don Basilio",
+          "pieceTitle": "La calunnia è un venticello",
           "lines": [
             {
               "id": "a1_s8_c15_l1",
@@ -21790,6 +21796,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s9_c28",
           "speaker": "Rosina",
+          "pieceTitle": "Dunque io son... tu non m'inganni?",
           "stageDirection": "tra sé",
           "stageDirectionTranslation": "among himself",
           "lines": [
@@ -24525,6 +24532,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s10_c23",
           "speaker": "Don Bartolo",
+          "pieceTitle": "A un dottor della mia sorte",
           "lines": [
             {
               "id": "a1_s10_c23_l1",
@@ -32627,6 +32635,7 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s15_c8",
           "speaker": "Il Conte d'Almaviva",
+          "pieceTitle": "Freddo ed immobile",
           "lines": [
             {
               "id": "a1_s15_c8_l1",

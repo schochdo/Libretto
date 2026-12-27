@@ -541,6 +541,7 @@ export const aidaAct4: Act = {
         {
           "id": "a4_s1_c2",
           "speaker": "Amneris",
+          "pieceTitle": "Già i Sacerdoti adunansi",
           "lines": [
             {
               "id": "a4_s1_c2_l1",
@@ -5947,6 +5948,7 @@ export const aidaAct4: Act = {
         {
           "id": "a4_s2_c1",
           "speaker": "Radamès",
+          "pieceTitle": "La fatal pietra sovra me si chiuse",
           "lines": [
             {
               "id": "a4_s2_c1_l1",
@@ -7623,6 +7625,7 @@ export const aidaAct4: Act = {
         {
           "id": "a4_s2_c16",
           "speaker": "Aida E Radamès",
+          "pieceTitle": "O terra, addio; addio, valle di pianti",
           "lines": [
             {
               "id": "a4_s2_c16_l1",

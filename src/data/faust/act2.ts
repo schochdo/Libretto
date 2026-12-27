@@ -16,6 +16,7 @@ export const faustAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Les Étudiants",
+          "pieceTitle": "Vin ou bière",
           "stageDirection": "dans la taverne",
           "stageDirectionTranslation": "in the tavern",
           "lines": [
@@ -2200,6 +2201,7 @@ export const faustAct2: Act = {
         {
           "id": "a2_s1_c17",
           "speaker": "Valentin",
+          "pieceTitle": "Avant de quitter ces lieux",
           "lines": [
             {
               "id": "a2_s1_c17_l1",
@@ -3841,6 +3843,7 @@ export const faustAct2: Act = {
         {
           "id": "a2_s2_c1",
           "speaker": "Méphistophélès",
+          "pieceTitle": "Le veau d'or est toujours debout!",
           "lines": [
             {
               "id": "a2_s2_c1_l1",
@@ -7426,6 +7429,7 @@ export const faustAct2: Act = {
         {
           "id": "a2_s4_c5",
           "speaker": "Siébel",
+          "pieceTitle": "Ainsi que la brise légère",
           "stageDirection": "Marguerite parait.",
           "stageDirectionTranslation": "Marguerite appears.",
           "lines": [

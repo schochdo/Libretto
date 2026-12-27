@@ -8771,6 +8771,7 @@ export const toscaAct2: Act = {
         {
           "id": "a2_s4_c94",
           "speaker": "Mario Cavaradossi",
+          "pieceTitle": "Vittoria! Vittoria!",
           "stageDirection": "Tosca, disperatamente aggrappandosi a Cavaradossi, tenta, con parole interrotte, di farlo tacere.",
           "stageDirectionTranslation": "Tosca, desperately clinging to Cavaradossi, tries, with broken words, to silence him.",
           "lines": [
@@ -11580,6 +11581,7 @@ export const toscaAct2: Act = {
         {
           "id": "a2_s5_c23",
           "speaker": "Floria Tosca",
+          "pieceTitle": "Vissi d'arte, vissi d'amore",
           "stageDirection": "nel massimo dolore",
           "stageDirectionTranslation": "in the greatest pain",
           "lines": [
@@ -14352,6 +14354,7 @@ export const toscaAct2: Act = {
         {
           "id": "a2_s5_c54",
           "speaker": "Floria Tosca",
+          "pieceTitle": "Questo è il bacio di Tosca!",
           "stageDirection": "gridando",
           "stageDirectionTranslation": "shouting",
           "lines": [

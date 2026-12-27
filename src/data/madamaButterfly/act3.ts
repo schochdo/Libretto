@@ -3962,6 +3962,7 @@ export const butterflyAct3: Act = {
         {
           "id": "a3_s2_c48",
           "speaker": "B. F. Pinkerton",
+          "pieceTitle": "Addio fiorito asil",
           "stageDirection": "dolcemente con rimpianto",
           "stageDirectionTranslation": "sweetly with regret",
           "lines": [

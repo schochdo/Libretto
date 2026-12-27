@@ -1516,6 +1516,7 @@ export const laTraviataAct3: Act = {
         {
           "id": "a3_s4_c1",
           "speaker": "Violetta",
+          "pieceTitle": "Addio, del passato",
           "lines": [
             {
               "id": "a3_s4_c1_l1",
@@ -2706,6 +2707,7 @@ export const laTraviataAct3: Act = {
         {
           "id": "a3_s4_c2",
           "speaker": "Coro",
+          "pieceTitle": "Largo al quadrupede",
           "lines": [
             {
               "id": "a3_s4_c2_l1",
@@ -4149,6 +4151,7 @@ export const laTraviataAct3: Act = {
         {
           "id": "a3_s6_c8",
           "speaker": "Violetta",
+          "pieceTitle": "Parigi, o cara",
           "lines": [
             {
               "id": "a3_s6_c8_l1",

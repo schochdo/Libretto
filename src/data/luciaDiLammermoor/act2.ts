@@ -187,6 +187,7 @@ export const luciaDiLammermoorAct2: Act = {
         {
           "id": "a2_s1_c2",
           "speaker": "Lucia",
+          "pieceTitle": "Il pallor funesto, orrendo",
           "lines": [
             {
               "id": "a2_s1_c2_l1",
@@ -4405,6 +4406,7 @@ export const luciaDiLammermoorAct2: Act = {
         {
           "id": "a2_s4_c5",
           "speaker": "Sir Edgardo di Ravenswood",
+          "pieceTitle": "Chi mi frena in tal momento?",
           "lines": [
             {
               "id": "a2_s4_c5_l1",

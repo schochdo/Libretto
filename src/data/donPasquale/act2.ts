@@ -16,6 +16,7 @@ export const donPasqualeAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Ernesto",
+          "pieceTitle": "Cercherò lontana terra",
           "stageDirection": "parte",
           "stageDirectionTranslation": "exits",
           "lines": [
@@ -1476,6 +1477,7 @@ export const donPasqualeAct2: Act = {
         {
           "id": "a2_s3_c1",
           "speaker": "Dottor Malatesta",
+          "pieceTitle": "Via, da brava",
           "stageDirection": "conducendo per mano Norina",
           "stageDirectionTranslation": "leading Norina by the hand",
           "lines": [

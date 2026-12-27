@@ -3105,6 +3105,7 @@ export const faustAct4: Act = {
         {
           "id": "a4_s1_c27",
           "speaker": "Dame Marthe Schwerlein",
+          "pieceTitle": "Déposons les armes",
           "stageDirection": "Sort",
           "stageDirectionTranslation": "Fate",
           "lines": [

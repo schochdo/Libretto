@@ -5050,6 +5050,7 @@ export const laTraviataAct1: Act = {
         {
           "id": "a1_s3_c18",
           "speaker": "Alfredo",
+          "pieceTitle": "Un dì, felice, eterea",
           "lines": [
             {
               "id": "a1_s3_c18_l1",
@@ -6254,6 +6255,7 @@ export const laTraviataAct1: Act = {
         {
           "id": "a1_s4_c1",
           "speaker": "Tutti",
+          "pieceTitle": "Si ridesta in ciel l'aurora",
           "lines": [
             {
               "id": "a1_s4_c1_l1",
@@ -6573,6 +6575,7 @@ export const laTraviataAct1: Act = {
         {
           "id": "a1_s5_c1",
           "speaker": "Violetta",
+          "pieceTitle": "È strano! è strano!",
           "lines": [
             {
               "id": "a1_s5_c1_l1",

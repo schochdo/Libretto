@@ -633,6 +633,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s1_c13",
           "speaker": "Il Duca di Mantova",
+          "pieceTitle": "Questa o quella",
           "stageDirection": "Entra il Conte di Ceprano, che segue da lungi la sua sposa servita da altro cavaliere; dame e signori che entrano da varie parti.",
           "stageDirectionTranslation": "The Count of Ceprano enters, following his bride from afar, served by another knight; ladies and gentlemen entering from various parts.",
           "lines": [
@@ -7499,6 +7500,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s3_c1",
           "speaker": "Rigoletto",
+          "pieceTitle": "Pari siamo!",
           "stageDirection": "guardando dietro a Sparafucile",
           "stageDirectionTranslation": "looking behind Sparafucile",
           "lines": [
@@ -10950,6 +10952,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s3_c30",
           "speaker": "Rigoletto",
+          "pieceTitle": "Veglia, o donna, questo fiore",
           "lines": [
             {
               "id": "a1_s3_c30_l1",
@@ -13438,6 +13441,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s4_c14",
           "speaker": "Il Duca di Mantova",
+          "pieceTitle": "È il sol dell'anima",
           "lines": [
             {
               "id": "a1_s4_c14_l1",
@@ -14975,6 +14979,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s5_c1",
           "speaker": "Gilda",
+          "pieceTitle": "Caro nome che il mio cor",
           "stageDirection": "Sale al terrazzo con una lanterna.",
           "stageDirectionTranslation": "He goes up to the terrace with a lantern.",
           "lines": [
@@ -16899,6 +16904,7 @@ export const rigolettoAct1: Act = {
         {
           "id": "a1_s6_c24",
           "speaker": "Borsa, Marullo, Ceprano e Coro",
+          "pieceTitle": "Zitti, zitti, moviamo a vendetta",
           "stageDirection": "Alcuni salgono al terrazzo, rompono la porta del primo piano, scendono, aprono ad altri che entrano dalla strada e riescono trascinando Gilda, la quale ha la bocca chiusa da un fazzoletto; nel traversare la scena ella perde una sciarpa.",
           "stageDirectionTranslation": "Some go up to the terrace, break the door on the first floor, go down, open it to others who enter from the street and manage to drag Gilda, who has her mouth closed with a handkerchief; while crossing the scene she loses a scarf.",
           "lines": [

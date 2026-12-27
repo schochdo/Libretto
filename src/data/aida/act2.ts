@@ -5028,6 +5028,7 @@ export const aidaAct2: Act = {
         {
           "id": "a2_s2_c1",
           "speaker": "Il Popolo",
+          "pieceTitle": "Gloria all'Egitto, ad Iside",
           "lines": [
             {
               "id": "a2_s2_c1_l1",
@@ -5816,6 +5817,7 @@ export const aidaAct2: Act = {
         {
           "id": "a2_s2_c6",
           "speaker": "Il Popolo",
+          "pieceTitle": "Vieni, o guerriero vindice",
           "lines": [
             {
               "id": "a2_s2_c6_l1",
@@ -11071,6 +11073,7 @@ export const aidaAct2: Act = {
         {
           "id": "a2_s2_c52",
           "speaker": "Radamès",
+          "pieceTitle": "O Re: pei sacri Numi",
           "lines": [
             {
               "id": "a2_s2_c52_l1",

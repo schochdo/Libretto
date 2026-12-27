@@ -16,6 +16,7 @@ export const rigolettoAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Il Duca di Mantova",
+          "pieceTitle": "Ella mi fu rapita!",
           "stageDirection": "entrando, agitato",
           "stageDirectionTranslation": "entering, agitated",
           "lines": [
@@ -3976,6 +3977,7 @@ export const rigolettoAct2: Act = {
         {
           "id": "a2_s2_c33",
           "speaker": "Rigoletto",
+          "pieceTitle": "Cortigiani, vil razza dannata",
           "stageDirection": "Corre verso la porta di mezzo, ma i cortigiani gli attraversano il passaggio.",
           "stageDirectionTranslation": "He runs towards the middle door, but the courtiers cross his path.",
           "lines": [
@@ -5857,6 +5859,7 @@ export const rigolettoAct2: Act = {
         {
           "id": "a2_s3_c9",
           "speaker": "Gilda",
+          "pieceTitle": "Tutte le feste al tempio",
           "lines": [
             {
               "id": "a2_s3_c9_l1",
@@ -7269,6 +7272,7 @@ export const rigolettoAct2: Act = {
         {
           "id": "a2_s3_c17",
           "speaker": "Rigoletto",
+          "pieceTitle": "Sì, vendetta, tremenda vendetta",
           "stageDirection": "Si volge con impeto al ritratto.",
           "stageDirectionTranslation": "He turns impetuously to the portrait.",
           "lines": [

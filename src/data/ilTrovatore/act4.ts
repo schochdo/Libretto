@@ -147,6 +147,7 @@ export const trovatoreAct4: Act = {
         {
           "id": "a4_s1_c2",
           "speaker": "Leonora",
+          "pieceTitle": "D'amor sull'ali rosee",
           "stageDirection": "Ruiz si allontana",
           "stageDirectionTranslation": "Ruiz walks away",
           "lines": [
@@ -804,6 +805,7 @@ export const trovatoreAct4: Act = {
         {
           "id": "a4_s1_c3",
           "speaker": "Voci interne",
+          "pieceTitle": "Miserere d'un'alma già vicina",
           "lines": [
             {
               "id": "a4_s1_c3_l1",
@@ -3069,6 +3071,7 @@ export const trovatoreAct4: Act = {
         {
           "id": "a4_s2_c12",
           "speaker": "Leonora",
+          "pieceTitle": "Mira, di acerbe lagrime",
           "stageDirection": "Si getta disperatamente a' suoi piedi",
           "stageDirectionTranslation": "She throws herself desperately at his feet",
           "lines": [
@@ -6528,6 +6531,7 @@ export const trovatoreAct4: Act = {
         {
           "id": "a4_s3_c20",
           "speaker": "Azucena",
+          "pieceTitle": "Ai nostri monti",
           "stageDirection": "tra il sonno e la veglia",
           "stageDirectionTranslation": "between sleep and waking",
           "lines": [
@@ -8692,6 +8696,7 @@ export const trovatoreAct4: Act = {
         {
           "id": "a4_s4_c31",
           "speaker": "Leonora",
+          "pieceTitle": "Prima che d'altri vivere",
           "lines": [
             {
               "id": "a4_s4_c31_l1",

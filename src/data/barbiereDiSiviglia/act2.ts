@@ -544,6 +544,7 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s2_c1",
           "speaker": "Il Conte d'Almaviva",
+          "pieceTitle": "Pace e gioia sia con voi",
           "lines": [
             {
               "id": "a2_s2_c1_l1",
@@ -4324,6 +4325,7 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s3_c10",
           "speaker": "Rosina",
+          "pieceTitle": "Contro un cor che accende amore",
           "stageDirection": "Bartolo s'addormenta.",
           "stageDirectionTranslation": "Bartolo falls asleep.",
           "lines": [
@@ -13208,6 +13210,7 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s6_c2",
           "speaker": "Berta",
+          "pieceTitle": "Il vecchiotto cerca moglie",
           "lines": [
             {
               "id": "a2_s6_c2_l1",
@@ -16451,6 +16454,7 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s9_c23",
           "speaker": "Figaro",
+          "pieceTitle": "Zitti, zitti, piano, piano",
           "lines": [
             {
               "id": "a2_s9_c23_l1",
@@ -18770,6 +18774,7 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s10_c23",
           "speaker": "Figaro",
+          "pieceTitle": "Di sì felice innesto",
           "stageDirection": "Smorza la lanterna.",
           "stageDirectionTranslation": "Dim the lantern.",
           "lines": [

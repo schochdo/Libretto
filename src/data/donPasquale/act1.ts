@@ -685,6 +685,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s2_c8",
           "speaker": "Dottor Malatesta",
+          "pieceTitle": "Bella siccome un angelo",
           "lines": [
             {
               "id": "a1_s2_c8_l1",
@@ -1875,6 +1876,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s2_c27",
           "speaker": "Don Pasquale",
+          "pieceTitle": "Ah! un foco insolito",
           "lines": [
             {
               "id": "a1_s2_c27_l1",
@@ -4364,6 +4366,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s3_c25",
           "speaker": "Ernesto",
+          "pieceTitle": "Sogno soave e casto",
           "lines": [
             {
               "id": "a1_s3_c25_l1",
@@ -6169,6 +6172,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s4_c1",
           "speaker": "Norina",
+          "pieceTitle": "Quel guardo il cavaliere",
           "stageDirection": "leggendo",
           "stageDirectionTranslation": "reading",
           "lines": [
@@ -9377,6 +9381,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s5_c16",
           "speaker": "Norina",
+          "pieceTitle": "Pronta io son",
           "lines": [
             {
               "id": "a1_s5_c16_l1",
@@ -10533,6 +10538,7 @@ export const donPasqualeAct1: Act = {
         {
           "id": "a1_s5_c35",
           "speaker": "Malatesta e Norina",
+          "pieceTitle": "Vado, corro al gran cimento",
           "lines": [
             {
               "id": "a1_s5_c35_l1",

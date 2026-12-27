@@ -975,6 +975,7 @@ export const trovatoreAct1: Act = {
         {
           "id": "a1_s1_c10",
           "speaker": "Ferrando",
+          "pieceTitle": "Abbietta zingara",
           "lines": [
             {
               "id": "a1_s1_c10_l1",
@@ -4323,6 +4324,7 @@ export const trovatoreAct1: Act = {
         {
           "id": "a1_s2_c6",
           "speaker": "Leonora",
+          "pieceTitle": "Tacea la notte placida",
           "lines": [
             {
               "id": "a1_s2_c6_l1",
@@ -5313,6 +5315,7 @@ export const trovatoreAct1: Act = {
         {
           "id": "a1_s2_c12",
           "speaker": "Leonora",
+          "pieceTitle": "Di tale amor",
           "lines": [
             {
               "id": "a1_s2_c12_l1",
@@ -6204,6 +6207,7 @@ export const trovatoreAct1: Act = {
         {
           "id": "a1_s3_c2",
           "speaker": "Manrico",
+          "pieceTitle": "Deserto sulla terra",
           "stageDirection": "fra le piante",
           "stageDirectionTranslation": "among the plants",
           "lines": [

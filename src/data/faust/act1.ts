@@ -16,6 +16,7 @@ export const faustAct1: Act = {
         {
           "id": "a1_s1_c1",
           "speaker": "Faust",
+          "pieceTitle": "Rien!",
           "stageDirection": "Il ferme le livre et se lève. Le jour commence à poindre. Faust va ouvrir sa croisée.",
           "stageDirectionTranslation": "He closes the book and gets up. The day begins to dawn. Faust is going to open his window.",
           "lines": [
@@ -3056,6 +3057,7 @@ export const faustAct1: Act = {
         {
           "id": "a1_s2_c13",
           "speaker": "Faust",
+          "pieceTitle": "À moi les plaisirs",
           "lines": [
             {
               "id": "a1_s2_c13_l1",

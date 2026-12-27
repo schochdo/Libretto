@@ -1392,6 +1392,7 @@ export const luciaDiLammermoorAct3: Act = {
         {
           "id": "a3_s3_c2",
           "speaker": "Lucia",
+          "pieceTitle": "Il dolce suono",
           "lines": [
             {
               "id": "a3_s3_c2_l1",
@@ -3357,6 +3358,7 @@ export const luciaDiLammermoorAct3: Act = {
         {
           "id": "a3_s4_c13",
           "speaker": "Lucia",
+          "pieceTitle": "Spargi di qualche pianto",
           "lines": [
             {
               "id": "a3_s4_c13_l1",
@@ -3751,6 +3753,7 @@ export const luciaDiLammermoorAct3: Act = {
         {
           "id": "a3_s5_c1",
           "speaker": "Sir Edgardo di Ravenswood",
+          "pieceTitle": "Tombe degli avi miei",
           "lines": [
             {
               "id": "a3_s5_c1_l1",

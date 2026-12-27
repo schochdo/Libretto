@@ -16,6 +16,7 @@ export const trovatoreAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Zingari",
+          "pieceTitle": "Vedi! Le fosche notturne spoglie",
           "stageDirection": "Dànno di piglio ai loro ferri del mestiere; al misurato tempestar dei martelli cadenti sulle incudini, or uomini, or donne, e tutti in un tempo infine intonano la cantilena seguente:",
           "stageDirectionTranslation": "They take advantage of their tools of the trade; to the measured pounding of the hammers falling on the anvils, now men, now women, and all at the same time finally intoning the following chant:",
           "lines": [
@@ -619,6 +620,7 @@ export const trovatoreAct2: Act = {
         {
           "id": "a2_s1_c4",
           "speaker": "Azucena",
+          "pieceTitle": "Stride la vampa!",
           "stageDirection": "Canta: gli Zingari le si fanno allato",
           "stageDirectionTranslation": "She sings: the Gypsies come to her side",
           "lines": [
@@ -1985,6 +1987,7 @@ export const trovatoreAct2: Act = {
         {
           "id": "a2_s1_c15",
           "speaker": "Azucena",
+          "pieceTitle": "Condotta ell'era in ceppi",
           "lines": [
             {
               "id": "a2_s1_c15_l1",
@@ -4588,6 +4591,7 @@ export const trovatoreAct2: Act = {
         {
           "id": "a2_s1_c32",
           "speaker": "Manrico",
+          "pieceTitle": "Mal reggendo all'aspro assalto",
           "lines": [
             {
               "id": "a2_s1_c32_l1",
@@ -7237,6 +7241,7 @@ export const trovatoreAct2: Act = {
         {
           "id": "a2_s3_c3",
           "speaker": "Il Conte di Luna",
+          "pieceTitle": "Il balen del suo sorriso",
           "stageDirection": "Odesi il rintocco de' sacri bronzi",
           "stageDirectionTranslation": "Hear the tolling of the sacred bronzes",
           "lines": [

@@ -5436,6 +5436,7 @@ export const faustAct5: Act = {
         {
           "id": "a5_s3_c29",
           "speaker": "Méphistophélès",
+          "pieceTitle": "Alerte! alerte!",
           "lines": [
             {
               "id": "a5_s3_c29_l1",
@@ -6058,6 +6059,7 @@ export const faustAct5: Act = {
         {
           "id": "a5_s3_c34",
           "speaker": "Marguerite",
+          "pieceTitle": "Anges purs, anges radieux",
           "lines": [
             {
               "id": "a5_s3_c34_l1",

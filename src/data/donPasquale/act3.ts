@@ -3862,6 +3862,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s3_c1",
           "speaker": "Tutti",
+          "pieceTitle": "Che interminabile andirivieni!",
           "lines": [
             {
               "id": "a3_s3_c1_l1",
@@ -7112,6 +7113,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s5_c26",
           "speaker": "Don Pasquale",
+          "pieceTitle": "Cheti, cheti, immantinente",
           "stageDirection": "dà segni d'inquietudine",
           "stageDirectionTranslation": "showing signs of agitation",
           "lines": [
@@ -8506,6 +8508,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s5_c40",
           "speaker": "Don Pasquale",
+          "pieceTitle": "Aspetta, aspetta, cara sposina",
           "lines": [
             {
               "id": "a3_s5_c40_l1",
@@ -9361,6 +9364,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s6_c1",
           "speaker": "Ernesto",
+          "pieceTitle": "Com'è gentil",
           "stageDirection": "di dentro",
           "stageDirectionTranslation": "from offstage",
           "lines": [
@@ -10008,6 +10012,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s6_c2",
           "speaker": "Ernesto e Norina",
+          "pieceTitle": "Tornami a dir che m'ami",
           "lines": [
             {
               "id": "a3_s6_c2_l1",
@@ -13780,6 +13785,7 @@ export const donPasqualeAct3: Act = {
         {
           "id": "a3_s8_c19",
           "speaker": "Norina",
+          "pieceTitle": "La morale in tutto questo",
           "lines": [
             {
               "id": "a3_s8_c19_l1",

@@ -150,6 +150,7 @@ export const App: React.FC = () => {
   const dragStartTimeRef = useRef<number>(0);
   const hasDraggedDrawerRef = useRef<boolean>(false);
   const pendingScrollLineIdRef = useRef<string | null>(null);
+  const pendingPieceJumpRef = useRef<{ operaId: string; actIndex: number; sceneIndex: number; lineId: string } | null>(null);
 
   const closeInspector = useCallback(() => {
     setDrawerDragY(0);
@@ -468,6 +469,25 @@ export const App: React.FC = () => {
     }
   }, [currentOpera, currentView]);
 
+  // Navigate directly to a piece (aria/duet/chorus) across any opera, loading it first if needed
+  const handleNavigateToPiece = useCallback((operaId: string, actIndex: number, sceneIndex: number, lineId: string) => {
+    if (currentOpera && currentOpera.id === operaId) {
+      handleNavigateToLine(actIndex, sceneIndex, lineId);
+      return;
+    }
+    pendingPieceJumpRef.current = { operaId, actIndex, sceneIndex, lineId };
+    pendingScrollLineIdRef.current = lineId;
+    handleSelectOpera(operaId);
+  }, [currentOpera, handleNavigateToLine]);
+
+  // Complete a deferred cross-opera jump once the target opera finishes loading
+  useEffect(() => {
+    const target = pendingPieceJumpRef.current;
+    if (!target || !currentOpera || currentOpera.id !== target.operaId) return;
+    pendingPieceJumpRef.current = null;
+    handleNavigateToLine(target.actIndex, target.sceneIndex, target.lineId);
+  }, [currentOpera, handleNavigateToLine]);
+
   // Active scene displayed in reader
   const displayedScene = currentScene;
 
@@ -489,6 +509,7 @@ export const App: React.FC = () => {
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         onNavigateToLine={handleNavigateToLine}
+        onNavigateToPiece={handleNavigateToPiece}
         onOpenToc={() => setIsTocOpen(true)}
         onOpenAbout={() => setIsAboutOpen(true)}
         onOpenVoiceSettings={() => setIsVoiceSettingsOpen(true)}

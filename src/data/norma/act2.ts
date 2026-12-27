@@ -16,6 +16,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Norma",
+          "pieceTitle": "Dormono entrambi",
           "stageDirection": "Sorge risoluta",
           "stageDirectionTranslation": "She rises resolutely",
           "lines": [
@@ -3115,6 +3116,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s3_c19",
           "speaker": "Adalgisa",
+          "pieceTitle": "Mira, o Norma",
           "lines": [
             {
               "id": "a2_s3_c19_l1",
@@ -7935,6 +7937,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s7_c4",
           "speaker": "Norma",
+          "pieceTitle": "Guerra, guerra!",
           "lines": [
             {
               "id": "a2_s7_c4_l1",
@@ -10042,6 +10045,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s10_c1",
           "speaker": "Norma",
+          "pieceTitle": "In mia man alfin tu sei",
           "lines": [
             {
               "id": "a2_s10_c1_l1",
@@ -13677,6 +13681,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s11_c19",
           "speaker": "Norma",
+          "pieceTitle": "Qual cor tradisti",
           "lines": [
             {
               "id": "a2_s11_c19_l1",
@@ -15635,6 +15640,7 @@ export const normaAct2: Act = {
         {
           "id": "a2_s11_c42",
           "speaker": "Norma",
+          "pieceTitle": "Deh! Non volerli vittime",
           "stageDirection": "sempre piano ad Oroveso",
           "stageDirectionTranslation": "always slow in Oroveso",
           "lines": [

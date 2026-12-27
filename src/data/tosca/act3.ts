@@ -16,6 +16,7 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s1_c1",
           "speaker": "Un pastore",
+          "pieceTitle": "Io de' sospiri",
           "lines": [
             {
               "id": "a3_s1_c1_l1",
@@ -855,6 +856,7 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s2_c6",
           "speaker": "Mario Cavaradossi",
+          "pieceTitle": "E lucevan le stelle",
           "stageDirection": "rimane alquanto pensieroso, quindi si mette a scrivere... ma dopo tracciate alcune linee è invaso dalle rimembranze, e si arresta dallo scrivere, pensando",
           "stageDirectionTranslation": "he remains somewhat thoughtful, so he starts writing... but after having drawn a few lines he is invaded by memories, and stops writing, thinking",
           "lines": [
@@ -2467,6 +2469,7 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s3_c9",
           "speaker": "Mario Cavaradossi",
+          "pieceTitle": "O dolci mani mansuete e pure",
           "stageDirection": "prendendo amorosamente fra le sue le mani di Tosca",
           "stageDirectionTranslation": "lovingly taking Tosca's hands in his",
           "lines": [
@@ -6137,6 +6140,7 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s4_c21",
           "speaker": "Floria Tosca",
+          "pieceTitle": "O Scarpia, avanti a Dio!",
           "stageDirection": "all'urto inaspettato Spoletta dà addietro e Tosca rapida gli sfugge, passa avanti a Sciarrone ancora sulla scala e correndo al parapetto si getta nel vuoto gridando:",
           "stageDirectionTranslation": "at the unexpected impact Spoletta gives back and Tosca quickly escapes him, passes ahead of Sciarrone still on the ladder and running to the parapet throws herself into the void shouting:",
           "lines": [

@@ -1528,6 +1528,7 @@ export const butterflyAct2: Act = {
         {
           "id": "a2_s1_c17",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "pieceTitle": "Un bel dì, vedremo",
           "stageDirection": "sorpresa",
           "stageDirectionTranslation": "surprise",
           "lines": [
@@ -8771,6 +8772,7 @@ export const butterflyAct2: Act = {
         {
           "id": "a2_s3_c30",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "pieceTitle": "Che tua madre",
           "stageDirection": "con passione",
           "stageDirectionTranslation": "with passion",
           "lines": [
@@ -11180,6 +11182,7 @@ export const butterflyAct2: Act = {
         {
           "id": "a2_s4_c2",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
+          "pieceTitle": "Scuoti quella fronda",
           "stageDirection": "dà il cannocchiale a Suzuki e rientra nella stanza in preda a una grande esaltazione",
           "stageDirectionTranslation": "he gives the telescope to Suzuki and returns to the room in the throes of great exhilaration",
           "lines": [
