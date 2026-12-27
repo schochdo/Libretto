@@ -93,31 +93,7 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center gap-1.5 shrink-0">
-          {(onPrevLine || onNextLine) && (
-            <>
-              <button
-                onClick={onPrevLine}
-                disabled={!hasPrevLine}
-                className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
-                style={{ borderColor: 'var(--border-color)' }}
-                aria-label="Previous line"
-                title="Previous line"
-              >
-                <ChevronLeft className="w-4 h-4" />
-              </button>
-              <button
-                onClick={onNextLine}
-                disabled={!hasNextLine}
-                className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
-                style={{ borderColor: 'var(--border-color)' }}
-                aria-label="Next line"
-                title="Next line"
-              >
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </>
-          )}
+        <div className="flex items-center gap-2 shrink-0">
           <button
             onClick={onClose}
             className="p-2 sm:p-1.5 rounded-lg border hover:opacity-75 active:scale-95 transition-all shrink-0 min-w-[36px] min-h-[36px] flex items-center justify-center cursor-pointer"
@@ -333,6 +309,35 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
         )}
 
       </div>
+
+      {/* Bottom Prev / Next Line Navigation */}
+      {(onPrevLine || onNextLine) && (
+        <div
+          className="px-4 py-2.5 border-t flex items-center gap-3 shrink-0"
+          style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-secondary)' }}
+        >
+          <button
+            onClick={onPrevLine}
+            disabled={!hasPrevLine}
+            className="flex-1 min-h-[44px] px-4 rounded-xl border font-medium text-sm flex items-center justify-center gap-1.5 hover:opacity-80 active:scale-[0.98] transition-all cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
+            style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-primary)' }}
+            aria-label="Previous line"
+          >
+            <ChevronLeft className="w-4 h-4" />
+            <span>Previous</span>
+          </button>
+          <button
+            onClick={onNextLine}
+            disabled={!hasNextLine}
+            className="flex-1 min-h-[44px] px-4 rounded-xl border font-medium text-sm flex items-center justify-center gap-1.5 hover:opacity-80 active:scale-[0.98] transition-all cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed disabled:active:scale-100"
+            style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-primary)' }}
+            aria-label="Next line"
+          >
+            <span>Next</span>
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+      )}
     </div>
   );
 };

@@ -744,7 +744,7 @@ export const App: React.FC = () => {
 
             {/* Inspector Container */}
             <aside 
-              className={`fixed inset-x-0 bottom-0 max-h-[82dvh] [@media(max-height:500px)]:max-h-[88dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t lg:animate-none lg:relative lg:inset-auto lg:max-h-none lg:rounded-none lg:border-t-0 lg:border-l lg:w-[24rem] xl:w-[28rem] 2xl:w-[32rem] lg:shrink-0 lg:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))] ${drawerDragY === 0 && !isDraggingDrawer && !hasDraggedDrawerRef.current ? 'animate-slideUp' : ''}`}
+              className={`fixed inset-x-0 bottom-0 max-h-[92dvh] [@media(max-height:500px)]:max-h-[95dvh] z-50 rounded-t-2xl shadow-2xl flex flex-col border-t lg:animate-none lg:relative lg:inset-auto lg:max-h-none lg:rounded-none lg:border-t-0 lg:border-l lg:w-[24rem] xl:w-[28rem] 2xl:w-[32rem] lg:shrink-0 lg:z-20 overflow-hidden pb-[max(0.75rem,env(safe-area-inset-bottom,0px))] pl-[max(0rem,env(safe-area-inset-left,0px))] pr-[max(0rem,env(safe-area-inset-right,0px))] ${drawerDragY === 0 && !isDraggingDrawer && !hasDraggedDrawerRef.current ? 'animate-slideUp' : ''}`}
               style={{
                 backgroundColor: 'var(--bg-secondary)',
                 borderColor: 'var(--border-color)',
