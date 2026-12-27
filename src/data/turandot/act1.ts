@@ -2395,6 +2395,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s1_c34",
           "speaker": "La Folla di Pekino",
+          "pieceTitle": "Gira la cote!",
           "lines": [
             {
               "id": "a1_s1_c34_l1",
@@ -3828,6 +3829,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s1_c55",
           "speaker": "La Folla di Pekino",
+          "pieceTitle": "Perché tarda la luna?",
           "lines": [
             {
               "id": "a1_s1_c55_l1",
@@ -4671,6 +4673,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s1_c57",
           "speaker": "I Fanciulli",
+          "pieceTitle": "Là sui monti dell'Est",
           "lines": [
             {
               "id": "a1_s1_c57_l1",
@@ -6634,6 +6637,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s3_c1",
           "speaker": "Ping, Pang e Pong",
+          "pieceTitle": "Fermo! Che fai? T'arresta!",
           "lines": [
             {
               "id": "a1_s3_c1_l1",
@@ -10241,6 +10245,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s4_c1",
           "speaker": "Coro",
+          "pieceTitle": "Signore, ascolta!",
           "lines": [
             {
               "id": "a1_s4_c1_l1",
@@ -10634,6 +10639,7 @@ export const turandotAct1: Act = {
         {
           "id": "a1_s4_c2",
           "speaker": "Calaf (Il Principe Ignoto)",
+          "pieceTitle": "Non piangere, Liù!",
           "lines": [
             {
               "id": "a1_s4_c2_l1",

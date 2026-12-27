@@ -269,6 +269,7 @@ export const turandotAct3: Act = {
         {
           "id": "a3_s1_c5",
           "speaker": "Calaf (Il Principe Ignoto)",
+          "pieceTitle": "Nessun dorma!",
           "lines": [
             {
               "id": "a3_s1_c5_l1",
@@ -5221,6 +5222,7 @@ export const turandotAct3: Act = {
         {
           "id": "a3_s2_c40",
           "speaker": "Liù",
+          "pieceTitle": "Tu che di gel sei cinta",
           "lines": [
             {
               "id": "a3_s2_c40_l1",
@@ -6595,6 +6597,7 @@ export const turandotAct3: Act = {
         {
           "id": "a3_s3_c1",
           "speaker": "Coro",
+          "pieceTitle": "Principessa di morte!",
           "lines": [
             {
               "id": "a3_s3_c1_l1",
@@ -10025,6 +10028,7 @@ export const turandotAct3: Act = {
         {
           "id": "a3_s3_c39",
           "speaker": "La Folla di Pekino",
+          "pieceTitle": "Diecimila anni al nostro Imperatore!",
           "lines": [
             {
               "id": "a3_s3_c39_l1",

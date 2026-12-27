@@ -16,6 +16,7 @@ export const turandotAct2: Act = {
         {
           "id": "a2_s1_c1",
           "speaker": "Ping",
+          "pieceTitle": "Olà, Pang! Olà, Pong!",
           "lines": [
             {
               "id": "a2_s1_c1_l1",
@@ -1431,6 +1432,7 @@ export const turandotAct2: Act = {
         {
           "id": "a2_s1_c5",
           "speaker": "Ping",
+          "pieceTitle": "Ho una casa nell'Honan",
           "lines": [
             {
               "id": "a2_s1_c5_l1",
@@ -6430,6 +6432,7 @@ export const turandotAct2: Act = {
         {
           "id": "a2_s2_c1",
           "speaker": "Coro",
+          "pieceTitle": "In questa reggia",
           "lines": [
             {
               "id": "a2_s2_c1_l1",
@@ -7926,6 +7929,7 @@ export const turandotAct2: Act = {
         {
           "id": "a2_s2_c8",
           "speaker": "La Principessa Turandot",
+          "pieceTitle": "Straniero, ascolta",
           "lines": [
             {
               "id": "a2_s2_c8_l1",
