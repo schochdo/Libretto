@@ -107,10 +107,14 @@ This document tracks identified shortcomings, in-progress enhancements, and futu
 
 **Why this is blocked:** `pieceTitle` on cues is very uneven. Run `npm run tag-report` for current coverage. At last count 10 of 21 operas had no tags at all (aida, barbiereDiSiviglia, donPasquale, faust, ilTrovatore, luciaDiLammermoor, madamaButterfly, norma, tosca, turandot) and Rigoletto and La Traviata had 1 tagged cue each.
 
+**Model:** tags subdivide acts like the track list on a recording. A piece starts at the first cue of an unbroken run of the same `pieceTitle`; only the start cue strictly needs the tag. Recitative and dialogue are NOT tagged; users find those lines with in-opera line search. Search "Nessun dorma" from anywhere (even before an opera is selected) and the app must load that opera and zoom to the piece's first line, so cross-opera navigation (select opera, wait for load, then scroll to line) is part of this work.
+
+**Naming:** use the incipit (first printed line of the piece) or the libretto's own heading. Do not copy track names from scores or discographies, so every tag can be checked against the libretto.
+
 **Tag rule (follows the libretto-fidelity rule):**
 - Name each piece as the printed libretto names it (numbered-piece heading, or first line of the piece when the libretto has no title). Never invent or guess a title or a location; if unsure, leave untagged and note it.
 - Set `"pieceTitle"` on every cue that belongs to the piece, so the first tagged cue marks the start.
-- Piece types to tag: arias, cavatinas, duets, trios and larger ensembles, choruses, finales. Do not tag plain recitative or dialogue.
+- Piece types to tag: arias, cavatinas, duets, trios and larger ensembles, choruses, finales. Never tag recitative or dialogue.
 - No score commentary, no duplicated lines for sung repeats.
 
 **Work order:**
@@ -122,5 +126,7 @@ This document tracks identified shortcomings, in-progress enhancements, and futu
 - [ ] Build-time script writes a small piece index (opera, act, scene, piece title, first line id) for top-level search.
 - [ ] Top-level search groups results as Operas and Pieces, each labeled with its full path (e.g. "Rigoletto · Act 3 · Scene 1 · La donna è mobile") and opens at that line.
 - [ ] Top-level search no longer returns line matches; in-opera search stays line by line.
+- [ ] Cross-opera jump: selecting a piece result from the catalog or another opera loads that opera, then scrolls to the piece's first line.
+- [ ] Optional second use of the tags: a per-act contents (track list) view for browsing.
 
 **Not planned:** a full-text line index across all operas (would add 1-2 MB to search; the piece index covers how people actually look things up).
