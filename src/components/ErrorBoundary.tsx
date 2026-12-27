@@ -75,7 +75,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 Unable to Load Edition
               </h2>
               <p className="text-xs sm:text-sm opacity-75 font-serif leading-relaxed">
-                A connection or asset cache sync error occurred while opening the libretto study companion.
+                A connection or cache error occurred while opening the libretto.
               </p>
             </div>
 

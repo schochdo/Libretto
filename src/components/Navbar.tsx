@@ -557,9 +557,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span className="font-display font-bold tracking-widest text-sm sm:text-base block leading-tight whitespace-nowrap" style={{ color: 'var(--accent)' }}>
                 LIBRETTO
               </span>
-              <span className="text-[10px] tracking-wider uppercase opacity-65 whitespace-nowrap font-medium hidden sm:block">
-                Study Edition
-              </span>
             </div>
           </button>
 
@@ -570,7 +567,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <button
                 onClick={() => onSelectTheme('day')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'day' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Day Mode (Warm Parchment)"
                 aria-label="Day Mode"
@@ -579,7 +576,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('night')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'night' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Night Mode (Dark Obsidian)"
                 aria-label="Night Mode"
@@ -588,7 +585,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('astro-red')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'astro-red' ? { backgroundColor: '#2d0606', color: '#ef4444' } : {}}
                 title="Astro Red (Theater Night Vision)"
                 aria-label="Astro Red Mode"
@@ -599,7 +596,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <button
               onClick={onOpenAbout}
-              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center"
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -677,7 +674,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {currentOpera && (
               <button
                 onClick={onOpenToc}
-                className="hidden sm:flex items-center gap-1.5 text-xs py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 min-h-[32px] cursor-pointer"
+                className="hidden sm:flex items-center gap-1.5 text-xs py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 min-h-[40px] sm:min-h-[32px] cursor-pointer"
                 style={{
                   backgroundColor: 'var(--bg-primary)',
                   borderColor: 'var(--border-color)',
@@ -720,7 +717,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <button
                 onClick={() => onSelectTheme('day')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'day' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Day Mode (Warm Parchment)"
               >
@@ -728,7 +725,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('night')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'night' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Night Mode (Dark Obsidian)"
               >
@@ -736,7 +733,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('astro-red')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'astro-red' ? { backgroundColor: '#2d0606', color: '#ef4444' } : {}}
                 title="Astro Red (Theater Night Vision)"
               >
@@ -752,7 +749,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 setMuted(next);
                 setIsMuted(next);
               }}
-              className="p-1.5 rounded-lg border transition-all hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0"
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center shrink-0"
               style={{
                 backgroundColor: isMuted ? 'var(--bg-tertiary)' : 'var(--bg-primary)',
                 borderColor: isMuted ? 'var(--border-active)' : 'var(--border-color)',
@@ -786,7 +783,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={toggleFullscreen}
-              className="p-1.5 rounded-lg border transition-all hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0"
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center shrink-0"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-active)',
@@ -826,9 +823,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="hidden sm:block [@media(max-height:500px)]:hidden shrink-0">
                 <span className="font-display font-bold tracking-widest text-sm sm:text-base block leading-tight whitespace-nowrap" style={{ color: 'var(--accent)' }}>
                   LIBRETTO
-                </span>
-                <span className="text-[10px] tracking-wider uppercase opacity-65 whitespace-nowrap font-medium hidden sm:block lg:hidden xl:block">
-                  Study Edition
                 </span>
               </div>
             </button>
@@ -895,7 +889,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Search Button for Mobile & Tablet (< lg) */}
             <button
               onClick={() => setIsMobileSearchOpen(true)}
-              className="lg:hidden p-1.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center"
+              className="lg:hidden p-1.5 rounded-lg border transition-colors hover:opacity-80 shrink-0 cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center"
               style={{
                 backgroundColor: 'var(--bg-tertiary)',
                 borderColor: 'var(--border-color)',
@@ -911,7 +905,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               onClick={onOpenToc}
               disabled={!currentOpera}
-              className="flex items-center gap-1.5 text-xs sm:text-sm py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 disabled:opacity-40 disabled:cursor-not-allowed shrink-0 min-h-[32px] cursor-pointer"
+              className="flex items-center gap-1.5 text-xs sm:text-sm py-1.5 px-2 sm:px-2.5 rounded-lg border transition-colors hover:opacity-80 disabled:opacity-40 disabled:cursor-not-allowed shrink-0 min-h-[40px] sm:min-h-[32px] cursor-pointer"
               style={{
                 backgroundColor: 'var(--bg-tertiary)',
                 borderColor: 'var(--border-color)',
@@ -975,7 +969,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className="px-2 py-1.5 border-b flex items-center justify-between font-semibold tracking-wider text-[11px] opacity-75"
                 style={{ borderColor: 'var(--border-color)' }}
               >
-                <span>Omni-Search Results</span>
+                <span>Search Results</span>
                 <span 
                   className="text-[10px] px-1.5 py-0.5 rounded-full font-bold border"
                   style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' }}
@@ -995,8 +989,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                   {matchingOperas.length > 0 && (
                     <div className="space-y-1">
                       <div className="px-2 text-[10px] uppercase font-bold tracking-wider opacity-60 flex items-center justify-between">
-                        <span>Operas & Library ({matchingOperas.length})</span>
-                        <span className="text-[9px] font-normal lowercase opacity-75">Click to switch opera</span>
+                        <span>Operas ({matchingOperas.length})</span>
+                        <span className="text-[9px] font-normal lowercase opacity-75">Opens start of opera</span>
                       </div>
                       <div className="space-y-1">
                         {matchingOperas.map((op) => {
@@ -1056,8 +1050,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                   {/* Lines Section */}
                   {matchingLines.length > 0 && (
                     <div className="space-y-1">
-                      <div className="px-2 text-[10px] uppercase font-bold tracking-wider opacity-60">
-                        Lines in {currentOpera?.title} ({matchingLines.length}{matchingLines.length >= 20 ? '+' : ''})
+                      <div className="px-2 text-[10px] uppercase font-bold tracking-wider opacity-60 flex items-center justify-between">
+                        <span>Exact lines in {currentOpera?.title} ({matchingLines.length}{matchingLines.length >= 20 ? '+' : ''})</span>
+                        <span className="text-[9px] font-normal lowercase opacity-75">Jumps to line</span>
                       </div>
                       <div className="space-y-1">
                         {matchingLines.map((res) => (
@@ -1129,7 +1124,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="flex items-center p-0.5 gap-0.5" style={{ borderColor: 'var(--border-color)' }}>
               <button
                 onClick={() => onSelectTheme('day')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'day' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'day' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Day Mode (Warm Parchment)"
               >
@@ -1137,7 +1132,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('night')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'night' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'night' ? { backgroundColor: 'var(--bg-tertiary)', color: 'var(--accent)' } : {}}
                 title="Night Mode (Dark Obsidian)"
               >
@@ -1145,7 +1140,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
               <button
                 onClick={() => onSelectTheme('astro-red')}
-                className={`p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
+                className={`p-2.5 sm:p-1.5 rounded-md transition-all cursor-pointer ${theme === 'astro-red' ? 'shadow-xs font-semibold' : 'opacity-60 hover:opacity-100'}`}
                 style={theme === 'astro-red' ? { backgroundColor: '#2d0606', color: '#ef4444' } : {}}
                 title="Astro Red (Theater Night Vision)"
               >
@@ -1163,7 +1158,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 setMuted(next);
                 setIsMuted(next);
               }}
-              className="p-1.5 rounded-lg border transition-colors hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0"
+              className="p-1.5 rounded-lg border transition-colors hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center shrink-0"
               style={{
                 backgroundColor: isMuted ? 'var(--bg-tertiary)' : 'var(--bg-primary)',
                 borderColor: isMuted ? 'var(--border-active)' : 'var(--border-color)',
@@ -1194,7 +1189,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <button
               onClick={onOpenAbout}
-              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center"
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -1208,7 +1203,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={toggleFullscreen}
-              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center"
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-w-[40px] min-h-[40px] sm:min-w-[32px] sm:min-h-[32px] flex items-center justify-center"
               style={{
                 backgroundColor: 'var(--bg-primary)',
                 borderColor: 'var(--border-color)',
@@ -1279,9 +1274,37 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Live Search Results */}
             <div className="p-3 space-y-3 overflow-y-auto flex-1 min-h-0 overscroll-contain">
               {searchQuery.trim().length < 2 ? (
-                <div className="p-6 text-center text-xs opacity-60 space-y-1">
-                  <p>Type at least 2 characters to search across 21 operas, composers, arias, or lines...</p>
-                  <p className="text-[11px] opacity-45 font-sans">Examples: "Tosca", "Puccini", "Nessun dorma", "Carmen", "Verdi"</p>
+                <div className="space-y-1.5">
+                  <div className="px-1 text-[11px] font-bold uppercase tracking-wider opacity-65 flex justify-between">
+                    <span>All Operas ({sortedCatalog.length})</span>
+                    <span className="text-[10px] font-normal lowercase opacity-70">Opens start of opera</span>
+                  </div>
+                  <div className="space-y-1.5">
+                    {sortedCatalog.map((op) => {
+                      const compLast = op.composer.split(' ').pop() || op.composer;
+                      const dispTitle = op.id === 'die-zauberfloete'
+                        ? 'Die Zauberflöte (The Magic Flute)'
+                        : op.title;
+                      return (
+                        <button
+                          key={op.id}
+                          onClick={() => {
+                            onSelectOpera(op.id);
+                            onSearchChange('');
+                            setIsMobileSearchOpen(false);
+                          }}
+                          className="w-full text-left px-3 py-2.5 rounded-xl border transition-colors hover:opacity-90 flex items-center justify-between gap-2 cursor-pointer"
+                          style={{ borderColor: 'var(--border-color)', backgroundColor: 'var(--bg-primary)' }}
+                        >
+                          <div className="min-w-0">
+                            <div className="text-sm font-semibold truncate">{dispTitle}</div>
+                            <div className="text-xs opacity-65 truncate">{compLast} · {op.languageLabel}</div>
+                          </div>
+                          <span className="text-[11px] opacity-55 shrink-0">Open</span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               ) : matchingOperas.length === 0 && matchingLines.length === 0 ? (
                 <div className="p-6 text-center text-xs opacity-60 italic space-y-1">
@@ -1294,8 +1317,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                   {matchingOperas.length > 0 && (
                     <div className="space-y-1.5">
                       <div className="px-1 text-[11px] font-bold uppercase tracking-wider opacity-65 flex justify-between">
-                        <span>Operas & Library ({matchingOperas.length})</span>
-                        <span className="text-[10px] font-normal lowercase opacity-70">Tap to open</span>
+                        <span>Operas ({matchingOperas.length})</span>
+                        <span className="text-[10px] font-normal lowercase opacity-70">Opens start of opera</span>
                       </div>
                       <div className="space-y-1.5">
                         {matchingOperas.map((op) => {
@@ -1356,8 +1379,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                   {matchingLines.length > 0 && (
                     <div className="space-y-1.5">
                       <div className="px-1 text-[11px] font-bold uppercase tracking-wider opacity-65 flex justify-between">
-                        <span>Lines in {currentOpera?.title}</span>
-                        <span>{matchingLines.length}{matchingLines.length >= 20 ? '+' : ''}</span>
+                        <span>Exact lines in {currentOpera?.title}</span>
+                        <span>{matchingLines.length}{matchingLines.length >= 20 ? '+' : ''} · Jumps to line</span>
                       </div>
                       <div className="space-y-1.5">
                         {matchingLines.map((res) => (

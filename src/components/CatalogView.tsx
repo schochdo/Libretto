@@ -139,7 +139,7 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
                 Libretto Library
               </h1>
               <p className="text-sm sm:text-base opacity-75 font-serif leading-relaxed">
-                Word-by-word interlinear translations, morphological annotations, and literal syntax-faithful study editions for performers, scholars, and opera lovers.
+                Word-by-word interlinear translations and literal syntax-faithful libretti for 21 operas.
               </p>
             </div>
 
@@ -358,7 +358,7 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
               {/* Card Footer Action */}
               <div className="pt-5 mt-5 border-t flex items-center justify-between text-xs font-medium" style={{ borderColor: 'var(--border-color)' }}>
                 <span className="opacity-60 group-hover:opacity-100 transition-opacity flex items-center gap-1 font-serif">
-                  Open study edition
+                  Open libretto
                 </span>
                 <span 
                   className="flex items-center gap-1 font-semibold group-hover:translate-x-1 transition-transform"

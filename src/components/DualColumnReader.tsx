@@ -179,7 +179,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                   {/* Line 2: Original Stage Direction (without brackets) */}
                   {cue.stageDirection && (
                     <div 
-                      className="text-xs sm:text-sm font-libretto italic leading-relaxed pl-3 border-l-2"
+                      className="text-sm sm:text-base font-libretto italic leading-relaxed pl-3 border-l-2"
                       style={{ borderColor: 'var(--accent)', color: 'var(--text-secondary)' }}
                     >
                       {cue.stageDirection}
@@ -190,7 +190,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                   {cue.stageDirection && cue.stageDirectionTranslation && 
                    cue.stageDirectionTranslation.trim().toLowerCase() !== cue.stageDirection.trim().toLowerCase() && (
                     <div 
-                      className="text-xs sm:text-sm italic leading-relaxed pl-3 border-l-2"
+                      className="text-sm sm:text-base italic leading-relaxed pl-3 border-l-2"
                       style={{ borderColor: 'var(--border-color)', color: 'var(--text-secondary)' }}
                     >
                       <span className="opacity-75">↳ </span>{cue.stageDirectionTranslation}
@@ -216,7 +216,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                     </div>
                     {cue.stageDirectionTranslation && cue.stageDirectionTranslation.trim().toLowerCase() !== cue.stageDirection.trim().toLowerCase() && (
                       <div className="pt-0.5" style={{ color: 'var(--text-secondary)' }}>
-                        <p className="leading-relaxed opacity-90 text-xs sm:text-sm">
+                        <p className="leading-relaxed opacity-90 text-sm sm:text-base">
                           ↳ {cue.stageDirectionTranslation}
                         </p>
                       </div>
