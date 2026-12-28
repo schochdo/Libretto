@@ -451,22 +451,10 @@ export const App: React.FC = () => {
     setCurrentActIndex(actIndex);
     setCurrentSceneIndex(sceneIndex);
     setActiveLineId(lineId);
-
-    const act = currentOpera.acts[actIndex];
-    const scene = act?.scenes[sceneIndex];
-    if (scene) {
-      for (const cue of scene.cues) {
-        const found = cue.lines.find(l => l.id === lineId);
-        if (found) {
-          setActiveCue(cue);
-          setActiveLine(found);
-          if (found.tokens && found.tokens.length > 0) {
-            setSelectedToken(found.tokens[0]);
-          }
-          break;
-        }
-      }
-    }
+    // Highlight and scroll to the target line without auto-opening the inspector
+    setActiveLine(null);
+    setActiveCue(null);
+    setSelectedToken(null);
   }, [currentOpera, currentView]);
 
   // Navigate directly to a piece (aria/duet/chorus) across any opera, loading it first if needed
